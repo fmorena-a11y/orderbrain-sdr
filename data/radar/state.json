@@ -7591,7 +7591,10 @@
   "MX|Pesquería": "2026-11-27T19:45:50.308Z",
   "MX|Santa Ana Chiautempan": "2026-11-28T02:59:05.473Z",
   "CO|n362301531": "2026-11-28T02:59:34.420Z",
-  "CO|n3297689961": "2026-11-28T13:12:24.922Z"
+  "CO|n3297689961": "2026-11-28T13:12:24.922Z",
+  "ES|n1470839522": "2026-11-28T21:53:07.993Z",
+  "MX|Ocosingo": "2026-11-28T21:53:41.348Z",
+  "ES|n299660257": "2026-11-28T21:55:38.940Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7776,6 +7779,43 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-11-28T21:46:28.903Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "Utrera",
+     "found": 9,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "MX",
+     "city": "Ocosingo",
+     "found": 1,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "ES",
+     "city": "Molina de Segura",
+     "found": 4,
+     "updated": 0,
+     "osm": 60
+    }
+   ],
+   "added": 14,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Longchamps: sin tiempo en esta corrida"
+   ],
+   "minutes": 19.4,
+   "total": 62278
+  },
   {
    "at": "2026-11-28T13:11:44.598Z",
    "cities": [
@@ -9510,29 +9550,6 @@
    "errors": [],
    "minutes": 18.2,
    "total": 22583
-  },
-  {
-   "at": "2026-11-18T13:34:40.295Z",
-   "cities": [
-    {
-     "cc": "PY",
-     "city": "Cambyretá",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "HN|n321606235: Overpass 504"
-   ],
-   "minutes": 13.3,
-   "total": 22553
   }
  ]
 }

@@ -225723,7 +225723,7 @@
   "src": "osm",
   "osm": "w29045735",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-centro-docente-extranjero-en-espana-kensington-school-britanico",
@@ -225770,7 +225770,7 @@
   "src": "osm",
   "osm": "w29053355",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-centro-privado-de-educacion-infantil-primaria-y-secundaria-san-jose-de",
@@ -225888,7 +225888,7 @@
   "src": "osm",
   "osm": "w29070667",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-colegio-los-olmos",
@@ -225978,7 +225978,7 @@
   "src": "osm",
   "osm": "w29085025",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-universidad-francisco-de-vitoria",
@@ -226200,7 +226200,7 @@
   "src": "osm",
   "osm": "w31014915",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-centro-privado-de-educacion-infantil-primaria-y-secundaria-nazaret",
@@ -226378,7 +226378,7 @@
   "src": "osm",
   "osm": "w31715148",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-colegio-santa-helena",
@@ -226404,7 +226404,7 @@
   "src": "osm",
   "osm": "w31715302",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-centro-privado-de-educacion-primaria-y-secundaria-base",
@@ -226428,7 +226428,7 @@
   "src": "osm",
   "osm": "w31715303",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-colegio-suizo-madrid-by-sis-swiss-international-school",
@@ -226643,7 +226643,7 @@
   "src": "osm",
   "osm": "w32012475",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-centro-privado-de-educacion-infantil-primaria-y-secundaria-virgen-del-",
@@ -227120,7 +227120,7 @@
   "src": "osm",
   "osm": "w35606067",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-centro-privado-de-educacion-infantil-primaria-y-secundaria-nuestra-sen-12",
@@ -227467,7 +227467,7 @@
   "src": "osm",
   "osm": "w56241384",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-colegio-concertado-aquila",
@@ -228035,7 +228035,7 @@
   "src": "osm",
   "osm": "w151540261",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-28"
  },
  {
   "id": "madrid-greenwich-school",
@@ -1463645,6 +1463645,288 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n12487369424",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-serafin-y-joaquin-alvarez-qui",
+  "name": "Colegio de Educación Infantil y Primaria Serafín y Joaquín Álvarez Quintero",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.186427,
+  "lng": -5.776769,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w99685474",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-centro-docente-privado-nuestra-senora-del-carmen",
+  "name": "Centro Docente Privado Nuestra Señora del Carmen",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.181411,
+  "lng": -5.776784,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w99686490",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-coca-de-la-pinera",
+  "name": "Colegio de Educación Infantil y Primaria Coca de la Piñera",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.175469,
+  "lng": -5.775906,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w100256356",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-la-fontanilla",
+  "name": "Colegio de Educación Infantil y Primaria la Fontanilla",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.182844,
+  "lng": -5.793384,
+  "addr": "Calle Río Verde 25",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w103143299",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-juan-antonio-velasco",
+  "name": "Colegio de Educación Infantil y Primaria Juan Antonio Velasco",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.18361,
+  "lng": -5.788723,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w103144523",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-alfonso-de-orleans-y-borbon",
+  "name": "Colegio de Educación Infantil y Primaria Alfonso de Orleans y Borbón",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.186963,
+  "lng": -5.764103,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w103144531",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-al-andalus",
+  "name": "Colegio de Educación Infantil y Primaria Al-Andalus",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.188255,
+  "lng": -5.777398,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w103144535",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-tierno-galvan",
+  "name": "Colegio de Educación Infantil y Primaria Tierno Galvan",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.189857,
+  "lng": -5.786074,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w106361444",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "utrera-colegio-de-educacion-infantil-y-primaria-rodrigo-caro",
+  "name": "Colegio de Educación Infantil y Primaria Rodrigo Caro",
+  "city": "Utrera",
+  "country": "España",
+  "lat": 37.182067,
+  "lng": -5.780787,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w106637033",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "ocosingo-universidad-tecnologica-de-la-selva",
+  "name": "Universidad Tecnológica De La Selva",
+  "city": "Ocosingo",
+  "country": "México",
+  "lat": 16.894701,
+  "lng": -92.066616,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1138170296",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "molina-de-segura-colegio-de-educacion-infantil-y-primaria-la-purisima",
+  "name": "Colegio de Educación Infantil y Primaria La Purísima",
+  "city": "Molina de Segura",
+  "country": "España",
+  "lat": 38.079271,
+  "lng": -1.235826,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n7238438452",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "molina-de-segura-colegio-de-educacion-infantil-y-primaria-monte-anaor",
+  "name": "Colegio de Educación Infantil y Primaria Monte Anaor",
+  "city": "Molina de Segura",
+  "country": "España",
+  "lat": 38.053816,
+  "lng": -1.243845,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w382871950",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "molina-de-segura-colegio-de-educacion-infantil-y-primaria-maestra-dolores-escamez",
+  "name": "Colegio de Educación Infantil y Primaria Maestra Dolores Escámez",
+  "city": "Molina de Segura",
+  "country": "España",
+  "lat": 38.080622,
+  "lng": -1.247553,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w524619408",
+  "found": "2026-11-28"
+ },
+ {
+  "id": "molina-de-segura-colegio-de-educacion-infantil-y-primaria-maestro-jesus-garcia",
+  "name": "Colegio de Educación Infantil y Primaria Maestro Jesús García",
+  "city": "Molina de Segura",
+  "country": "España",
+  "lat": 38.082614,
+  "lng": -1.251093,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w524626485",
   "found": "2026-11-28"
  }
 ]
