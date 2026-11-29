@@ -323900,7 +323900,7 @@
   "src": "osm",
   "osm": "w406953760",
   "found": "2026-11-11",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-juan-escuela-montessori-juan-ponce-de-leon-casa-de-joven",
@@ -329907,7 +329907,7 @@
   "src": "osm",
   "osm": "w922321376",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14",
+  "imgTry": "2026-11-29",
   "code": "23PBH0014F",
   "padron": "SEP CCT",
   "codes": [
@@ -332152,7 +332152,7 @@
   "src": "osm",
   "osm": "n4150086514",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "quevedo-instituto-tecnico-superior-7-de-octubre",
@@ -333888,7 +333888,7 @@
   "src": "osm",
   "osm": "w28386776",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "valladolid-colegio-garcia-quintana",
@@ -333969,7 +333969,7 @@
   "src": "osm",
   "osm": "w62332479",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "valladolid-colegio-compania-de-maria",
@@ -334052,7 +334052,7 @@
   "src": "osm",
   "osm": "w187914832",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "valladolid-colegio-de-educacion-infantil-y-primaria-gonzalo-de-cordoba",
@@ -334155,7 +334155,7 @@
   "src": "osm",
   "osm": "w228375688",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "valladolid-colegio-nuestra-senora-del-pilar",
@@ -334238,7 +334238,7 @@
   "src": "osm",
   "osm": "w260127845",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "valladolid-colegio-margarita-salas",
@@ -336315,7 +336315,9 @@
   "src": "osm",
   "osm": "w96958056",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-14",
+  "img": "",
+  "webAt": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-cervantes",
@@ -336354,7 +336356,7 @@
   "src": "osm",
   "osm": "w97141713",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-de-educacion-infantil-y-primaria-jeronimo-luis-cabrera",
@@ -336475,7 +336477,7 @@
   "src": "osm",
   "osm": "w99992631",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-divina-pastora",
@@ -336534,7 +336536,7 @@
   "src": "osm",
   "osm": "w100291997",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-calderon-de-la-barca",
@@ -336829,7 +336831,7 @@
   "src": "osm",
   "osm": "w384199916",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-de-educacion-infantil-y-primaria-concepcion-arenal",
@@ -337269,7 +337271,7 @@
   "src": "osm",
   "osm": "w1248025927",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-de-educacion-infantil-y-primaria-pedagogo-garcia-navarro",
@@ -337290,7 +337292,7 @@
   "src": "osm",
   "osm": "w1249408953",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-de-educacion-infantil-y-primaria-duque-de-rivas",
@@ -337311,7 +337313,7 @@
   "src": "osm",
   "osm": "w1249408961",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cordoba-colegio-diocesano-san-acisclo-y-santa-victoria",
@@ -338642,7 +338644,7 @@
   "src": "osm",
   "osm": "w1221422089",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "neuquen-instituto-privado-almafuerte",
@@ -338831,7 +338833,7 @@
   "src": "osm",
   "osm": "w1309510109",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "neuquen-campus-carpe-diem",
@@ -341247,7 +341249,7 @@
   "src": "osm",
   "osm": "w1089777834",
   "found": "2026-11-11",
-  "imgTry": "2026-11-11",
+  "imgTry": "2026-11-29",
   "code": "3009479",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -341835,7 +341837,9 @@
   "src": "osm",
   "osm": "w261111277",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-14",
+  "img": "",
+  "webAt": "2026-11-29"
  },
  {
   "id": "san-cristobal-universidad-catolica-del-tachira",
@@ -344644,7 +344648,7 @@
   "src": "osm",
   "osm": "n2003534071",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "posadas-instituto-superior-antonio-ruiz-de-montoya",
@@ -344818,7 +344822,7 @@
   "src": "osm",
   "osm": "n4057089881",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "posadas-instituto-virgen-de-itati",
@@ -345359,7 +345363,7 @@
   "src": "osm",
   "osm": "n6138958500",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "posadas-instituto-taller-para-no-videntes-santos-martires-juan-del-castillo-y-",
@@ -345433,7 +345437,7 @@
   "src": "osm",
   "osm": "n6138967217",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "posadas-instituto-bilingue-posadas-educa",
@@ -345708,7 +345712,7 @@
   "src": "osm",
   "osm": "n8569042807",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "posadas-instituto-juan-manuel-de-rosas",
@@ -345900,7 +345904,7 @@
   "src": "osm",
   "osm": "n8682768691",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "posadas-colegio-1-martin-de-moussy",
@@ -346185,7 +346189,7 @@
   "src": "osm",
   "osm": "n11116295987",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "posadas-instituto-pequeno-hogar",
@@ -349583,7 +349587,7 @@
   "src": "osm",
   "osm": "n12417097548",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "oaxaca-de-juarez-centro-educativo-cultural-antequera",
@@ -349788,7 +349792,7 @@
   "src": "osm",
   "osm": "n12429526090",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "oaxaca-de-juarez-instituto-moctezuma",
@@ -350129,7 +350133,7 @@
   "src": "osm",
   "osm": "n12438194003",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14",
+  "imgTry": "2026-11-29",
   "code": "20PPR0155R",
   "padron": "SEP CCT"
  },
@@ -350581,7 +350585,7 @@
   "src": "osm",
   "osm": "n12446078384",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "oaxaca-de-juarez-instituto-de-estudios-superiores-de-artes-escenicas-de-oaxaca",
@@ -350944,7 +350948,7 @@
   "src": "osm",
   "osm": "n12452454521",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14",
+  "imgTry": "2026-11-29",
   "code": "20PES0101G",
   "padron": "SEP CCT"
  },
@@ -350965,7 +350969,7 @@
   "src": "osm",
   "osm": "n12452456446",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "oaxaca-de-juarez-preparatoria-abierta-del-valle",
@@ -351027,7 +351031,7 @@
   "src": "osm",
   "osm": "n12453482462",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14",
+  "imgTry": "2026-11-29",
   "code": "20PES0156J",
   "padron": "SEP CCT",
   "codes": [
@@ -351251,7 +351255,7 @@
   "src": "osm",
   "osm": "n12459655391",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "oaxaca-de-juarez-colegio-celestin-freinet",
@@ -351543,7 +351547,7 @@
   "src": "osm",
   "osm": "n12464144384",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14",
+  "imgTry": "2026-11-29",
   "code": "20PBH3013D",
   "padron": "SEP CCT",
   "codes": [
@@ -351860,7 +351864,7 @@
   "src": "osm",
   "osm": "n12466357025",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "oaxaca-de-juarez-instituto-bilingue-de-estudios-superiores",
@@ -352364,7 +352368,7 @@
   "src": "osm",
   "osm": "w268521381",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "la-chorrera-universidad-tecnologica-de-panama-oeste",
@@ -354258,7 +354262,7 @@
   "src": "osm",
   "osm": "n8719936101",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "santiago-del-estero-big-ben-school",
@@ -354888,7 +354892,7 @@
   "src": "osm",
   "osm": "n5012117822",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "bani-colegio-nuestra-senora-de-fatima",
@@ -355229,7 +355233,7 @@
   "src": "osm",
   "osm": "n2440410445",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "merida-colegio-madre-emilio",
@@ -356407,7 +356411,7 @@
   "src": "osm",
   "osm": "n4864512432",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "parana-privada-vivi-marin-instituto-de-estilo-diseno",
@@ -356561,7 +356565,7 @@
   "src": "osm",
   "osm": "n9380600777",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "parana-instituto-superior-fons-vitae",
@@ -358013,7 +358017,7 @@
   "src": "osm",
   "osm": "w484114416",
   "found": "2026-11-11",
-  "imgTry": "2026-11-11",
+  "imgTry": "2026-11-29",
   "code": "0245191",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -361137,7 +361141,7 @@
   "src": "osm",
   "osm": "n3597435555",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "jose-c-paz-instituto-superior-de-formacion-docente-36",
@@ -361156,7 +361160,7 @@
   "src": "osm",
   "osm": "n3817982469",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "jose-c-paz-instituto-evangelico-argentino",
@@ -364372,7 +364376,7 @@
   "src": "osm",
   "osm": "r20428775",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-salvador-de-jujuy-universidad-siglo-21",
@@ -364759,7 +364763,7 @@
   "src": "osm",
   "osm": "n811229447",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-espacio-v-centenario-de-la-universidad-de-granada",
@@ -364902,7 +364906,7 @@
   "src": "osm",
   "osm": "w98866734",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-colegio-nuestra-senora-de-la-consolacion",
@@ -365070,7 +365074,7 @@
   "src": "osm",
   "osm": "w120728803",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-colegio-el-carmelo",
@@ -365089,7 +365093,7 @@
   "src": "osm",
   "osm": "w121819167",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-colegio-juan-xxiii-zaidin",
@@ -365173,7 +365177,7 @@
   "src": "osm",
   "osm": "w124059484",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-colegio-sagrada-familia-pureza-de-maria",
@@ -365507,7 +365511,7 @@
   "src": "osm",
   "osm": "w197139221",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-servicios-centrales-de-la-universidad-de-granada",
@@ -365592,7 +365596,7 @@
   "src": "osm",
   "osm": "w346516559",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-colegio-cristo-de-la-yedra",
@@ -365613,7 +365617,7 @@
   "src": "osm",
   "osm": "w365183753",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-colegio-ave-maria-albolote",
@@ -365676,7 +365680,7 @@
   "src": "osm",
   "osm": "w608716580",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-colegio-maria-nebrera",
@@ -365803,7 +365807,7 @@
   "src": "osm",
   "osm": "w851451409",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "granada-centro-docente-privado-lux-mundi",
@@ -367402,7 +367406,7 @@
   "src": "osm",
   "osm": "n4726896121",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "toluca-instituto-tecnico-administrativo-y-humanistico-de-toluca",
@@ -367423,7 +367427,7 @@
   "src": "osm",
   "osm": "n4726906680",
   "found": "2026-11-11",
-  "imgTry": "2026-11-14",
+  "imgTry": "2026-11-29",
   "code": "15PBH6001H",
   "padron": "SEP CCT"
  },
@@ -624757,7 +624761,7 @@
   "lat": 8.31,
   "lng": -75.14,
   "addr": "Calle 11 # 6-124",
-  "phone": "",
+  "phone": "+57 311 4204223",
   "web": "",
   "email": "reybaldo@gmail.com",
   "levels": [
@@ -624773,7 +624777,8 @@
   "code": "323068002820",
   "found": "2026-11-19",
   "students": 352,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12487369442"
  },
  {
   "id": "leticia-jardin-infantil-san-jose",
@@ -1464595,6 +1464600,144 @@
   "private": "probable",
   "src": "osm",
   "osm": "w526288781",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "el-carmen-de-viboral-instituto-fray-julio-sede-cristo-rey",
+  "name": "Instituto Fray Julio, sede Cristo rey",
+  "city": "El Carmen de Viboral",
+  "country": "Colombia",
+  "lat": 6.109841,
+  "lng": -75.357458,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4342773590",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "el-carmen-de-viboral-centro-cultural-y-jardin-waldorf-el-nido",
+  "name": "Centro Cultural y Jardin Waldorf El Nido",
+  "city": "El Carmen de Viboral",
+  "country": "Colombia",
+  "lat": 6.06163,
+  "lng": -75.346274,
+  "addr": "",
+  "phone": "",
+  "web": "https://www.facebook.com/centroculturalyjardinwaldorfelnido",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10064635617",
+  "found": "2026-11-29",
+  "img": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/358044625_738098858326307_2492034206971571606_n.jpg?stp=dst-jpg_tt6&cstp=mx831x843&ctp=s720x720&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=d71gkxrOeAsQ7kNvwF3SSzK&_nc_oc=AdqJ8asbQ3wNa7zBcs0gCQus4fPZrm9CrxBK2BXKYOGUn2fIYliVI80llhaWTfQRjYM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=GIgyCMyZSluW9HUums5tSg&_nc_ss=7c389&oh=00_AQWMfNgVbc8ZhFJbKgvTxvPtZ7Wczl_IRp_7rubZ6XoJYQ&oe=6B126768",
+  "webAt": "2026-11-29"
+ },
+ {
+  "id": "el-carmen-de-viboral-colegio-comfana",
+  "name": "Colegio Comfana",
+  "city": "El Carmen de Viboral",
+  "country": "Colombia",
+  "lat": 6.079371,
+  "lng": -75.334217,
+  "addr": "",
+  "phone": "+57 604 5668757",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369849",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "el-carmen-de-viboral-colegio-los-libertadores",
+  "name": "Colegio Los Libertadores",
+  "city": "El Carmen de Viboral",
+  "country": "Colombia",
+  "lat": 6.083737,
+  "lng": -75.33624,
+  "addr": "",
+  "phone": "+57 604 5432496",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369850",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "el-carmen-de-viboral-instituto-tecnico-industrial-sede2",
+  "name": "Instituto tecnico industrial - sede2",
+  "city": "El Carmen de Viboral",
+  "country": "Colombia",
+  "lat": 6.086791,
+  "lng": -75.335424,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w333588451",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "ayapel-colegio-pablo-vi",
+  "name": "Colegio Pablo VI",
+  "city": "Ayapel",
+  "country": "Colombia",
+  "lat": 8.316499,
+  "lng": -75.145794,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2043280722",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "ayapel-colegio-gabriel-garcia-marquez",
+  "name": "Colegio Gabriel Garcia Marquez",
+  "city": "Ayapel",
+  "country": "Colombia",
+  "lat": 8.302404,
+  "lng": -75.144458,
+  "addr": "",
+  "phone": "+57 301 3036847",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369441",
   "found": "2026-11-29"
  }
 ]

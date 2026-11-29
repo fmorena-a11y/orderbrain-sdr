@@ -7601,7 +7601,10 @@
   "DO|n1940867864": "2026-11-29T13:36:26.001Z",
   "DO|n13894252631": "2026-11-29T13:39:09.960Z",
   "CL|La Calera": "2026-11-29T13:39:37.783Z",
-  "AR|Libertador General San Martín": "2026-11-29T13:45:22.676Z"
+  "AR|Libertador General San Martín": "2026-11-29T13:45:22.676Z",
+  "CO|n703177361": "2026-11-29T21:55:42.063Z",
+  "MX|Tlapa de Comonfort": "2026-11-29T21:56:20.757Z",
+  "CO|n703169252": "2026-11-29T22:04:03.897Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7791,6 +7794,41 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-11-29T21:48:53.279Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "El Carmen de Viboral",
+     "found": 5,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "MX",
+     "city": "Tlapa de Comonfort",
+     "found": 0,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "CO",
+     "city": "Ayapel",
+     "found": 2,
+     "updated": 1,
+     "osm": 16
+    }
+   ],
+   "added": 7,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 17.8,
+   "total": 62319
+  },
   {
    "at": "2026-11-29T13:29:56.324Z",
    "cities": [
@@ -9511,50 +9549,6 @@
    ],
    "minutes": 19.2,
    "total": 22645
-  },
-  {
-   "at": "2026-11-18T19:17:04.966Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Huamantla",
-     "found": 2,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "AR",
-     "city": "San Vicente",
-     "found": 1,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "ES",
-     "city": "Alcoy",
-     "found": 9,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "ES",
-     "city": "Zamora",
-     "found": 21,
-     "updated": 0,
-     "osm": 42
-    }
-   ],
-   "added": 33,
-   "enriched": 0,
-   "photos": 6,
-   "contacts": 3,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CL|Los Andes: sin tiempo en esta corrida"
-   ],
-   "minutes": 19,
-   "total": 22617
   }
  ]
 }
