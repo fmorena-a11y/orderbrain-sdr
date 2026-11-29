@@ -7594,7 +7594,8 @@
   "CO|n3297689961": "2026-11-28T13:12:24.922Z",
   "ES|n1470839522": "2026-11-28T21:53:07.993Z",
   "MX|Ocosingo": "2026-11-28T21:53:41.348Z",
-  "ES|n299660257": "2026-11-28T21:55:38.940Z"
+  "ES|n299660257": "2026-11-28T21:55:38.940Z",
+  "AR|Longchamps": "2026-11-29T03:06:32.334Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7776,9 +7777,37 @@
    "n": 1,
    "at": "2026-11-28T13:25:57.580Z",
    "error": "The operation was aborted due to timeout"
+  },
+  "CO|n703168216": {
+   "n": 1,
+   "at": "2026-11-29T03:20:27.425Z",
+   "error": "Overpass 504"
   }
  },
  "runs": [
+  {
+   "at": "2026-11-29T03:05:43.580Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Longchamps",
+     "found": 0,
+     "updated": 0,
+     "osm": 69
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CO|n703168216: Overpass 504"
+   ],
+   "minutes": 16.1,
+   "total": 62278
+  },
   {
    "at": "2026-11-28T21:46:28.903Z",
    "cities": [
@@ -9494,62 +9523,6 @@
    ],
    "minutes": 15.7,
    "total": 22584
-  },
-  {
-   "at": "2026-11-18T15:15:38.282Z",
-   "cities": [
-    {
-     "cc": "UY",
-     "city": "Tacuarembó",
-     "found": 1,
-     "updated": 0,
-     "osm": 44
-    },
-    {
-     "cc": "MX",
-     "city": "Ciudad Hidalgo",
-     "found": 3,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "ES",
-     "city": "Toledo",
-     "found": 12,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "AR",
-     "city": "Alta Gracia",
-     "found": 10,
-     "updated": 0,
-     "osm": 34
-    },
-    {
-     "cc": "AR",
-     "city": "Hurlingham",
-     "found": 0,
-     "updated": 0,
-     "osm": 78
-    },
-    {
-     "cc": "AR",
-     "city": "Palpalá",
-     "found": 4,
-     "updated": 0,
-     "osm": 40
-    }
-   ],
-   "added": 30,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 18.2,
-   "total": 22583
   }
  ]
 }
