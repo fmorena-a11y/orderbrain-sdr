@@ -246130,7 +246130,7 @@
   "src": "osm",
   "osm": "w539746368",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "zaragoza-colegio-parque-venecia",
@@ -246267,7 +246267,7 @@
   "src": "osm",
   "osm": "w765249511",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "zaragoza-colegio-de-educacion-infantil-y-primaria-la-portada",
@@ -246312,7 +246312,7 @@
   "src": "osm",
   "osm": "w814323420",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "zaragoza-colegio-de-educacion-infantil-y-primaria-andres-manjon",
@@ -246709,7 +246709,7 @@
   "src": "osm",
   "osm": "r6663214",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "zaragoza-colegio-villacruz",
@@ -247394,7 +247394,7 @@
   "src": "osm",
   "osm": "n3726395594",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cochabamba-unidad-educativa-benjanmin",
@@ -249051,7 +249051,7 @@
   "src": "osm",
   "osm": "n10770094674",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cochabamba-unidad-educativa-carlos-villegas",
@@ -249574,7 +249574,7 @@
   "src": "osm",
   "osm": "w47353693",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cochabamba-universidad-del-valle",
@@ -249643,7 +249643,7 @@
   "src": "osm",
   "osm": "w64549030",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cochabamba-unidad-educativa-juan-lechin-oquendo",
@@ -250543,7 +250543,7 @@
   "src": "osm",
   "osm": "w408164499",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cochabamba-unidad-educativa-jorge-vasquez",
@@ -251961,7 +251961,7 @@
   "src": "osm",
   "osm": "w854126375",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cochabamba-unidad-educativa-el-salvador",
@@ -252467,7 +252467,9 @@
   "src": "osm",
   "osm": "w986844020",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-13",
+  "img": "",
+  "webAt": "2026-11-29"
  },
  {
   "id": "cochabamba-unidad-educativa-adventista-cochabamba",
@@ -253004,7 +253006,7 @@
   "src": "osm",
   "osm": "n4884640821",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "mar-del-plata-instituto-general-san-martin",
@@ -256293,7 +256295,7 @@
   "src": "osm",
   "osm": "w111634215",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "monterrey-instituto-regiomontano-de-la-salle-chepevera",
@@ -256930,7 +256932,7 @@
   "src": "osm",
   "osm": "w1196906183",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "monterrey-instituto-educativo-de-las-naciones-unides-ienu",
@@ -263690,7 +263692,7 @@
   "src": "osm",
   "osm": "w594734751",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "bucaramanga-universidad-pontificia-bolivariana-campus-bucaramanga",
@@ -266251,7 +266253,9 @@
   "src": "osm",
   "osm": "n5516812446",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-13",
+  "img": "",
+  "webAt": "2026-11-29"
  },
  {
   "id": "santiago-de-los-caballeros-colegio-evangelico-alianza",
@@ -273673,7 +273677,7 @@
   "src": "osm",
   "osm": "w868598217",
   "found": "2026-11-10",
-  "imgTry": "2026-11-11",
+  "imgTry": "2026-11-29",
   "code": "350001004752",
   "padron": "MEN datos.gov.co",
   "students": 125
@@ -273960,7 +273964,7 @@
   "src": "osm",
   "osm": "w140990845",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-y-primaria-jose-moreno-villa",
@@ -274145,7 +274149,7 @@
   "src": "osm",
   "osm": "w232230474",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-los-olivos",
@@ -275121,7 +275125,7 @@
   "src": "osm",
   "osm": "w466388113",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-y-primaria-rosa-galvez",
@@ -275181,7 +275185,9 @@
   "src": "osm",
   "osm": "w469479120",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-13",
+  "img": "",
+  "webAt": "2026-11-29"
  },
  {
   "id": "malaga-colegio-nuestra-senora-de-montserrat",
@@ -275200,7 +275206,7 @@
   "src": "osm",
   "osm": "w470671836",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-y-primaria-rafael-alberti",
@@ -275285,7 +275291,7 @@
   "src": "osm",
   "osm": "w475641555",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-y-primaria-benito-perez-galdos",
@@ -275349,7 +275355,7 @@
   "src": "osm",
   "osm": "w488204046",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-madre-asuncion",
@@ -275700,7 +275706,7 @@
   "src": "osm",
   "osm": "w538575279",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-y-primaria-garcia-lorca",
@@ -276077,7 +276083,7 @@
   "src": "osm",
   "osm": "w564645295",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-antonio-gutierrez-mata",
@@ -276200,7 +276206,7 @@
   "src": "osm",
   "osm": "w627387833",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-divino-maestro",
@@ -276219,7 +276225,7 @@
   "src": "osm",
   "osm": "w634429213",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-y-primaria-arturo-reyes",
@@ -276240,7 +276246,9 @@
   "src": "osm",
   "osm": "w637313426",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-13",
+  "img": "https://ceiparturoreyes.wordpress.com/wp-content/uploads/2025/03/cropped-whatsapp_image_2023-03-31_at_09.46.47-removebg-preview.png?w=200",
+  "webAt": "2026-11-29"
  },
  {
   "id": "malaga-colegio-virgen-milagrosa",
@@ -276344,7 +276352,7 @@
   "src": "osm",
   "osm": "w655266515",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-dulce-nombre-de-maria",
@@ -276469,7 +276477,7 @@
   "src": "osm",
   "osm": "w760185634",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "malaga-colegio-de-educacion-infantil-y-primaria-profesor-tierno-galvan",
@@ -278716,7 +278724,7 @@
   "src": "osm",
   "osm": "n3825536269",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-miguel-de-tucuman-colegio-salesiano-general-belgrano",
@@ -278813,7 +278821,7 @@
   "src": "osm",
   "osm": "n4109582870",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-miguel-de-tucuman-colegio-kinder",
@@ -279077,7 +279085,7 @@
   "src": "osm",
   "osm": "n6997462422",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-miguel-de-tucuman-colegio-san-patricio-primario",
@@ -279222,7 +279230,7 @@
   "src": "osm",
   "osm": "n10245838747",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-miguel-de-tucuman-instituto-de-ensenanza-especial-para-discapacitados-mentales-cascabele",
@@ -282942,7 +282950,7 @@
   "src": "osm",
   "osm": "n6645460701",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-juan-colegio-del-prado-nivel-inicial",
@@ -282965,7 +282973,7 @@
   "src": "osm",
   "osm": "n6645460702",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-juan-colegio-nuestra-senora-del-rosario-de-andacollo-secindario-turno-manan",
@@ -283466,7 +283474,7 @@
   "src": "osm",
   "osm": "n8917704653",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-juan-universidad-de-congreso",
@@ -283595,7 +283603,7 @@
   "src": "osm",
   "osm": "n10742065543",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-juan-colegio-dora-de-palma",
@@ -284227,7 +284235,7 @@
   "src": "osm",
   "osm": "w712902288",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "maturin-universidad-gran-mariscal-de-ayacucho-anexo",
@@ -289975,7 +289983,7 @@
   "src": "osm",
   "osm": "n7209646086",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "cuenca-colegio-particular-a-distancia-atlantico",
@@ -292565,7 +292573,7 @@
   "src": "osm",
   "osm": "w55121376",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "murcia-colegio-jesus-maria",
@@ -293349,7 +293357,7 @@
   "src": "osm",
   "osm": "w274609453",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "murcia-colegio-nuestra-senora-de-la-fuensanta-jesus-maria",
@@ -293961,7 +293969,9 @@
   "src": "osm",
   "osm": "w542052005",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-13",
+  "img": "https://colegioseveroochoa.es/wp-content/uploads/2021/04/Logoheader-75px.png",
+  "webAt": "2026-11-29"
  },
  {
   "id": "murcia-colegio-de-educacion-infantil-y-primaria-nuestra-senora-de-fatima",
@@ -294002,7 +294012,7 @@
   "src": "osm",
   "osm": "w543337815",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "murcia-colegio-de-educacion-infantil-y-primaria-nicolas-de-las-penas",
@@ -295100,7 +295110,7 @@
   "src": "osm",
   "osm": "n5270924845",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "pereira-colegio-colombo-britanico",
@@ -295655,7 +295665,7 @@
   "src": "osm",
   "osm": "r7681664",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "pereira-colegio-pablo-sexto",
@@ -301232,7 +301242,7 @@
   "src": "osm",
   "osm": "w918219437",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "corrientes-colegio-john-kennedy",
@@ -303200,7 +303210,7 @@
   "src": "osm",
   "osm": "n5758616988",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "nuevo-laredo-preparatoria-municipal-de-nuevo-laredo-jose-vasconcelos",
@@ -303243,7 +303253,7 @@
   "src": "osm",
   "osm": "w609105173",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "nuevo-laredo-new-land-elementary-school",
@@ -304697,7 +304707,9 @@
   "src": "osm",
   "osm": "n3454090976",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-13",
+  "img": "",
+  "webAt": "2026-11-29"
  },
  {
   "id": "santa-fe-escuela-particular-incorporada-1224-nuestra-senora-de-itati",
@@ -305308,7 +305320,7 @@
   "src": "osm",
   "osm": "n10749643627",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "santa-fe-escuela-de-educacion-secundaria-orientada-particular-incorporada-3131-",
@@ -308591,7 +308603,7 @@
   "src": "osm",
   "osm": "n3070451782",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "resistencia-instituto-dan",
@@ -313132,7 +313144,7 @@
   "src": "osm",
   "osm": "w27349277",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "alicante-colegio-padre-manjon-cervantes",
@@ -314482,7 +314494,7 @@
   "src": "osm",
   "osm": "w248854824",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "bilbao-artxandape-ikastola",
@@ -319662,7 +319674,7 @@
   "src": "osm",
   "osm": "w138550884",
   "found": "2026-11-10",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "vina-del-mar-universidad-tecnica-federico-santa-maria-sede-vina-del-mar",
@@ -322402,7 +322414,7 @@
   "src": "osm",
   "osm": "n6854761071",
   "found": "2026-11-11",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "palma-cep-palma-jaume-canellas-mut",
@@ -323564,7 +323576,7 @@
   "src": "osm",
   "osm": "w197848164",
   "found": "2026-11-11",
-  "imgTry": "2026-11-13"
+  "imgTry": "2026-11-29"
  },
  {
   "id": "san-juan-universidad-carlos-albizu",
@@ -1463934,5 +1463946,655 @@
   "src": "osm",
   "osm": "w524626485",
   "found": "2026-11-28"
+ },
+ {
+  "id": "san-pedro-instituto-socorro-superior",
+  "name": "Instituto Socorro Superior",
+  "city": "San Pedro",
+  "country": "Argentina",
+  "lat": -33.675912,
+  "lng": -59.662127,
+  "addr": "Carlos Pellegrini",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3929780513",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "caacupe-colegio-de-policia",
+  "name": "Colegio de Policia",
+  "city": "Caacupé",
+  "country": "Paraguay",
+  "lat": -25.388966,
+  "lng": -57.138631,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1419655681",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "caacupe-universidad-tecnologica-intercontinental-utic",
+  "name": "Universidad Tecnológica Intercontinental (UTIC )",
+  "city": "Caacupé",
+  "country": "Paraguay",
+  "lat": -25.388872,
+  "lng": -57.170515,
+  "addr": "Mariscal José Félix Estigarribia",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w280238659",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "caacupe-universidad-del-norte",
+  "name": "universidad del Norte",
+  "city": "Caacupé",
+  "country": "Paraguay",
+  "lat": -25.383551,
+  "lng": -57.142964,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w752884750",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "caacupe-colegio-cristo-rey",
+  "name": "Colegio Cristo Rey",
+  "city": "Caacupé",
+  "country": "Paraguay",
+  "lat": -25.388323,
+  "lng": -57.142101,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "r10877215",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "jarabacoa-colegio-domingo-savio",
+  "name": "Colegio Domingo Savio",
+  "city": "Jarabacoa",
+  "country": "República Dominicana",
+  "lat": 19.118326,
+  "lng": -70.638301,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2297074484",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "jarabacoa-liceo-luis-ernesto-gomez-uribe",
+  "name": "Liceo Luís Ernesto Gómez Uribe",
+  "city": "Jarabacoa",
+  "country": "República Dominicana",
+  "lat": 19.122111,
+  "lng": -70.640079,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2365183705",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "jarabacoa-universidad-agroforestal-fernando-arturo-de-merino-uafam",
+  "name": "Universidad Agroforestal Fernando Arturo de Meriño UAFAM",
+  "city": "Jarabacoa",
+  "country": "República Dominicana",
+  "lat": 19.126723,
+  "lng": -70.63994,
+  "addr": "",
+  "phone": "+18095746693",
+  "web": "https://uafam.edu.do/",
+  "email": "info@uafam.edu.do",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2365184790",
+  "found": "2026-11-29",
+  "img": "",
+  "webAt": "2026-11-29"
+ },
+ {
+  "id": "jarabacoa-jarabacoa-christian-school",
+  "name": "Jarabacoa Christian School",
+  "city": "Jarabacoa",
+  "country": "República Dominicana",
+  "lat": 19.13056,
+  "lng": -70.643854,
+  "addr": "Calle La Z",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1313830331",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "jarabacoa-centro-educativo-nuestra-senora-de-la-altagracia",
+  "name": "Centro Educativo Nuestra Señora de la Altagracia",
+  "city": "Jarabacoa",
+  "country": "República Dominicana",
+  "lat": 19.120611,
+  "lng": -70.639501,
+  "addr": "Calle Paseo de los Maestros",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1313830351",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "jarabacoa-doulos-discovery-school",
+  "name": "Doulos Discovery School",
+  "city": "Jarabacoa",
+  "country": "República Dominicana",
+  "lat": 19.127362,
+  "lng": -70.643447,
+  "addr": "Calle Norberto Tiburcio 3",
+  "phone": "",
+  "web": "https://www.doulosdiscovery.org/",
+  "email": "info@doulosdiscovery.org",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1313830354",
+  "found": "2026-11-29",
+  "img": "",
+  "webAt": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-saulo-de-tarso",
+  "name": "Colegio Saulo de Tarso",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.785989,
+  "lng": -71.195703,
+  "addr": "Josefina",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5067057765",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-john-crane",
+  "name": "Colegio John Crane",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.786943,
+  "lng": -71.196003,
+  "addr": "Caupolicán",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5067060612",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-particular-becarb",
+  "name": "Colegio Particular Becarb",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.792642,
+  "lng": -71.209279,
+  "addr": "El Bosque",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5067117879",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-london-international-academy",
+  "name": "London International Academy",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.796006,
+  "lng": -71.210909,
+  "addr": "Carrera 1823",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10997383920",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-los-capullitos",
+  "name": "Colegio Los Capullitos",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.822963,
+  "lng": -71.225304,
+  "addr": "Hans Benh 18",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11467330962",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-valle-de-arauco",
+  "name": "Colegio Valle de Arauco",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.784779,
+  "lng": -71.194257,
+  "addr": "Lord Cochrane 568",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11471777279",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-san-francisco-de-asis",
+  "name": "Colegio San Francisco de Asís",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.791672,
+  "lng": -71.219279,
+  "addr": "San Miguel 789",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11471910776",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-especial-armonia",
+  "name": "Colegio Especial Armonía",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.788854,
+  "lng": -71.194158,
+  "addr": "Freire 972",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11472982738",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-de-lenguaje-ayelen",
+  "name": "Colegio De Lenguaje Ayelen",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.778508,
+  "lng": -71.184025,
+  "addr": "Los Tilos 320",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11473019575",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-escuela-particular-anny-school",
+  "name": "Escuela particular Anny school",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.807718,
+  "lng": -71.229285,
+  "addr": "Calle 2 102",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n11473144019",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-liceo-pedro-de-valdivia",
+  "name": "Liceo Pedro de Valdivia",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.787033,
+  "lng": -71.198043,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w234360117",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-alonso-chacon",
+  "name": "Colegio Alonso Chacón",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.825422,
+  "lng": -71.225441,
+  "addr": "Almirante Simpson",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w369921083",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-san-jose",
+  "name": "Colegio San José",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.790961,
+  "lng": -71.202727,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w396274105",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-teresa-brown-de-ariztia",
+  "name": "Colegio Teresa Brown de Ariztia",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.789705,
+  "lng": -71.201294,
+  "addr": "Capitán Ignacio Carrera Pinto 33",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w550744413",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-lucero",
+  "name": "Colegio Lucero",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.795013,
+  "lng": -71.203768,
+  "addr": "Johnson 150",
+  "phone": "+56332222672",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w607747172",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-fundadores-de-la-calera",
+  "name": "Colegio Fundadores de La Calera",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.793455,
+  "lng": -71.205016,
+  "addr": "Carrera 1624",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w607749818",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-apumanque",
+  "name": "Colegio Apumanque",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.793305,
+  "lng": -71.202833,
+  "addr": "Carrera 1560",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w607787277",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-becarb",
+  "name": "Colegio Becarb",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.793909,
+  "lng": -71.214172,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w626765808",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-liceo-tecnico-agricola-obispo-rafael-lira-infante",
+  "name": "Liceo Técnico Agrícola Obispo Rafael Lira Infante",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.828885,
+  "lng": -71.224423,
+  "addr": "Santa Cruz 51",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w888528995",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-bolonia",
+  "name": "Colegio Bolonia",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.806724,
+  "lng": -71.230398,
+  "addr": "Calle 2 121",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1180111056",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-saint-mary-school",
+  "name": "Colegio Saint Mary School",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.782025,
+  "lng": -71.178406,
+  "addr": "Torcaza 567",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1286890165",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "la-calera-colegio-adventista",
+  "name": "Colegio Adventista",
+  "city": "La Calera",
+  "country": "Chile",
+  "lat": -32.779516,
+  "lng": -71.185228,
+  "addr": "José Joaquín Núñez 220",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1286890168",
+  "found": "2026-11-29"
+ },
+ {
+  "id": "libertador-general-san-martin-colegio-fasta-jose-maria-paz-secundario",
+  "name": "Colegio Fasta José María Paz (Secundario)",
+  "city": "Libertador General San Martín",
+  "country": "Argentina",
+  "lat": -23.822595,
+  "lng": -64.799598,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w526288781",
+  "found": "2026-11-29"
  }
 ]
