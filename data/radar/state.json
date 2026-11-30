@@ -7604,7 +7604,12 @@
   "AR|Libertador General San Martín": "2026-11-29T13:45:22.676Z",
   "CO|n703177361": "2026-11-29T21:55:42.063Z",
   "MX|Tlapa de Comonfort": "2026-11-29T21:56:20.757Z",
-  "CO|n703169252": "2026-11-29T22:04:03.897Z"
+  "CO|n703169252": "2026-11-29T22:04:03.897Z",
+  "ES|n1470839111": "2026-11-30T03:32:02.657Z",
+  "HN|n308300634": "2026-11-30T03:37:26.375Z",
+  "DO|n2006046531": "2026-11-30T03:38:02.463Z",
+  "AR|Tres Arroyos": "2026-11-30T03:40:01.134Z",
+  "AR|Garupá": "2026-11-30T03:44:54.049Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7794,6 +7799,55 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-11-30T03:30:02.183Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "Sanlúcar de Barrameda",
+     "found": 9,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "HN",
+     "city": "Tocoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "DO",
+     "city": "Nuevo Sabana Yegua",
+     "found": 4,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "AR",
+     "city": "Tres Arroyos",
+     "found": 3,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "AR",
+     "city": "Garupá",
+     "found": 6,
+     "updated": 0,
+     "osm": 28
+    }
+   ],
+   "added": 22,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 16.3,
+   "total": 62341
+  },
   {
    "at": "2026-11-29T21:48:53.279Z",
    "cities": [
@@ -9518,36 +9572,6 @@
     "MX|Huauchinango: sin tiempo en esta corrida"
    ],
    "minutes": 19.1,
-   "total": 22645
-  },
-  {
-   "at": "2026-11-18T21:10:22.428Z",
-   "cities": [
-    {
-     "cc": "CL",
-     "city": "Los Andes",
-     "found": 28,
-     "updated": 0,
-     "osm": 59
-    },
-    {
-     "cc": "GT",
-     "city": "Concepción Tutuapa",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    }
-   ],
-   "added": 28,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|El Palomar: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.2,
    "total": 22645
   }
  ]
