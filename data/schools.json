@@ -419616,7 +419616,7 @@
   "src": "osm",
   "osm": "r1113114",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "salamanca-colegio-divino-maestro",
@@ -420248,7 +420248,7 @@
   "src": "osm",
   "osm": "w803747640",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "huelva-colegio-diocesano-sagrado-corazon-de-jesus",
@@ -420347,7 +420347,7 @@
   "src": "osm",
   "osm": "w974031601",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "huelva-colegio-santa-teresa-de-jesus",
@@ -420368,7 +420368,7 @@
   "src": "osm",
   "osm": "w1119591119",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "los-angeles-universidad-catolica-de-la-santisima-concepcion-los-angeles",
@@ -421261,7 +421261,7 @@
   "src": "osm",
   "osm": "n628824371",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "lerida-academia-d-escacs-josep-oms",
@@ -421672,7 +421672,7 @@
   "src": "osm",
   "osm": "n13602926302",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "la-romana-new-valley-school",
@@ -423496,7 +423496,7 @@
   "src": "osm",
   "osm": "w1028406212",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14",
+  "imgTry": "2026-11-30",
   "code": "03PBH0009G",
   "padron": "SEP CCT",
   "codes": [
@@ -426270,7 +426270,7 @@
   "src": "osm",
   "osm": "w125138541",
   "found": "2026-11-13",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "san-pedro-de-la-paz-colegio-educa-bio-bio",
@@ -427645,7 +427645,7 @@
   "src": "osm",
   "osm": "n2534823363",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-black-ball-surf-shop-school",
@@ -427664,7 +427664,7 @@
   "src": "osm",
   "osm": "n2592646550",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-kells-college",
@@ -427683,7 +427683,9 @@
   "src": "osm",
   "osm": "n2592652314",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-14",
+  "img": "https://www.kellscollege.com/_astro/inicio-cabecera-verano.ngZEfvvc_ZLQGLO.jpg",
+  "webAt": "2026-11-30"
  },
  {
   "id": "santander-ceinmark",
@@ -427772,7 +427774,7 @@
   "src": "osm",
   "osm": "n9781134676",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-centro-de-educacion-infantil-junior",
@@ -427867,7 +427869,7 @@
   "src": "osm",
   "osm": "n9781134690",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-nexian-training",
@@ -427888,7 +427890,7 @@
   "src": "osm",
   "osm": "n9781134701",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-la-salle-santander",
@@ -428037,7 +428039,7 @@
   "src": "osm",
   "osm": "w178762581",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-universidad-internacional-menendez-pelayo",
@@ -428264,7 +428266,7 @@
   "src": "osm",
   "osm": "w448975175",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-colegio-concertado-de-educacion-espacial-el-molino",
@@ -428285,7 +428287,7 @@
   "src": "osm",
   "osm": "w465666154",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-colegio-concertado-san-jose",
@@ -428310,7 +428312,7 @@
   "src": "osm",
   "osm": "w539596323",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-colegio-concertado-castroverde",
@@ -428361,7 +428363,7 @@
   "src": "osm",
   "osm": "w744276685",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "santander-colegio-concertado-haypo",
@@ -428584,7 +428586,9 @@
   "src": "osm",
   "osm": "w1065072248",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-14",
+  "img": "https://ccpurisima.es/wp-content/uploads/2026/09/colegio-purisima-concepcion-de-santander-fachada-san-rafael.webp",
+  "webAt": "2026-11-30"
  },
  {
   "id": "santander-colegio-concertado-mercedes",
@@ -432788,7 +432792,7 @@
   "src": "osm",
   "osm": "w168381959",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "punta-arenas-liceo-juan-bautista-contardi-basica",
@@ -439042,7 +439046,7 @@
   "src": "osm",
   "osm": "n7052743985",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "girardot-universidad-piloto",
@@ -439402,7 +439406,7 @@
   "src": "osm",
   "osm": "w106180396",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "coronel-colegio-octavio-salinas-cariaga",
@@ -439598,7 +439602,7 @@
   "src": "osm",
   "osm": "w554105164",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "coronel-liceo-industrial-fundacion-f-schwager",
@@ -442764,7 +442768,7 @@
   "src": "osm",
   "osm": "w416223665",
   "found": "2026-11-14",
-  "imgTry": "2026-11-14"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "matagalpa-instituto-tilburg-matagalpa",
@@ -447060,7 +447064,7 @@
   "src": "osm",
   "osm": "w267912758",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-11-30"
  },
  {
   "id": "maldonado-universidad-catolica-del-uruguay",
@@ -1465183,5 +1465187,169 @@
   "found": "2026-11-30",
   "img": "",
   "webAt": "2026-11-30"
+ },
+ {
+  "id": "penco-funny-school-penco",
+  "name": "Funny School Penco",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.738179,
+  "lng": -72.994539,
+  "addr": "Las Heras Las Heras 415",
+  "phone": "",
+  "web": "http://www.funnyschool.cl/",
+  "email": "capacitacionmicro1968@hotmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11117494205",
+  "found": "2026-11-30",
+  "imgTry": "2026-11-30"
+ },
+ {
+  "id": "penco-liceo-pencopolitano",
+  "name": "Liceo Pencopolitano",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.738543,
+  "lng": -72.999955,
+  "addr": "San Vicente 51",
+  "phone": "+56 41 245 1016",
+  "web": "https://www.liceopencopolitano.cl",
+  "email": "alex.diaz@liceopencopolitano.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w116548024",
+  "found": "2026-11-30"
+ },
+ {
+  "id": "penco-colegio-el-refugio",
+  "name": "Colegio El Refugio",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.740557,
+  "lng": -72.997933,
+  "addr": "O'Higgins 115",
+  "phone": "+56 41 245 1325",
+  "web": "https://colegioelrefugio.cl/",
+  "email": "secretaria@colegioelrefugio.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w116548041",
+  "found": "2026-11-30"
+ },
+ {
+  "id": "penco-colegio-italia",
+  "name": "Colegio Italia",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.742082,
+  "lng": -73.000238,
+  "addr": "Roberto Ovalle 2",
+  "phone": "",
+  "web": "https://escuelarepublicaitalia.cl/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w116548053",
+  "found": "2026-11-30",
+  "imgTry": "2026-11-30"
+ },
+ {
+  "id": "penco-liceo-rios-de-chile",
+  "name": "Liceo Ríos de Chile",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.708676,
+  "lng": -72.974724,
+  "addr": "Camino Forestal Dichoco, Lirquén",
+  "phone": "+56998638739",
+  "web": "https://liceoriosdechile.com/",
+  "email": "contacto@liceoriosdechile.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w119522707",
+  "found": "2026-11-30"
+ },
+ {
+  "id": "penco-colegio-isla-de-pascua",
+  "name": "Colegio Isla de Pascua",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.737845,
+  "lng": -72.993836,
+  "addr": "Las Heras 485",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w126444334",
+  "found": "2026-11-30"
+ },
+ {
+  "id": "penco-colegio-a-lafken",
+  "name": "Colegio A-Lafken",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.74312,
+  "lng": -72.996458,
+  "addr": "Cruz 10",
+  "phone": "+56 41 313 2845",
+  "web": "",
+  "email": "direccion@alafken.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w130000635",
+  "found": "2026-11-30"
+ },
+ {
+  "id": "penco-funny-school",
+  "name": "Funny School",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.738089,
+  "lng": -72.994609,
+  "addr": "Las Heras 415",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1182307995",
+  "found": "2026-11-30"
+ },
+ {
+  "id": "penco-queen-elizabeth-school",
+  "name": "Queen Elizabeth School",
+  "city": "Penco",
+  "country": "Chile",
+  "lat": -36.73371,
+  "lng": -72.988636,
+  "addr": "Cochrane 469",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1182308710",
+  "found": "2026-11-30"
  }
 ]
