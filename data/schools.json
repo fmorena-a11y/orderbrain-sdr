@@ -447128,7 +447128,7 @@
   "src": "osm",
   "osm": "w487762181",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "maldonado-emi-educa",
@@ -447251,7 +447251,7 @@
   "src": "osm",
   "osm": "n5557865549",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "trinidad-univalle-nucleo-trinidad",
@@ -450012,7 +450012,7 @@
   "src": "osm",
   "osm": "n5047240239",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "san-ignacio-de-sabaneta-liceo-secundario-librado-eugenio-belliard",
@@ -454082,7 +454082,7 @@
   "src": "osm",
   "osm": "w481690546",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "tuxpan-colegio-bachilleres-patria",
@@ -454384,7 +454384,7 @@
   "src": "osm",
   "osm": "w1564808093",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "colina-escuela-especial-particular-nuestro-horizonte",
@@ -455086,7 +455086,7 @@
   "src": "osm",
   "osm": "w1204454131",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "penonome-colegio-san-ignacio-de-loyola",
@@ -455153,7 +455153,7 @@
   "src": "osm",
   "osm": "w1295426152",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "penonome-jlm-christian-academy",
@@ -456159,7 +456159,7 @@
   "src": "osm",
   "osm": "w304961385",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "zitacuaro-universidad-contemporanea-de-las-americas-plantel-zitacuaro",
@@ -456533,7 +456533,7 @@
   "src": "osm",
   "osm": "n6354665298",
   "found": "2026-11-15",
-  "imgTry": "2026-11-15"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "lujan-los-tilos",
@@ -459392,7 +459392,7 @@
   "src": "osm",
   "osm": "w39246258",
   "found": "2026-11-16",
-  "imgTry": "2026-11-16"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "santiago-de-compostela-colexio-privado-plurilingue-compania-de-maria",
@@ -459792,7 +459792,7 @@
   "src": "osm",
   "osm": "n2323714280",
   "found": "2026-11-16",
-  "imgTry": "2026-11-16"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "babahoyo-instituto-superior-pedagogico-los-rios",
@@ -460177,7 +460177,7 @@
   "src": "osm",
   "osm": "w259314363",
   "found": "2026-11-16",
-  "imgTry": "2026-11-16"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "lazaro-cardenas-colegio-anglo-mexicano",
@@ -460855,7 +460855,7 @@
   "src": "osm",
   "osm": "w151512214",
   "found": "2026-11-16",
-  "imgTry": "2026-11-16"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "tulcan-unidad-educativa-bolivar",
@@ -466483,7 +466483,7 @@
   "src": "osm",
   "osm": "w296617183",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "palencia-colegio-de-educacion-infantil-y-primaria-de-villalobon",
@@ -468187,7 +468187,9 @@
   "src": "osm",
   "osm": "w405220410",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-11-17",
+  "img": "",
+  "webAt": "2026-12-01"
  },
  {
   "id": "valle-de-santiago-prepa-valle",
@@ -469288,7 +469290,7 @@
   "src": "osm",
   "osm": "w552021162",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "melipilla-colegio-monsenor-jaime-larrain-bunster",
@@ -470499,7 +470501,7 @@
   "src": "osm",
   "osm": "n4616595092",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "caguas-northbridge-university",
@@ -472485,7 +472487,7 @@
   "src": "osm",
   "osm": "w363372586",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "ceuta-universidad-de-granada-uned",
@@ -473036,7 +473038,7 @@
   "src": "osm",
   "osm": "n12549586777",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17",
+  "imgTry": "2026-12-01",
   "code": "15PPR7035O",
   "padron": "SEP CCT"
  },
@@ -473118,7 +473120,7 @@
   "src": "osm",
   "osm": "n12590119485",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17",
+  "imgTry": "2026-12-01",
   "code": "15PES1423K",
   "padron": "SEP CCT"
  },
@@ -473177,7 +473179,7 @@
   "src": "osm",
   "osm": "n12620576269",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "san-mateo-atenco-universidad-franco-ingles",
@@ -473474,7 +473476,7 @@
   "src": "osm",
   "osm": "w839522531",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "san-mateo-atenco-instituto-universitario-franco-ingles-de-mexico",
@@ -474747,7 +474749,7 @@
   "src": "osm",
   "osm": "n3235657617",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "obera-instituto-privado-carlos-linneo-primaria",
@@ -474816,7 +474818,7 @@
   "src": "osm",
   "osm": "n5053329542",
   "found": "2026-11-17",
-  "imgTry": "2026-11-17"
+  "imgTry": "2026-12-01"
  },
  {
   "id": "obera-instituto-de-estudios-superiores-hernando-arias-de-saavedra",
@@ -488566,7 +488568,8 @@
   "code": "311001004528",
   "found": "2026-11-19",
   "students": 520,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-colegio-santa-cecilia-de-tunjuelito",
@@ -488593,7 +488596,8 @@
   "code": "311001008159",
   "found": "2026-11-19",
   "students": 520,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-centro-de-integracion-educativa-del-norte-cien",
@@ -488619,7 +488623,9 @@
   "code": "311769004233",
   "found": "2026-11-19",
   "students": 512,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-01"
  },
  {
   "id": "bogota-unidad-educativa-el-futuro-del-manana",
@@ -488645,7 +488651,10 @@
   "code": "311001047880",
   "found": "2026-11-19",
   "students": 512,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573212303815",
+  "webAt": "2026-12-01"
  },
  {
   "id": "cali-colegio-comfandi-municipal",
@@ -488671,7 +488680,8 @@
   "code": "376001012657",
   "found": "2026-11-19",
   "students": 510,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-colegio-centro-lestonnac-compania-de-maria",
@@ -488698,7 +488708,8 @@
   "code": "311001001707",
   "found": "2026-11-19",
   "students": 498,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-instituto-guimarc",
@@ -488724,7 +488735,8 @@
   "code": "311102001015",
   "found": "2026-11-19",
   "students": 501,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "cali-colegio-claretiano-santa-dorotea",
@@ -488751,7 +488763,9 @@
   "code": "376001000012",
   "found": "2026-11-19",
   "students": 495,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-01"
  },
  {
   "id": "bogota-colegio-madre-matilde",
@@ -488777,7 +488791,8 @@
   "code": "311001033111",
   "found": "2026-11-19",
   "students": 497,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-colegio-giovanni-pascoli",
@@ -488803,7 +488818,8 @@
   "code": "311848004311",
   "found": "2026-11-19",
   "students": 499,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-instituto-comercial-loreto",
@@ -488829,7 +488845,9 @@
   "code": "311001109010",
   "found": "2026-11-19",
   "students": 506,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://cdn.imgbox.monster/6a4c72f37199c_1783395059.webp",
+  "webAt": "2026-12-01"
  },
  {
   "id": "cali-colegio-nuestra-senora-de-la-consolacion",
@@ -488855,7 +488873,9 @@
   "code": "376001001426",
   "found": "2026-11-19",
   "students": 480,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-01"
  },
  {
   "id": "bogota-colegio-el-minuto-de-dios-siglo-xxi",
@@ -488881,7 +488901,8 @@
   "code": "311001052018",
   "found": "2026-11-19",
   "students": 488,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "sincelejo-institucion-educativa-comfasucre",
@@ -488907,7 +488928,9 @@
   "code": "370001038909",
   "found": "2026-11-19",
   "students": 665,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-01"
  },
  {
   "id": "bogota-colegio-cristiano-semilla-de-vida",
@@ -488933,7 +488956,9 @@
   "code": "311001090912",
   "found": "2026-11-19",
   "students": 493,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.semilladevida.edu.co/wp-content/uploads/2022/10/cropped-logosedevi.jpeg",
+  "webAt": "2026-12-01"
  },
  {
   "id": "monteria-gimnasio-vallegrande",
@@ -488959,7 +488984,8 @@
   "code": "323001004178",
   "found": "2026-11-19",
   "students": 779,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "medellin-colegio-pinares-altoverde",
@@ -488985,7 +489011,8 @@
   "code": "305001004668",
   "found": "2026-11-19",
   "students": 490,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "cali-colegio-los-angeles-del-norte",
@@ -489011,7 +489038,8 @@
   "code": "376001010417",
   "found": "2026-11-19",
   "students": 479,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "cali-colegio-cooperativo-coomeva",
@@ -489037,7 +489065,8 @@
   "code": "376001005626",
   "found": "2026-11-19",
   "students": 479,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-colegio-de-formacion-integral-virgen-de-la-pena",
@@ -489063,7 +489092,10 @@
   "code": "311001087008",
   "found": "2026-11-19",
   "students": 467,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573232656043",
+  "webAt": "2026-12-01"
  },
  {
   "id": "medellin-escuela-normal-superior-antioquena",
@@ -489089,7 +489121,8 @@
   "code": "305001005150",
   "found": "2026-11-19",
   "students": 474,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-colegio-real-escandinavo",
@@ -489115,7 +489148,8 @@
   "code": "311001008621",
   "found": "2026-11-19",
   "students": 453,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "cali-instituto-tecnico-industrial-san-juan-bosco",
@@ -489142,7 +489176,9 @@
   "code": "376001002066",
   "found": "2026-11-19",
   "students": 464,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-01"
  },
  {
   "id": "bogota-colegio-inmaculado-corazon-de-maria-2",
@@ -489169,7 +489205,8 @@
   "code": "311102000132",
   "found": "2026-11-19",
   "students": 460,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-colegio-isidro-molina",
@@ -489195,7 +489232,8 @@
   "code": "311001042721",
   "found": "2026-11-19",
   "students": 454,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "medellin-colegio-parroquial-nuestra-senora-del-buen-consejo",
@@ -489222,7 +489260,10 @@
   "code": "305001015716",
   "found": "2026-11-19",
   "students": 464,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573046304210",
+  "webAt": "2026-12-01"
  },
  {
   "id": "bogota-colegio-adventista-del-norte",
@@ -489249,7 +489290,8 @@
   "code": "311265000369",
   "found": "2026-11-19",
   "students": 464,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "cali-colegio-militar-jose-acevedo-y-gomez",
@@ -489275,7 +489317,8 @@
   "code": "376001000454",
   "found": "2026-11-19",
   "students": 452,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-liceo-psicopedagogico-tibabita",
@@ -489301,7 +489344,8 @@
   "code": "311001044783",
   "found": "2026-11-19",
   "students": 443,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-01"
  },
  {
   "id": "bogota-colegio-el-duque-de-rivas",
@@ -489327,7 +489371,9 @@
   "code": "311001035253",
   "found": "2026-11-19",
   "students": 449,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-01"
  },
  {
   "id": "bogota-colegio-andres-escobar",
@@ -489353,7 +489399,10 @@
   "code": "311001065357",
   "found": "2026-11-19",
   "students": 452,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573195389696",
+  "webAt": "2026-12-01"
  },
  {
   "id": "pereira-hillside-international-school",
@@ -1465351,5 +1465400,596 @@
   "src": "osm",
   "osm": "w1182308710",
   "found": "2026-11-30"
+ },
+ {
+  "id": "villa-vasquez-colegio-sagrado-corazon-de-jesus",
+  "name": "Colegio Sagrado Corazón de Jesus",
+  "city": "Villa Vásquez",
+  "country": "República Dominicana",
+  "lat": 19.737401,
+  "lng": -71.443829,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w318845719",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "villa-vasquez-centro-educativo-leopoldo-miguel-navarro",
+  "name": "Centro Educativo Leopoldo Miguel Navarro",
+  "city": "Villa Vásquez",
+  "country": "República Dominicana",
+  "lat": 19.748193,
+  "lng": -71.445872,
+  "addr": "Federico de Jesús Garcia",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w489463179",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "villa-vasquez-centro-educativo-isabel-magdalena-martinez-minaya",
+  "name": "Centro Educativo Isabel Magdalena Martinez Minaya",
+  "city": "Villa Vásquez",
+  "country": "República Dominicana",
+  "lat": 19.742394,
+  "lng": -71.451346,
+  "addr": "Mella 42",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w489464036",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "villa-vasquez-centro-educativo-raul-alfredo-pujols",
+  "name": "Centro Educativo Raul Alfredo Pujols",
+  "city": "Villa Vásquez",
+  "country": "República Dominicana",
+  "lat": 19.74353,
+  "lng": -71.439642,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w489464128",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "ocotal-colegio-parroquial-san-agustin",
+  "name": "Colegio Parroquial San Agustín",
+  "city": "Ocotal",
+  "country": "Nicaragua",
+  "lat": 13.637885,
+  "lng": -86.476652,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w262922584",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "ocotal-colegio-cristiano-aposento-alto",
+  "name": "Colegio Cristiano Aposento Alto",
+  "city": "Ocotal",
+  "country": "Nicaragua",
+  "lat": 13.637584,
+  "lng": -86.477682,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w262922585",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "la-paz-instituto-polivalente-doroteo-varela-mejia",
+  "name": "Instituto Polivalente Doroteo Varela Mejía",
+  "city": "La Paz",
+  "country": "Honduras",
+  "lat": 14.338242,
+  "lng": -87.645523,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w750929823",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "la-paz-instituto-dr-lorenzo-cervantes",
+  "name": "Instituto Dr. Lorenzo Cervantes",
+  "city": "La Paz",
+  "country": "Honduras",
+  "lat": 14.327815,
+  "lng": -87.673382,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w762243752",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "la-paz-instituto-tecnico-rafael-pineda-ponce",
+  "name": "Instituto Técnico Rafael Pineda Ponce",
+  "city": "La Paz",
+  "country": "Honduras",
+  "lat": 14.283691,
+  "lng": -87.659115,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1030124345",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "la-paz-instituto-santa-clara",
+  "name": "Instituto Santa Clara",
+  "city": "La Paz",
+  "country": "Honduras",
+  "lat": 14.320108,
+  "lng": -87.676787,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1030183157",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "la-paz-rock-valley-bilingual-school",
+  "name": "Rock Valley Bilingual School",
+  "city": "La Paz",
+  "country": "Honduras",
+  "lat": 14.31451,
+  "lng": -87.69128,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1198654386",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-nuestra-senora-de-europa",
+  "name": "Colegio nuestra señora de europa",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.361214,
+  "lng": -3.01199,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4486748820",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-cep-kanpanzar-ikastola-lhi",
+  "name": "CEP Kanpanzar Ikastola LHI",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.314982,
+  "lng": -3.027474,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w37786742",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-de-educacion-infantil-y-primaria-el-casal-haur-eta-lehen-hezku",
+  "name": "Colegio de Educación Infantil y Primaria El Casal Haur eta Lehen Hezkuntzako Ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.321297,
+  "lng": -3.074647,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w52303411",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-gaztelueta-ikastetxea",
+  "name": "Gaztelueta ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.325596,
+  "lng": -3.003185,
+  "addr": "",
+  "phone": "+34 944 633 000",
+  "web": "https://www.gaztelueta.com/es",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w59337511",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-de-educacion-infantil-y-primaria-itsasoko-ama-haur-eta-lehen-h",
+  "name": "Colegio de Educación Infantil y Primaria Itsasoko Ama Haur eta Lehen Hezkuntzako Ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.331588,
+  "lng": -3.037259,
+  "addr": "Virgen del Mar kalea",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w102738296",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-franciscanas-de-montpellier-ikastetxea",
+  "name": "Colegio Franciscanas de Montpellier ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.304586,
+  "lng": -3.038674,
+  "addr": "Calle Funikular 14",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w107161634",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-karmengo-ama-ikastetxea",
+  "name": "Colegio Karmengo Ama ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.319775,
+  "lng": -3.017527,
+  "addr": "Cantón de la Iglesia 2",
+  "phone": "+34944954717",
+  "web": "https://nscarmenportugalete.com",
+  "email": "nscarmenport@planalfa.es",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w109862269",
+  "found": "2026-12-01",
+  "img": "",
+  "webAt": "2026-12-01"
+ },
+ {
+  "id": "santurce-st-george-s-english-school-bilbao",
+  "name": "St George's English School Bilbao",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.329504,
+  "lng": -2.992156,
+  "addr": "Barrio Artatzagana 51",
+  "phone": "+34 944 63 36 92",
+  "web": "https://st-george.com/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w129994764",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-san-bartolome",
+  "name": "Colegio San Bartolomé",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.334843,
+  "lng": -2.991534,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w130204658",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-de-educacion-infantil-y-primaria-otxartaga-haur-eta-lehen-hezk",
+  "name": "Colegio de Educación Infantil y Primaria Otxartaga Haur eta Lehen Hezkuntzako Ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.310654,
+  "lng": -3.053079,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w146084464",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-lamennais-santa-maria-ikastetxea",
+  "name": "LaMennais Santa María Ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.323082,
+  "lng": -3.02253,
+  "addr": "Calle Alberto Palacio kalea 2",
+  "phone": "",
+  "web": "https://santamariaikastetxea.com/es/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w149172685",
+  "found": "2026-12-01",
+  "img": "",
+  "webAt": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-antonio-trueba-ii",
+  "name": "Colegio Antonio Trueba II",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.315792,
+  "lng": -3.014159,
+  "addr": "",
+  "phone": "+34 944 28 78 88",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w149179553",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-instituto-de-ensenanza-secundaria-axular-bigarren-hezkuntzako-institut",
+  "name": "Instituto de Enseñanza Secundaria Axular Bigarren Hezkuntzako Institutua",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.320725,
+  "lng": -3.034895,
+  "addr": "Los Hoyos bidea",
+  "phone": "",
+  "web": "https://sites.google.com/axularsanturtzi.com/inicioes/inicio",
+  "email": "015626aa@hezkuntza.net",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w173757277",
+  "found": "2026-12-01",
+  "img": "https://sites.google.com/sitesv-images-rt/APXyLQfiCgJVw5I3mcKsAs6PNwYmi4TuDavhjh8BEL3eeJGnc6JTt5znN0zuSuTTECPsws-IRpczz2r1YaS9SH2iyOV8g6BRyvhrpDooPOA9-YDhGb_jkpNj44wdh_UmWVzSDBZ0QRTpyvBH55tmNT-q2E7B868ydjFeyHZLor6aOe2m5UutE-yu5TjxGmaKap8=w16383",
+  "webAt": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-san-francisco-javier",
+  "name": "Colegio San Francisco Javier",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.323315,
+  "lng": -3.035603,
+  "addr": "Jose Migel Barandiaran kalea 29",
+  "phone": "+34 944 61 05 41",
+  "web": "https://colegiosfj.com",
+  "email": "sfj.eskola@gmail.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w187057961",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-american-school-of-bilbao",
+  "name": "American School of Bilbao",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.35418,
+  "lng": -2.987503,
+  "addr": "",
+  "phone": "+34946680860",
+  "web": "https://www.asob.es/en/",
+  "email": "asob@asob.es",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w296042377",
+  "found": "2026-12-01",
+  "img": "",
+  "webAt": "2026-12-01"
+ },
+ {
+  "id": "santurce-cep-san-ignacio",
+  "name": "CEP San Ignacio",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.34443,
+  "lng": -3.005122,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w429586596",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-san-felix-ikastetxea",
+  "name": "Colegio San Felix Ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.310871,
+  "lng": -3.057117,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w557395239",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-de-educacion-infantil-y-primaria-gabriel-celaya-haur-eta-lehen",
+  "name": "Colegio de Educación Infantil y Primaria Gabriel Celaya Haur eta Lehen Hezkuntzako Ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.323847,
+  "lng": -3.023627,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w633394788",
+  "found": "2026-12-01"
+ },
+ {
+  "id": "santurce-colegio-san-jose-carmelitas-ikastetxea",
+  "name": "Colegio San José-Carmelitas Ikastetxea",
+  "city": "Santurce",
+  "country": "España",
+  "lat": 43.328108,
+  "lng": -3.029681,
+  "addr": "Santurtziko parkea 7",
+  "phone": "+34944612536",
+  "web": "https://www.sanjosecarmelitas.com",
+  "email": "secretaria@sanjosecarmelitas.es",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "r14618363",
+  "found": "2026-12-01",
+  "img": "",
+  "webAt": "2026-12-01"
  }
 ]
