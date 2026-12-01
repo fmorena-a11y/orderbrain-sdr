@@ -7556,7 +7556,66 @@
   "PY|n849644090": "2026-11-24T15:04:45.875Z",
   "DO|n252996542": "2026-11-24T15:05:29.308Z",
   "AR|Marcos Paz": "2026-11-24T15:06:08.854Z",
-  "CO|n703219870": "2026-11-24T15:11:39.725Z"
+  "CO|n703219870": "2026-11-24T15:11:39.725Z",
+  "HN|n13235480977": "2026-11-25T00:53:18.538Z",
+  "ES|n1470838281": "2026-11-25T00:55:05.366Z",
+  "CO|n703170145": "2026-11-25T00:58:21.286Z",
+  "CR|San Isidro de El General": "2026-11-25T01:03:03.404Z",
+  "CR|Alajuela": "2026-11-25T01:03:44.693Z",
+  "VE|n3260410243": "2026-11-25T01:06:24.721Z",
+  "MX|Los Reyes de Salgado": "2026-11-25T11:32:03.251Z",
+  "CO|n352934496": "2026-11-25T21:48:53.403Z",
+  "ES|n1470839536": "2026-11-25T21:49:28.498Z",
+  "NI|n302364870": "2026-11-25T21:50:18.350Z",
+  "AR|Concepción": "2026-11-25T21:51:00.934Z",
+  "CL|Coyhaique": "2026-11-25T21:51:39.095Z",
+  "CO|n281868041": "2026-11-25T21:52:14.401Z",
+  "ES|n29215168": "2026-11-25T21:52:58.440Z",
+  "MX|Apizaco": "2026-11-25T21:57:04.296Z",
+  "AR|San Martín": "2026-11-25T22:01:12.169Z",
+  "MX|San Agustín": "2026-11-26T04:12:59.884Z",
+  "DO|n252989422": "2026-11-26T04:13:26.179Z",
+  "ES|n1470838567": "2026-11-26T04:14:04.274Z",
+  "AR|Gobernador Julio A. Costa": "2026-11-26T04:14:36.494Z",
+  "AR|Perico": "2026-11-26T04:15:16.026Z",
+  "AR|Villaguay": "2026-11-26T04:16:00.017Z",
+  "ES|n1470838284": "2026-11-26T04:18:05.328Z",
+  "MX|San Pedro de las Colonias": "2026-11-26T04:25:47.237Z",
+  "CL|Machalí": "2026-11-26T14:15:54.773Z",
+  "CO|n703169501": "2026-11-26T23:11:25.402Z",
+  "CL|Angol": "2026-11-26T23:19:22.103Z",
+  "AR|Ezeiza": "2026-11-27T08:46:50.260Z",
+  "PE|Catacaos": "2026-11-27T19:36:19.395Z",
+  "MX|Valle Hermoso": "2026-11-27T19:37:55.140Z",
+  "MX|Xalisco": "2026-11-27T19:37:59.264Z",
+  "MX|Pesquería": "2026-11-27T19:45:50.308Z",
+  "MX|Santa Ana Chiautempan": "2026-11-28T02:59:05.473Z",
+  "CO|n362301531": "2026-11-28T02:59:34.420Z",
+  "CO|n3297689961": "2026-11-28T13:12:24.922Z",
+  "ES|n1470839522": "2026-11-28T21:53:07.993Z",
+  "MX|Ocosingo": "2026-11-28T21:53:41.348Z",
+  "ES|n299660257": "2026-11-28T21:55:38.940Z",
+  "AR|Longchamps": "2026-11-29T03:06:32.334Z",
+  "AR|San Pedro": "2026-11-29T13:30:29.725Z",
+  "PY|n313910428": "2026-11-29T13:31:09.828Z",
+  "DO|n1940867864": "2026-11-29T13:36:26.001Z",
+  "DO|n13894252631": "2026-11-29T13:39:09.960Z",
+  "CL|La Calera": "2026-11-29T13:39:37.783Z",
+  "AR|Libertador General San Martín": "2026-11-29T13:45:22.676Z",
+  "CO|n703177361": "2026-11-29T21:55:42.063Z",
+  "MX|Tlapa de Comonfort": "2026-11-29T21:56:20.757Z",
+  "CO|n703169252": "2026-11-29T22:04:03.897Z",
+  "ES|n1470839111": "2026-11-30T03:32:02.657Z",
+  "HN|n308300634": "2026-11-30T03:37:26.375Z",
+  "DO|n2006046531": "2026-11-30T03:38:02.463Z",
+  "AR|Tres Arroyos": "2026-11-30T03:40:01.134Z",
+  "AR|Garupá": "2026-11-30T03:44:54.049Z",
+  "CL|Penco": "2026-11-30T15:39:57.438Z",
+  "ES|n1389000150": "2026-11-30T15:47:22.468Z",
+  "DO|n252995713": "2026-12-01T06:59:33.969Z",
+  "NI|n302260821": "2026-12-01T07:04:01.902Z",
+  "HN|n4451233286": "2026-12-01T07:04:45.440Z",
+  "ES|n301423852": "2026-12-01T07:13:23.669Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7718,9 +7777,701 @@
    "n": 1,
    "at": "2026-11-23T19:29:20.997Z",
    "error": "Overpass 504"
+  },
+  "AR|Centenario": {
+   "n": 1,
+   "at": "2026-11-26T14:10:41.036Z",
+   "error": "Overpass 504"
+  },
+  "CO|n703168220": {
+   "n": 1,
+   "at": "2026-11-27T08:59:15.871Z",
+   "error": "fetch failed"
+  },
+  "ES|n1470838500": {
+   "n": 1,
+   "at": "2026-11-28T02:58:22.272Z",
+   "error": "The operation was aborted due to timeout"
+  },
+  "MX|Tierra Blanca": {
+   "n": 1,
+   "at": "2026-11-28T13:25:57.580Z",
+   "error": "The operation was aborted due to timeout"
+  },
+  "CO|n703168216": {
+   "n": 1,
+   "at": "2026-11-29T03:20:27.425Z",
+   "error": "Overpass 504"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-01T06:58:56.970Z",
+   "cities": [
+    {
+     "cc": "DO",
+     "city": "Villa Vásquez",
+     "found": 4,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "NI",
+     "city": "Ocotal",
+     "found": 2,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "HN",
+     "city": "La Paz",
+     "found": 5,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "ES",
+     "city": "Santurce",
+     "found": 19,
+     "updated": 0,
+     "osm": 118
+    }
+   ],
+   "added": 30,
+   "enriched": 0,
+   "photos": 3,
+   "contacts": 8,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 15.7,
+   "total": 62380
+  },
+  {
+   "at": "2026-11-30T15:39:20.328Z",
+   "cities": [
+    {
+     "cc": "CL",
+     "city": "Penco",
+     "found": 9,
+     "updated": 0,
+     "osm": 31
+    },
+    {
+     "cc": "ES",
+     "city": "Sant Feliu de Llobregat",
+     "found": 0,
+     "updated": 0,
+     "osm": 156
+    }
+   ],
+   "added": 9,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "DO|n252995713: sin tiempo en esta corrida"
+   ],
+   "minutes": 19.3,
+   "total": 62350
+  },
+  {
+   "at": "2026-11-30T03:30:02.183Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "Sanlúcar de Barrameda",
+     "found": 9,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "HN",
+     "city": "Tocoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "DO",
+     "city": "Nuevo Sabana Yegua",
+     "found": 4,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "AR",
+     "city": "Tres Arroyos",
+     "found": 3,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "AR",
+     "city": "Garupá",
+     "found": 6,
+     "updated": 0,
+     "osm": 28
+    }
+   ],
+   "added": 22,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 16.3,
+   "total": 62341
+  },
+  {
+   "at": "2026-11-29T21:48:53.279Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "El Carmen de Viboral",
+     "found": 5,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "MX",
+     "city": "Tlapa de Comonfort",
+     "found": 0,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "CO",
+     "city": "Ayapel",
+     "found": 2,
+     "updated": 1,
+     "osm": 16
+    }
+   ],
+   "added": 7,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 17.8,
+   "total": 62319
+  },
+  {
+   "at": "2026-11-29T13:29:56.324Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "San Pedro",
+     "found": 1,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "PY",
+     "city": "Caacupé",
+     "found": 4,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "DO",
+     "city": "Jarabacoa",
+     "found": 6,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "DO",
+     "city": "San Francisco de Jacagua",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "CL",
+     "city": "La Calera",
+     "found": 22,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "AR",
+     "city": "Libertador General San Martín",
+     "found": 1,
+     "updated": 0,
+     "osm": 9
+    }
+   ],
+   "added": 34,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 17.6,
+   "total": 62312
+  },
+  {
+   "at": "2026-11-29T03:05:43.580Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Longchamps",
+     "found": 0,
+     "updated": 0,
+     "osm": 69
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CO|n703168216: Overpass 504"
+   ],
+   "minutes": 16.1,
+   "total": 62278
+  },
+  {
+   "at": "2026-11-28T21:46:28.903Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "Utrera",
+     "found": 9,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "MX",
+     "city": "Ocosingo",
+     "found": 1,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "ES",
+     "city": "Molina de Segura",
+     "found": 4,
+     "updated": 0,
+     "osm": 60
+    }
+   ],
+   "added": 14,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Longchamps: sin tiempo en esta corrida"
+   ],
+   "minutes": 19.4,
+   "total": 62278
+  },
+  {
+   "at": "2026-11-28T13:11:44.598Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Chinú",
+     "found": 4,
+     "updated": 1,
+     "osm": 24
+    }
+   ],
+   "added": 4,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Tierra Blanca: The operation was aborted due to timeout"
+   ],
+   "minutes": 16.3,
+   "total": 62264
+  },
+  {
+   "at": "2026-11-28T02:46:31.576Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Santa Ana Chiautempan",
+     "found": 8,
+     "updated": 0,
+     "osm": 61
+    },
+    {
+     "cc": "CO",
+     "city": "Carepa",
+     "found": 4,
+     "updated": 0,
+     "osm": 19
+    }
+   ],
+   "added": 12,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 5,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n1470838500: The operation was aborted due to timeout"
+   ],
+   "minutes": 14.3,
+   "total": 62260
+  },
+  {
+   "at": "2026-11-27T19:30:22.946Z",
+   "cities": [
+    {
+     "cc": "PE",
+     "city": "Catacaos",
+     "found": 0,
+     "updated": 0,
+     "osm": 42
+    },
+    {
+     "cc": "MX",
+     "city": "Valle Hermoso",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "MX",
+     "city": "Xalisco",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "MX",
+     "city": "Pesquería",
+     "found": 0,
+     "updated": 0,
+     "osm": 14
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 3,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 16.6,
+   "total": 62248
+  },
+  {
+   "at": "2026-11-27T08:45:06.634Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Ezeiza",
+     "found": 1,
+     "updated": 0,
+     "osm": 52
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 4,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CO|n703168220: fetch failed"
+   ],
+   "minutes": 15.6,
+   "total": 62248
+  },
+  {
+   "at": "2026-11-26T23:03:41.672Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "San Andrés de Sotavento",
+     "found": 2,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "CL",
+     "city": "Angol",
+     "found": 18,
+     "updated": 0,
+     "osm": 30
+    }
+   ],
+   "added": 20,
+   "enriched": 0,
+   "photos": 3,
+   "contacts": 5,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 17.1,
+   "total": 62247
+  },
+  {
+   "at": "2026-11-26T13:59:45.883Z",
+   "cities": [
+    {
+     "cc": "CL",
+     "city": "Machalí",
+     "found": 6,
+     "updated": 0,
+     "osm": 24
+    }
+   ],
+   "added": 6,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 3,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Centenario: Overpass 504"
+   ],
+   "minutes": 17.1,
+   "total": 62227
+  },
+  {
+   "at": "2026-11-26T04:12:19.289Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "San Agustín",
+     "found": 3,
+     "updated": 3,
+     "osm": 80
+    },
+    {
+     "cc": "DO",
+     "city": "Bisonó",
+     "found": 1,
+     "updated": 0,
+     "osm": 4
+    },
+    {
+     "cc": "ES",
+     "city": "Motril",
+     "found": 4,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "AR",
+     "city": "Gobernador Julio A. Costa",
+     "found": 0,
+     "updated": 0,
+     "osm": 129
+    },
+    {
+     "cc": "AR",
+     "city": "Perico",
+     "found": 1,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "AR",
+     "city": "Villaguay",
+     "found": 4,
+     "updated": 0,
+     "osm": 31
+    },
+    {
+     "cc": "ES",
+     "city": "Figueres",
+     "found": 3,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "MX",
+     "city": "San Pedro de las Colonias",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    }
+   ],
+   "added": 16,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 15.1,
+   "total": 62221
+  },
+  {
+   "at": "2026-11-25T21:48:11.159Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Arauquita",
+     "found": 1,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "ES",
+     "city": "Vic",
+     "found": 1,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "NI",
+     "city": "Chichigalpa",
+     "found": 1,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "AR",
+     "city": "Concepción",
+     "found": 5,
+     "updated": 0,
+     "osm": 36
+    },
+    {
+     "cc": "CL",
+     "city": "Coyhaique",
+     "found": 20,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "CO",
+     "city": "San Onofre",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "ES",
+     "city": "Segovia",
+     "found": 7,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "MX",
+     "city": "Apizaco",
+     "found": 2,
+     "updated": 0,
+     "osm": 19
+    },
+    {
+     "cc": "AR",
+     "city": "San Martín",
+     "found": 1,
+     "updated": 0,
+     "osm": 36
+    }
+   ],
+   "added": 38,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 15,
+   "total": 62205
+  },
+  {
+   "at": "2026-11-25T11:26:14.895Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Los Reyes de Salgado",
+     "found": 1,
+     "updated": 0,
+     "osm": 5
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CO|n352934496: sin tiempo en esta corrida"
+   ],
+   "minutes": 19.3,
+   "total": 62167
+  },
+  {
+   "at": "2026-11-25T00:51:03.066Z",
+   "cities": [
+    {
+     "cc": "HN",
+     "city": "Gracias",
+     "found": 1,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "ES",
+     "city": "Estepona",
+     "found": 5,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "CO",
+     "city": "Pamplona",
+     "found": 16,
+     "updated": 1,
+     "osm": 51
+    },
+    {
+     "cc": "CR",
+     "city": "San Isidro de El General",
+     "found": 3,
+     "updated": 0,
+     "osm": 47
+    },
+    {
+     "cc": "CR",
+     "city": "Alajuela",
+     "found": 8,
+     "updated": 0,
+     "osm": 96
+    },
+    {
+     "cc": "VE",
+     "city": "Bejuma",
+     "found": 2,
+     "updated": 0,
+     "osm": 6
+    }
+   ],
+   "added": 35,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 17.1,
+   "total": 62166
+  },
   {
    "at": "2026-11-24T14:57:24.311Z",
    "cities": [
@@ -8842,770 +9593,6 @@
    "errors": [],
    "minutes": 13.8,
    "total": 22736
-  },
-  {
-   "at": "2026-11-19T05:23:42.755Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Huauchinango",
-     "found": 0,
-     "updated": 0,
-     "osm": 14
-    },
-    {
-     "cc": "ES",
-     "city": "Mérida",
-     "found": 9,
-     "updated": 0,
-     "osm": 21
-    }
-   ],
-   "added": 9,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 13.6,
-   "total": 22654
-  },
-  {
-   "at": "2026-11-19T01:35:15.187Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "El Palomar",
-     "found": 0,
-     "updated": 0,
-     "osm": 149
-    },
-    {
-     "cc": "DO",
-     "city": "Bayaguana",
-     "found": 0,
-     "updated": 0,
-     "osm": 10
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Huauchinango: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.1,
-   "total": 22645
-  },
-  {
-   "at": "2026-11-18T21:10:22.428Z",
-   "cities": [
-    {
-     "cc": "CL",
-     "city": "Los Andes",
-     "found": 28,
-     "updated": 0,
-     "osm": 59
-    },
-    {
-     "cc": "GT",
-     "city": "Concepción Tutuapa",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    }
-   ],
-   "added": 28,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|El Palomar: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.2,
-   "total": 22645
-  },
-  {
-   "at": "2026-11-18T19:17:04.966Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Huamantla",
-     "found": 2,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "AR",
-     "city": "San Vicente",
-     "found": 1,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "ES",
-     "city": "Alcoy",
-     "found": 9,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "ES",
-     "city": "Zamora",
-     "found": 21,
-     "updated": 0,
-     "osm": 42
-    }
-   ],
-   "added": 33,
-   "enriched": 0,
-   "photos": 6,
-   "contacts": 3,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CL|Los Andes: sin tiempo en esta corrida"
-   ],
-   "minutes": 19,
-   "total": 22617
-  },
-  {
-   "at": "2026-11-18T15:52:30.745Z",
-   "cities": [
-    {
-     "cc": "VE",
-     "city": "San Mateo",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "MX",
-     "city": "Martínez de la Torre",
-     "found": 1,
-     "updated": 0,
-     "osm": 13
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Heroica Caborca: The operation was aborted due to timeout"
-   ],
-   "minutes": 15.7,
-   "total": 22584
-  },
-  {
-   "at": "2026-11-18T15:15:38.282Z",
-   "cities": [
-    {
-     "cc": "UY",
-     "city": "Tacuarembó",
-     "found": 1,
-     "updated": 0,
-     "osm": 44
-    },
-    {
-     "cc": "MX",
-     "city": "Ciudad Hidalgo",
-     "found": 3,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "ES",
-     "city": "Toledo",
-     "found": 12,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "AR",
-     "city": "Alta Gracia",
-     "found": 10,
-     "updated": 0,
-     "osm": 34
-    },
-    {
-     "cc": "AR",
-     "city": "Hurlingham",
-     "found": 0,
-     "updated": 0,
-     "osm": 78
-    },
-    {
-     "cc": "AR",
-     "city": "Palpalá",
-     "found": 4,
-     "updated": 0,
-     "osm": 40
-    }
-   ],
-   "added": 30,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 18.2,
-   "total": 22583
-  },
-  {
-   "at": "2026-11-18T13:34:40.295Z",
-   "cities": [
-    {
-     "cc": "PY",
-     "city": "Cambyretá",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "HN|n321606235: Overpass 504"
-   ],
-   "minutes": 13.3,
-   "total": 22553
-  },
-  {
-   "at": "2026-11-18T11:18:56.808Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Uriangato",
-     "found": 8,
-     "updated": 0,
-     "osm": 33
-    },
-    {
-     "cc": "UY",
-     "city": "Las Piedras",
-     "found": 3,
-     "updated": 0,
-     "osm": 51
-    },
-    {
-     "cc": "CO",
-     "city": "La Plata",
-     "found": 3,
-     "updated": 0,
-     "osm": 8
-    }
-   ],
-   "added": 14,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "HN|n321606235: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.1,
-   "total": 22553
-  },
-  {
-   "at": "2026-11-18T09:22:17.438Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Plato",
-     "found": 11,
-     "updated": 0,
-     "osm": 30
-    },
-    {
-     "cc": "MX",
-     "city": "San Andrés Tuxtla",
-     "found": 6,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "ES",
-     "city": "Irún",
-     "found": 4,
-     "updated": 0,
-     "osm": 39
-    },
-    {
-     "cc": "DO",
-     "city": "Hato Mayor del Rey",
-     "found": 4,
-     "updated": 0,
-     "osm": 9
-    }
-   ],
-   "added": 25,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Uriangato: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.1,
-   "total": 22539
-  },
-  {
-   "at": "2026-11-18T07:38:54.845Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Villa Tesei",
-     "found": 1,
-     "updated": 0,
-     "osm": 110
-    },
-    {
-     "cc": "BO",
-     "city": "Viacha",
-     "found": 1,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "AR",
-     "city": "Villa Carlos Paz",
-     "found": 6,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "CO",
-     "city": "Santa Cruz de Mompox",
-     "found": 8,
-     "updated": 0,
-     "osm": 26
-    },
-    {
-     "cc": "VE",
-     "city": "Socopó",
-     "found": 1,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "DO",
-     "city": "Dajabón",
-     "found": 4,
-     "updated": 0,
-     "osm": 5
-    }
-   ],
-   "added": 21,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 18.8,
-   "total": 22514
-  },
-  {
-   "at": "2026-11-18T05:19:54.104Z",
-   "cities": [
-    {
-     "cc": "HN",
-     "city": "Yoro",
-     "found": 2,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "HN",
-     "city": "Sonaguera",
-     "found": 1,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "CO",
-     "city": "Ciénaga de Oro",
-     "found": 2,
-     "updated": 0,
-     "osm": 13
-    },
-    {
-     "cc": "CO",
-     "city": "Planeta Rica",
-     "found": 5,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "CL",
-     "city": "San Felipe",
-     "found": 24,
-     "updated": 0,
-     "osm": 52
-    },
-    {
-     "cc": "ES",
-     "city": "Pontevedra",
-     "found": 5,
-     "updated": 0,
-     "osm": 56
-    },
-    {
-     "cc": "AR",
-     "city": "Eldorado",
-     "found": 11,
-     "updated": 1,
-     "osm": 54
-    },
-    {
-     "cc": "MX",
-     "city": "Jesús María",
-     "found": 0,
-     "updated": 0,
-     "osm": 82
-    },
-    {
-     "cc": "MX",
-     "city": "Guamúchil",
-     "found": 3,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "AR",
-     "city": "San Francisco Solano",
-     "found": 0,
-     "updated": 0,
-     "osm": 127
-    }
-   ],
-   "added": 53,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|Villa Tesei: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.3,
-   "total": 22493
-  },
-  {
-   "at": "2026-11-18T03:08:37.250Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Don Torcuato",
-     "found": 2,
-     "updated": 0,
-     "osm": 72
-    },
-    {
-     "cc": "CO",
-     "city": "Puerto Asís",
-     "found": 7,
-     "updated": 0,
-     "osm": 35
-    },
-    {
-     "cc": "ES",
-     "city": "Granollers",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "MX",
-     "city": "Sahuayo de Morelos",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    }
-   ],
-   "added": 9,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "HN|n307406289: sin tiempo en esta corrida"
-   ],
-   "minutes": 19,
-   "total": 22440
-  },
-  {
-   "at": "2026-11-18T01:39:12.548Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Martínez",
-     "found": 7,
-     "updated": 1,
-     "osm": 242
-    },
-    {
-     "cc": "CO",
-     "city": "Agustín Codazzi",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "PE",
-     "city": "Lambayeque",
-     "found": 0,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "CL",
-     "city": "Buin",
-     "found": 19,
-     "updated": 0,
-     "osm": 47
-    },
-    {
-     "cc": "ES",
-     "city": "Gandia",
-     "found": 10,
-     "updated": 0,
-     "osm": 40
-    },
-    {
-     "cc": "VE",
-     "city": "Caja Seca",
-     "found": 0,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "MX",
-     "city": "Tultepec",
-     "found": 0,
-     "updated": 0,
-     "osm": 68
-    },
-    {
-     "cc": "AR",
-     "city": "Garín",
-     "found": 14,
-     "updated": 0,
-     "osm": 71
-    },
-    {
-     "cc": "VE",
-     "city": "Achaguas",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "ES",
-     "city": "Sant Cugat del Vallès",
-     "found": 0,
-     "updated": 0,
-     "osm": 79
-    },
-    {
-     "cc": "CO",
-     "city": "Sevilla",
-     "found": 0,
-     "updated": 0,
-     "osm": 5
-    }
-   ],
-   "added": 50,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 5,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 13.4,
-   "total": 22431
-  },
-  {
-   "at": "2026-11-17T23:11:35.241Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Dolores Hidalgo",
-     "found": 2,
-     "updated": 0,
-     "osm": 4
-    },
-    {
-     "cc": "CO",
-     "city": "Fundación",
-     "found": 21,
-     "updated": 0,
-     "osm": 47
-    },
-    {
-     "cc": "CO",
-     "city": "Chiquinquirá",
-     "found": 7,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "AR",
-     "city": "Oberá",
-     "found": 22,
-     "updated": 0,
-     "osm": 77
-    },
-    {
-     "cc": "CO",
-     "city": "Leticia",
-     "found": 9,
-     "updated": 0,
-     "osm": 33
-    }
-   ],
-   "added": 61,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 16,
-   "total": 22381
-  },
-  {
-   "at": "2026-11-17T19:24:12.105Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Zihuatanejo",
-     "found": 1,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "CO",
-     "city": "Corozal",
-     "found": 16,
-     "updated": 0,
-     "osm": 47
-    },
-    {
-     "cc": "DO",
-     "city": "San Luis",
-     "found": 0,
-     "updated": 0,
-     "osm": 36
-    },
-    {
-     "cc": "AR",
-     "city": "General Pico",
-     "found": 2,
-     "updated": 0,
-     "osm": 11
-    }
-   ],
-   "added": 19,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 14.1,
-   "total": 22320
-  },
-  {
-   "at": "2026-11-17T17:21:43.720Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "San Miguel",
-     "found": 0,
-     "updated": 0,
-     "osm": 97
-    },
-    {
-     "cc": "PY",
-     "city": "San Antonio",
-     "found": 0,
-     "updated": 0,
-     "osm": 96
-    },
-    {
-     "cc": "MX",
-     "city": "San Mateo Atenco",
-     "found": 0,
-     "updated": 0,
-     "osm": 165
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "ES|n2375518653: The operation was aborted due to timeout"
-   ],
-   "minutes": 19.2,
-   "total": 22301
-  },
-  {
-   "at": "2026-11-17T15:18:46.084Z",
-   "cities": [
-    {
-     "cc": "ES",
-     "city": "Ceuta",
-     "found": 12,
-     "updated": 0,
-     "osm": 28
-    },
-    {
-     "cc": "AR",
-     "city": "Ciudad Evita",
-     "found": 0,
-     "updated": 0,
-     "osm": 93
-    },
-    {
-     "cc": "PR",
-     "city": "Guaynabo",
-     "found": 3,
-     "updated": 0,
-     "osm": 77
-    }
-   ],
-   "added": 15,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "PY|n660785278: The operation was aborted due to timeout"
-   ],
-   "minutes": 19.2,
-   "total": 22259
   }
  ]
 }
