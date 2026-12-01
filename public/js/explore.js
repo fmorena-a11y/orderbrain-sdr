@@ -693,6 +693,8 @@ function initMap() {
   baseTiles(map, dark);
   layer = L.layerGroup().addTo(map);
   canvas = L.canvas({ padding: 0.3 });
+  outLayer = null; // mapa nuevo: los de alrededor se vuelven a armar sobre este
+  map.on("moveend", () => { clearTimeout(outTimer); outTimer = setTimeout(() => { outsideMarks(); if (brainLayer && map?.hasLayer(brainLayer)) brainLayer.eachLayer(l => l.bringToFront?.()); }, 150); });
   markClass();
   const Leg = L.Control.extend({ options: { position: "bottomleft" }, onAdd() {
     const d = L.DomUtil.create("details", "map-legend"); d.open = matchMedia("(min-width: 600px)").matches; d.hidden = true;
@@ -706,6 +708,12 @@ function initMap() {
 // Marca de un colegio en el lienzo: círculo (prospecto), cuadrado (trato en proceso), rombo (cliente), rombo hueco (churn) o cruz (archivado). Es el
 // CircleMarker de Leaflet (mismo clic, tooltip y zona de toque) con otra figura dibujada; el radio es la mitad de la diagonal del rombo.
 // Los círculos los dibuja Leaflet y redondea el radio a entero: por eso los radios de los círculos son enteros.
+// Aclara (f > 0) u oscurece (f < 0) un color #rrggbb o rgb(); lo que no entiende queda igual.
+function shade(c, f) {
+  const m = String(c).trim().match(/^#([0-9a-f]{6})$/i), r = m ? [0, 2, 4].map(i => parseInt(m[1].slice(i, i + 2), 16)) : (String(c).match(/\d+/g) || []).slice(0, 3).map(Number);
+  if (r.length !== 3) return c;
+  return "#" + r.map(v => Math.round(f < 0 ? v * (1 + f) : v + (255 - v) * f).toString(16).padStart(2, "0")).join("");
+}
 let Mark;
 function markClass() {
   if (Mark || !window.L) return;
@@ -766,7 +774,43 @@ function paintLegend(seen) {
 // fit: encuadrar solo cuando cambia lo que se mira (país, ciudad, búsqueda o lugar), no en cada refresco.
 let lastView = "";
 // los clientes (mismo canvas) siempre arriba de los colegios: «no llamar» no puede quedar tapado
-function drawMap(o) { drawMapIn(o); if (brainLayer && map?.hasLayer(brainLayer)) brainLayer.eachLayer(l => l.bringToFront?.()); }
+function drawMap(o) { drawMapIn(o); outsideMarks(); if (brainLayer && map?.hasLayer(brainLayer)) brainLayer.eachLayer(l => l.bringToFront?.()); }
+// Una marca de colegio en el mapa (la lista del lugar o los de alrededor, `outsideMarks`).
+function paintSchool(s, m, { colors, hole, dark }, target, out = false) {
+  // encaje (pedido del líder): alto potencial = el color más oscuro, lleno y un poco más grande; intermedio = algo transparente; poco encaje = muy transparente
+  const fitT = m.sh === "c" && canCall(s) ? (s.pot ? "hi" : s.lo ? "lo" : "mid") : "";
+  const fill = fitT === "hi" ? shade(colors[m.k], dark ? 0.25 : -0.32) : colors[m.k];
+  // los de alrededor del lugar buscado van un poco más suaves, para que el lugar siga resaltando
+  // intermedios con algo de transparencia (pedido del líder: «los intermedios con algo de opacidad»)
+  const fo = (fitT === "lo" ? 0.3 : fitT === "mid" ? 0.7 : 1) * (out ? 0.7 : 1);
+  const base = { renderer: canvas, color: "#fff", weight: 2, fillColor: fill, fillOpacity: fo, opacity: fitT === "lo" || out ? 0.5 : fitT === "mid" ? 0.85 : 1, shape: m.sh };
+  // radios: «nunca contactado» 9 (18 px), los demás círculos 6 (12 px); rombo 8,5 (17 px de diagonal), cuadrado 7,5 (13 px de lado);
+  // rombo hueco 7,5 (con su borde de color y el blanco queda del tamaño del rombo lleno); cruz 4 (8 px)
+  const o = m.sh === "ring" ? { ...base, radius: 5, color: colors[m.k], weight: 2.5, fillColor: hole } : m.sh === "x" ? { ...base, radius: 4, color: colors[m.k], weight: 2.5 }
+    : m.sh === "dr" ? { ...base, radius: 7.5, color: colors[m.k], weight: 3, fillColor: hole }
+    : m.sh === "d" ? { ...base, radius: 8.5 } : m.sh === "q" ? { ...base, radius: 7.5 } : { ...base, radius: (m.k === "new" ? 9 : 6) + (fitT === "hi" ? 1 : 0) };
+  new Mark([s.lat, s.lng], o).on("click", () => openSchool(s.id)).bindTooltip(esc(`${s.name} · ${s.phase === "churn" && s.ob?.label ? s.ob.label : m.l}`)).addTo(target);
+}
+// Lugar o ciudad elegidos y el mapa alejado (pedido del líder: «cuando hago zoom out me tenés que mostrar todos los colegios, no
+// solo los de la ciudad»): también se dibujan los colegios cargados que caen en lo que se ve, con el mismo filtro, un poco más
+// suaves. Se rehace al mover el mapa (sin volver a encuadrar). Como mucho OUT_MAX, de los que están más cerca del centro.
+const OUT_MAX = 4000;
+let outLayer = null, outTimer = 0;
+function outsideMarks() {
+  if (!map) return;
+  if (!outLayer) outLayer = L.layerGroup().addTo(map);
+  outLayer.clearLayers();
+  if (!((placeMode() && !placeGrouped()) || (E.city && !E.q))) return;
+  const inside = new Set(filtered().map(s => s.id)), b = map.getBounds().pad(0.1), c = map.getCenter();
+  let list = applyFilter(S.schools).filter(s => s.lat != null && !inside.has(s.id) && b.contains([s.lat, s.lng]));
+  if (!list.length) return;
+  if (list.length > OUT_MAX) list = list.map(s => [s, (s.lat - c.lat) ** 2 + (s.lng - c.lng) ** 2]).sort((x, y) => x[1] - y[1]).slice(0, OUT_MAX).map(x => x[0]);
+  const colors = Object.fromEntries([...Object.entries(ST).map(([k, v]) => [k, cssVar(v.c)]), ...Object.entries(PH).map(([k, v]) => ["ph-" + k, cssVar(v.c)])]);
+  const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+  const pc = { colors, hole: cssVar("--surface") || "#fff", dark };
+  for (const [s, m] of list.map(s => [s, markOf(s)]).sort((x, y) => (Z[x[1].k] ?? 5) - (Z[y[1].k] ?? 5))) paintSchool(s, m, pc, outLayer, true);
+  layer.eachLayer(l => l.bringToFront?.());
+}
 function drawMapIn({ fit = true } = {}) {
   if (!map) return; layer.clearLayers(); const pts = [];
   const view = JSON.stringify([E.country, E.city, E.q, E.place?.osm || E.place?.label || ""]);
@@ -789,17 +833,13 @@ function drawMapIn({ fit = true } = {}) {
   } else {
     const colors = Object.fromEntries([...Object.entries(ST).map(([k, v]) => [k, cssVar(v.c)]), ...Object.entries(PH).map(([k, v]) => ["ph-" + k, cssVar(v.c)])]);
     const hole = cssVar("--surface") || "#fff", seen = new Map();
+    const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
     // «para llamar» arriba de todo; lo apagado (archivado, sin revisar) abajo
     const list = filtered().map(s => [s, markOf(s)]).sort((a, b) => (Z[a[1].k] ?? 5) - (Z[b[1].k] ?? 5));
+    const pc = { colors, hole, dark };
     for (const [s, m] of list) {
       seen.set(m.k, (seen.get(m.k) || 0) + 1);
-      const base = { renderer: canvas, color: "#fff", weight: 2, fillColor: colors[m.k], fillOpacity: 1, shape: m.sh };
-      // radios: «nunca contactado» 9 (18 px), los demás círculos 6 (12 px); rombo 8,5 (17 px de diagonal), cuadrado 7,5 (13 px de lado);
-      // rombo hueco 7,5 (con su borde de color y el blanco queda del tamaño del rombo lleno); cruz 4 (8 px)
-      const o = m.sh === "ring" ? { ...base, radius: 5, color: colors[m.k], weight: 2.5, fillColor: hole } : m.sh === "x" ? { ...base, radius: 4, color: colors[m.k], weight: 2.5 }
-        : m.sh === "dr" ? { ...base, radius: 7.5, color: colors[m.k], weight: 3, fillColor: hole }
-        : m.sh === "d" ? { ...base, radius: 8.5 } : m.sh === "q" ? { ...base, radius: 7.5 } : { ...base, radius: m.k === "new" ? 9 : 6 };
-      new Mark([s.lat, s.lng], o).on("click", () => openSchool(s.id)).bindTooltip(esc(`${s.name} · ${s.phase === "churn" && s.ob?.label ? s.ob.label : m.l}`)).addTo(layer);
+      paintSchool(s, m, pc, layer);
       pts.push([s.lat, s.lng]);
     }
     paintLegend(seen);
