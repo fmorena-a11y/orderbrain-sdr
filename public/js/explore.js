@@ -560,12 +560,15 @@ function drawList() {
     const total = list ? list.length : cs.reduce((a, c) => a + c.n, 0);
     // vista mundial sin el resumen del servidor y con países sin cargar: solo se ve lo cargado (y se dice)
     const partial = !list && !S.summary && !allLoaded() ? ` <small class="faint">· solo los países cargados</small>` : "";
-    L.innerHTML = noticeTab(brainWarn() + (list ? checkCallout(list) : "")) + `<div class="list-h"><span>${fmt(cs.length)} ciudad${cs.length === 1 ? "" : "es"} · ${fmt(total)} colegio${total === 1 ? "" : "s"}${partial}</span></div>` + cs.map(c => {
+    L.innerHTML = noticeTab(brainWarn() + (list ? checkCallout(list) : "")) + `<div class="list-h"><span>${fmt(cs.length)} ciudad${cs.length === 1 ? "" : "es"} · ${fmt(total)} colegio${total === 1 ? "" : "s"}${partial}</span></div>` + cs.slice(0, shown).map(c => {
       // la barrita usa los mismos colores que el mapa (la fase manda sobre el estado), en el orden de las referencias
       const n = c.n, k = c.k, allUnk = (k.unk || 0) === n;
       return `<button class="city-row" data-city="${esc(c.city)}" data-country="${esc(c.country)}"><span class="t"><b>${esc(c.city)}</b><small>${E.country || placeMode() ? "" : esc(c.country) + " · "}${fmt(n)} colegios · ${fmt(c.pros)} para llamar</small>${allUnk ? "" : `<span class="bar" aria-hidden="true">${LEG.map(x => k[x] ? `<span data-st="${x}" style="width:${k[x] / n * 100}%;background:var(${markColor(x)})"></span>` : "").join("")}</span>`}</span>${allUnk ? `<span class="tag">Sin revisar</span>` : icon("arrowRight", "faint")}</button>`;
-    }).join("");
+    }).join("")
+      // miles de ciudades (Argentina tiene ≈2.800): se muestran de a PAGE, como los colegios (antes iban todas: ≈14.000 elementos)
+      + (cs.length > shown ? `<button class="btn ghost sm block" id="moreC">Ver ${fmt(Math.min(PAGE, cs.length - shown))} ciudades más</button>` : "");
     L.querySelectorAll("[data-city]").forEach(b => b.onclick = () => openCity(b.dataset.country, b.dataset.city));
+    L.querySelector("#moreC")?.addEventListener("click", () => { shown += PAGE; drawList(); });
     bindCheck(); return;
   }
   cwMemo = new Map();
