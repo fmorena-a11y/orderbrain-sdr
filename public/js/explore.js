@@ -115,7 +115,11 @@ const fmt = n => fmtNum(n);
 const km = d => d < 1 ? `${Math.round(d * 1000)} m` : `${fmtNum(d, { dec: 1 })} km`;
 
 export function renderExplore(el) {
-  host = el; map = null; shown = PAGE;
+  // el mapa anterior se borra de verdad (Leaflet suelta sus marcas, su lienzo y sus eventos). Antes solo se perdía la
+  // referencia: cada vuelta a Prospectar dejaba vivo otro mapa con miles de marcas y el navegador se iba trabando cada vez más.
+  clearTimeout(outTimer); clearTimeout(drawT); clearTimeout(mapT);
+  try { map?.remove(); } catch { /* el nodo ya no estaba */ }
+  host = el; map = null; shown = PAGE; outLayer = null; outMarks = new Map(); outPool = null; outStyle = "";
   let off = false; try { off = localStorage.getItem("ob.explore.listOff") === "1"; } catch { /* sin almacenamiento */ }
   el.innerHTML = `<div class="explore${off ? " list-off" : ""}">
     <section class="explore-list" aria-label="Colegios">
