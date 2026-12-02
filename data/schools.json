@@ -477186,7 +477186,7 @@
   "src": "osm",
   "osm": "w193171221",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-02"
  },
  {
   "id": "pontevedra-centro-privado-plurilingue-sagrado-corazon-de-jesus",
@@ -477723,7 +477723,9 @@
   "src": "osm",
   "osm": "w266255412",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-11-18",
+  "img": "https://www.iico.com.ar/assets/img/og-image.jpg",
+  "webAt": "2026-12-02"
  },
  {
   "id": "villa-carlos-paz-costa-azul-college",
@@ -479348,7 +479350,7 @@
   "src": "osm",
   "osm": "w713555517",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-02"
  },
  {
   "id": "alta-gracia-campo-escuela-instituto-agrotecnico-padre-domingo-viera",
@@ -479612,7 +479614,7 @@
   "src": "osm",
   "osm": "w300060732",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-02"
  },
  {
   "id": "alcoy-colegio-san-vicente-de-paul",
@@ -480451,7 +480453,7 @@
   "lat": -32.796666,
   "lng": -70.618703,
   "addr": "Tocornal 3126 A",
-  "phone": "",
+  "phone": "+56 9 7707 0862",
   "web": "https://waldorfaconcagua.cl/",
   "email": "info@waldorfaconcagua.cl",
   "levels": [],
@@ -480462,7 +480464,10 @@
   "src": "osm",
   "osm": "n12217024769",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-11-18",
+  "img": "https://waldorfaconcagua.cl/wp-content/uploads/2021/12/cropped-Logo.jpg",
+  "whatsapp": "+56977070862",
+  "webAt": "2026-12-02"
  },
  {
   "id": "los-andes-liceo-los-andes",

@@ -7802,9 +7802,30 @@
    "n": 1,
    "at": "2026-11-29T03:20:27.425Z",
    "error": "Overpass 504"
+  },
+  "MX|Jerez": {
+   "n": 1,
+   "at": "2026-12-02T06:05:48.844Z",
+   "error": "Overpass 502"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-02T05:53:30.316Z",
+   "cities": [],
+   "added": 0,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Jerez: Overpass 502",
+    "CO|n703169650: sin tiempo en esta corrida"
+   ],
+   "minutes": 19.3,
+   "total": 62380
+  },
   {
    "at": "2026-12-01T06:58:56.970Z",
    "cities": [
@@ -9516,83 +9537,6 @@
    "errors": [],
    "minutes": 14.2,
    "total": 22787
-  },
-  {
-   "at": "2026-11-19T07:41:43.284Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Béccar",
-     "found": 0,
-     "updated": 0,
-     "osm": 266
-    },
-    {
-     "cc": "ES",
-     "city": "Ávila",
-     "found": 9,
-     "updated": 1,
-     "osm": 28
-    },
-    {
-     "cc": "MX",
-     "city": "Teziutlán",
-     "found": 4,
-     "updated": 0,
-     "osm": 27
-    },
-    {
-     "cc": "HN",
-     "city": "Comayagua",
-     "found": 15,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "AR",
-     "city": "San Francisco",
-     "found": 4,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "CL",
-     "city": "San Fernando",
-     "found": 39,
-     "updated": 0,
-     "osm": 58
-    },
-    {
-     "cc": "AR",
-     "city": "Punta Alta",
-     "found": 3,
-     "updated": 0,
-     "osm": 18
-    },
-    {
-     "cc": "BO",
-     "city": "Tiquipaya",
-     "found": 1,
-     "updated": 0,
-     "osm": 59
-    },
-    {
-     "cc": "AR",
-     "city": "Chivilcoy",
-     "found": 7,
-     "updated": 1,
-     "osm": 42
-    }
-   ],
-   "added": 82,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 13.8,
-   "total": 22736
   }
  ]
 }
