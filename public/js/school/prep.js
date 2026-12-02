@@ -251,7 +251,9 @@ function candRow(c, x) {
   const mine = x?.ownerId && x.ownerId === S.me.pdUserId;
   const sub = x ? [x.place || "sin ciudad en Pipedrive", mine ? "tuya" : x.ownerId ? `de ${x.owner || "otra persona"}` : "libre", `id ${c.id}`].join(" · ") : `id ${c.id}`;
   const flag = x?.linked ? `Ya está vinculada a ${x.linked}` : x?.other ? "Es de otra ciudad" : "";
-  return `<div class="cand"><span class="cand-b"><span>${esc(c.name)}</span><small>${esc(sub)}</small>${flag ? `<small class="cand-flag">${icon("alert", "sm")}<span>${esc(flag)}</span></small>` : ""}</span><button class="btn sm" data-org="${c.id}" data-name="${esc(c.name)}">Es esta</button></div>`;
+  const url = x?.url || `${S.pdWeb}/organization/${c.id}`;
+  const leads = x?.leads?.length ? `<small>Prospecto${x.leads.length === 1 ? "" : "s"}: ${x.leads.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join(" · ")}</small>` : "";
+  return `<div class="cand"><span class="cand-b"><span>${esc(c.name)}</span><small>${esc(sub)}</small>${leads}${flag ? `<small class="cand-flag">${icon("alert", "sm")}<span>${esc(flag)}</span></small>` : ""}</span><span class="cand-a"><a class="icon-btn" href="${esc(url)}" target="_blank" rel="noopener" title="Ver en Pipedrive" aria-label="Ver «${esc(c.name)}» en Pipedrive">${icon("external")}</a><button class="btn sm" data-org="${c.id}" data-name="${esc(c.name)}">Es esta</button></span></div>`;
 }
 // los tratos, prospectos y actividades de una organización, uno por línea
 const dealLine = x => [x.title, x.pipeline, x.stage, DEAL_ST[x.status] || x.status, x.owner && `de ${x.owner}`].filter(Boolean).join(" · ");
