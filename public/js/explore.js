@@ -776,14 +776,14 @@ let lastView = "";
 // los clientes (mismo canvas) siempre arriba de los colegios: «no llamar» no puede quedar tapado
 function drawMap(o) { drawMapIn(o); outsideMarks(); if (brainLayer && map?.hasLayer(brainLayer)) brainLayer.eachLayer(l => l.bringToFront?.()); }
 // Una marca de colegio en el mapa (la lista del lugar o los de alrededor, `outsideMarks`).
-function paintSchool(s, m, { colors, hole, dark }, target, out = false) {
+function paintSchool(s, m, { colors, hole, dark }, target) {
   // encaje (pedido del líder): alto potencial = el color más oscuro, lleno y un poco más grande; intermedio = algo transparente; poco encaje = muy transparente
   const fitT = m.sh === "c" && canCall(s) ? (s.pot ? "hi" : s.lo ? "lo" : "mid") : "";
   const fill = fitT === "hi" ? shade(colors[m.k], dark ? 0.25 : -0.32) : colors[m.k];
-  // los de alrededor del lugar buscado van un poco más suaves, para que el lugar siga resaltando
-  // intermedios con algo de transparencia (pedido del líder: «los intermedios con algo de opacidad»)
-  const fo = (fitT === "lo" ? 0.3 : fitT === "mid" ? 0.7 : 1) * (out ? 0.7 : 1);
-  const base = { renderer: canvas, color: "#fff", weight: 2, fillColor: fill, fillOpacity: fo, opacity: fitT === "lo" || out ? 0.5 : fitT === "mid" ? 0.85 : 1, shape: m.sh };
+  // intermedios con algo de transparencia (pedido del líder: «los intermedios con algo de opacidad»). Los de alrededor del lugar
+  // buscado van con los mismos tonos (suavizarlos borraba la diferencia entre oscuros y claros); el lugar se distingue por su contorno.
+  const fo = fitT === "lo" ? 0.3 : fitT === "mid" ? 0.7 : 1;
+  const base = { renderer: canvas, color: "#fff", weight: 2, fillColor: fill, fillOpacity: fo, opacity: fitT === "lo" ? 0.5 : fitT === "mid" ? 0.85 : 1, shape: m.sh };
   // radios: «nunca contactado» 9 (18 px), los demás círculos 6 (12 px); rombo 8,5 (17 px de diagonal), cuadrado 7,5 (13 px de lado);
   // rombo hueco 7,5 (con su borde de color y el blanco queda del tamaño del rombo lleno); cruz 4 (8 px)
   const o = m.sh === "ring" ? { ...base, radius: 5, color: colors[m.k], weight: 2.5, fillColor: hole } : m.sh === "x" ? { ...base, radius: 4, color: colors[m.k], weight: 2.5 }
@@ -808,7 +808,7 @@ function outsideMarks() {
   const colors = Object.fromEntries([...Object.entries(ST).map(([k, v]) => [k, cssVar(v.c)]), ...Object.entries(PH).map(([k, v]) => ["ph-" + k, cssVar(v.c)])]);
   const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
   const pc = { colors, hole: cssVar("--surface") || "#fff", dark };
-  for (const [s, m] of list.map(s => [s, markOf(s)]).sort((x, y) => (Z[x[1].k] ?? 5) - (Z[y[1].k] ?? 5))) paintSchool(s, m, pc, outLayer, true);
+  for (const [s, m] of list.map(s => [s, markOf(s)]).sort((x, y) => (Z[x[1].k] ?? 5) - (Z[y[1].k] ?? 5))) paintSchool(s, m, pc, outLayer);
   layer.eachLayer(l => l.bringToFront?.());
 }
 function drawMapIn({ fit = true } = {}) {
