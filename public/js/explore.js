@@ -693,8 +693,8 @@ function initMap() {
   baseTiles(map, dark);
   layer = L.layerGroup().addTo(map);
   canvas = L.canvas({ padding: 0.3 });
-  outLayer = null; // mapa nuevo: los de alrededor se vuelven a armar sobre este
-  map.on("moveend", () => { clearTimeout(outTimer); outTimer = setTimeout(() => { outsideMarks(); if (brainLayer && map?.hasLayer(brainLayer)) brainLayer.eachLayer(l => l.bringToFront?.()); }, 150); });
+  outLayer = null; outMarks = new Map(); // mapa nuevo: los de alrededor se vuelven a armar sobre este
+  map.on("moveend", () => { clearTimeout(outTimer); outTimer = setTimeout(outsideMarks, 150); });
   markClass();
   const Leg = L.Control.extend({ options: { position: "bottomleft" }, onAdd() {
     const d = L.DomUtil.create("details", "map-legend"); d.open = matchMedia("(min-width: 600px)").matches; d.hidden = true;
@@ -776,7 +776,7 @@ let lastView = "";
 // los clientes (mismo canvas) siempre arriba de los colegios: «no llamar» no puede quedar tapado
 function drawMap(o) { drawMapIn(o); outsideMarks(); if (brainLayer && map?.hasLayer(brainLayer)) brainLayer.eachLayer(l => l.bringToFront?.()); }
 // Una marca de colegio en el mapa (la lista del lugar o los de alrededor, `outsideMarks`).
-function paintSchool(s, m, { colors, hole, dark }, target) {
+function paintSchool(s, m, { colors, hole, dark }, target, lazy = false) {
   // encaje (pedido del líder): alto potencial = el color más oscuro, lleno y un poco más grande; intermedio = algo transparente; poco encaje = muy transparente
   const fitT = m.sh === "c" && canCall(s) ? (s.pot ? "hi" : s.lo ? "lo" : "mid") : "";
   const fill = fitT === "hi" ? shade(colors[m.k], dark ? 0.25 : -0.32) : colors[m.k];
@@ -789,27 +789,47 @@ function paintSchool(s, m, { colors, hole, dark }, target) {
   const o = m.sh === "ring" ? { ...base, radius: 5, color: colors[m.k], weight: 2.5, fillColor: hole } : m.sh === "x" ? { ...base, radius: 4, color: colors[m.k], weight: 2.5 }
     : m.sh === "dr" ? { ...base, radius: 7.5, color: colors[m.k], weight: 3, fillColor: hole }
     : m.sh === "d" ? { ...base, radius: 8.5 } : m.sh === "q" ? { ...base, radius: 7.5 } : { ...base, radius: (m.k === "new" ? 9 : 6) + (fitT === "hi" ? 1 : 0) };
-  new Mark([s.lat, s.lng], o).on("click", () => openSchool(s.id)).bindTooltip(esc(`${s.name} · ${s.phase === "churn" && s.ob?.label ? s.ob.label : m.l}`)).addTo(target);
+  const tip = () => esc(`${s.name} · ${s.phase === "churn" && s.ob?.label ? s.ob.label : m.l}`);
+  const mk = new Mark([s.lat, s.lng], o).on("click", () => openSchool(s.id));
+  // lazy: con miles de marcas, armar todos los tooltips de entrada trababa el mapa; se arma al primer paso del mouse
+  if (lazy) mk.once("mouseover", e => { mk.bindTooltip(tip()).openTooltip(e.latlng); }); else mk.bindTooltip(tip());
+  return mk.addTo(target);
 }
 // Lugar o ciudad elegidos y el mapa alejado (pedido del líder: «cuando hago zoom out me tenés que mostrar todos los colegios, no
-// solo los de la ciudad»): también se dibujan los colegios cargados que caen en lo que se ve, con el mismo filtro, un poco más
-// suaves. Se rehace al mover el mapa (sin volver a encuadrar). Como mucho OUT_MAX, de los que están más cerca del centro.
-const OUT_MAX = 4000;
-let outLayer = null, outTimer = 0;
+// solo los de la ciudad»): también se dibujan los colegios cargados que caen en lo que se ve, con el mismo filtro y los mismos tonos.
+// Se rehace al mover el mapa (sin volver a encuadrar), como mucho OUT_MAX, de los que están más cerca del centro. Velocidad (se
+// trababa: «se traba»): al mover NO se borran y se vuelven a crear todas las marcas; se sacan las que quedaron afuera y se suman
+// las nuevas (`outMarks`, por id), la lista filtrada se calcula una vez por selección (`outPool`) y el tooltip se arma recién al
+// pasar el mouse.
+const OUT_MAX = 1500;
+let outLayer = null, outTimer = 0, outMarks = new Map(), outPool = null, outStyle = "";
+function outReset() { outLayer?.clearLayers(); outMarks = new Map(); }
 function outsideMarks() {
   if (!map) return;
-  if (!outLayer) outLayer = L.layerGroup().addTo(map);
-  outLayer.clearLayers();
-  if (!((placeMode() && !placeGrouped()) || (E.city && !E.q))) return;
-  const inside = new Set(filtered().map(s => s.id)), b = map.getBounds().pad(0.1), c = map.getCenter();
-  let list = applyFilter(S.schools).filter(s => s.lat != null && !inside.has(s.id) && b.contains([s.lat, s.lng]));
-  if (!list.length) return;
-  if (list.length > OUT_MAX) list = list.map(s => [s, (s.lat - c.lat) ** 2 + (s.lng - c.lng) ** 2]).sort((x, y) => x[1] - y[1]).slice(0, OUT_MAX).map(x => x[0]);
-  const colors = Object.fromEntries([...Object.entries(ST).map(([k, v]) => [k, cssVar(v.c)]), ...Object.entries(PH).map(([k, v]) => ["ph-" + k, cssVar(v.c)])]);
+  if (!outLayer) { outLayer = L.layerGroup().addTo(map); outMarks = new Map(); }
+  if (!((placeMode() && !placeGrouped()) || (E.city && !E.q))) { if (outMarks.size) outReset(); return; }
   const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+  // lo que no cambia al mover el mapa: colegios que pasan el filtro y no son del lugar (se recalcula si cambió la selección o la base)
+  const key = `${S.rev}|${S.schools.length}|${selKey()}|${E.place?.label || ""}|${dark}`;
+  if (outPool?.key !== key) {
+    const inside = new Set(filtered().map(s => s.id));
+    outPool = { key, list: applyFilter(S.schools).filter(s => s.lat != null && !inside.has(s.id)) };
+  }
+  if (outStyle !== key) { outReset(); outStyle = key; } // otra selección o colegios cambiados: las marcas se vuelven a pintar
+  const b = map.getBounds().pad(0.1), c = map.getCenter();
+  const s0 = b.getSouth(), n0 = b.getNorth(), w0 = b.getWest(), e0 = b.getEast();
+  let list = outPool.list.filter(s => s.lat >= s0 && s.lat <= n0 && s.lng >= w0 && s.lng <= e0);
+  if (list.length > OUT_MAX) list = list.map(s => [s, (s.lat - c.lat) ** 2 + (s.lng - c.lng) ** 2]).sort((x, y) => x[1] - y[1]).slice(0, OUT_MAX).map(x => x[0]);
+  const want = new Set(list.map(s => s.id));
+  for (const [id, mk] of outMarks) if (!want.has(id)) { outLayer.removeLayer(mk); outMarks.delete(id); }
+  const add = list.filter(s => !outMarks.has(s.id));
+  if (!add.length) return;
+  const colors = Object.fromEntries([...Object.entries(ST).map(([k, v]) => [k, cssVar(v.c)]), ...Object.entries(PH).map(([k, v]) => ["ph-" + k, cssVar(v.c)])]);
   const pc = { colors, hole: cssVar("--surface") || "#fff", dark };
-  for (const [s, m] of list.map(s => [s, markOf(s)]).sort((x, y) => (Z[x[1].k] ?? 5) - (Z[y[1].k] ?? 5))) paintSchool(s, m, pc, outLayer);
+  for (const [s, m] of add.map(s => [s, markOf(s)]).sort((x, y) => (Z[x[1].k] ?? 5) - (Z[y[1].k] ?? 5))) outMarks.set(s.id, paintSchool(s, m, pc, outLayer, true));
+  // los del lugar y los clientes quedan arriba de los recién sumados
   layer.eachLayer(l => l.bringToFront?.());
+  if (brainLayer && map.hasLayer(brainLayer)) brainLayer.eachLayer(l => l.bringToFront?.());
 }
 function drawMapIn({ fit = true } = {}) {
   if (!map) return; layer.clearLayers(); const pts = [];
