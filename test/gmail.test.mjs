@@ -379,17 +379,21 @@ test("sendMail: con una actividad tuya pendiente no crea otra; mailNext la mueve
   assert.equal(r2.mail.autoNext, null); assert.equal(r2.mail.pendingNext.id, callId); assert.equal(r2.suggest.id, callId);
   assert.match(r2.suggest.why, /Ya tenés una llamada/);
   assert.equal((await pd.activities({ orgId, done: false, limit: 20 })).length, 1);
-  // la mueve (no crea otra)
-  const n2 = await sales.mailNext(s.id, me, { mailId: r2.mail.id, next: { type: "call", date: "2026-12-03", time: "" }, moveActivityId: callId }, tz);
+  // la mueve (no crea otra): a un día distinto del de la llamada automática (próximo día hábil),
+  // si no mailNext ve «lo mismo» y no la toca
+  const { todayIn, addBusinessDays } = await import("../lib/time.js");
+  const moveTo = addBusinessDays(todayIn(tz), 4), laterDay = addBusinessDays(todayIn(tz), 6);
+  assert.notEqual(moveTo, r1.mail.autoNext.date);
+  const n2 = await sales.mailNext(s.id, me, { mailId: r2.mail.id, next: { type: "call", date: moveTo, time: "" }, moveActivityId: callId }, tz);
   assert.match(n2.done[0].label, /moví la que ya tenías/);
   let pend = await pd.activities({ orgId, done: false, limit: 20 });
-  assert.deepEqual(pend.map(a => [a.id, a.due_date]), [[callId, "2026-12-03"]]);
+  assert.deepEqual(pend.map(a => [a.id, a.due_date]), [[callId, moveTo]]);
   // la ficha abierta desde esa llamada: se marca hecha y queda una nueva
   const r3 = await sales.sendMail(s.id, me, { to: "a@colegio.mx", subject: "Tres", text: "Hola" }, tz, { send: f.send });
   assert.equal(r3.mail.pendingNext.id, callId);
-  const n3 = await sales.mailNext(s.id, me, { mailId: r3.mail.id, next: { type: "call", date: "2026-12-07", time: "11:00" }, completeActivityId: callId }, tz);
+  const n3 = await sales.mailNext(s.id, me, { mailId: r3.mail.id, next: { type: "call", date: laterDay, time: "11:00" }, completeActivityId: callId }, tz);
   assert.ok(n3.done.some(x => /marcada como hecha/.test(x.label)));
   assert.equal((await pd.getActivity(callId)).done, true);
   pend = await pd.activities({ orgId, done: false, limit: 20 });
-  assert.equal(pend.length, 1); assert.notEqual(pend[0].id, callId); assert.equal(pend[0].due_date, "2026-12-07");
+  assert.equal(pend.length, 1); assert.notEqual(pend[0].id, callId); assert.equal(pend[0].due_date, laterDay);
 });
