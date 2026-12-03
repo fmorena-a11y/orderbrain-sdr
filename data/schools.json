@@ -81994,7 +81994,7 @@
   "code": "411769000895",
   "padron": "MEN datos.gov.co",
   "students": 609,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bogota-universidad-de-san-buenaventura",
@@ -82043,7 +82043,7 @@
   "code": "311848000812",
   "padron": "MEN datos.gov.co",
   "students": 546,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bogota-colegio-carmen-teresiano",
@@ -87210,7 +87210,7 @@
   "lat": 4.818909,
   "lng": -74.100871,
   "addr": "Camellon de las Flores",
-  "phone": "",
+  "phone": "31159053573186693714",
   "web": "https://www.colegiosancarlosdecota.com",
   "email": "csan70@yahoo.es",
   "levels": [
@@ -87228,7 +87228,9 @@
   "code": "425214000262",
   "padron": "MEN datos.gov.co",
   "students": 153,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-11-19",
+  "img": "https://i.vimeocdn.com/video/1922163857-b02585abf3053cc3bf3879c871410d7e27d4afc7257b81ec012284e2fd2f71d1-d_1920x1080?r=pad",
+  "webAt": "2026-12-03"
  },
  {
   "id": "bogota-colegio-casablanca",
@@ -123766,7 +123768,7 @@
   "code": "305001004633",
   "padron": "MEN datos.gov.co",
   "students": 974,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "medellin-colegio-antares",
@@ -124215,7 +124217,7 @@
   "code": "305001011516",
   "padron": "MEN datos.gov.co",
   "students": 716,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "medellin-colegio-la-presentacion-2",
@@ -158733,7 +158735,7 @@
   "code": "308001002052",
   "padron": "MEN datos.gov.co",
   "students": 535,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "barranquilla-colegio-americano",
@@ -159598,7 +159600,7 @@
   "code": "308758000081",
   "padron": "MEN datos.gov.co",
   "students": 675,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "barranquilla-centro-educativo-san-pablo-apostol",
@@ -272123,7 +272125,7 @@
   "code": "350001007590",
   "padron": "MEN datos.gov.co",
   "students": 220,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "villavicencio-colegio-nuestra-senora-de-fatima",
@@ -282346,7 +282348,7 @@
    "0451856",
    "0344739"
   ],
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "chiclayo-institucion-educativa-fe-y-alegria-28",
@@ -315272,7 +315274,7 @@
   "code": "376520007151",
   "padron": "MEN datos.gov.co",
   "students": 364,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "palmira-liceo-la-ensenanza",
@@ -328587,7 +328589,7 @@
   "code": "319001003212",
   "padron": "MEN datos.gov.co",
   "students": 349,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "popayan-colegio-comercial-del-norte",
@@ -431209,7 +431211,7 @@
   "code": "325269000313",
   "padron": "MEN datos.gov.co",
   "students": 465,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "facatativa-instituto-tecnico-industrial-de-facatativa-itif-sede-talleres",
@@ -439211,7 +439213,7 @@
   "code": "325307000055",
   "padron": "MEN datos.gov.co",
   "students": 422,
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "girardot-colegio-cristiano-mi-primer-amor",
@@ -479005,7 +479007,7 @@
   "src": "osm",
   "osm": "w150568595",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "toledo-international-school-san-patricio-toledo",
@@ -479126,7 +479128,7 @@
   "src": "osm",
   "osm": "w257243334",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "toledo-colegio-nuestra-senora-de-los-infantes",
@@ -479145,7 +479147,7 @@
   "src": "osm",
   "osm": "w257261036",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "toledo-colegio-san-juan-bautista-colegio-tavera",
@@ -479166,7 +479168,7 @@
   "src": "osm",
   "osm": "w257511429",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "toledo-colegio-de-educacion-infantil-y-primaria-europa",
@@ -479187,7 +479189,7 @@
   "src": "osm",
   "osm": "w264003365",
   "found": "2026-11-18",
-  "imgTry": "2026-11-18"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "alta-gracia-colegio-anglo-americano",
@@ -482355,7 +482357,7 @@
   "src": "osm",
   "osm": "n12716708170",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "punta-alta-instituto-canossiano-sagrado-corazon",
@@ -482579,7 +482581,9 @@
   "src": "osm",
   "osm": "w36904523",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-03"
  },
  {
   "id": "ferrol-colexio-privado-sagrado-corazon-madres-mercedarias",
@@ -482628,7 +482632,7 @@
   "src": "osm",
   "osm": "w36904555",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "ferrol-colexio-privado-plurilingue-valle-inclan-1",
@@ -482676,7 +482680,7 @@
   "src": "osm",
   "osm": "w192307336",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "ferrol-colexio-privado-la-salle",
@@ -482747,7 +482751,7 @@
   "src": "osm",
   "osm": "w192392667",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "ferrol-colegio-plurilingue-jesus-maestro",
@@ -483661,7 +483665,7 @@
   "src": "osm",
   "osm": "w1227183390",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "la-linea-de-la-concepcion-colegio-juan-pablo-ii-y-san-pedro",
@@ -483821,7 +483825,7 @@
   "src": "osm",
   "osm": "w35599667",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "latacunga-instituto-de-educacion-especial-cotopaxi",
@@ -483955,7 +483959,7 @@
   "src": "osm",
   "osm": "w851945590",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "latacunga-unidad-educativa-victotia-vasconez-cuvi",
@@ -484568,7 +484572,7 @@
   "src": "osm",
   "osm": "w544140094",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "talagante-colegio-leonardo-da-vinci",
@@ -484669,7 +484673,7 @@
   "src": "osm",
   "osm": "n4310081899",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "valladolid-escuela-preparatoria-modelo-valladolid",
@@ -485055,7 +485059,7 @@
   "src": "osm",
   "osm": "w967345672",
   "found": "2026-11-19",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "arroyo-de-la-miel-benalmadena-costa-the-british-college",
@@ -489434,7 +489438,8 @@
   "code": "466001006826",
   "found": "2026-11-19",
   "students": 291,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bogota-centro-comercial-madre-elisa-roncallo",
@@ -489460,7 +489465,9 @@
   "code": "311001006601",
   "found": "2026-11-19",
   "students": 436,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://static.wixstatic.com/media/b2e8ad_d881d652cf694e37a74ae3f53656077b%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b2e8ad_d881d652cf694e37a74ae3f53656077b%7Emv2.png",
+  "webAt": "2026-12-03"
  },
  {
   "id": "bogota-colegio-rr-oblatas-al-divino-amor",
@@ -489486,7 +489493,10 @@
   "code": "311001011109",
   "found": "2026-11-19",
   "students": 438,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573003023482",
+  "webAt": "2026-12-03"
  },
  {
   "id": "bogota-externado-caro-y-cuervo",
@@ -489512,7 +489522,10 @@
   "code": "311848000961",
   "found": "2026-11-19",
   "students": 437,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://ecc.edu.co/wp-content/uploads/2021/03/cropped-logo-1.png",
+  "whatsapp": "+573224327783",
+  "webAt": "2026-12-03"
  },
  {
   "id": "bogota-gimnasio-marroquin-campestre",
@@ -489538,7 +489551,9 @@
   "code": "311001048002",
   "found": "2026-11-19",
   "students": 432,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-03"
  },
  {
   "id": "cali-colegio-y-centro-de-arte-juvenilia-2",
@@ -489564,7 +489579,9 @@
   "code": "376001009168",
   "found": "2026-11-19",
   "students": 428,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-03"
  },
  {
   "id": "ibague-colegio-comfatolima",
@@ -489590,7 +489607,8 @@
   "code": "373001011104",
   "found": "2026-11-19",
   "students": 1240,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bogota-colegio-alafas-del-norte",
@@ -489616,7 +489634,10 @@
   "code": "311769002354",
   "found": "2026-11-19",
   "students": 439,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573115053871",
+  "webAt": "2026-12-03"
  },
  {
   "id": "cartagena-de-indias-colegio-integral-del-norte",
@@ -489642,7 +489663,9 @@
   "code": "313001013651",
   "found": "2026-11-19",
   "students": 433,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-03"
  },
  {
   "id": "bogota-centro-educativo-lombardia",
@@ -489668,7 +489691,8 @@
   "code": "311001090793",
   "found": "2026-11-19",
   "students": 427,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-03"
  },
  {
   "id": "barrancabermeja-liceo-nueva-generacion-2",
@@ -489694,7 +489718,8 @@
   "code": "368081003201",
   "found": "2026-11-19",
   "students": 445,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-03"
  },
  {
   "id": "floridablanca-redcol-colegio-nuevo-cambridge",
@@ -489721,7 +489746,9 @@
   "code": "368001000516",
   "found": "2026-11-19",
   "students": 798,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://cambridge.edu.co/wp-content/uploads/sites/31/2025/08/Home-5.png?w=646",
+  "webAt": "2026-12-03"
  },
  {
   "id": "bogota-colegio-ateniense",
@@ -489747,7 +489774,9 @@
   "code": "311001005681",
   "found": "2026-11-19",
   "students": 421,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-03"
  },
  {
   "id": "bogota-colegio-de-nuestra-senora-del-buen-consejo",
@@ -489773,7 +489802,10 @@
   "code": "311848000791",
   "found": "2026-11-19",
   "students": 416,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573125852980",
+  "webAt": "2026-12-03"
  },
  {
   "id": "cali-colegio-gimnasio-la-colina",
@@ -489799,7 +489831,8 @@
   "code": "376001011464",
   "found": "2026-11-19",
   "students": 418,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bogota-colegio-eucaristico",
@@ -525913,7 +525946,7 @@
   "found": "2026-11-19",
   "students": 2149,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "cali-instituto-tecnico-comercial-santo-tomas",
@@ -529894,7 +529927,7 @@
   "found": "2026-11-19",
   "students": 914,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "zipaquira-gimnasio-pedagogico-nuestra-senora-de-lourdes",
@@ -530486,7 +530519,7 @@
   "found": "2026-11-19",
   "students": 875,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "cucuta-centro-educativo-arco-iris-del-saber",
@@ -532956,7 +532989,7 @@
   "found": "2026-11-19",
   "students": 654,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bogota-colegio-nuestra-senora-del-carmen",
@@ -535317,7 +535350,7 @@
   "found": "2026-11-19",
   "students": 853,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "ibague-colegio-ingles-suramericano",
@@ -538413,7 +538446,7 @@
   "found": "2026-11-19",
   "students": 518,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "barranquilla-jardin-infantil-campanitas",
@@ -538540,7 +538573,7 @@
   "found": "2026-11-19",
   "students": 373,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bogota-gimnasio-nueva-andalucia",
@@ -540441,7 +540474,7 @@
   "found": "2026-11-19",
   "students": 310,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "cali-liceo-educativo-aposento-alto",
@@ -541425,7 +541458,7 @@
   "found": "2026-11-19",
   "students": 273,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "buenaventura-instituto-silvia-zaynab",
@@ -542533,7 +542566,7 @@
   "found": "2026-11-19",
   "students": 679,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "medellin-preescolar-gimnasio-infantil-pepe-grillo",
@@ -544231,7 +544264,7 @@
   "found": "2026-11-19",
   "students": 686,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "palmira-colegio-forjadores-de-sabiduria",
@@ -545502,7 +545535,7 @@
   "found": "2026-11-19",
   "students": 179,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "florida-colegio-ricardo-nieto",
@@ -547002,7 +547035,7 @@
   "found": "2026-11-19",
   "students": 411,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "tunja-liceo-san-francisco-tunja",
@@ -549096,7 +549129,7 @@
   "found": "2026-11-19",
   "students": 361,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "bucaramanga-jardin-infantil-minimundo",
@@ -554665,7 +554698,7 @@
   "found": "2026-11-19",
   "students": 322,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "tunja-colegio-pedagogico-jairo-anibal-nino",
@@ -559363,7 +559396,7 @@
   "found": "2026-11-19",
   "students": 164,
   "approx": "1km",
-  "imgTry": "2026-11-19"
+  "imgTry": "2026-12-03"
  },
  {
   "id": "medellin-centro-infantil-mi-edad-feliz",
@@ -1465996,5 +1466029,45 @@
   "found": "2026-12-01",
   "img": "",
   "webAt": "2026-12-01"
+ },
+ {
+  "id": "liberia-international-christian-school",
+  "name": "International Christian School",
+  "city": "Liberia",
+  "country": "Costa Rica",
+  "lat": 10.620954,
+  "lng": -85.435623,
+  "addr": "Avenida 20",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w183070078",
+  "found": "2026-12-03"
+ },
+ {
+  "id": "liberia-centro-educativo-adventista",
+  "name": "Centro Educativo Adventista",
+  "city": "Liberia",
+  "country": "Costa Rica",
+  "lat": 10.626924,
+  "lng": -85.439898,
+  "addr": "Avenida 4",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w316425317",
+  "found": "2026-12-03"
  }
 ]

@@ -7615,7 +7615,10 @@
   "DO|n252995713": "2026-12-01T06:59:33.969Z",
   "NI|n302260821": "2026-12-01T07:04:01.902Z",
   "HN|n4451233286": "2026-12-01T07:04:45.440Z",
-  "ES|n301423852": "2026-12-01T07:13:23.669Z"
+  "ES|n301423852": "2026-12-01T07:13:23.669Z",
+  "CO|n703169650": "2026-12-03T07:45:32.365Z",
+  "GT|Sumpango": "2026-12-03T07:50:31.281Z",
+  "CR|Liberia": "2026-12-03T07:57:36.485Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7810,6 +7813,41 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-03T07:43:34.508Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "María la Baja",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "GT",
+     "city": "Sumpango",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "CR",
+     "city": "Liberia",
+     "found": 2,
+     "updated": 0,
+     "osm": 37
+    }
+   ],
+   "added": 2,
+   "enriched": 0,
+   "photos": 4,
+   "contacts": 5,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 15.3,
+   "total": 62382
+  },
   {
    "at": "2026-12-02T05:53:30.316Z",
    "cities": [],
@@ -9460,83 +9498,6 @@
    "errors": [],
    "minutes": 13.5,
    "total": 22835
-  },
-  {
-   "at": "2026-11-19T09:26:28.282Z",
-   "cities": [
-    {
-     "cc": "ES",
-     "city": "Ferrol",
-     "found": 13,
-     "updated": 0,
-     "osm": 58
-    },
-    {
-     "cc": "CO",
-     "city": "San Marcos",
-     "found": 6,
-     "updated": 0,
-     "osm": 19
-    },
-    {
-     "cc": "PR",
-     "city": "Mayagüez",
-     "found": 8,
-     "updated": 0,
-     "osm": 22
-    },
-    {
-     "cc": "DO",
-     "city": "Cotuí",
-     "found": 3,
-     "updated": 0,
-     "osm": 6
-    },
-    {
-     "cc": "CO",
-     "city": "Chigorodó",
-     "found": 9,
-     "updated": 0,
-     "osm": 33
-    },
-    {
-     "cc": "CO",
-     "city": "Florida",
-     "found": 1,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "ES",
-     "city": "Colmenar Viejo",
-     "found": 2,
-     "updated": 0,
-     "osm": 26
-    },
-    {
-     "cc": "DO",
-     "city": "San José de Ocoa",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "ES",
-     "city": "La Línea de la Concepción",
-     "found": 9,
-     "updated": 0,
-     "osm": 55
-    }
-   ],
-   "added": 51,
-   "enriched": 0,
-   "photos": 5,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 14.2,
-   "total": 22787
   }
  ]
 }
