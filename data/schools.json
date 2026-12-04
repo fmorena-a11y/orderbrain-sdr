@@ -489858,7 +489858,9 @@
   "code": "311001003271",
   "found": "2026-11-19",
   "students": 407,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "cali-colegio-nuestra-senora-de-la-gracia",
@@ -489884,7 +489886,10 @@
   "code": "376001002392",
   "found": "2026-11-19",
   "students": 405,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573114184849",
+  "webAt": "2026-12-04"
  },
  {
   "id": "cucuta-colegio-cardenal-sancha-2",
@@ -489910,7 +489915,9 @@
   "code": "354001000396",
   "found": "2026-11-19",
   "students": 410,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-liceo-san-basilio-magno",
@@ -489937,7 +489944,9 @@
   "code": "311001046328",
   "found": "2026-11-19",
   "students": 408,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-gimnasio-los-monjes",
@@ -489963,7 +489972,8 @@
   "code": "311001040630",
   "found": "2026-11-19",
   "students": 411,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "bogota-colegio-santa-clara-2",
@@ -489990,7 +490000,9 @@
   "code": "311001002878",
   "found": "2026-11-19",
   "students": 411,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-colegio-glenn-doman",
@@ -490016,7 +490028,9 @@
   "code": "311001000310",
   "found": "2026-11-19",
   "students": 399,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-aspaen-gimnasio-iragua",
@@ -490042,7 +490056,10 @@
   "code": "311769000475",
   "found": "2026-11-19",
   "students": 398,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573175007959",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-colegio-maria-inmaculada-2",
@@ -490069,7 +490086,9 @@
   "code": "311848002416",
   "found": "2026-11-19",
   "students": 392,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "cali-liceo-pedagogico-suroriental",
@@ -490095,7 +490114,8 @@
   "code": "376001022377",
   "found": "2026-11-19",
   "students": 392,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "medellin-centro-educativo-integral-bucarelly",
@@ -490121,7 +490141,8 @@
   "code": "305001019975",
   "found": "2026-11-19",
   "students": 401,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "bogota-liceo-latinoamericano-del-sur",
@@ -490147,7 +490168,8 @@
   "code": "311001097569",
   "found": "2026-11-19",
   "students": 396,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "bogota-instituto-pedagogico-la-real-sociedad",
@@ -490173,7 +490195,8 @@
   "code": "311001107335",
   "found": "2026-11-19",
   "students": 398,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "bogota-colegio-montferri",
@@ -490199,7 +490222,8 @@
   "code": "311001000841",
   "found": "2026-11-19",
   "students": 385,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "bogota-instituto-san-antonio-de-padua",
@@ -490226,7 +490250,8 @@
   "code": "311001016828",
   "found": "2026-11-19",
   "students": 389,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "bogota-colegio-san-juan-de-los-pastos",
@@ -490253,7 +490278,10 @@
   "code": "311001045623",
   "found": "2026-11-19",
   "students": 382,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://static.wixstatic.com/media/b74c40_cbde52548d154556bd020d2207a2d62a%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b74c40_cbde52548d154556bd020d2207a2d62a%7Emv2.png",
+  "whatsapp": "+573103499157",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-gimnasio-campestre-de-guilford",
@@ -490279,7 +490307,9 @@
   "code": "311001065047",
   "found": "2026-11-19",
   "students": 384,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.gimnasiodeguilford.edu.co/fotos/hero.webp",
+  "webAt": "2026-12-04"
  },
  {
   "id": "ibague-colegio-tolimense-2",
@@ -490305,7 +490335,10 @@
   "code": "373001000200",
   "found": "2026-11-19",
   "students": 1113,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573203060838",
+  "webAt": "2026-12-04"
  },
  {
   "id": "cali-colegio-de-nuestra-senora-de-chiquinquira",
@@ -490331,7 +490364,8 @@
   "code": "376001000551",
   "found": "2026-11-19",
   "students": 385,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "villavicencio-colegio-psicopedagogico-y-bilingue-shalom",
@@ -490385,7 +490419,10 @@
   "code": "354001001856",
   "found": "2026-11-19",
   "students": 382,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573102235855",
+  "webAt": "2026-12-04"
  },
  {
   "id": "cali-colegio-luis-horacio-gomez",
@@ -490411,7 +490448,9 @@
   "code": "376001022300",
   "found": "2026-11-19",
   "students": 380,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://colegiowaldorfcali.edu.co/wp-content/uploads/2022/05/favicon.png",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-liceo-psicopedagogico-san-pablo",
@@ -490438,7 +490477,8 @@
   "code": "311001051852",
   "found": "2026-11-19",
   "students": 373,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "ibague-colegio-britanico-ingles",
@@ -490465,7 +490505,8 @@
   "code": "373001006135",
   "found": "2026-11-19",
   "students": 248,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "ibague-colegio-champagnat-2",
@@ -490491,7 +490532,9 @@
   "code": "373001000196",
   "found": "2026-11-19",
   "students": 1055,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://champagnat.edu.co/wp-content/uploads/2025/03/portada-champagnat.jpg",
+  "webAt": "2026-12-04"
  },
  {
   "id": "medellin-colegio-alfred-binet",
@@ -490517,7 +490560,9 @@
   "code": "305001013691",
   "found": "2026-11-19",
   "students": 359,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-colegio-fundacion-nueva-granada",
@@ -490543,7 +490588,8 @@
   "code": "311001108137",
   "found": "2026-11-19",
   "students": 365,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-04"
  },
  {
   "id": "bogota-colegio-reuven-feuerstein",
@@ -490569,7 +490615,9 @@
   "code": "311001094403",
   "found": "2026-11-19",
   "students": 355,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "bogota-gimnasio-colombiano-del-sur",
@@ -490595,7 +490643,9 @@
   "code": "311001041270",
   "found": "2026-11-19",
   "students": 355,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "medellin-colegio-antares-inteligencias-multiples",
@@ -490621,7 +490671,9 @@
   "code": "305001024419",
   "found": "2026-11-19",
   "students": 354,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-04"
  },
  {
   "id": "cali-aspaen-liceo-tacuri",
@@ -560993,7 +561045,7 @@
   "found": "2026-11-19",
   "students": 60,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "candelaria-liceo-cristiano-carrusel",
@@ -561560,7 +561612,7 @@
   "found": "2026-11-19",
   "students": 544,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "tunja-jardin-infantil-picardias",
@@ -563404,7 +563456,7 @@
   "found": "2026-11-19",
   "students": 383,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "aguachica-centro-educativo-mundo-infantil",
@@ -566588,7 +566640,7 @@
   "found": "2026-11-19",
   "students": 89,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "manizales-jardin-infantil-burbujitas",
@@ -566957,7 +567009,7 @@
   "found": "2026-11-19",
   "students": 239,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "cali-liceo-infantil-mentes-creativas-en-accion",
@@ -567674,7 +567726,7 @@
   "found": "2026-11-19",
   "students": 655,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "candelaria-instituto-comercial-gran-colombia",
@@ -572488,7 +572540,7 @@
   "found": "2026-11-19",
   "students": 372,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "barranquilla-centro-educativo-construyendo-saberes",
@@ -573030,7 +573082,7 @@
   "found": "2026-11-19",
   "students": 714,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "ibague-colegio-creativo-nueva-generacion",
@@ -573305,7 +573357,7 @@
   "found": "2026-11-19",
   "students": 116,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "valledupar-instituto-de-formacion-temprana-la-academia-del-saber",
@@ -575479,7 +575531,7 @@
   "found": "2026-11-19",
   "students": 99,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "barrancabermeja-centro-educativo-adventista-la-libertad",
@@ -576757,7 +576809,7 @@
   "found": "2026-11-19",
   "students": 195,
   "approx": "ciudad",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "sincelejo-centro-docente-san-antonio",
@@ -577212,7 +577264,7 @@
   "found": "2026-11-19",
   "students": 393,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "valledupar-colegio-smart",
@@ -579370,7 +579422,7 @@
   "found": "2026-11-19",
   "students": 85,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "fusagasuga-colegio-humanos-competentes-sas",
@@ -585384,7 +585436,7 @@
   "found": "2026-11-19",
   "students": 222,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "villavicencio-jardin-infantil-caritas-felices-de-maryu",
@@ -592867,7 +592919,7 @@
   "found": "2026-11-19",
   "students": 104,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "pereira-liceo-infantil-montessori",
@@ -593756,7 +593808,7 @@
   "found": "2026-11-19",
   "students": 78,
   "approx": "ciudad",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "soacha-instituto-pedagogico-nueva-generacion",
@@ -610737,7 +610789,7 @@
   "found": "2026-11-19",
   "students": 469,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "fonseca-jardin-infantil-divino-nino",
@@ -615161,7 +615213,7 @@
   "found": "2026-11-19",
   "students": 222,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "acevedo-colegio-andaki",
@@ -615213,7 +615265,7 @@
   "found": "2026-11-19",
   "students": 932,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "san-gil-colegio-infantil-colina-de-suenos",
@@ -615843,7 +615895,7 @@
   "found": "2026-11-19",
   "students": 820,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "santo-tomas-centro-educativo-gimnasio-campestre",
@@ -616393,7 +616445,7 @@
   "found": "2026-11-19",
   "students": 711,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "mesetas-colegio-libertad-maranata",
@@ -616723,7 +616775,7 @@
   "found": "2026-11-19",
   "students": 650,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "barichara-instituto-pedagogico-geo-von-lenguerke",
@@ -616877,7 +616929,7 @@
   "found": "2026-11-19",
   "students": 614,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "dosquebradas-colegio-catolico-baltasar-alvarez-r",
@@ -616904,7 +616956,7 @@
   "found": "2026-11-19",
   "students": 608,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "la-victoria-centro-educativo-talentos",
@@ -617323,7 +617375,7 @@
   "found": "2026-11-19",
   "students": 509,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "soledad-centro-educativo-integral-nueva-esperanza",
@@ -618091,7 +618143,7 @@
   "found": "2026-11-19",
   "students": 429,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "cajica-san-marco-club-de-desarrollo-infantil",
@@ -618263,7 +618315,7 @@
   "found": "2026-11-19",
   "students": 405,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "fomeque-liceo-pegagogico-vigostky",
@@ -618410,7 +618462,7 @@
   "found": "2026-11-19",
   "students": 381,
   "approx": "1km",
-  "imgTry": "2026-11-20"
+  "imgTry": "2026-12-04"
  },
  {
   "id": "yumbo-colegio-bautista-de-yumbo",
@@ -1013121,7 +1013173,8 @@
    "14PES0208O",
    "14PPR0247X",
    "14PJN0935V"
-  ]
+  ],
+  "osm": "n3802568274"
  },
  {
   "id": "san-agustin-centro-educativo-tepeyac-santa-anita",
@@ -1399455,7 +1399508,8 @@
    "0898031",
    "0844530",
    "0897793"
-  ]
+  ],
+  "osm": "n5483158641"
  },
  {
   "id": "santa-rita-de-siguas-iep-virgen-del-pilar",
@@ -1415286,7 +1415340,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1334002",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "osm": "n5381056921"
  },
  {
   "id": "mollendo-iep-mi-carrusel",
@@ -1419628,7 +1419683,8 @@
    "1277102",
    "1277060",
    "1607308"
-  ]
+  ],
+  "osm": "n5481536321"
  },
  {
   "id": "el-pedregal-iep-angeles-en-el-paraiso",
@@ -1424192,7 +1424248,8 @@
    "1756568",
    "1535640",
    "1384825"
-  ]
+  ],
+  "osm": "n5481596843"
  },
  {
   "id": "jose-crespo-y-castillo-iep-albert-einstein",
@@ -1466069,5 +1466126,1317 @@
   "src": "osm",
   "osm": "w316425317",
   "found": "2026-12-03"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-ciavieja",
+  "name": "Colegio de Educación Infantil y Primaria Ciavieja",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.77532,
+  "lng": -2.810053,
+  "addr": "Calle Octavio Augusto 22",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w263218024",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-laimun",
+  "name": "Colegio de Educación Infantil y Primaria Laimún",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.769978,
+  "lng": -2.807045,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w263218274",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-santiago-ramon-y-cajal",
+  "name": "Colegio de Educación Infantil y Primaria Santiago Ramón y Cajal",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.782217,
+  "lng": -2.816702,
+  "addr": "Avenida Príncipes de España 15",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w266851371",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-diego-velazquez",
+  "name": "Colegio de Educación Infantil y Primaria Diego Velázquez",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.782208,
+  "lng": -2.817603,
+  "addr": "Avenida Príncipes de España 13",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w266851372",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-loma-de-santo-domingo",
+  "name": "Colegio de Educación Infantil y Primaria Loma de Santo Domingo",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.770498,
+  "lng": -2.80262,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w266851949",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-tierno-galvan",
+  "name": "Colegio de Educación Infantil y Primaria Tierno Galván",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.767783,
+  "lng": -2.815929,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w266852656",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-jose-salazar",
+  "name": "Colegio de Educación Infantil y Primaria José Salazar",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.771631,
+  "lng": -2.820573,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w266853178",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-concertado-divina-infantita",
+  "name": "Colegio Concertado Divina Infantita",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.775645,
+  "lng": -2.815027,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w443829730",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-privado-liceo-mediterraneo",
+  "name": "Colegio Privado \"Liceo Mediterráneo\"",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.77151,
+  "lng": -2.807013,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w443835138",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-teresa-de-jesus",
+  "name": "Colegio de Educación Infantil y Primaria Teresa de Jesús",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.762586,
+  "lng": -2.801187,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w443837074",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-andalucia",
+  "name": "Colegio de Educación Infantil y Primaria Andalucía",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.780759,
+  "lng": -2.776789,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w444261520",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-jesus-de-perceval",
+  "name": "Colegio de Educación Infantil y Primaria Jesús de Perceval",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.779022,
+  "lng": -2.767578,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w444261525",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-santa-maria-del-aguila",
+  "name": "Colegio de Educación Infantil y Primaria Santa María del Águila",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.784442,
+  "lng": -2.77698,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w444261529",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "el-ejido-colegio-de-educacion-infantil-y-primaria-artero-perez",
+  "name": "Colegio de Educación Infantil y Primaria Artero Pérez",
+  "city": "El Ejido",
+  "country": "España",
+  "lat": 36.765943,
+  "lng": -2.848771,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w444295016",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-jose-de-san-martin-41",
+  "name": "José de San Martín 41",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.754303,
+  "lng": -57.973062,
+  "addr": "Hipólito Yrigoyen 2006",
+  "phone": "+54 3456 42 0968",
+  "web": "",
+  "email": "escuela41@diocesisconcordia.org",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n4610668460",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-instituto-superior-san-jose",
+  "name": "Instituto Superior San José",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.748387,
+  "lng": -57.977437,
+  "addr": "Avenida 9 de Julio",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5111945612",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-instituto-san-jose",
+  "name": "Instituto San José",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.748576,
+  "lng": -57.977489,
+  "addr": "Avenida 9 de Julio 1912",
+  "phone": "+54 3456 42 2229",
+  "web": "",
+  "email": "sanjosed47@xinet.com.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5111945613",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-manuel-belgrano-84",
+  "name": "Manuel Belgrano 84",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.748096,
+  "lng": -57.977699,
+  "addr": "Pío XII 1775",
+  "phone": "+54 3456 42 2826",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5111946529",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-general-jose-de-san-martin-d-202",
+  "name": "General José de San Martín D-202",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.752681,
+  "lng": -57.970637,
+  "addr": "Hipólito Yrigoyen",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5111955770",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-escuela-120-jose-manuel-estrada",
+  "name": "Escuela 120 José Manuel Estrada",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.762654,
+  "lng": -57.979911,
+  "addr": "Champagnat 3015",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n9514472586",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-instituto-maria-auxiliadora",
+  "name": "Instituto María Auxiliadora",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.75996,
+  "lng": -57.986016,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n9525747136",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-colegio-marista",
+  "name": "Colegio Marista",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.76261,
+  "lng": -57.97936,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w421100921",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-nuestra-senora-de-la-luz",
+  "name": "Nuestra Señora de la Luz",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.763833,
+  "lng": -57.982541,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w466455547",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-escuela-38-virgen-peregrina",
+  "name": "Escuela 38 Virgen Peregrina",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.743555,
+  "lng": -57.988153,
+  "addr": "Avenida Almirante Brown 2665",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w467601885",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-escuela-2-alvarez-condarco",
+  "name": "Escuela 2 Alvarez Condarco",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.752779,
+  "lng": -57.980116,
+  "addr": "Sarmiento 2330",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w467606316",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "chajari-escuela-40-san-antonio",
+  "name": "Escuela 40 San Antonio",
+  "city": "Chajarí",
+  "country": "Argentina",
+  "lat": -30.761247,
+  "lng": -57.999141,
+  "addr": "San Antonio 2130",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w870642289",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "las-matas-de-santa-cruz-liceo-secundario-pedro-antonio-pimentel",
+  "name": "Liceo Secundario Pedro Antonio Pimentel",
+  "city": "Las Matas de Santa Cruz",
+  "country": "República Dominicana",
+  "lat": 19.662299,
+  "lng": -71.506182,
+  "addr": "",
+  "phone": "809-579-1990",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w688042917",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "castanuelas-liceo-pedro-antonio-pimentel-y-lopez",
+  "name": "Liceo Pedro Antonio Pimentel y López",
+  "city": "Castañuelas",
+  "country": "República Dominicana",
+  "lat": 19.720927,
+  "lng": -71.498039,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w493584920",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "autlan-de-navarro-preparatoria-regional-de-autlan",
+  "name": "Preparatoria Regional De Autlan",
+  "city": "Autlán de Navarro",
+  "country": "México",
+  "lat": 19.761207,
+  "lng": -104.356466,
+  "addr": "Avenida Independencia 3",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3802584538",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "autlan-de-navarro-universidad-del-valle-la-grana",
+  "name": "Universidad Del Valle La Grana",
+  "city": "Autlán de Navarro",
+  "country": "México",
+  "lat": 19.774141,
+  "lng": -104.38027,
+  "addr": "Prolongacion Ignacio Lopez Rayon 699",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3802588095",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "autlan-de-navarro-universidad-pedagogica-nacional-143",
+  "name": "Universidad Pedagogica Nacional 143",
+  "city": "Autlán de Navarro",
+  "country": "México",
+  "lat": 19.766536,
+  "lng": -104.37714,
+  "addr": "Francisco Gonza�Lez Bocanegra 177",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3802588108",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-calderon-de-la-barca",
+  "name": "Colegio de Educación Infantil y Primaria Calderón de la Barca",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.683707,
+  "lng": -4.101051,
+  "addr": "Calle Escuelas 14",
+  "phone": "",
+  "web": "http://ceip-calderondelabarca.centros.castillalamancha.es/",
+  "email": "13002484.ceip@educastillalamancha.es",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w344604873",
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-ramon-y-cajal",
+  "name": "Colegio de Educación Infantil y Primaria Ramón y Cajal",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.687668,
+  "lng": -4.105016,
+  "addr": "Calle Alejandro Prieto 1",
+  "phone": "",
+  "web": "http://ceip-rycpuertollano.centros.castillalamancha.es/",
+  "email": "13002563.ceip@educastillalamancha.es",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w562906074",
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-menendez-pelayo",
+  "name": "Colegio de Educación Infantil y Primaria Menéndez Pelayo",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.684708,
+  "lng": -4.114153,
+  "addr": "Calle Palomar 2",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w577577594",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-gonzalo-de-berceo",
+  "name": "Colegio de Educación Infantil y Primaria Gonzalo de Berceo",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.686329,
+  "lng": -4.109345,
+  "addr": "Calle San José 1",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w778702995",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-juan-ramon-jimenez",
+  "name": "Colegio de Educación Infantil y Primaria Juan Ramón Jiménez",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.680179,
+  "lng": -4.107314,
+  "addr": "Calle Paraguay 2",
+  "phone": "",
+  "web": "http://ceip-juanramonjimenez.centros.castillalamancha.es/",
+  "email": "13003646.cp@edu.jccm.es",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w779309421",
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-cervantes",
+  "name": "Colegio de Educación Infantil y Primaria Cervantes",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.69132,
+  "lng": -4.113597,
+  "addr": "Calle Cardenal Monescillo 2",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w779376571",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-doctor-limon",
+  "name": "Colegio de Educación Infantil y Primaria Doctor Limón",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.684779,
+  "lng": -4.119474,
+  "addr": "Plaza Giner de los Ríos",
+  "phone": "+34 926440069",
+  "web": "http://ceip-doctorlimonpuertollano.centros.castillalamancha.es/",
+  "email": "13002587.cp@edu.jccm.es",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w779377911",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-vicente-aleixandre",
+  "name": "Colegio de Educación Infantil y Primaria Vicente Aleixandre",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.702791,
+  "lng": -4.110328,
+  "addr": "Calle Valdepeñas 1",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w779682505",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-severo-ochoa",
+  "name": "Colegio de Educación Infantil y Primaria Severo Ochoa",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.702321,
+  "lng": -4.112333,
+  "addr": "Calle Ruidera 2",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w779684692",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-angel-andrade",
+  "name": "Colegio de Educación Infantil y Primaria Ángel Andrade",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.699799,
+  "lng": -4.108715,
+  "addr": "Calle Socuellamos 49",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w779993574",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-miguel-de-unamuno",
+  "name": "Colegio de Educación Infantil y Primaria Miguel de Unamuno",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.705084,
+  "lng": -4.109733,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w783122151",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-giner-de-los-rios",
+  "name": "Colegio de Educación Infantil y Primaria Giner de los Ríos",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.693586,
+  "lng": -4.108141,
+  "addr": "Paseo de San Gregorio 1",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w783298881",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-enrique-tierno-galvan",
+  "name": "Colegio de Educación Infantil y Primaria Enrique Tierno Galván",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.688516,
+  "lng": -4.11088,
+  "addr": "Calle Talavera Baja 25",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w783667172",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-de-educacion-infantil-y-primaria-david-jimenez-avedano",
+  "name": "Colegio de Educación Infantil y Primaria David Jiménez Avedaño",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.685063,
+  "lng": -4.109969,
+  "addr": "Calle Cañerías 14",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w783668081",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-maria-inmaculada",
+  "name": "Colegio María Inmaculada",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.686447,
+  "lng": -4.112573,
+  "addr": "Plaza del Duque 2",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w785442077",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-san-jose",
+  "name": "Colegio San José",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.68399,
+  "lng": -4.098471,
+  "addr": "Calle la Plaza 50",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w789289280",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "puertollano-colegio-santa-barbara",
+  "name": "Colegio Santa Bárbara",
+  "city": "Puertollano",
+  "country": "España",
+  "lat": 38.684681,
+  "lng": -4.102523,
+  "addr": "Calle Fulgencio Arias 21",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w929284808",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "vallenar-liceo-pedro-troncoso-machuca",
+  "name": "Liceo Pedro Troncoso Machuca",
+  "city": "Vallenar",
+  "country": "Chile",
+  "lat": -28.576042,
+  "lng": -70.757241,
+  "addr": "E. Ramirez 1115",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n6365023424",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "vallenar-colegio-cristiano-bethel",
+  "name": "Colegio Cristiano Bethel",
+  "city": "Vallenar",
+  "country": "Chile",
+  "lat": -28.575068,
+  "lng": -70.765851,
+  "addr": "Sargento Aldea 345",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n7412803947",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "vallenar-liceo-jose-santos-ossa",
+  "name": "Liceo Jose Santos Ossa",
+  "city": "Vallenar",
+  "country": "Chile",
+  "lat": -28.581193,
+  "lng": -70.751763,
+  "addr": "Valdivia 637",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w112587100",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "vallenar-colegio-ambrosio-o-higgins",
+  "name": "Colegio Ambrosio O'Higgins",
+  "city": "Vallenar",
+  "country": "Chile",
+  "lat": -28.585997,
+  "lng": -70.749483,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w112589560",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "vallenar-liceo-santa-marta",
+  "name": "Liceo Santa Marta",
+  "city": "Vallenar",
+  "country": "Chile",
+  "lat": -28.576272,
+  "lng": -70.755149,
+  "addr": "Merced 1299",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w123891603",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "vallenar-liceo-san-francisco-de-vallenar",
+  "name": "Liceo San Francisco de Vallenar",
+  "city": "Vallenar",
+  "country": "Chile",
+  "lat": -28.574711,
+  "lng": -70.766457,
+  "addr": "Faez 260",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w123891606",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "vallenar-liceo-san-francisco",
+  "name": "Liceo San Francisco",
+  "city": "Vallenar",
+  "country": "Chile",
+  "lat": -28.575968,
+  "lng": -70.760916,
+  "addr": "Arturo Prat",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w557124836",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "montemorelos-escuela-preparatoria-ignacio-carrillo-franco",
+  "name": "Escuela Preparatoria Ignacio Carrillo Franco",
+  "city": "Montemorelos",
+  "country": "México",
+  "lat": 25.192404,
+  "lng": -99.84682,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w157338062",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "montemorelos-universidad-tecnologica-santa-catarina-campus-montemorelos",
+  "name": "Universidad Tecnológica Santa Catarina, Campus Montemorelos",
+  "city": "Montemorelos",
+  "country": "México",
+  "lat": 25.168049,
+  "lng": -99.843788,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w554135890",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "villa-rosa-colegio-north-hills",
+  "name": "Colegio North Hills",
+  "city": "Villa Rosa",
+  "country": "Argentina",
+  "lat": -34.431856,
+  "lng": -58.832061,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w327777390",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "villa-rosa-saint-matthew-s-college",
+  "name": "Saint Matthew's College",
+  "city": "Villa Rosa",
+  "country": "Argentina",
+  "lat": -34.419879,
+  "lng": -58.839899,
+  "addr": "R. Caamaño 493",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "r4227867",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "villa-rosa-saint-mary-of-the-hills-school",
+  "name": "Saint Mary of the Hills School",
+  "city": "Villa Rosa",
+  "country": "Argentina",
+  "lat": -34.396592,
+  "lng": -58.861083,
+  "addr": "",
+  "phone": "+54 230 445 8181",
+  "web": "https://www.stmary.edu.ar/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "r4462337",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "siquirres-atlantic-college",
+  "name": "Atlantic College",
+  "city": "Siquirres",
+  "country": "Costa Rica",
+  "lat": 10.097121,
+  "lng": -83.525277,
+  "addr": "Vía 10",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w805466631",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "sicuani-iep-seminaro-sicuani",
+  "name": "IEP Seminaro Sicuani",
+  "city": "Sicuani",
+  "country": "Perú",
+  "lat": -14.256115,
+  "lng": -71.227374,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w687306534",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "tlajomulco-escuela-preparatoria-regional-de-tlajomulco-de-zuniga",
+  "name": "Escuela Preparatoria Regional de Tlajomulco de Zúñiga",
+  "city": "Tlajomulco",
+  "country": "México",
+  "lat": 20.464463,
+  "lng": -103.434677,
+  "addr": "Prolongación Mariano Escobedo Oriente",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w471167732",
+  "found": "2026-12-04"
+ },
+ {
+  "id": "tlajomulco-colegio-valladolid-tlajomulco",
+  "name": "Colegio Valladolid Tlajomulco",
+  "city": "Tlajomulco",
+  "country": "México",
+  "lat": 20.469019,
+  "lng": -103.422706,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w471959058",
+  "found": "2026-12-04"
  }
 ]

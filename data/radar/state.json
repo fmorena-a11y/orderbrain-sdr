@@ -7618,7 +7618,24 @@
   "ES|n301423852": "2026-12-01T07:13:23.669Z",
   "CO|n703169650": "2026-12-03T07:45:32.365Z",
   "GT|Sumpango": "2026-12-03T07:50:31.281Z",
-  "CR|Liberia": "2026-12-03T07:57:36.485Z"
+  "CR|Liberia": "2026-12-03T07:57:36.485Z",
+  "ES|n405787870": "2026-12-04T06:52:30.228Z",
+  "AR|Chajarí": "2026-12-04T06:53:05.851Z",
+  "DO|n348353743": "2026-12-04T06:53:44.510Z",
+  "AR|La Calera": "2026-12-04T06:54:28.976Z",
+  "DO|n4957793218": "2026-12-04T06:54:57.991Z",
+  "DO|n3417253972": "2026-12-04T06:55:30.552Z",
+  "AR|Esperanza": "2026-12-04T06:56:00.547Z",
+  "MX|Autlán de Navarro": "2026-12-04T06:56:19.043Z",
+  "ES|n253850930": "2026-12-04T06:57:03.391Z",
+  "CL|Vallenar": "2026-12-04T06:57:36.959Z",
+  "MX|Montemorelos": "2026-12-04T06:58:13.730Z",
+  "AR|Villa Rosa": "2026-12-04T06:58:33.012Z",
+  "CR|Siquirres": "2026-12-04T06:59:33.253Z",
+  "PE|Sicuani": "2026-12-04T07:00:18.949Z",
+  "PE|El Pedregal": "2026-12-04T07:02:54.642Z",
+  "DO|n252995416": "2026-12-04T07:03:30.879Z",
+  "MX|Tlajomulco": "2026-12-04T07:05:32.145Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7810,9 +7827,155 @@
    "n": 1,
    "at": "2026-12-02T06:05:48.844Z",
    "error": "Overpass 502"
+  },
+  "ES|n3553769308": {
+   "n": 1,
+   "at": "2026-12-04T07:02:14.204Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "BO|n415166392": {
+   "n": 1,
+   "at": "2026-12-04T07:04:47.614Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-04T06:51:56.221Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "El Ejido",
+     "found": 14,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "AR",
+     "city": "Chajarí",
+     "found": 12,
+     "updated": 0,
+     "osm": 37
+    },
+    {
+     "cc": "DO",
+     "city": "Las Matas de Santa Cruz",
+     "found": 1,
+     "updated": 0,
+     "osm": 4
+    },
+    {
+     "cc": "AR",
+     "city": "La Calera",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "DO",
+     "city": "Castañuelas",
+     "found": 1,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "DO",
+     "city": "Friusa",
+     "found": 0,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "AR",
+     "city": "Esperanza",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "MX",
+     "city": "Autlán de Navarro",
+     "found": 3,
+     "updated": 0,
+     "osm": 55
+    },
+    {
+     "cc": "ES",
+     "city": "Puertollano",
+     "found": 17,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "CL",
+     "city": "Vallenar",
+     "found": 7,
+     "updated": 2,
+     "osm": 40
+    },
+    {
+     "cc": "MX",
+     "city": "Montemorelos",
+     "found": 2,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "AR",
+     "city": "Villa Rosa",
+     "found": 3,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "CR",
+     "city": "Siquirres",
+     "found": 1,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "PE",
+     "city": "Sicuani",
+     "found": 1,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "PE",
+     "city": "El Pedregal",
+     "found": 0,
+     "updated": 4,
+     "osm": 125
+    },
+    {
+     "cc": "DO",
+     "city": "Tamboril",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "MX",
+     "city": "Tlajomulco",
+     "found": 2,
+     "updated": 1,
+     "osm": 60
+    }
+   ],
+   "added": 64,
+   "enriched": 0,
+   "photos": 4,
+   "contacts": 8,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n3553769308: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "BO|n415166392: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.7,
+   "total": 62446
+  },
   {
    "at": "2026-12-03T07:43:34.508Z",
    "cities": [
@@ -9463,41 +9626,6 @@
    ],
    "minutes": 19.1,
    "total": 22836
-  },
-  {
-   "at": "2026-11-19T11:17:13.612Z",
-   "cities": [
-    {
-     "cc": "EC",
-     "city": "Latacunga",
-     "found": 23,
-     "updated": 1,
-     "osm": 58
-    },
-    {
-     "cc": "CO",
-     "city": "Baranoa",
-     "found": 0,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "CL",
-     "city": "Talagante",
-     "found": 25,
-     "updated": 0,
-     "osm": 56
-    }
-   ],
-   "added": 48,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 13.5,
-   "total": 22835
   }
  ]
 }
