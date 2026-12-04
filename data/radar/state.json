@@ -7635,7 +7635,19 @@
   "PE|Sicuani": "2026-12-04T07:00:18.949Z",
   "PE|El Pedregal": "2026-12-04T07:02:54.642Z",
   "DO|n252995416": "2026-12-04T07:03:30.879Z",
-  "MX|Tlajomulco": "2026-12-04T07:05:32.145Z"
+  "MX|Tlajomulco": "2026-12-04T07:05:32.145Z",
+  "AR|Granadero Baigorria": "2026-12-04T17:06:26.510Z",
+  "AR|Caucete": "2026-12-04T17:07:08.372Z",
+  "MX|Santa Isabel": "2026-12-04T17:07:53.929Z",
+  "DO|n252996247": "2026-12-04T17:08:31.322Z",
+  "MX|Ciudad Constitución": "2026-12-04T17:10:20.999Z",
+  "VE|n3144754587": "2026-12-04T17:11:05.454Z",
+  "AR|Hudson": "2026-12-04T17:12:06.207Z",
+  "UY|Mercedes": "2026-12-04T17:14:58.948Z",
+  "HN|n12455095288": "2026-12-04T17:16:03.793Z",
+  "AR|El Talar": "2026-12-04T17:17:11.556Z",
+  "CL|Lota": "2026-12-04T17:18:10.362Z",
+  "CO|n703176567": "2026-12-04T17:19:12.698Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7837,9 +7849,120 @@
    "n": 1,
    "at": "2026-12-04T07:04:47.614Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "UY|Artigas": {
+   "n": 1,
+   "at": "2026-12-04T17:09:48.304Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PR|n3277859961": {
+   "n": 1,
+   "at": "2026-12-04T17:13:26.519Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-04T17:05:42.908Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Granadero Baigorria",
+     "found": 0,
+     "updated": 0,
+     "osm": 43
+    },
+    {
+     "cc": "AR",
+     "city": "Caucete",
+     "found": 1,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "MX",
+     "city": "Santa Isabel",
+     "found": 0,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "DO",
+     "city": "Comendador",
+     "found": 1,
+     "updated": 0,
+     "osm": 4
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Constitución",
+     "found": 0,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "VE",
+     "city": "Las Tejerías",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "AR",
+     "city": "Hudson",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "UY",
+     "city": "Mercedes",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "HN",
+     "city": "Teupasenti",
+     "found": 1,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "AR",
+     "city": "El Talar",
+     "found": 4,
+     "updated": 0,
+     "osm": 50
+    },
+    {
+     "cc": "CL",
+     "city": "Lota",
+     "found": 8,
+     "updated": 0,
+     "osm": 26
+    },
+    {
+     "cc": "CO",
+     "city": "Andes",
+     "found": 1,
+     "updated": 0,
+     "osm": 32
+    }
+   ],
+   "added": 16,
+   "enriched": 0,
+   "photos": 9,
+   "contacts": 12,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "UY|Artigas: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PR|n3277859961: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14,
+   "total": 62462
+  },
   {
    "at": "2026-12-04T06:51:56.221Z",
    "cities": [
@@ -9589,43 +9712,6 @@
    "errors": [],
    "minutes": 16.7,
    "total": 22856
-  },
-  {
-   "at": "2026-11-19T13:37:37.202Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Puerto Peñasco",
-     "found": 1,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "MX",
-     "city": "Acámbaro",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "ES",
-     "city": "Pinto",
-     "found": 0,
-     "updated": 0,
-     "osm": 26
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Valladolid: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.1,
-   "total": 22836
   }
  ]
 }
