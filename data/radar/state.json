@@ -7664,7 +7664,23 @@
   "CO|n536971730": "2026-12-05T01:14:52.036Z",
   "CO|n703179605": "2026-12-05T01:15:32.653Z",
   "MX|Cintalapa": "2026-12-05T01:16:17.070Z",
-  "ES|n1470838412": "2026-12-05T01:17:02.175Z"
+  "ES|n1470838412": "2026-12-05T01:17:02.175Z",
+  "NI|n2117609599": "2026-12-05T10:53:19.007Z",
+  "NI|n175896610": "2026-12-05T10:54:11.372Z",
+  "ES|n1470839574": "2026-12-05T10:55:12.016Z",
+  "CL|Tomé": "2026-12-05T10:55:52.220Z",
+  "CL|Alerce": "2026-12-05T10:56:36.699Z",
+  "MX|Juventino Rosas": "2026-12-05T10:57:09.145Z",
+  "ES|n1470839547": "2026-12-05T10:57:50.978Z",
+  "MX|Nuevo México": "2026-12-05T10:58:22.703Z",
+  "DO|n3492411393": "2026-12-05T10:58:56.222Z",
+  "ES|n1470838110": "2026-12-05T10:59:28.968Z",
+  "ES|n1470838267": "2026-12-05T11:01:12.954Z",
+  "MX|Santo Domingo Tehuantepec": "2026-12-05T11:01:56.524Z",
+  "CO|n430210272": "2026-12-05T11:04:16.420Z",
+  "CR|Quesada": "2026-12-05T11:04:46.760Z",
+  "VE|n366595137": "2026-12-05T11:05:19.984Z",
+  "MX|Progreso": "2026-12-05T11:06:20.022Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7876,9 +7892,142 @@
    "n": 1,
    "at": "2026-12-04T17:13:26.519Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Camargo": {
+   "n": 1,
+   "at": "2026-12-05T11:03:12.865Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-05T10:52:33.049Z",
+   "cities": [
+    {
+     "cc": "NI",
+     "city": "San Rafael del Sur",
+     "found": 1,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "NI",
+     "city": "Rivas",
+     "found": 3,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "ES",
+     "city": "Vélez-Málaga",
+     "found": 7,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "CL",
+     "city": "Tomé",
+     "found": 7,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "CL",
+     "city": "Alerce",
+     "found": 8,
+     "updated": 0,
+     "osm": 24
+    },
+    {
+     "cc": "MX",
+     "city": "Juventino Rosas",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "ES",
+     "city": "Vilafranca del Penedès",
+     "found": 1,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "MX",
+     "city": "Nuevo México",
+     "found": 0,
+     "updated": 0,
+     "osm": 146
+    },
+    {
+     "cc": "DO",
+     "city": "La Guáyiga",
+     "found": 0,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "ES",
+     "city": "Blanes",
+     "found": 0,
+     "updated": 0,
+     "osm": 18
+    },
+    {
+     "cc": "ES",
+     "city": "El Puerto de Santa María",
+     "found": 15,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "MX",
+     "city": "Santo Domingo Tehuantepec",
+     "found": 0,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "CO",
+     "city": "Cajibío",
+     "found": 4,
+     "updated": 1,
+     "osm": 26
+    },
+    {
+     "cc": "CR",
+     "city": "Quesada",
+     "found": 2,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "VE",
+     "city": "Santa Elena de Uairén",
+     "found": 0,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "MX",
+     "city": "Progreso",
+     "found": 1,
+     "updated": 0,
+     "osm": 6
+    }
+   ],
+   "added": 49,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Camargo: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.3,
+   "total": 62552
+  },
   {
    "at": "2026-12-05T01:03:26.469Z",
    "cities": [
@@ -9799,34 +9948,6 @@
    "errors": [],
    "minutes": 17.9,
    "total": 61842
-  },
-  {
-   "at": "2026-11-19T17:19:04.118Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Rafael Calzada",
-     "found": 0,
-     "updated": 0,
-     "osm": 112
-    },
-    {
-     "cc": "MX",
-     "city": "Umán",
-     "found": 0,
-     "updated": 0,
-     "osm": 3
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 13.9,
-   "total": 22856
   }
  ]
 }

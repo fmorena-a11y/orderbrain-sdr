@@ -328,7 +328,7 @@
    "1463132",
    "1463124"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "name": "Colegio Particular San Gabriel",
@@ -355,7 +355,7 @@
    "0855494",
    "1130624"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "name": "Colegio Peruano Canadiense",
@@ -958,7 +958,9 @@
    "0825802",
    "1170240"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-11-21",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "name": "Colegio San José y El Redentor",
@@ -984,7 +986,7 @@
    "0779538",
    "0779884"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "name": "Colegio Lamas",
@@ -3402,7 +3404,7 @@
    "0319830",
    "1791367"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "lima-colegio-saco-oliveros-de-jesus-maria",
@@ -78716,7 +78718,7 @@
   "code": "311001017557",
   "padron": "MEN datos.gov.co",
   "students": 739,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-instituto-tecnico-distrital-francisco-jose-de-caldas-sede-b",
@@ -79059,7 +79061,7 @@
   "code": "311001027803",
   "padron": "MEN datos.gov.co",
   "students": 424,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-liceo-semillas-del-saber",
@@ -80058,7 +80060,7 @@
   "code": "425769060660",
   "padron": "MEN datos.gov.co",
   "students": 224,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-los-alamos",
@@ -80963,7 +80965,7 @@
   "code": "311001002380",
   "padron": "MEN datos.gov.co",
   "students": 731,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-universitaria-de-colombia-sede-2",
@@ -81086,7 +81088,7 @@
   "code": "311001005931",
   "padron": "MEN datos.gov.co",
   "students": 858,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-universidad-ecci",
@@ -81180,7 +81182,7 @@
   "code": "311769000751",
   "padron": "MEN datos.gov.co",
   "students": 1211,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-nuevo-gimnasio",
@@ -81206,7 +81208,7 @@
   "code": "311001002428",
   "padron": "MEN datos.gov.co",
   "students": 308,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-lycee-francais-louis-pasteur",
@@ -81430,7 +81432,7 @@
   "code": "411769000101",
   "padron": "MEN datos.gov.co",
   "students": 875,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-fe-y-alegria",
@@ -81638,7 +81640,7 @@
   "code": "311848002459",
   "padron": "MEN datos.gov.co",
   "students": 416,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-cafam",
@@ -82393,7 +82395,7 @@
   "code": "311279000396",
   "padron": "MEN datos.gov.co",
   "students": 900,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-agustiniano-ciudad-salitre",
@@ -82638,7 +82640,7 @@
   "code": "311001010820",
   "padron": "MEN datos.gov.co",
   "students": 1631,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-sagrado-corazon-de-jesus-bethlemitas",
@@ -82786,7 +82788,7 @@
   "code": "311769000483",
   "padron": "MEN datos.gov.co",
   "students": 1043,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-liceo-cambridge",
@@ -82945,7 +82947,7 @@
   "code": "311001001057",
   "padron": "MEN datos.gov.co",
   "students": 1492,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-villa-amalia",
@@ -83009,7 +83011,7 @@
   "code": "311001028427",
   "padron": "MEN datos.gov.co",
   "students": 291,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-nuestra-senora-de-fatima",
@@ -83055,7 +83057,7 @@
   "code": "311001006466",
   "padron": "MEN datos.gov.co",
   "students": 769,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-universidad-pedagogica-nacional",
@@ -83393,7 +83395,7 @@
   "code": "311001001162",
   "padron": "MEN datos.gov.co",
   "students": 496,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-lapiz-magico",
@@ -83640,7 +83642,7 @@
   "code": "311279001236",
   "padron": "MEN datos.gov.co",
   "students": 377,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-de-los-andes",
@@ -83764,7 +83766,7 @@
   "code": "311001087792",
   "padron": "MEN datos.gov.co",
   "students": 646,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-nuestra-senora-del-rosario-2",
@@ -83790,7 +83792,7 @@
   "code": "311001003483",
   "padron": "MEN datos.gov.co",
   "students": 2580,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-el-erogreso",
@@ -84048,7 +84050,7 @@
   "code": "311001016976",
   "padron": "MEN datos.gov.co",
   "students": 208,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-facultad-medicina-universidad-nueva-granada",
@@ -84122,7 +84124,7 @@
   "code": "311848000286",
   "padron": "MEN datos.gov.co",
   "students": 639,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-nuevo-sidauto",
@@ -84225,7 +84227,7 @@
   "code": "311001090921",
   "padron": "MEN datos.gov.co",
   "students": 1238,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-gimnasio-del-norte",
@@ -84251,7 +84253,7 @@
   "code": "311848002823",
   "padron": "MEN datos.gov.co",
   "students": 711,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-universidad-cooperativa",
@@ -84375,7 +84377,7 @@
   "code": "311848003811",
   "padron": "MEN datos.gov.co",
   "students": 181,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-universidad-catolica-sede-administrativa",
@@ -84553,7 +84555,7 @@
   "code": "311769000921",
   "padron": "MEN datos.gov.co",
   "students": 698,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-isabel-ii",
@@ -84660,7 +84662,7 @@
   "code": "325754002073",
   "padron": "MEN datos.gov.co",
   "students": 247,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-universidad-sergio-arboleda",
@@ -85084,7 +85086,7 @@
   "code": "311001002461",
   "padron": "MEN datos.gov.co",
   "students": 478,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-universidad-colegio-mayor-de-cundinamarca",
@@ -85267,7 +85269,7 @@
   "code": "311001109257",
   "padron": "MEN datos.gov.co",
   "students": 384,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-mixto-manuel-del-socorro-rodriguez",
@@ -85407,7 +85409,7 @@
   "code": "411769000119",
   "padron": "MEN datos.gov.co",
   "students": 125,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-instituto-diversificado-albert-einstein",
@@ -86259,7 +86261,7 @@
   "code": "311848002343",
   "padron": "MEN datos.gov.co",
   "students": 337,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-cristiano-luz-y-vida",
@@ -86607,7 +86609,7 @@
   "code": "311001011800",
   "padron": "MEN datos.gov.co",
   "students": 186,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-psicopedagogico",
@@ -86671,7 +86673,7 @@
   "code": "311001009007",
   "padron": "MEN datos.gov.co",
   "students": 306,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-manuel-elkin-patarroyo",
@@ -86697,7 +86699,7 @@
   "code": "311001093792",
   "padron": "MEN datos.gov.co",
   "students": 293,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-san-angelo",
@@ -87136,7 +87138,7 @@
   "code": "425214000289",
   "padron": "MEN datos.gov.co",
   "students": 2955,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-san-francisco-de-sales",
@@ -87256,7 +87258,7 @@
   "code": "311848000456",
   "padron": "MEN datos.gov.co",
   "students": 784,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-karpore",
@@ -88602,7 +88604,7 @@
   "code": "311001017522",
   "padron": "MEN datos.gov.co",
   "students": 329,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-jose-felix-restrepo-sede-b",
@@ -88664,7 +88666,7 @@
   "code": "311001040401",
   "padron": "MEN datos.gov.co",
   "students": 272,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-george-washington",
@@ -89205,7 +89207,7 @@
   "code": "311001095191",
   "padron": "MEN datos.gov.co",
   "students": 251,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-dios-es-amor-2",
@@ -89526,7 +89528,7 @@
   "code": "311769002214",
   "padron": "MEN datos.gov.co",
   "students": 329,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-salesiano-juan-del-rizzo",
@@ -89759,7 +89761,7 @@
   "code": "311001012598",
   "padron": "MEN datos.gov.co",
   "students": 461,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-parroquial-san-carlos",
@@ -89872,7 +89874,7 @@
   "code": "311001001839",
   "padron": "MEN datos.gov.co",
   "students": 991,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-liceo-parroquial-san-jose",
@@ -90030,7 +90032,7 @@
   "code": "311001046077",
   "padron": "MEN datos.gov.co",
   "students": 379,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-la-salle-juan-luis-londono",
@@ -90785,7 +90787,7 @@
   "code": "311001094993",
   "padron": "MEN datos.gov.co",
   "students": 308,
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-los-portales",
@@ -492980,7 +492982,8 @@
   "code": "305001016003",
   "found": "2026-11-19",
   "students": 244,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "cartagena-de-indias-instittuto-educ-comunitario-amor-a-mi-patria",
@@ -493059,7 +493062,8 @@
   "code": "368001007812",
   "found": "2026-11-19",
   "students": 240,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "pereira-liceo-pino-verde",
@@ -648024,7 +648028,8 @@
   "code": "419548800015",
   "found": "2026-11-19",
   "students": 28,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "osm": "n12485246290"
  },
  {
   "id": "puerto-wilches-instituto-cristiano-de-promocion-campesina-icproc",
@@ -1418887,7 +1418892,7 @@
    "1673169",
    "1673151"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "huancayo-iep-union-internacional",
@@ -1442853,7 +1442858,7 @@
   "src": "ESCALE MINEDU",
   "code": "0550814",
   "found": "2026-11-19",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "santiago-iep-peruano-americano",
@@ -1442899,7 +1442904,7 @@
   "src": "ESCALE MINEDU",
   "code": "1465483",
   "found": "2026-11-19",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "desaguadero-iep-internacional-desaguadero",
@@ -1456436,7 +1456441,7 @@
   "src": "osm",
   "osm": "w184699025",
   "found": "2026-11-21",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "patzcuaro-instituto-de-ecologia-a-c-centro-regional-del-bajio",
@@ -1456459,7 +1456464,7 @@
   "src": "osm",
   "osm": "w358726678",
   "found": "2026-11-21",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "patzcuaro-instituto-tecnologico-superior-de-patzcuaro",
@@ -1456520,7 +1456525,7 @@
   "src": "osm",
   "osm": "r2617042",
   "found": "2026-11-21",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "el-jaguel-colegio-san-ignacio",
@@ -1457243,7 +1457248,7 @@
   "src": "osm",
   "osm": "n6568792712",
   "found": "2026-11-21",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "san-miguel-zinacantepec-escuela-preparatoria-oficial-104clave-15ebh0321y-turno-vespertino",
@@ -1468718,6 +1468723,952 @@
   "private": "probable",
   "src": "osm",
   "osm": "r20426630",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "san-rafael-del-sur-colegio-nueva-jerusalen",
+  "name": "Colegio Nueva Jerusalen",
+  "city": "San Rafael del Sur",
+  "country": "Nicaragua",
+  "lat": 11.846822,
+  "lng": -86.442661,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w330942381",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "rivas-colegio-humberto-amador",
+  "name": "Colegio Humberto Amador",
+  "city": "Rivas",
+  "country": "Nicaragua",
+  "lat": 11.435244,
+  "lng": -85.833301,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2269817806",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "rivas-instituto-autonomo-jose-dolores-rivera",
+  "name": "Instituto Autónomo José Dolores Rivera",
+  "city": "Rivas",
+  "country": "Nicaragua",
+  "lat": 11.45433,
+  "lng": -85.797528,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w46876650",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "rivas-colegio-santo-domingo",
+  "name": "Colegio Santo Domingo",
+  "city": "Rivas",
+  "country": "Nicaragua",
+  "lat": 11.441679,
+  "lng": -85.830964,
+  "addr": "3rd Calle NO",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w419474776",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "velez-malaga-colegio-de-educacion-infantil-y-primaria-augusto-santiago-bellido",
+  "name": "Colegio de Educación Infantil y Primaria Augusto Santiago Bellido",
+  "city": "Vélez-Málaga",
+  "country": "España",
+  "lat": 36.783386,
+  "lng": -4.107535,
+  "addr": "Calle Reñidero 9",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w223846583",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "velez-malaga-colegio-de-educacion-infantil-y-primaria-jose-luis-villar-palasi",
+  "name": "Colegio de Educación Infantil y Primaría José Luis Villar Palasí",
+  "city": "Vélez-Málaga",
+  "country": "España",
+  "lat": 36.785484,
+  "lng": -4.109901,
+  "addr": "Calle Doctor Laureano Casquero",
+  "phone": "",
+  "web": "https://juntadeandalucia.es/averroes/centros-tic/29008590/helvia/sitio/",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w223846584",
+  "found": "2026-12-05",
+  "imgTry": "2026-12-05"
+ },
+ {
+  "id": "velez-malaga-colegio-de-educacion-infantil-y-primaria-andalucia",
+  "name": "Colegio de Educación Infantil y Primaria Andalucía",
+  "city": "Vélez-Málaga",
+  "country": "España",
+  "lat": 36.775896,
+  "lng": -4.105292,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w271227145",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "velez-malaga-colegio-de-educacion-infantil-y-primaria-nuestra-senora-de-los-remedio",
+  "name": "Colegio de Educación Infantil y Primaria Nuestra Señora de los Remedios",
+  "city": "Vélez-Málaga",
+  "country": "España",
+  "lat": 36.772059,
+  "lng": -4.101641,
+  "addr": "Calle Doctor Fernando Vivar",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w271244971",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "velez-malaga-colegio-de-educacion-infantil-y-primaria-axarquia",
+  "name": "Colegio de Educación Infantil y Primaria Axarquía",
+  "city": "Vélez-Málaga",
+  "country": "España",
+  "lat": 36.768009,
+  "lng": -4.105887,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w966147635",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "velez-malaga-colegio-concertado-san-jose",
+  "name": "Colegio Concertado San José",
+  "city": "Vélez-Málaga",
+  "country": "España",
+  "lat": 36.782253,
+  "lng": -4.102558,
+  "addr": "",
+  "phone": "",
+  "web": "https://colegio-sanjose.com/",
+  "email": "direcciontitular@colegio-sanjose.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w974805654",
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-05"
+ },
+ {
+  "id": "velez-malaga-colegio-de-educacion-infantil-y-primaria-custodio-puga",
+  "name": "Colegio de Educación Infantil y Primaria Custodio Puga",
+  "city": "Vélez-Málaga",
+  "country": "España",
+  "lat": 36.74086,
+  "lng": -4.097155,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1342181349",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tome-liceo-ecuador",
+  "name": "Liceo Ecuador",
+  "city": "Tomé",
+  "country": "Chile",
+  "lat": -36.617169,
+  "lng": -72.953676,
+  "addr": "Aníbal Pinto 1210 rbd: 4830",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n8426351517",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tome-liceo-industrial-tome",
+  "name": "Liceo Industrial Tomé",
+  "city": "Tomé",
+  "country": "Chile",
+  "lat": -36.610784,
+  "lng": -72.955916,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w550543834",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tome-liceo-comercial-de-tome",
+  "name": "Liceo Comercial de Tomé",
+  "city": "Tomé",
+  "country": "Chile",
+  "lat": -36.614219,
+  "lng": -72.956656,
+  "addr": "Sargento Aldea 1050",
+  "phone": "+56442651260",
+  "web": "https://www.liceocomercialtome.cl",
+  "email": "liceocomercialtome@gmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w586089592",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tome-liceo-vicente-alberto-palacios-valdes",
+  "name": "Liceo Vicente Alberto Palacios Valdés",
+  "city": "Tomé",
+  "country": "Chile",
+  "lat": -36.613583,
+  "lng": -72.956272,
+  "addr": "Mariano Egaña 1525",
+  "phone": "+56442653770",
+  "web": "https://lvpv.cl",
+  "email": "direccion@lvpv.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w586089596",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tome-colegio-guillermo-velasco-barros",
+  "name": "Colegio Guillermo Velasco Barros",
+  "city": "Tomé",
+  "country": "Chile",
+  "lat": -36.616975,
+  "lng": -72.960109,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w586089598",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tome-liceo-polivalente-de-tome",
+  "name": "Liceo Polivalente de Tomé",
+  "city": "Tomé",
+  "country": "Chile",
+  "lat": -36.601371,
+  "lng": -72.958543,
+  "addr": "Enrique Molina 809",
+  "phone": "",
+  "web": "https://www.cebat.cl/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w586090660",
+  "found": "2026-12-05",
+  "imgTry": "2026-12-05"
+ },
+ {
+  "id": "tome-liceo-republica-del-ecuador",
+  "name": "Liceo República del Ecuador",
+  "city": "Tomé",
+  "country": "Chile",
+  "lat": -36.615801,
+  "lng": -72.953056,
+  "addr": "Aníbal Pinto 1210",
+  "phone": "+564451593657",
+  "web": "https://www.ecuadortome.cl",
+  "email": "liceo@ecuadortome.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w626985464",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-colegio-particular-antares-de-alerce",
+  "name": "Colegio Particular Antares de Alerce",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.39961,
+  "lng": -72.913441,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n10962266305",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-colegio-mozart",
+  "name": "Colegio Mozart",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.393472,
+  "lng": -72.897971,
+  "addr": "Avenida Los Alerces 1501",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w314564484",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-colegio-colonos-de-alerce",
+  "name": "Colegio Colonos de Alerce",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.394665,
+  "lng": -72.901722,
+  "addr": "Uno Oriente 1980",
+  "phone": "+652274199",
+  "web": "https://www.colegiocolonos.cl/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w314564489",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-colegio-los-alerces",
+  "name": "Colegio Los Alerces",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.384562,
+  "lng": -72.917447,
+  "addr": "Los Raulíes",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w383633158",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-colegio-bicentenario",
+  "name": "Colegio Bicentenario",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.387971,
+  "lng": -72.876324,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w486654587",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-colegio-bosques-de-alerce",
+  "name": "Colegio Bosques de Alerce",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.390652,
+  "lng": -72.883033,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w486654589",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-instituto-tecnico-forjadores-de-alerce",
+  "name": "Instituto Técnico Forjadores de Alerce",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.389632,
+  "lng": -72.905676,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w494546991",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "alerce-colegio-nueva-alerce",
+  "name": "Colegio Nueva Alerce",
+  "city": "Alerce",
+  "country": "Chile",
+  "lat": -41.386233,
+  "lng": -72.897183,
+  "addr": "Candelaria Pérez 3020",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w562588844",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "vilafranca-del-penedes-escola-les-moreres-zer-cep-de-sis",
+  "name": "Escola Les Moreres - ZER Cep de Sis",
+  "city": "Vilafranca del Penedès",
+  "country": "España",
+  "lat": 41.383479,
+  "lng": 1.72054,
+  "addr": "Les Escoles 3",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w357187673",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-de-educacion-infantil-y-primaria-la-gaviota",
+  "name": "Colegio de Educación Infantil y Primaria La Gaviota",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.59413,
+  "lng": -6.24361,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n933776000",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-de-educacion-infantil-y-primaria-pinar-hondo",
+  "name": "Colegio de Educación Infantil y Primaria Pinar Hondo",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.594894,
+  "lng": -6.243801,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n933776222",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-de-educacion-infantil-y-primaria-jose-luis-poullet",
+  "name": "Colegio de Educación Infantil y Primaria José Luis Poullet",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.589914,
+  "lng": -6.232638,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1183458615",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-de-educacion-infantil-y-primaria-sericicola",
+  "name": "Colegio de Educación Infantil y Primaria Sericícola",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.608499,
+  "lng": -6.215752,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w158327274",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-el-centro-ingles",
+  "name": "El Centro Inglés",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.600541,
+  "lng": -6.245388,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w162610838",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-de-educacion-infantil-y-primaria-cristobal-colon",
+  "name": "Colegio de Educación Infantil y Primaria Cristóbal Colón",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.601956,
+  "lng": -6.233911,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w204553898",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-safa-san-luis",
+  "name": "SAFA San Luis",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.598515,
+  "lng": -6.23392,
+  "addr": "Calle San Francisco",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w204553901",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-de-educacion-infantil-y-primaria-las-nieves",
+  "name": "Colegio de Educación Infantil y Primaria Las Nieves",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.612402,
+  "lng": -6.231906,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w243659293",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-del-espiritu-santo",
+  "name": "Colegio del Espíritu Santo",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.602607,
+  "lng": -6.220449,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w257058130",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-la-salle-santa-natalia",
+  "name": "La Salle Santa Natalia",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.604091,
+  "lng": -6.223564,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w257058134",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-carmelitas",
+  "name": "Colegio Carmelitas",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.597627,
+  "lng": -6.228195,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w712533848",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-nuestra-senora-de-lourdes",
+  "name": "Colegio Nuestra Señora de Lourdes",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.598091,
+  "lng": -6.225698,
+  "addr": "Calle Misericordia 16",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w712533854",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-bilingue-grazalema",
+  "name": "Colegio Bilingüe Grazalema",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.583949,
+  "lng": -6.222588,
+  "addr": "",
+  "phone": "+34 956 56 15 42",
+  "web": "https://attendis.com/colegios-el-puerto-de-santamaria/grazalema/",
+  "email": "secretaria@grazalema-guadalete.com",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1063389910",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-guadalete",
+  "name": "Colegio Guadalete",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.573756,
+  "lng": -6.21948,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1104431513",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "el-puerto-de-santa-maria-colegio-de-educacion-infantil-y-primaria-el-juncal",
+  "name": "Colegio de Educación Infantil y Primaria El Juncal",
+  "city": "El Puerto de Santa María",
+  "country": "España",
+  "lat": 36.613892,
+  "lng": -6.217391,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1223732788",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "cajibio-centro-educativo-la-aurelia",
+  "name": "Centro educativo La Aurelia",
+  "city": "Cajibío",
+  "country": "Colombia",
+  "lat": 2.646095,
+  "lng": -76.577919,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5750255241",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "cajibio-centro-educativo-la-granja",
+  "name": "Centro educativo La Granja",
+  "city": "Cajibío",
+  "country": "Colombia",
+  "lat": 2.646032,
+  "lng": -76.606589,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5750255242",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "cajibio-colegio-efrain-orozco",
+  "name": "Colegio Efrain Orozco",
+  "city": "Cajibío",
+  "country": "Colombia",
+  "lat": 2.587857,
+  "lng": -76.550331,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n7792762555",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "cajibio-bachillerato-acad-para-adultos-alhersan",
+  "name": "Bachillerato Acad Para Adultos Alhersan",
+  "city": "Cajibío",
+  "country": "Colombia",
+  "lat": 2.646234,
+  "lng": -76.535711,
+  "addr": "",
+  "phone": "+57 602 8470120",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246742",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "quesada-green-forest-school",
+  "name": "Green Forest School",
+  "city": "Quesada",
+  "country": "Costa Rica",
+  "lat": 10.361424,
+  "lng": -84.438295,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w504041175",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "quesada-universidad-internacional-san-isidro-labrador",
+  "name": "Universidad Internacional San Isidro Labrador",
+  "city": "Quesada",
+  "country": "Costa Rica",
+  "lat": 10.346968,
+  "lng": -84.426899,
+  "addr": "Calle Bethel",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Bilingüe o internacional",
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1069717580",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "progreso-instituto-tecnologico-superior-de-progreso",
+  "name": "Instituto Tecnológico Superior de Progreso",
+  "city": "Progreso",
+  "country": "México",
+  "lat": 21.278328,
+  "lng": -89.652274,
+  "addr": "Boulevard Víctor Manuel Cervera Pacheco",
+  "phone": "+5219699343023",
+  "web": "https://www.itsprogreso.edu.mx/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w491476892",
   "found": "2026-12-05"
  }
 ]
