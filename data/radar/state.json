@@ -7647,7 +7647,24 @@
   "HN|n12455095288": "2026-12-04T17:16:03.793Z",
   "AR|El Talar": "2026-12-04T17:17:11.556Z",
   "CL|Lota": "2026-12-04T17:18:10.362Z",
-  "CO|n703176567": "2026-12-04T17:19:12.698Z"
+  "CO|n703176567": "2026-12-04T17:19:12.698Z",
+  "AR|Paso de los Libres": "2026-12-05T01:03:43.237Z",
+  "MX|Tizayuca": "2026-12-05T01:05:10.992Z",
+  "ES|n12212741580": "2026-12-05T01:06:16.714Z",
+  "MX|Comalcalco": "2026-12-05T01:06:58.043Z",
+  "AR|Gualeguay": "2026-12-05T01:07:33.255Z",
+  "MX|Izúcar": "2026-12-05T01:08:43.049Z",
+  "PE|Chulucanas": "2026-12-05T01:09:25.093Z",
+  "MX|Palenque": "2026-12-05T01:10:20.587Z",
+  "DO|n1956051572": "2026-12-05T01:11:08.975Z",
+  "AR|Puerto Iguazú": "2026-12-05T01:12:13.290Z",
+  "CO|n333500666": "2026-12-05T01:12:54.573Z",
+  "MX|Yautepec": "2026-12-05T01:13:37.246Z",
+  "MX|Las Choapas": "2026-12-05T01:14:16.263Z",
+  "CO|n536971730": "2026-12-05T01:14:52.036Z",
+  "CO|n703179605": "2026-12-05T01:15:32.653Z",
+  "MX|Cintalapa": "2026-12-05T01:16:17.070Z",
+  "ES|n1470838412": "2026-12-05T01:17:02.175Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7862,6 +7879,139 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-05T01:03:26.469Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Paso de los Libres",
+     "found": 5,
+     "updated": 0,
+     "osm": 28
+    },
+    {
+     "cc": "MX",
+     "city": "Tizayuca",
+     "found": 1,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "ES",
+     "city": "Alcantarilla",
+     "found": 0,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "MX",
+     "city": "Comalcalco",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "AR",
+     "city": "Gualeguay",
+     "found": 3,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "MX",
+     "city": "Izúcar",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "PE",
+     "city": "Chulucanas",
+     "found": 2,
+     "updated": 0,
+     "osm": 64
+    },
+    {
+     "cc": "MX",
+     "city": "Palenque",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "DO",
+     "city": "Constanza",
+     "found": 3,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "AR",
+     "city": "Puerto Iguazú",
+     "found": 12,
+     "updated": 0,
+     "osm": 51
+    },
+    {
+     "cc": "CO",
+     "city": "Fonseca",
+     "found": 10,
+     "updated": 1,
+     "osm": 46
+    },
+    {
+     "cc": "MX",
+     "city": "Yautepec",
+     "found": 0,
+     "updated": 0,
+     "osm": 19
+    },
+    {
+     "cc": "MX",
+     "city": "Las Choapas",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "CO",
+     "city": "Puerto Colombia",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "CO",
+     "city": "Barbosa",
+     "found": 3,
+     "updated": 0,
+     "osm": 19
+    },
+    {
+     "cc": "MX",
+     "city": "Cintalapa",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "ES",
+     "city": "Igualada",
+     "found": 2,
+     "updated": 0,
+     "osm": 32
+    }
+   ],
+   "added": 41,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 14.2,
+   "total": 62503
+  },
   {
    "at": "2026-12-04T17:05:42.908Z",
    "cities": [
@@ -9676,41 +9826,6 @@
    "studies": 0,
    "errors": [],
    "minutes": 13.9,
-   "total": 22856
-  },
-  {
-   "at": "2026-11-19T15:16:21.506Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Valladolid",
-     "found": 13,
-     "updated": 0,
-     "osm": 56
-    },
-    {
-     "cc": "CO",
-     "city": "El Cerrito",
-     "found": 3,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "ES",
-     "city": "Arroyo de la Miel-Benalmádena Costa",
-     "found": 4,
-     "updated": 0,
-     "osm": 32
-    }
-   ],
-   "added": 20,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 3,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 16.7,
    "total": 22856
   }
  ]

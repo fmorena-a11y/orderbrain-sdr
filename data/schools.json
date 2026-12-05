@@ -610917,7 +610917,8 @@
   "code": "344279000022",
   "found": "2026-11-19",
   "students": 148,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12487369229"
  },
  {
   "id": "velez-liceo-libre",
@@ -619157,7 +619158,7 @@
   "found": "2026-11-19",
   "students": 340,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "la-dorada-colegio-cervantes",
@@ -619232,7 +619233,7 @@
   "found": "2026-11-19",
   "students": 328,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "maicao-centro-educativo-mundo-magico-miss-rosita",
@@ -619358,7 +619359,7 @@
   "found": "2026-11-19",
   "students": 315,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "san-pedro-liceo-campestre",
@@ -619385,7 +619386,7 @@
   "found": "2026-11-19",
   "students": 317,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "san-pedro-colegio-lekgs",
@@ -619990,7 +619991,7 @@
   "found": "2026-11-19",
   "students": 271,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "envigado-genesis-centro-infantil-de-educacion-integral",
@@ -620096,7 +620097,7 @@
   "found": "2026-11-19",
   "students": 264,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "anolaima-colegio-campestre-santo-domingo-savio",
@@ -620474,7 +620475,7 @@
   "found": "2026-11-19",
   "students": 237,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "villamaria-jardin-inf-geniecitos",
@@ -620909,7 +620910,7 @@
   "found": "2026-11-19",
   "students": 206,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "soledad-institucion-educativa-monteblanco",
@@ -621519,7 +621520,7 @@
   "found": "2026-11-19",
   "students": 176,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "soledad-centro-educativo-y-tecnologico-bill-gates",
@@ -622177,7 +622178,7 @@
   "found": "2026-11-19",
   "students": 153,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "barranquilla-centro-educativo-ciudad-de-ninos",
@@ -622642,7 +622643,7 @@
   "found": "2026-11-19",
   "students": 140,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "funza-colegio-pedagogico-san-jose-de-calasanz",
@@ -622865,7 +622866,7 @@
   "found": "2026-11-19",
   "students": 134,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "suesca-liceo-moderno",
@@ -623111,7 +623112,9 @@
   "found": "2026-11-19",
   "students": 126,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-11-21",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "oicata-institucion-educativa-nueva-granada",
@@ -623447,7 +623450,7 @@
   "found": "2026-11-19",
   "students": 147,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "flandes-institucion-educativa-caldas",
@@ -625845,7 +625848,7 @@
   "found": "2026-11-19",
   "students": 411,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "san-gil-colegio-adventista-libertad",
@@ -627258,7 +627261,7 @@
   "found": "2026-11-19",
   "students": 56,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "san-jose-del-guaviare-colegio-los-lagos",
@@ -627962,7 +627965,7 @@
   "found": "2026-11-19",
   "students": 64,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "agustin-codazzi-colegio-la-santisima-trinidad",
@@ -628716,7 +628719,7 @@
   "found": "2026-11-19",
   "students": 1338,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "ventaquemada-institucion-educativa-pedro-pascasio-martinez",
@@ -629186,7 +629189,7 @@
   "found": "2026-11-19",
   "students": 223,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "villa-rica-liceo-el-bosque-alegre",
@@ -630800,7 +630803,7 @@
   "found": "2026-11-19",
   "students": 505,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "santa-rosa-de-cabal-taller-experimental-monserrate",
@@ -632400,7 +632403,7 @@
   "found": "2026-11-19",
   "students": 101,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "envigado-gimnasio-campestre-el-tesoro",
@@ -632880,7 +632883,7 @@
   "found": "2026-11-19",
   "students": 88,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "nueva-granada-escuela-plaza-sesamo",
@@ -633055,7 +633058,7 @@
   "found": "2026-11-19",
   "students": 83,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "hatonuevo-jardin-infantil-mis-pequenos-genios",
@@ -634287,7 +634290,7 @@
   "found": "2026-11-19",
   "students": 61,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "tena-jardin-infantil-edificando-suenos",
@@ -635149,7 +635152,7 @@
   "found": "2026-11-19",
   "students": 7,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "puerto-colombia-colegio-la-sabiduria",
@@ -636180,7 +636183,7 @@
   "found": "2026-11-19",
   "students": 170,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "baranoa-centro-educativo-salesiano-de-baranoa",
@@ -636332,7 +636335,7 @@
   "found": "2026-11-19",
   "students": 394,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "santa-rosa-de-cabal-liceo-campestre-san-jose",
@@ -637085,7 +637088,7 @@
   "found": "2026-11-19",
   "students": 331,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "tona-colegio-adventista-los-andes",
@@ -637161,7 +637164,7 @@
   "found": "2026-11-19",
   "students": 135,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "simijaca-instituto-rafael-pombo",
@@ -637357,7 +637360,7 @@
   "found": "2026-11-19",
   "students": 303,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "nobsa-colegio-nuestra-senora-de-belencito",
@@ -637846,7 +637849,7 @@
   "found": "2026-11-19",
   "students": 111,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "pamplona-jardin-infantil-mis-primeros-pasitos",
@@ -638899,7 +638902,7 @@
   "found": "2026-11-19",
   "students": 180,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "soledad-colegio-beato-mariano-de-jesus-eusse",
@@ -638971,7 +638974,7 @@
   "found": "2026-11-19",
   "students": 71,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "malambo-centro-educativo-jorge-washigton",
@@ -639943,7 +639946,7 @@
   "found": "2026-11-19",
   "students": 235,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "soacha-cencosistemas-soacha",
@@ -641032,7 +641035,7 @@
   "found": "2026-11-19",
   "students": 350,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "dolores-instituto-de-educacion-formal-cecontec-dolores",
@@ -644983,7 +644986,7 @@
   "found": "2026-11-19",
   "students": 53,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "el-copey-institucion-educativa-cima-del-norte",
@@ -647361,7 +647364,7 @@
   "found": "2026-11-19",
   "students": 5,
   "approx": "1km",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "guacari-instituto-comercial-juan-pablo-ii",
@@ -649232,7 +649235,7 @@
   "found": "2026-11-19",
   "students": 2672,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "san-antonio-jardin-psicopedagogico-starkids",
@@ -649438,7 +649441,9 @@
   "found": "2026-11-19",
   "students": 286,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-11-21",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "san-martin-colegio-cervantes-saavedra",
@@ -650102,7 +650107,7 @@
   "found": "2026-11-19",
   "students": 27,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "la-primavera-centro-educativo-juan-sebastian",
@@ -651056,7 +651061,7 @@
   "found": "2026-11-19",
   "students": 69,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "soledad-instituto-educativo-y-pedagogico-del-atlantico-antiguo-centro-educativ",
@@ -651333,7 +651338,7 @@
   "found": "2026-11-19",
   "students": 55,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "la-calera-jardin-infantil-platero-y-yo",
@@ -651743,7 +651748,7 @@
   "found": "2026-11-19",
   "students": 152,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "dosquebradas-jardin-infantil-suenos-de-colores",
@@ -652058,7 +652063,9 @@
   "found": "2026-11-19",
   "students": 105,
   "approx": "ciudad",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-11-21",
+  "img": "https://moriah.edu.co/wp-content/uploads/2025/01/cropped-GIMNASIO-MORIAH-LETRAS-png.png",
+  "webAt": "2026-12-05"
  },
  {
   "id": "espinal-instituto-ana-ruth-salazar",
@@ -1204784,7 +1204791,7 @@
    "1174275",
    "1172204"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "trujillo-iep-teresa-de-los-angeles",
@@ -1218325,7 +1218332,7 @@
    "1225101",
    "1225069"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "chimbote-iep-san-pablo",
@@ -1260360,7 +1260367,7 @@
    "0844977",
    "0893628"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "tacna-iep-pulgarcito",
@@ -1260545,7 +1260552,7 @@
    "3023918",
    "3023900"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "chimbote-iep-santa-ursula",
@@ -1269015,7 +1269022,7 @@
    "0324566",
    "1057298"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "nuevo-chimbote-iep-jesus-maestro",
@@ -1303400,7 +1303407,7 @@
    "1099092",
    "0466193"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "lima-iep-mater-admirabilis",
@@ -1303524,7 +1303531,7 @@
    "1082957",
    "1667310"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "tarapoto-iep-crecer",
@@ -1303606,7 +1303613,7 @@
    "1541903",
    "1541895"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "lima-america-international-school",
@@ -1310578,7 +1310585,7 @@
    "1323856",
    "1062314"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "trujillo-iep-la-asuncion",
@@ -1310608,7 +1310615,7 @@
    "0396507",
    "1171727"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "trujillo-iep-marcelino-champagnat",
@@ -1310699,7 +1310706,7 @@
    "1423177",
    "1734490"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "nuevo-chimbote-iep-mi-mundo-feliz",
@@ -1325462,7 +1325469,7 @@
    "0883033",
    "0880492"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "lima-bilingue-america-school",
@@ -1344299,7 +1344306,7 @@
   "src": "ESCALE MINEDU",
   "code": "1639699",
   "found": "2026-11-19",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "tumbes-iep-cristo-rey",
@@ -1344352,7 +1344359,7 @@
   "src": "ESCALE MINEDU",
   "code": "1661453",
   "found": "2026-11-19",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "tumbes-iep-jesus-es-mi-rey",
@@ -1344427,7 +1344434,7 @@
   "src": "ESCALE MINEDU",
   "code": "1057298",
   "found": "2026-11-19",
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "ayacucho-iep-caritas-felices",
@@ -1408770,7 +1408777,7 @@
    "3026978",
    "3050374"
   ],
-  "imgTry": "2026-11-21"
+  "imgTry": "2026-12-05"
  },
  {
   "id": "caraz-iep-nuestra-senora-de-guadalupe",
@@ -1467844,5 +1467851,873 @@
   "src": "osm",
   "osm": "r20137577",
   "found": "2026-12-04"
+ },
+ {
+  "id": "paso-de-los-libres-instituto-nino-jesus",
+  "name": "Instituto Niño Jesús",
+  "city": "Paso de los Libres",
+  "country": "Argentina",
+  "lat": -29.713142,
+  "lng": -57.086988,
+  "addr": "General Madariaga 859",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n6203451388",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "paso-de-los-libres-escuela-privada-primaria-bilingue-horizonte",
+  "name": "Escuela Privada Primaria Bilingue Horizonte",
+  "city": "Paso de los Libres",
+  "country": "Argentina",
+  "lat": -29.711666,
+  "lng": -57.090715,
+  "addr": "Coronel López 1105",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Bilingüe o internacional",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n6203934022",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "paso-de-los-libres-escuela-isondu",
+  "name": "Escuela Isondu",
+  "city": "Paso de los Libres",
+  "country": "Argentina",
+  "lat": -29.710987,
+  "lng": -57.091918,
+  "addr": "Brasil 1364",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n6203934294",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "paso-de-los-libres-colegio-secundario-san-jorge",
+  "name": "Colegio Secundario San Jorge",
+  "city": "Paso de los Libres",
+  "country": "Argentina",
+  "lat": -29.708041,
+  "lng": -57.089965,
+  "addr": "General Madariaga 1350",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n9810037034",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "paso-de-los-libres-colegio-san-jose",
+  "name": "Colegio San José",
+  "city": "Paso de los Libres",
+  "country": "Argentina",
+  "lat": -29.720032,
+  "lng": -57.090101,
+  "addr": "Maestro Melogno",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w123391329",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tizayuca-colegio-de-estudios-cientificos-y-tecnologicos-del-estado-de-hidalgo-p",
+  "name": "Colegio de Estudios Cientificos y Tecnologicos del Estado de Hidalgo Plantel Tizayuca",
+  "city": "Tizayuca",
+  "country": "México",
+  "lat": 19.82242,
+  "lng": -98.978705,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w611923213",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "gualeguay-san-juan-bosco-35",
+  "name": "San juan Bosco 35",
+  "city": "Gualeguay",
+  "country": "Argentina",
+  "lat": -33.148396,
+  "lng": -59.311711,
+  "addr": "Primer Entrerriano 60",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n3741746474",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "gualeguay-escuela-especial-3-lucecitas",
+  "name": "Escuela Especial 3 Lucecitas",
+  "city": "Gualeguay",
+  "country": "Argentina",
+  "lat": -33.148492,
+  "lng": -59.316445,
+  "addr": "Salta",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n9085276583",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "gualeguay-colegio-san-jose",
+  "name": "Colegio San José",
+  "city": "Gualeguay",
+  "country": "Argentina",
+  "lat": -33.141469,
+  "lng": -59.313791,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n9681344781",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "chulucanas-universidad-catolica-sedes-sapientiae-filial-chulucanas",
+  "name": "Universidad Catolica Sedes Sapientiae- Filial Chulucanas",
+  "city": "Chulucanas",
+  "country": "Perú",
+  "lat": -5.131331,
+  "lng": -80.173688,
+  "addr": "Carretera km 50 a Chulucanas cerca al cruce Huápalas",
+  "phone": "+51994619831",
+  "web": "https://www.ucss.edu.pe/chulucanas",
+  "email": "informeschulucanas@ucss.edu.pe",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11697425315",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "chulucanas-colegio-agropecuario-33-amauta",
+  "name": "Colegio Agropecuario 33 Amauta",
+  "city": "Chulucanas",
+  "country": "Perú",
+  "lat": -5.108933,
+  "lng": -80.170229,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w484321092",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "constanza-colegio-alegria",
+  "name": "Colegio Alegria",
+  "city": "Constanza",
+  "country": "República Dominicana",
+  "lat": 18.901962,
+  "lng": -70.743832,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1837197372",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "constanza-liceo-gaston-fernando-deligne",
+  "name": "Liceo Gastón Fernando Deligne",
+  "city": "Constanza",
+  "country": "República Dominicana",
+  "lat": 18.907484,
+  "lng": -70.745599,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w172875704",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "constanza-colegio-nuestra-sra-del-valle",
+  "name": "Colegio Nuestra Sra. del Valle",
+  "city": "Constanza",
+  "country": "República Dominicana",
+  "lat": 18.905652,
+  "lng": -70.746924,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w173877917",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-complejo-educativo-sagrada-familia",
+  "name": "Complejo Educativo Sagrada Familia",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.599208,
+  "lng": -54.56779,
+  "addr": "Julio Paulino Amarante 102",
+  "phone": "+54 3757 422254",
+  "web": "https://institutosagradafamilia.edu.ar/",
+  "email": "caliguazu@yahoo.com.ar",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5078009194",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-colegio-angloamericano-argentino",
+  "name": "Colegio Angloamericano Argentino",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.603237,
+  "lng": -54.570579,
+  "addr": "Avenida Victoria Aguirre",
+  "phone": "+54 3757 424150",
+  "web": "",
+  "email": "argentinoamericano@arnetbiz.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5353549747",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-crecer",
+  "name": "Crecer",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.595031,
+  "lng": -54.568704,
+  "addr": "Av San Lorenzo 86 Villa 14 Entre Beltran Y Cordoba",
+  "phone": "+54 3757 420669",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5353549810",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-argentino-de-estudios-superiores",
+  "name": "Instituto Argentino De Estudios Superiores",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.598274,
+  "lng": -54.567881,
+  "addr": "Avenida Guaraní 138",
+  "phone": "+54 3757 423186",
+  "web": "",
+  "email": "iaesiguazu@gmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5353549811",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-san-lucas",
+  "name": "Instituto San Lucas",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.60336,
+  "lng": -54.572699,
+  "addr": "Los Cedros 78",
+  "phone": "+54 3757 422268",
+  "web": "https://www.institutosanlucas.com",
+  "email": "institutosanlucas@yahoo.com.ar",
+  "levels": [
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5509637023",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-mariano-w-pachecoy",
+  "name": "Instituto Mariano W. Pachecoy",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.603312,
+  "lng": -54.572806,
+  "addr": "Los Cedros 78",
+  "phone": "+54 3757 422268",
+  "web": "https://www.impiguazu.com",
+  "email": "ini.marianopachecoy@gmail.com",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5509637024",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-esperanza",
+  "name": "Instituto Esperanza",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.618771,
+  "lng": -54.5775,
+  "addr": "Avenida Papa Francisco",
+  "phone": "+54 3757 420147",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5523617741",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-tecnologico-iguazu",
+  "name": "Instituto Tecnológico Iguazú",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.614288,
+  "lng": -54.558298,
+  "addr": "R. Nac.12- Km. 3 1/2  600 Has. Automovil Club Argentino",
+  "phone": "+54 3757 423 679",
+  "web": "https://www.iteciguazu.edu.ar/",
+  "email": "iteciguazu@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n6879906596",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instrituto-primario-901-nuestra-senora-del-carmen-parroquial",
+  "name": "Instrituto Primario 901 Nuestra Señora del Carmen \"Parroquial\"",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.595865,
+  "lng": -54.577124,
+  "addr": "Avenida Victoria Aguirre 180",
+  "phone": "+54 3757 420702",
+  "web": "",
+  "email": "nsc109001@yahoo.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n8567803074",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-centro-integral-ceo",
+  "name": "Instituto Centro Integral Ceo",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.598193,
+  "lng": -54.581776,
+  "addr": "Avenida 9 de Julio 85",
+  "phone": "+54 9 376 437 7578",
+  "web": "",
+  "email": "horaciog2@hotmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n9626086672",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-san-francisco-de-asis",
+  "name": "Instituto San Francisco de Asís",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.605837,
+  "lng": -54.584332,
+  "addr": "Timbó 490",
+  "phone": "",
+  "web": "",
+  "email": "rayuelaigr@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n11837665942",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-iguazu-instituto-nuestra-senora-de-belen",
+  "name": "Instituto Nuestra Señora de Belén",
+  "city": "Puerto Iguazú",
+  "country": "Argentina",
+  "lat": -25.61454,
+  "lng": -54.582287,
+  "addr": "Rosario Vera Peñaloza y Pancho Ramírez",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12830263025",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-centro-educativo-almapoket-sede-el-comfuso",
+  "name": "Centro educativo Almapoket sede El  Comfuso",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.853569,
+  "lng": -72.832176,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4912812127",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-instituto-educativo-ernesto-parodi-medina",
+  "name": "Instituto Educativo Ernesto Parodi Medina",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.882145,
+  "lng": -72.8465,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "I_EPM@yahoo.es",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4915060629",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-institucion-educativa-cetsca-educacion-formal-para-jovenes-y-adultos",
+  "name": "Institución Educativa Cetsca Educación Formal Para Jovenes y Adultos",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.896052,
+  "lng": -72.852392,
+  "addr": "",
+  "phone": "+57 314 5591147",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487353310",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-institucion-educativa-formal-para-jovenes-y-adultos-inteco-sas",
+  "name": "Institución Educativa Formal Para Jovenes y Adultos Inteco Sas",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.888848,
+  "lng": -72.847352,
+  "addr": "",
+  "phone": "316705570",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487353311",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-centro-educativo-pequenin",
+  "name": "Centro Educativo Pequeñin",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.88422,
+  "lng": -72.856359,
+  "addr": "",
+  "phone": "+57 317 4240537",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369223",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-centro-educativo-el-castillo-del-saber-sas",
+  "name": "Centro Educativo El Castillo del Saber Sas",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.887583,
+  "lng": -72.859324,
+  "addr": "",
+  "phone": "+57 318 7956873",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369224",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-jardin-infantil-mafalda-y-sus-amigos",
+  "name": "Jardín Infantil Mafalda y Sus Amigos",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.891568,
+  "lng": -72.863343,
+  "addr": "",
+  "phone": "+57 301 4185072",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369225",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-jardin-infantil-nva-personita",
+  "name": "Jardin Infantil Nva Personita",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.890843,
+  "lng": -72.856017,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369226",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-jardin-infantil-travesuras",
+  "name": "Jardín Infantil Travesuras",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.882534,
+  "lng": -72.855993,
+  "addr": "",
+  "phone": "+57 605 7755250",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369227",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "fonseca-jardin-infantil-y-guard-pequenos-gigantes",
+  "name": "Jardín Infantil y Guard Pequenos Gigantes",
+  "city": "Fonseca",
+  "country": "Colombia",
+  "lat": 10.886099,
+  "lng": -72.858674,
+  "addr": "",
+  "phone": "+57 605 7755835",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369230",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "barbosa-centro-educativo-pequenos-lideres",
+  "name": "Centro Educativo Pequeños Lideres",
+  "city": "Barbosa",
+  "country": "Colombia",
+  "lat": 6.435733,
+  "lng": -75.333462,
+  "addr": "",
+  "phone": "+57 604 4062065",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369957",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "barbosa-colegio-cooperativa-simon-bolivar",
+  "name": "Colegio Cooperativa Simon Bolívar",
+  "city": "Barbosa",
+  "country": "Colombia",
+  "lat": 6.43621,
+  "lng": -75.329475,
+  "addr": "",
+  "phone": "+57 604 4063026",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369958",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "barbosa-corporacion-educ-ferrini-corferrini",
+  "name": "Corporación Educ Ferrini Corferrini",
+  "city": "Barbosa",
+  "country": "Colombia",
+  "lat": 6.439444,
+  "lng": -75.346389,
+  "addr": "",
+  "phone": "+57 604 4063766",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369959",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "igualada-escola-auria",
+  "name": "Escola Àuria",
+  "city": "Igualada",
+  "country": "España",
+  "lat": 41.582224,
+  "lng": 1.610664,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w949830542",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "igualada-academia-igualada",
+  "name": "Acadèmia Igualada",
+  "city": "Igualada",
+  "country": "España",
+  "lat": 41.584296,
+  "lng": 1.624594,
+  "addr": "Carrer de Sant Josep 110-112",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "r20426630",
+  "found": "2026-12-05"
  }
 ]
