@@ -493089,7 +493089,8 @@
   "code": "466001005358",
   "found": "2026-11-19",
   "students": 662,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-del-sagrado-corazon-de-jesus-bethlemitas",
@@ -493116,7 +493117,8 @@
   "code": "311001004706",
   "found": "2026-11-19",
   "students": 234,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-escuela-pedagogica-experimental",
@@ -493142,7 +493144,9 @@
   "code": "311001032246",
   "found": "2026-11-19",
   "students": 234,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-instituto-alvaro-mutis",
@@ -493168,7 +493172,8 @@
   "code": "311001042829",
   "found": "2026-11-19",
   "students": 235,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "cali-colegio-francisco-eladio-ramirez",
@@ -493221,7 +493226,10 @@
   "code": "366001006686",
   "found": "2026-11-19",
   "students": 666,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://liceotallersanmiguel.edu.co/es/dominios/liceotallersanmiguel.edu.co/upload/caratula.jpg?v1",
+  "whatsapp": "+573187759173",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-vernot-school",
@@ -493247,7 +493255,9 @@
   "code": "376001028685",
   "found": "2026-11-19",
   "students": 239,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://vernotschool.edu.co/wp-content/uploads/2023/03/cropped-favicon.jpg",
+  "webAt": "2026-12-05"
  },
  {
   "id": "manizales-instituto-tecnico-san-rafael",
@@ -493274,7 +493284,9 @@
   "code": "317001000318",
   "found": "2026-11-19",
   "students": 878,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-colegio-parroquial-san-joaquin",
@@ -493327,7 +493339,9 @@
   "code": "311001087253",
   "found": "2026-11-19",
   "students": 239,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "medellin-colegio-el-hogar-de-su-nino",
@@ -493353,7 +493367,9 @@
   "code": "305001005893",
   "found": "2026-11-19",
   "students": 237,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-instituto-moderno-desepaz",
@@ -493431,7 +493447,8 @@
   "code": "376001003526",
   "found": "2026-11-19",
   "students": 229,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "medellin-instituto-musical-diego-echavarria",
@@ -493457,7 +493474,9 @@
   "code": "305001006831",
   "found": "2026-11-19",
   "students": 227,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-la-cuspide",
@@ -493483,7 +493502,8 @@
   "code": "311848003111",
   "found": "2026-11-19",
   "students": 230,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "manizales-liceo-arquidiocesano-de-nuestra-senora",
@@ -493509,7 +493529,8 @@
   "code": "317001001861",
   "found": "2026-11-19",
   "students": 830,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-san-bonifacio",
@@ -493588,7 +493609,9 @@
   "code": "308001000076",
   "found": "2026-11-19",
   "students": 223,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-liceo-cultural-mosquera",
@@ -493641,7 +493664,8 @@
   "code": "376001041018",
   "found": "2026-11-19",
   "students": 215,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-kaipore-centro-de-desarrollo-temprano",
@@ -493667,7 +493691,8 @@
   "code": "311001100233",
   "found": "2026-11-19",
   "students": 218,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "cali-colegio-parroquial-san-juan-bautista",
@@ -493720,7 +493745,10 @@
   "code": "311001029474",
   "found": "2026-11-19",
   "students": 215,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://colegionai.edu.co/wp-content/uploads/2022/06/Logohorizontal.png",
+  "whatsapp": "+3007088516",
+  "webAt": "2026-12-05"
  },
  {
   "id": "maicao-liceo-comercial-del-caribe",
@@ -493746,7 +493774,8 @@
   "code": "344430001176",
   "found": "2026-11-19",
   "students": 736,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "cali-colegio-los-andes",
@@ -493798,7 +493827,9 @@
   "code": "311001034362",
   "found": "2026-11-19",
   "students": 212,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-colombo-andino",
@@ -493824,7 +493855,8 @@
   "code": "311001000158",
   "found": "2026-11-19",
   "students": 209,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-gimnasio-la-salette",
@@ -493850,7 +493882,10 @@
   "code": "311001000263",
   "found": "2026-11-19",
   "students": 206,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573177077154",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-colegio-tecnico-maria-elvinia",
@@ -493929,7 +493964,9 @@
   "code": "311001025894",
   "found": "2026-11-19",
   "students": 206,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-centro-educativo-etievan-colegio-encuentros",
@@ -493955,7 +493992,10 @@
   "code": "376001011421",
   "found": "2026-11-19",
   "students": 207,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573113103288",
+  "webAt": "2026-12-05"
  },
  {
   "id": "medellin-colegio-nuestra-senora-de-lourdes",
@@ -494007,7 +494047,9 @@
   "code": "376001024612",
   "found": "2026-11-19",
   "students": 206,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cucuta-instituto-bilingue-londres",
@@ -494217,7 +494259,8 @@
   "code": "311001020159",
   "found": "2026-11-19",
   "students": 193,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "barranquilla-colegio-comunal-mixto",
@@ -494400,7 +494443,10 @@
   "code": "376001000519",
   "found": "2026-11-19",
   "students": 188,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://static.wixstatic.com/media/1bf8c6_163863069e2649f88816f566b49f0f7f%7Emv2_d_1422_1411_s_2.png/v1/fit/w_2500,h_1330,al_c/1bf8c6_163863069e2649f88816f566b49f0f7f%7Emv2_d_1422_1411_s_2.png",
+  "whatsapp": "+573216435588",
+  "webAt": "2026-12-05"
  },
  {
   "id": "santa-marta-colegio-cristiano-integral",
@@ -494426,7 +494472,8 @@
   "code": "347001051610",
   "found": "2026-11-19",
   "students": 185,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "cartagena-de-indias-instituto-colombo-holandes",
@@ -494478,7 +494525,8 @@
   "code": "311001094683",
   "found": "2026-11-19",
   "students": 183,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "cali-colegio-leonistico-la-merced",
@@ -494530,7 +494578,10 @@
   "code": "311001099723",
   "found": "2026-11-19",
   "students": 181,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://mireino.edu.co/wp-content/uploads/2026/04/Rank-Math-mireino.jpg",
+  "whatsapp": "+573168259823",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-liceo-pedagogico-nuestra-senora-de-la-sabiduria",
@@ -494634,7 +494685,10 @@
   "code": "313001030025",
   "found": "2026-11-19",
   "students": 244,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.gimnasiohowardgardner.com/img/og-compartir.jpg",
+  "whatsapp": "+573008052043",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-colegio-bilingue-del-sagrado-corazon-de-jesus-valle-del-lili",
@@ -494688,7 +494742,9 @@
   "code": "311001076758",
   "found": "2026-11-19",
   "students": 179,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-instituto-copesal",
@@ -494714,7 +494770,9 @@
   "code": "311001088047",
   "found": "2026-11-19",
   "students": 179,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfOKmKMDrSq1DXyc6Hiy-LX8imKgAdESDQ0gN3nAwLWgneT9orCCzXJoRsJPdaNDKEovSl5leDsnRgYAIeFIRrhicptWEzCMQ-tEWBerBLOdPckdh3q6izY48g4YiJIaSoOpXjQ_97mVtEinjXSAdwi8aEBr4qE=w16383",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cucuta-colegio-santo-angel-de-la-guarda",
@@ -494820,7 +494878,9 @@
   "code": "305001025606",
   "found": "2026-11-19",
   "students": 1000,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://cibercolegioucn.edu.co/wp-content/uploads/2026/08/oferta-jovenes-y-adultos.png",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-colegio-monterrosales-ciclos",
@@ -494846,7 +494906,9 @@
   "code": "311001109664",
   "found": "2026-11-19",
   "students": 178,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "barrancabermeja-unid-pedagogica-bilingue-pierre-de-fermat",
@@ -494926,7 +494988,10 @@
   "code": "411001105558",
   "found": "2026-11-19",
   "students": 172,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://jardininfantilelgatoconbotas.com/wp-content/uploads/2026/08/DSC-0530-e1794665872431.webp",
+  "whatsapp": "+573144588756",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-liceo-porvenir",
@@ -495214,7 +495279,8 @@
   "code": "311001109516",
   "found": "2026-11-19",
   "students": 169,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-psicopedagogico-suba",
@@ -495292,7 +495358,9 @@
   "code": "311769000548",
   "found": "2026-11-19",
   "students": 164,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://gimportillo.com/wp-content/uploads/2024/12/cropped-LOGO-PORTILLO2.png",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cucuta-colegio-cooperativo-san-jose-de-peralta",
@@ -495555,7 +495623,8 @@
   "code": "311001000352",
   "found": "2026-11-19",
   "students": 156,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-centro-comercial-de-educacion-media-margarita-bosco",
@@ -495633,7 +495702,9 @@
   "code": "311001088764",
   "found": "2026-11-19",
   "students": 156,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-liceo-rodrigo-arenas-betancourt",
@@ -495738,7 +495809,9 @@
   "code": "317001001632",
   "found": "2026-11-19",
   "students": 569,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-gimnasio-los-robles",
@@ -495764,7 +495837,9 @@
   "code": "311769001897",
   "found": "2026-11-19",
   "students": 154,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-colegio-eucaristico-mercedario",
@@ -496000,7 +496075,9 @@
   "code": "376001000314",
   "found": "2026-11-19",
   "students": 845,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://colegiosarquidiocesanos.edu.co/logos/logo-colegios-horizontal.png",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cartagena-de-indias-instituto-san-isidro-labrador",
@@ -496079,7 +496156,8 @@
   "code": "376001030141",
   "found": "2026-11-19",
   "students": 148,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "medellin-colegio-campestre-manzanares",
@@ -496105,7 +496183,10 @@
   "code": "305001013195",
   "found": "2026-11-19",
   "students": 150,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573052302756",
+  "webAt": "2026-12-05"
  },
  {
   "id": "pereira-colegio-saint-andrews",
@@ -496131,7 +496212,9 @@
   "code": "366001006112",
   "found": "2026-11-19",
   "students": 412,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.saintandrews.edu.co/wp-content/uploads/pagianweb-scaled-e1750264793754.png",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-liceo-santa-ines-andes",
@@ -496315,7 +496398,8 @@
   "code": "311001039984",
   "found": "2026-11-19",
   "students": 142,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "barranquilla-colegio-nuestra-senora-del-buen-consejo",
@@ -496498,7 +496582,10 @@
   "code": "311001109753",
   "found": "2026-11-19",
   "students": 142,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://static.wixstatic.com/media/f0ea70_5e88cdaca35245b0852a140e4333a711%7Emv2.jpeg/v1/fit/w_2500,h_1330,al_c/f0ea70_5e88cdaca35245b0852a140e4333a711%7Emv2.jpeg",
+  "whatsapp": "+573017124020",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-colegio-calasanz-la-esmeralda-escolapias",
@@ -496550,7 +496637,10 @@
   "code": "366001003334",
   "found": "2026-11-19",
   "students": 384,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573135719663",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cartagena-de-indias-corporacion-colegio-latinoamericano",
@@ -496760,7 +496850,10 @@
   "code": "366001000688",
   "found": "2026-11-19",
   "students": 376,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573206924619",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-liceo-mixto-la-milagrosa",
@@ -496865,7 +496958,9 @@
   "code": "376001005944",
   "found": "2026-11-19",
   "students": 129,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-05"
  },
  {
   "id": "cali-colegio-dante-alighieri",
@@ -496969,7 +497064,10 @@
   "code": "311001094357",
   "found": "2026-11-19",
   "students": 126,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://gimnasiosantanadelnorte.edu.co/wp-content/uploads/cc-1.jpg",
+  "whatsapp": "+573144911034",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-centro-de-ensenanza-media-comercial-nuestra-senora-del-carmen",
@@ -497126,7 +497224,8 @@
   "code": "311001087725",
   "found": "2026-11-19",
   "students": 120,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "barranquilla-colegio-para-el-desarrollo-integral-glenn-doman",
@@ -497283,7 +497382,9 @@
   "code": "305001016275",
   "found": "2026-11-19",
   "students": 117,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://cgtr.edu.co/wp-content/uploads/2024/04/cropped-logo-colegio-preescolar-basica-media-principal-amarillo.png",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-colegio-integrado-eduardo-caballero-calderon",
@@ -497494,7 +497595,8 @@
   "code": "311769000980",
   "found": "2026-11-19",
   "students": 112,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "cali-colegio-academico-el-poblado",
@@ -497729,7 +497831,10 @@
   "code": "317001001209",
   "found": "2026-11-19",
   "students": 404,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573137671637",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-liceo-manantial-de-vida-eterna",
@@ -497886,7 +497991,10 @@
   "code": "311001107271",
   "found": "2026-11-19",
   "students": 109,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+3108623355",
+  "webAt": "2026-12-05"
  },
  {
   "id": "bogota-liceo-avenida-las-americas",
@@ -497938,7 +498046,8 @@
   "code": "350001002571",
   "found": "2026-11-19",
   "students": 104,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-psicopedagogico-la-acacia",
@@ -498147,7 +498256,8 @@
   "code": "376001014048",
   "found": "2026-11-19",
   "students": 102,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-05"
  },
  {
   "id": "bogota-colegio-jonathan-swift",
@@ -598514,7 +598624,8 @@
   "code": "305887001788",
   "found": "2026-11-19",
   "students": 351,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12487370016"
  },
  {
   "id": "soacha-colegio-nueva-andalucia",
@@ -601341,7 +601452,8 @@
   "code": "319573000249",
   "found": "2026-11-19",
   "students": 239,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12485246739"
  },
  {
   "id": "buenaventura-liceo-rafael-nunez",
@@ -610423,7 +610535,8 @@
   "code": "319573000397",
   "found": "2026-11-19",
   "students": 156,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12485246736"
  },
  {
   "id": "el-copey-gimnasio-moderno-campestre",
@@ -623055,7 +623168,7 @@
   "lng": -72.08,
   "addr": "Carrera 12 # 12-31, Manacacias",
   "phone": "+57 311 494 2818",
-  "web": "",
+  "web": "https://sjbosco.edu.co/",
   "email": "williamfer2629@gmail.com",
   "levels": [],
   "opp": [
@@ -623067,7 +623180,8 @@
   "code": "350568800169",
   "found": "2026-11-19",
   "students": 309,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12479786519"
  },
  {
   "id": "palmira-jardin-infantil-suenos-de-dios",
@@ -634547,7 +634661,7 @@
   "lat": 4.31,
   "lng": -72.08,
   "addr": "Carrera 11 # 8-48, Centro",
-  "phone": "",
+  "phone": "+57 608 6460280",
   "web": "",
   "email": "colg_narino1965@outlook.es",
   "levels": [
@@ -634562,7 +634676,8 @@
   "code": "350568000294",
   "found": "2026-11-19",
   "students": 230,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n8723572103"
  },
  {
   "id": "sabana-de-torres-colegio-de-las-americas",
@@ -635349,7 +635464,8 @@
   "code": "319573000371",
   "found": "2026-11-19",
   "students": 41,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "osm": "w1524635349"
  },
  {
   "id": "san-jose-de-ure-liceo-luz-y-vida",
@@ -640205,7 +640321,8 @@
   "code": "350568800526",
   "found": "2026-11-19",
   "students": 207,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "osm": "n12479786906"
  },
  {
   "id": "gachancipa-colegio-san-bartolome-apostol",
@@ -647218,7 +647335,7 @@
   "lat": 4.31,
   "lng": -72.08,
   "addr": "Calle 13 # 07-93, Barrio Galan",
-  "phone": "",
+  "phone": "+57 313 3407773",
   "web": "",
   "email": "aabella16@gmail.com",
   "levels": [],
@@ -647230,7 +647347,8 @@
   "code": "350568800151",
   "found": "2026-11-19",
   "students": 143,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12479787345"
  },
  {
   "id": "madrid-liceo-moderno-constructores-de-paz",
@@ -1469670,5 +1469788,733 @@
   "src": "osm",
   "osm": "w491476892",
   "found": "2026-12-05"
+ },
+ {
+  "id": "tristan-suarez-colegio-latinoamericano-runachay",
+  "name": "Colegio Latinoamericano Runachay",
+  "city": "Tristán Suárez",
+  "country": "Argentina",
+  "lat": -34.890102,
+  "lng": -58.562304,
+  "addr": "Doctor Gómez 246",
+  "phone": "+54 011 4386-3389",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3879131334",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tristan-suarez-colegio",
+  "name": "Colegio",
+  "city": "Tristán Suárez",
+  "country": "Argentina",
+  "lat": -34.894717,
+  "lng": -58.570135,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3879131335",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tristan-suarez-instituto",
+  "name": "Instituto",
+  "city": "Tristán Suárez",
+  "country": "Argentina",
+  "lat": -34.891344,
+  "lng": -58.564912,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3879131342",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tristan-suarez-colegio-latinoamericano-secundario",
+  "name": "Colegio Latinoamericano Secundario",
+  "city": "Tristán Suárez",
+  "country": "Argentina",
+  "lat": -34.890228,
+  "lng": -58.562142,
+  "addr": "Doctor Gómez 254",
+  "phone": "+54 011 4386-3389",
+  "web": "",
+  "email": "clascolegiosecundario2015@hotmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n9800943733",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "tristan-suarez-south-creek-school",
+  "name": "South Creek School",
+  "city": "Tristán Suárez",
+  "country": "Argentina",
+  "lat": -34.896081,
+  "lng": -58.524092,
+  "addr": "Los Robles 5901",
+  "phone": "+5491165943073",
+  "web": "https://southcreekschool.com/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1565332325",
+  "found": "2026-12-05",
+  "img": "",
+  "whatsapp": "+5491165943073",
+  "webAt": "2026-12-05"
+ },
+ {
+  "id": "puerto-libertador-institucion-doc-la-esperanza",
+  "name": "Institución Doc La Esperanza",
+  "city": "Puerto Libertador",
+  "country": "Colombia",
+  "lat": 7.893121,
+  "lng": -75.670585,
+  "addr": "",
+  "phone": "+57 604 7725083",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487369386",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "canuelas-instituto-modelo-de-educacion-integral",
+  "name": "Instituto Modelo De Educación Integral",
+  "city": "Cañuelas",
+  "country": "Argentina",
+  "lat": -35.051215,
+  "lng": -58.767413,
+  "addr": "Hipólito Yrigoyen 418",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n3688636304",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "canuelas-centro-educativo-jacaranda",
+  "name": "Centro Educativo Jacaranda",
+  "city": "Cañuelas",
+  "country": "Argentina",
+  "lat": -35.057403,
+  "lng": -58.759715,
+  "addr": "Basavilbaso 408",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5754782390",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "canuelas-colegio-santa-maria",
+  "name": "Colegio Santa Maria",
+  "city": "Cañuelas",
+  "country": "Argentina",
+  "lat": -35.05911,
+  "lng": -58.748198,
+  "addr": "General Mosconi 255",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5755000049",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "canuelas-uces-canuelas",
+  "name": "Uces - Cañuelas",
+  "city": "Cañuelas",
+  "country": "Argentina",
+  "lat": -35.048058,
+  "lng": -58.761807,
+  "addr": "San Vicente",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n11401070920",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-tejada-institucion-de-formacion-laboral-funidescudet",
+  "name": "Institución de Formación Laboral Funidescudet",
+  "city": "Puerto Tejada",
+  "country": "Colombia",
+  "lat": 3.231725,
+  "lng": -76.419617,
+  "addr": "",
+  "phone": "+57 602 8284770",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246732",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-tejada-gimnasio-caucano-de-bta-academico",
+  "name": "Gimnasio Caucano de Bta Academico",
+  "city": "Puerto Tejada",
+  "country": "Colombia",
+  "lat": 3.22922,
+  "lng": -76.415141,
+  "addr": "",
+  "phone": "+57 602 8281837",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246733",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-tejada-colegio-el-globito-rojo",
+  "name": "Colegio El Globito Rojo",
+  "city": "Puerto Tejada",
+  "country": "Colombia",
+  "lat": 3.229423,
+  "lng": -76.417812,
+  "addr": "",
+  "phone": "+57 602 8282811",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246734",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-tejada-centro-educativo-cent-de-educ-preesc-comun-municipal",
+  "name": "Centro Educativo Cent de Educ Preesc Comun Municipal",
+  "city": "Puerto Tejada",
+  "country": "Colombia",
+  "lat": 3.233999,
+  "lng": -76.418065,
+  "addr": "",
+  "phone": "+57 602 8281862",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246735",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-tejada-centro-educativo-adventista-bethel",
+  "name": "Centro Educativo Adventista Bethel",
+  "city": "Puerto Tejada",
+  "country": "Colombia",
+  "lat": 3.23017,
+  "lng": -76.417654,
+  "addr": "",
+  "phone": "+57 602 8281690",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246740",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-tejada-colegio-barrio-granada",
+  "name": "Colegio Barrio Granada",
+  "city": "Puerto Tejada",
+  "country": "Colombia",
+  "lat": 3.227442,
+  "lng": -76.413795,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w128429574",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-tejada-colegio-juan-ignacio",
+  "name": "Colegio Juan Ignacio",
+  "city": "Puerto Tejada",
+  "country": "Colombia",
+  "lat": 3.220792,
+  "lng": -76.44306,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w194297387",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "yarumal-ie-colegio-de-maria",
+  "name": "IE Colegio de Marìa",
+  "city": "Yarumal",
+  "country": "Colombia",
+  "lat": 6.963925,
+  "lng": -75.415915,
+  "addr": "Calle 19 #19-03, Yarumal, Antioquia",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4456794429",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "yarumal-colegio-monsenor-alfonso-uribe-jaramilloyarumal",
+  "name": "Colegio Monseñor Alfonso Uribe Jaramilloyarumal",
+  "city": "Yarumal",
+  "country": "Colombia",
+  "lat": 6.963849,
+  "lng": -75.428072,
+  "addr": "",
+  "phone": "+57 604 5699090",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487370014",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "yarumal-institucion-corp-educ-coferrini",
+  "name": "Institución Corp Educ Coferrini",
+  "city": "Yarumal",
+  "country": "Colombia",
+  "lat": 6.964218,
+  "lng": -75.416496,
+  "addr": "",
+  "phone": "+57 604 8872265",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12487370015",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-gaitan-howard-garnier-school",
+  "name": "Howard Garnier school",
+  "city": "Puerto Gaitán",
+  "country": "Colombia",
+  "lat": 4.317091,
+  "lng": -72.081622,
+  "addr": "Carrera 3 16 - 01",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10707900391",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-gaitan-colegio-jorge-eliecer-gaitan",
+  "name": "Colegio Jorge eliécer gaitán",
+  "city": "Puerto Gaitán",
+  "country": "Colombia",
+  "lat": 4.312553,
+  "lng": -72.084156,
+  "addr": "Carrera 10 13 - 01",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10719246870",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-gaitan-institucion-jorge-tadeo-lozano",
+  "name": "Institución Jorge Tadeo Lozano",
+  "city": "Puerto Gaitán",
+  "country": "Colombia",
+  "lat": 4.311386,
+  "lng": -72.085194,
+  "addr": "",
+  "phone": "+57 313 3757684",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12479786742",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-gaitan-colegio-semipresencial-santa-cruz",
+  "name": "Colegio Semipresencial Santa Cruz",
+  "city": "Puerto Gaitán",
+  "country": "Colombia",
+  "lat": 4.311377,
+  "lng": -72.082881,
+  "addr": "",
+  "phone": "+57 320 3418722",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12479786940",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-gaitan-liceo-mundo-magico",
+  "name": "Liceo Mundo Magico",
+  "city": "Puerto Gaitán",
+  "country": "Colombia",
+  "lat": 4.321175,
+  "lng": -72.08625,
+  "addr": "",
+  "phone": "+57 311 5929347",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12479787081",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "puerto-gaitan-institucion-educativa-duran-del-meta-indumeta",
+  "name": "Institución Educativa Duran del Meta Indumeta",
+  "city": "Puerto Gaitán",
+  "country": "Colombia",
+  "lat": 4.311257,
+  "lng": -72.083656,
+  "addr": "",
+  "phone": "+57 316 6349138",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12479787180",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villazon-unidad-educativa-mewing",
+  "name": "Unidad Educativa Mewing",
+  "city": "Villazón",
+  "country": "Bolivia",
+  "lat": -22.088012,
+  "lng": -65.591514,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11914857176",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villazon-unidad-educativa-ojo-de-agua",
+  "name": "Unidad Educativa Ojo de Agua",
+  "city": "Villazón",
+  "country": "Bolivia",
+  "lat": -22.091842,
+  "lng": -65.614967,
+  "addr": "Camino Villazón-Ojo de Agua",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n13733955499",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villazon-instituto-tecnologico-superior-centenario",
+  "name": "Instituto Tecnológico Superior Centenario",
+  "city": "Villazón",
+  "country": "Bolivia",
+  "lat": -22.079605,
+  "lng": -65.606292,
+  "addr": "Avenida Mariscal de Ayacucho",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1192942047",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "xicotepec-de-juarez-universidad-tecnologica-de-xicotepec-de-juarez",
+  "name": "Universidad Tecnológica de Xicotepec de Juárez",
+  "city": "Xicotepec de Juárez",
+  "country": "México",
+  "lat": 20.236872,
+  "lng": -97.957075,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w882253614",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villa-angela-unidad-educativa-de-gestion-privada-28-felix-frias",
+  "name": "Unidad Educativa de Gestión Privada 28 Félix Frías",
+  "city": "Villa Ángela",
+  "country": "Argentina",
+  "lat": -27.572085,
+  "lng": -60.723651,
+  "addr": "Av.Kennedy y Maipú",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n3819697257",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villa-angela-unidad-educativa-de-gestion-privada-23-nuestra-senora-del-perpetuo-soc",
+  "name": "Unidad Educativa De Gestion Privada 23 Nuestra Señora Del Perpetuo Socorro",
+  "city": "Villa Ángela",
+  "country": "Argentina",
+  "lat": -27.579142,
+  "lng": -60.703976,
+  "addr": "Ameghino 55",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n10296209725",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villa-angela-unidad-educativa-de-gestion-privada-29-jose-manuel-estrada",
+  "name": "Unidad Educativa de Gestión Privada 29 José Manuel Estrada",
+  "city": "Villa Ángela",
+  "country": "Argentina",
+  "lat": -27.577797,
+  "lng": -60.707991,
+  "addr": "Lisandro de la Torre 153",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n10303459361",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villa-angela-unidad-educativa-de-gestion-privada-34-instituto-adventista-villa-ange",
+  "name": "Unidad Educativa de Gestión Privada 34 Instituto Adventista Villa Ángela",
+  "city": "Villa Ángela",
+  "country": "Argentina",
+  "lat": -27.57302,
+  "lng": -60.712538,
+  "addr": "República Popular de Hungría 70",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n10307620063",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "villa-angela-unidad-educativa-de-gestion-privada-61-eben-ezer",
+  "name": "Unidad Educativa de Gestión Privada 61 Eben-Ezer",
+  "city": "Villa Ángela",
+  "country": "Argentina",
+  "lat": -27.573519,
+  "lng": -60.719581,
+  "addr": "Avenida Uruguay",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w481628685",
+  "found": "2026-12-05"
+ },
+ {
+  "id": "yerba-buena-instituto-de-ecologia-regional",
+  "name": "Instituto de Ecologia Regional",
+  "city": "Yerba Buena",
+  "country": "Argentina",
+  "lat": -26.776745,
+  "lng": -65.324985,
+  "addr": "",
+  "phone": "",
+  "web": "https://ier.conicet.gov.ar",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n6236097560",
+  "found": "2026-12-05",
+  "img": "https://ier.conicet.gov.ar/wp-content/uploads/sites/75/img_principal/ier2026julio.jpg",
+  "webAt": "2026-12-05"
  }
 ]

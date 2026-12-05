@@ -7680,7 +7680,22 @@
   "CO|n430210272": "2026-12-05T11:04:16.420Z",
   "CR|Quesada": "2026-12-05T11:04:46.760Z",
   "VE|n366595137": "2026-12-05T11:05:19.984Z",
-  "MX|Progreso": "2026-12-05T11:06:20.022Z"
+  "MX|Progreso": "2026-12-05T11:06:20.022Z",
+  "AR|Tristán Suárez": "2026-12-05T20:41:28.716Z",
+  "CO|n321626047": "2026-12-05T20:42:13.980Z",
+  "AR|Cañuelas": "2026-12-05T20:42:46.223Z",
+  "CO|n703168209": "2026-12-05T20:43:28.092Z",
+  "CO|n703182529": "2026-12-05T20:44:30.923Z",
+  "CO|n703168956": "2026-12-05T20:45:33.801Z",
+  "BO|n276957417": "2026-12-05T20:46:10.021Z",
+  "CO|n1584143606": "2026-12-05T20:47:08.101Z",
+  "MX|Xicotepec de Juárez": "2026-12-05T20:48:05.831Z",
+  "AR|Villa Ángela": "2026-12-05T20:49:00.176Z",
+  "AR|Tortuguitas": "2026-12-05T20:49:59.817Z",
+  "AR|Yerba Buena": "2026-12-05T20:50:03.663Z",
+  "AR|Maquinista Savio": "2026-12-05T20:51:07.568Z",
+  "MX|San Miguel Topilejo": "2026-12-05T20:51:10.549Z",
+  "PA|n4410707963": "2026-12-05T20:52:38.747Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7897,9 +7912,135 @@
    "n": 1,
    "at": "2026-12-05T11:03:12.865Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n356654422": {
+   "n": 1,
+   "at": "2026-12-05T20:40:46.870Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-05T20:39:30.909Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Tristán Suárez",
+     "found": 5,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "CO",
+     "city": "Puerto Libertador",
+     "found": 1,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "AR",
+     "city": "Cañuelas",
+     "found": 4,
+     "updated": 0,
+     "osm": 24
+    },
+    {
+     "cc": "CO",
+     "city": "Puerto Tejada",
+     "found": 7,
+     "updated": 3,
+     "osm": 41
+    },
+    {
+     "cc": "CO",
+     "city": "Yarumal",
+     "found": 3,
+     "updated": 1,
+     "osm": 23
+    },
+    {
+     "cc": "CO",
+     "city": "Puerto Gaitán",
+     "found": 6,
+     "updated": 6,
+     "osm": 19
+    },
+    {
+     "cc": "BO",
+     "city": "Villazón",
+     "found": 3,
+     "updated": 0,
+     "osm": 31
+    },
+    {
+     "cc": "CO",
+     "city": "Lebrija",
+     "found": 0,
+     "updated": 0,
+     "osm": 23
+    },
+    {
+     "cc": "MX",
+     "city": "Xicotepec de Juárez",
+     "found": 1,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "AR",
+     "city": "Villa Ángela",
+     "found": 5,
+     "updated": 0,
+     "osm": 23
+    },
+    {
+     "cc": "AR",
+     "city": "Tortuguitas",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    },
+    {
+     "cc": "AR",
+     "city": "Yerba Buena",
+     "found": 1,
+     "updated": 0,
+     "osm": 80
+    },
+    {
+     "cc": "AR",
+     "city": "Maquinista Savio",
+     "found": 0,
+     "updated": 0,
+     "osm": 46
+    },
+    {
+     "cc": "MX",
+     "city": "San Miguel Topilejo",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "PA",
+     "city": "Arraiján",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    }
+   ],
+   "added": 36,
+   "enriched": 0,
+   "photos": 16,
+   "contacts": 16,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CO|n356654422: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.5,
+   "total": 62588
+  },
   {
    "at": "2026-12-05T10:52:33.049Z",
    "cities": [
@@ -9899,55 +10040,6 @@
    ],
    "minutes": 19.3,
    "total": 61851
-  },
-  {
-   "at": "2026-11-19T23:05:58.912Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Mocoa",
-     "found": 4,
-     "updated": 3,
-     "osm": 35
-    },
-    {
-     "cc": "AR",
-     "city": "Caleta Olivia",
-     "found": 6,
-     "updated": 0,
-     "osm": 41
-    },
-    {
-     "cc": "MX",
-     "city": "Huajuapan",
-     "found": 2,
-     "updated": 0,
-     "osm": 24
-    },
-    {
-     "cc": "AR",
-     "city": "Mercedes",
-     "found": 6,
-     "updated": 0,
-     "osm": 42
-    },
-    {
-     "cc": "CO",
-     "city": "San Gil",
-     "found": 24,
-     "updated": 8,
-     "osm": 73
-    }
-   ],
-   "added": 42,
-   "enriched": 0,
-   "photos": 11,
-   "contacts": 18,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 17.9,
-   "total": 61842
   }
  ]
 }
