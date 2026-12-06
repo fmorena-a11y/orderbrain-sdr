@@ -7695,7 +7695,17 @@
   "AR|Yerba Buena": "2026-12-05T20:50:03.663Z",
   "AR|Maquinista Savio": "2026-12-05T20:51:07.568Z",
   "MX|San Miguel Topilejo": "2026-12-05T20:51:10.549Z",
-  "PA|n4410707963": "2026-12-05T20:52:38.747Z"
+  "PA|n4410707963": "2026-12-05T20:52:38.747Z",
+  "PY|n2705497948": "2026-12-06T03:19:18.315Z",
+  "ES|n240423007": "2026-12-06T03:23:58.786Z",
+  "MX|Río Blanco": "2026-12-06T03:24:43.772Z",
+  "CO|n361404368": "2026-12-06T03:25:38.336Z",
+  "DO|n252996562": "2026-12-06T03:26:40.606Z",
+  "PE|Tarma": "2026-12-06T03:28:29.696Z",
+  "AR|Cutral Có": "2026-12-06T03:29:12.334Z",
+  "UY|Durazno": "2026-12-06T03:30:06.845Z",
+  "AR|Llavallol": "2026-12-06T03:30:59.283Z",
+  "PY|n6817305877": "2026-12-06T03:32:07.223Z"
  },
  "failed": {
   "PY|n1437475089": {
@@ -7917,9 +7927,118 @@
    "n": 1,
    "at": "2026-12-05T20:40:46.870Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "SV|n2512895232": {
+   "n": 1,
+   "at": "2026-12-06T03:20:35.871Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Pánuco": {
+   "n": 1,
+   "at": "2026-12-06T03:21:52.599Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|San Antonio de Padua": {
+   "n": 1,
+   "at": "2026-12-06T03:23:09.330Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Zapala": {
+   "n": 1,
+   "at": "2026-12-06T03:27:57.063Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-06T03:18:44.340Z",
+   "cities": [
+    {
+     "cc": "PY",
+     "city": "Santa Rosa del Aguaray",
+     "found": 1,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "ES",
+     "city": "Soria",
+     "found": 9,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "MX",
+     "city": "Río Blanco",
+     "found": 2,
+     "updated": 1,
+     "osm": 146
+    },
+    {
+     "cc": "CO",
+     "city": "Túquerres",
+     "found": 9,
+     "updated": 1,
+     "osm": 46
+    },
+    {
+     "cc": "DO",
+     "city": "Salcedo",
+     "found": 1,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "PE",
+     "city": "Tarma",
+     "found": 5,
+     "updated": 0,
+     "osm": 56
+    },
+    {
+     "cc": "AR",
+     "city": "Cutral Có",
+     "found": 2,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "UY",
+     "city": "Durazno",
+     "found": 2,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "AR",
+     "city": "Llavallol",
+     "found": 0,
+     "updated": 0,
+     "osm": 158
+    },
+    {
+     "cc": "PY",
+     "city": "Villeta",
+     "found": 2,
+     "updated": 0,
+     "osm": 3
+    }
+   ],
+   "added": 33,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "SV|n2512895232: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Pánuco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|San Antonio de Padua: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Zapala: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14,
+   "total": 62621
+  },
   {
    "at": "2026-12-05T20:39:30.909Z",
    "cities": [
@@ -10009,36 +10128,6 @@
     "PY|n333676385: The operation was aborted due to timeout"
    ],
    "minutes": 14.6,
-   "total": 61851
-  },
-  {
-   "at": "2026-11-20T07:27:24.226Z",
-   "cities": [
-    {
-     "cc": "HN",
-     "city": "Santa Rosa de Copán",
-     "found": 7,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "UY",
-     "city": "Melo",
-     "found": 2,
-     "updated": 0,
-     "osm": 36
-    }
-   ],
-   "added": 9,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Chiapa de Corzo: The operation was aborted due to timeout"
-   ],
-   "minutes": 19.3,
    "total": 61851
   }
  ]

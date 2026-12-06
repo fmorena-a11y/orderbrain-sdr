@@ -91649,7 +91649,7 @@
   "code": "325754001859",
   "padron": "MEN datos.gov.co",
   "students": 692,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-colegio-colombo-hebreo",
@@ -92285,7 +92285,7 @@
   "code": "311001032165",
   "padron": "MEN datos.gov.co",
   "students": 103,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-liceo-rocely",
@@ -92416,7 +92416,7 @@
   "code": "311001087750",
   "padron": "MEN datos.gov.co",
   "students": 196,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-instituto-militar-aquileo-parra",
@@ -92487,7 +92487,7 @@
   "code": "311001092907",
   "padron": "MEN datos.gov.co",
   "students": 1225,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-colegio-nazaret",
@@ -92569,7 +92569,7 @@
   "code": "311001107513",
   "padron": "MEN datos.gov.co",
   "students": 298,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-colegio-gran-bretana",
@@ -92707,7 +92707,7 @@
   "code": "311265000954",
   "padron": "MEN datos.gov.co",
   "students": 338,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-colegio-jorge-gaitan-cortes-sede-c",
@@ -92880,7 +92880,9 @@
   "code": "311001001626",
   "padron": "MEN datos.gov.co",
   "students": 2429,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-colegio-friederich-naumann-sede-b",
@@ -92973,7 +92975,7 @@
   "code": "425799000637",
   "padron": "MEN datos.gov.co",
   "students": 863,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-ied-instituto-parcelas-sede-rozo",
@@ -93042,7 +93044,7 @@
   "code": "311001046816",
   "padron": "MEN datos.gov.co",
   "students": 364,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-gimnasio-campestre-los-sauces",
@@ -93246,7 +93248,9 @@
   "code": "311001098671",
   "padron": "MEN datos.gov.co",
   "students": 642,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-gimnasio-el-hontanar",
@@ -93581,7 +93585,7 @@
   "code": "311001036217",
   "padron": "MEN datos.gov.co",
   "students": 652,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-liceo-romulo-gallegos",
@@ -93607,7 +93611,10 @@
   "code": "311001102619",
   "padron": "MEN datos.gov.co",
   "students": 789,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "whatsapp": "+573155922289",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-universidad-america",
@@ -111554,7 +111561,7 @@
   "code": "405380000377",
   "padron": "MEN datos.gov.co",
   "students": 239,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-divino-salvador",
@@ -112290,7 +112297,7 @@
   "code": "405631017169",
   "padron": "MEN datos.gov.co",
   "students": 71,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-campestre-el-remanso",
@@ -112977,7 +112984,7 @@
   "code": "305001025142",
   "padron": "MEN datos.gov.co",
   "students": 289,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-cent-precoz-la-alegria-del-saber",
@@ -113858,7 +113865,7 @@
   "code": "305001024609",
   "padron": "MEN datos.gov.co",
   "students": 488,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-jugando-y-aprendiendo",
@@ -113970,7 +113977,7 @@
   "code": "305001024386",
   "padron": "MEN datos.gov.co",
   "students": 94,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-institucion-de-las-tnas-de-jesus-redentor-hogar-jr",
@@ -114038,7 +114045,9 @@
   "code": "305631000091",
   "padron": "MEN datos.gov.co",
   "students": 818,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-nacional",
@@ -114569,7 +114578,7 @@
   "code": "305380019472",
   "padron": "MEN datos.gov.co",
   "students": 1233,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-luis-amigo",
@@ -114779,7 +114788,7 @@
   "code": "305001022178",
   "padron": "MEN datos.gov.co",
   "students": 176,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-luceros-y-estrellas",
@@ -115414,7 +115423,7 @@
   "code": "305360800003",
   "padron": "MEN datos.gov.co",
   "students": 250,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-nubes-de-colores",
@@ -115584,7 +115593,7 @@
   "code": "305360002573",
   "padron": "MEN datos.gov.co",
   "students": 44,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-jardin-infantil-macelino-y-sus-amigos",
@@ -115733,7 +115742,7 @@
   "code": "305360002476",
   "padron": "MEN datos.gov.co",
   "students": 831,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-academia-politecnica-interactiva",
@@ -116284,7 +116293,7 @@
   "code": "305360002107",
   "padron": "MEN datos.gov.co",
   "students": 383,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-nueva-generacion",
@@ -116311,7 +116320,7 @@
   "code": "305360002069",
   "padron": "MEN datos.gov.co",
   "students": 204,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-san-miguel",
@@ -116428,7 +116437,7 @@
   "code": "305360001704",
   "padron": "MEN datos.gov.co",
   "students": 181,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-preescolar-payasitos",
@@ -116591,7 +116600,9 @@
   "code": "305360001500",
   "padron": "MEN datos.gov.co",
   "students": 117,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "https://www.cachorritos.edu.co/wp-content/uploads/2024/06/Producto-271-min-1-768x768.jpg",
+  "webAt": "2026-12-06"
  },
  {
   "id": "medellin-bachillerato-tecn-nuestra-senora-del-carpinelo",
@@ -116639,7 +116650,7 @@
   "code": "305360000376",
   "padron": "MEN datos.gov.co",
   "students": 112,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-escuela-malta-cervunion",
@@ -116665,7 +116676,7 @@
   "code": "305360000341",
   "padron": "MEN datos.gov.co",
   "students": 115,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-paula-montal",
@@ -116743,7 +116754,7 @@
   "code": "305360000031",
   "padron": "MEN datos.gov.co",
   "students": 201,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-institucion-corferrini-2",
@@ -117683,7 +117694,9 @@
   "code": "305001017107",
   "padron": "MEN datos.gov.co",
   "students": 193,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "medellin-gimnasio-educ-el-tesoro",
@@ -118170,7 +118183,7 @@
   "code": "305266001741",
   "padron": "MEN datos.gov.co",
   "students": 59,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-cent-de-estimulacion-y-preesc-despertar",
@@ -118628,7 +118641,7 @@
   "code": "305001015503",
   "padron": "MEN datos.gov.co",
   "students": 172,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-preescolar-colorines-ltda",
@@ -119523,7 +119536,7 @@
   "code": "305001008141",
   "padron": "MEN datos.gov.co",
   "students": 48,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-nuestra-senora-de-la-providencia",
@@ -119580,7 +119593,9 @@
   "code": "305001007586",
   "padron": "MEN datos.gov.co",
   "students": 522,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "medellin-escuela-pop-eucaristica-zoraida-trujillo",
@@ -119678,7 +119693,7 @@
   "code": "305001005265",
   "padron": "MEN datos.gov.co",
   "students": 1319,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-bethlemitas",
@@ -119706,7 +119721,7 @@
   "code": "305001005176",
   "padron": "MEN datos.gov.co",
   "students": 436,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-madre-antonia-cerini",
@@ -119734,7 +119749,7 @@
   "code": "305001005125",
   "padron": "MEN datos.gov.co",
   "students": 50,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-institucion-sn-fdo-ferrini-sede-calasanz",
@@ -119783,7 +119798,7 @@
   "code": "305001004994",
   "padron": "MEN datos.gov.co",
   "students": 304,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-gimn-los-pinares",
@@ -120266,7 +120281,7 @@
   "code": "305001004528",
   "padron": "MEN datos.gov.co",
   "students": 839,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-sagrados-corazones",
@@ -120294,7 +120309,7 @@
   "code": "305001004501",
   "padron": "MEN datos.gov.co",
   "students": 409,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-salesiano-el-sufragio",
@@ -120322,7 +120337,7 @@
   "code": "305001004455",
   "padron": "MEN datos.gov.co",
   "students": 541,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-jardin-infantil-la-visitacion",
@@ -120455,7 +120470,7 @@
   "code": "305001003696",
   "padron": "MEN datos.gov.co",
   "students": 297,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-institucion-pedag-claret",
@@ -120526,7 +120541,7 @@
   "code": "305088800155",
   "padron": "MEN datos.gov.co",
   "students": 34,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-preescolar-el-payaso-pin-pin",
@@ -120937,7 +120952,7 @@
   "code": "305088020702",
   "padron": "MEN datos.gov.co",
   "students": 61,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-preescolar-pequenos-alfareros",
@@ -121030,7 +121045,7 @@
   "code": "305088020605",
   "padron": "MEN datos.gov.co",
   "students": 913,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-institucion-educativa-san-judas-tadeo",
@@ -121585,7 +121600,7 @@
   "code": "305088001848",
   "padron": "MEN datos.gov.co",
   "students": 579,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-angelitos-sonadores-2",
@@ -121745,7 +121760,7 @@
   "code": "305001800376",
   "padron": "MEN datos.gov.co",
   "students": 743,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-destino-destiny-school",
@@ -122432,7 +122447,7 @@
   "code": "305001026327",
   "padron": "MEN datos.gov.co",
   "students": 46,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-centro-educativo-pequenos-formadores",
@@ -124191,7 +124206,7 @@
   "code": "305001005621",
   "padron": "MEN datos.gov.co",
   "students": 249,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-colegio-santa-bertilla-boscardin",
@@ -124321,7 +124336,9 @@
   "code": "305001025592",
   "padron": "MEN datos.gov.co",
   "students": 1919,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "medellin-colegio-compartir",
@@ -125524,7 +125541,7 @@
   "code": "305266000052",
   "padron": "MEN datos.gov.co",
   "students": 916,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "medellin-universidad-de-antioquia",
@@ -134857,7 +134874,7 @@
   "code": "376892001332",
   "padron": "MEN datos.gov.co",
   "students": 204,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cali-colegio-bautista",
@@ -136755,7 +136772,7 @@
   "code": "376001001337",
   "padron": "MEN datos.gov.co",
   "students": 545,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cali-colegio-villa-mercedes",
@@ -137089,7 +137106,9 @@
   "code": "376001001388",
   "padron": "MEN datos.gov.co",
   "students": 924,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "cali-colegio-americano",
@@ -158580,7 +158599,7 @@
   "code": "308001000122",
   "padron": "MEN datos.gov.co",
   "students": 322,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "barranquilla-colegio-militar-acoolsure",
@@ -160318,7 +160337,7 @@
   "code": "308001007577",
   "padron": "MEN datos.gov.co",
   "students": 1090,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "barranquilla-colegio-moderno-soledad",
@@ -650494,7 +650513,9 @@
   "phone": "+57 312 867 6047",
   "web": "",
   "email": "jiletrasonrisas@gmail.com",
-  "levels": [],
+  "levels": [
+   "Preescolar"
+  ],
   "opp": [
    "Privado según el padrón oficial"
   ],
@@ -650503,7 +650524,8 @@
   "code": "352838800020",
   "found": "2026-11-19",
   "students": 9,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "osm": "n12485246428"
  },
  {
   "id": "palmar-de-varela-centro-educativo-escalando-peldanos",
@@ -1059086,7 +1059108,8 @@
   "codes": [
    "30PPR3623V",
    "30PJN1022Y"
-  ]
+  ],
+  "osm": "w1211110965"
  },
  {
   "id": "rio-blanco-colegio-william-carey",
@@ -1459221,7 +1459244,7 @@
   "src": "osm",
   "osm": "n1203829915",
   "found": "2026-11-22",
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cuenca-colegio-de-la-expectacion-de-las-madres-benedictinas",
@@ -1470516,5 +1470539,662 @@
   "found": "2026-12-05",
   "img": "https://ier.conicet.gov.ar/wp-content/uploads/sites/75/img_principal/ier2026julio.jpg",
   "webAt": "2026-12-05"
+ },
+ {
+  "id": "santa-rosa-del-aguaray-esc-bas-privada-arca-de-noe",
+  "name": "Esc. Bás. Privada Arca de Noé",
+  "city": "Santa Rosa del Aguaray",
+  "country": "Paraguay",
+  "lat": -23.818321,
+  "lng": -56.516322,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n11759949074",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-colegio-oficial-de-arquitectos",
+  "name": "Colegio Oficial de Arquitectos",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.763302,
+  "lng": -2.467057,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n13157091761",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-colegio-concertado-santa-teresa-de-jesus-mm-escolapias",
+  "name": "Colegio concertado Santa Teresa de Jesús MM. Escolapias",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.765011,
+  "lng": -2.471664,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w230244632",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-colegio-de-educacion-infantil-y-primaria-gerardo-diego",
+  "name": "Colegio de Educación Infantil y Primaria Gerardo Diego",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.773605,
+  "lng": -2.502542,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w256187093",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-colegio-nuestra-senora-del-pilar-escolapios",
+  "name": "Colegio Nuestra Señora del Pilar - Escolapios",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.760419,
+  "lng": -2.480321,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w272496611",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-fundacion-instituto-de-estudios-de-ciencias-de-la-salud-de-castilla-y-",
+  "name": "Fundación Instituto de Estudios de Ciencias de la Salud de Castilla y León",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.761572,
+  "lng": -2.466074,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w292072474",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-instituto-antonio-machado",
+  "name": "Instituto Antonio Machado",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.765321,
+  "lng": -2.466466,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w359663958",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-colegio-de-educacion-infantil-y-primaria-fuente-del-rey-anexo-educacio",
+  "name": "Colegio de Educación Infantil y Primaria Fuente del Rey. anexo Educación Infantil",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.768904,
+  "lng": -2.474537,
+  "addr": "Calle Valonsadero",
+  "phone": "+34 975 227 657",
+  "web": "",
+  "email": "42003414@educa.jcyl.es",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w549637624",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-colegio-trilema-soria",
+  "name": "Colegio Trilema Soria",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.763815,
+  "lng": -2.461804,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1207818229",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "soria-colegio-de-educacion-infantil-y-primaria-fuente-del-rey",
+  "name": "Colegio de Educación Infantil y Primaria Fuente del Rey",
+  "city": "Soria",
+  "country": "España",
+  "lat": 41.771691,
+  "lng": -2.468623,
+  "addr": "Calle las Casas",
+  "phone": "+34 975 22 37 22",
+  "web": "http://ceipfuentedelrey.centros.educa.jcyl.es/sitio/",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1329517168",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "rio-blanco-instituto-tecnologico-superior-de-zongolica-sede-nogales",
+  "name": "Instituto Tecnológico Superior de Zongolica Sede Nogales",
+  "city": "Río Blanco",
+  "country": "México",
+  "lat": 18.817878,
+  "lng": -97.16361,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1091305815",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "rio-blanco-colegio-benemerito-de-las-americas",
+  "name": "Colegio Benemérito de las Américas",
+  "city": "Río Blanco",
+  "country": "México",
+  "lat": 18.810605,
+  "lng": -97.17434,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1316177048",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-colegio-municipal-santander",
+  "name": "Colegio Municipal Santander",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.067645,
+  "lng": -77.654953,
+  "addr": "",
+  "phone": "+57 602 7752329",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246231",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-centro-educativo-centro-ludico-infantil-san-antonio",
+  "name": "Centro Educativo Centro Ludico Infantil San Antonio",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.091839,
+  "lng": -77.618592,
+  "addr": "",
+  "phone": "+57 317 7409588",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246429",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-centro-pedagogico-infantil-el-jardin-del-arc",
+  "name": "Centro Pedagogico Infantil El Jardín del Arc",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.084282,
+  "lng": -77.616286,
+  "addr": "",
+  "phone": "+57 316 8819089",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246431",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-institucion-de-educacion-tecnica-inesur",
+  "name": "Institución de Educación Tecnica Inesur",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.084609,
+  "lng": -77.618857,
+  "addr": "",
+  "phone": "+57 318 6147046",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246432",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-centro-educativo-cent-de-estimulacion-pedag-aldea-de-suenos",
+  "name": "Centro Educativo Cent De Estimulacion Pedag Aldea De Sueños",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.087821,
+  "lng": -77.615815,
+  "addr": "",
+  "phone": "+57 316 5055953",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246433",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-institucion-proyeccion-siglo-xxi",
+  "name": "Institución Proyección Siglo Xxi",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.05728,
+  "lng": -77.621053,
+  "addr": "",
+  "phone": "281736",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246434",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-institucion-teresiano",
+  "name": "Institución Teresiano",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.089263,
+  "lng": -77.619244,
+  "addr": "",
+  "phone": "+57 602 7280300",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n12485246435",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-universidad-de-narino",
+  "name": "Universidad de Nariño",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.082834,
+  "lng": -77.616693,
+  "addr": "CALLE 24",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w541634328",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tuquerres-centro-educativo-santo-tomas",
+  "name": "Centro Educativo Santo Tomás",
+  "city": "Túquerres",
+  "country": "Colombia",
+  "lat": 1.067203,
+  "lng": -77.655954,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w702332570",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "salcedo-liceo-prof-ramon-arsenio-alba",
+  "name": "Liceo Prof. Ramón Arsenio Alba",
+  "city": "Salcedo",
+  "country": "República Dominicana",
+  "lat": 19.3847,
+  "lng": -70.425053,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w760256661",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tarma-universidad-daniel-alcides-carrion-sede-tarma",
+  "name": "Universidad Daniel Alcides Carrión sede Tarma",
+  "city": "Tarma",
+  "country": "Perú",
+  "lat": -11.41555,
+  "lng": -75.709271,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n8834795808",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tarma-colegio-nino-jesus-de-praga",
+  "name": "Colegio Niño Jesús de Praga",
+  "city": "Tarma",
+  "country": "Perú",
+  "lat": -11.420008,
+  "lng": -75.702748,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n8837298596",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tarma-universidad-del-centro-del-peru-sede-tarma",
+  "name": "Universidad del centro del Perú sede Tarma",
+  "city": "Tarma",
+  "country": "Perú",
+  "lat": -11.384422,
+  "lng": -75.690216,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n8842706808",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tarma-universidad-catolica-sedes-sapientiae",
+  "name": "Universidad Católica Sedes Sapientiae",
+  "city": "Tarma",
+  "country": "Perú",
+  "lat": -11.416747,
+  "lng": -75.681168,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w984747015",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "tarma-instituto-privado-santa-lucia",
+  "name": "Instituto Privado Santa Lucía",
+  "city": "Tarma",
+  "country": "Perú",
+  "lat": -11.423868,
+  "lng": -75.692833,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1311170441",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "cutral-co-instituto-balcarce",
+  "name": "Instituto Balcarce",
+  "city": "Cutral Có",
+  "country": "Argentina",
+  "lat": -38.936978,
+  "lng": -69.228037,
+  "addr": "Gobernador Elordi 70",
+  "phone": "",
+  "web": "https://institutobalcarce.com/sucursales/cutral-co/cursos.php",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n11065975692",
+  "found": "2026-12-06",
+  "imgTry": "2026-12-06"
+ },
+ {
+  "id": "cutral-co-instituto-de-ensenanza-superior-cruz-roja-argentina",
+  "name": "Instituto de Enseñanza Superior Cruz Roja Argentina",
+  "city": "Cutral Có",
+  "country": "Argentina",
+  "lat": -38.931566,
+  "lng": -69.208016,
+  "addr": "Avenida Cutral Có 13",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1185870039",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "durazno-colegio-scaffo",
+  "name": "Colegio Scaffo",
+  "city": "Durazno",
+  "country": "Uruguay",
+  "lat": -33.37966,
+  "lng": -56.520383,
+  "addr": "",
+  "phone": "",
+  "web": "https://institutoscaffo.edu.uy/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n12887900555",
+  "found": "2026-12-06",
+  "img": "",
+  "webAt": "2026-12-06"
+ },
+ {
+  "id": "durazno-universidad-tecnologica",
+  "name": "Universidad Tecnologica",
+  "city": "Durazno",
+  "country": "Uruguay",
+  "lat": -33.387113,
+  "lng": -56.515296,
+  "addr": "",
+  "phone": "+598 4362 0217",
+  "web": "https://utec.edu.uy/",
+  "email": "secretaria.itrcentrosur@utec.edu.uy",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w909486063",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villeta-colegio-carlos-a-lopez",
+  "name": "Colegio Carlos A. López",
+  "city": "Villeta",
+  "country": "Paraguay",
+  "lat": -25.504928,
+  "lng": -57.570281,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5598602932",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villeta-colegio-tec-dep-dr-eusebio-ayala",
+  "name": "Colegio Tec. Dep. Dr Eusebio Ayala",
+  "city": "Villeta",
+  "country": "Paraguay",
+  "lat": -25.515273,
+  "lng": -57.553491,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5652403925",
+  "found": "2026-12-06"
  }
 ]
