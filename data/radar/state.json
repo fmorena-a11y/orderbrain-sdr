@@ -7705,53 +7705,31 @@
   "AR|Cutral Có": "2026-12-06T03:29:12.334Z",
   "UY|Durazno": "2026-12-06T03:30:06.845Z",
   "AR|Llavallol": "2026-12-06T03:30:59.283Z",
-  "PY|n6817305877": "2026-12-06T03:32:07.223Z"
+  "PY|n6817305877": "2026-12-06T03:32:07.223Z",
+  "CO|n703169918": "2026-12-06T13:40:42.853Z",
+  "MX|Huejutla de Reyes": "2026-12-06T13:41:23.781Z",
+  "MX|San Juan de Ocotán": "2026-12-06T13:42:21.998Z",
+  "AR|City Bell": "2026-12-06T13:43:00.914Z",
+  "CR|Guápiles": "2026-12-06T13:43:41.485Z",
+  "PY|n416744291": "2026-12-06T13:44:18.868Z",
+  "PY|n1437475089": "2026-12-06T13:44:59.429Z",
+  "CO|n8448168093": "2026-12-06T13:45:51.148Z",
+  "PE|Huancayo": "2026-12-06T13:46:39.739Z",
+  "CO|n309303769": "2026-12-06T13:47:11.845Z",
+  "MX|Villahermosa": "2026-12-06T13:47:55.903Z",
+  "MX|Ciudad Victoria": "2026-12-06T13:48:33.009Z",
+  "MX|San Luis Río Colorado": "2026-12-06T13:51:53.025Z"
  },
  "failed": {
-  "PY|n1437475089": {
-   "n": 1,
-   "at": "2026-11-10T09:24:07.382Z",
-   "error": "Overpass 504"
-  },
-  "CO|n8448168093": {
-   "n": 1,
-   "at": "2026-11-10T11:46:00.662Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "PE|Huancayo": {
-   "n": 1,
-   "at": "2026-11-10T15:28:37.372Z",
-   "error": "Overpass 504"
-  },
-  "CO|n309303769": {
-   "n": 1,
-   "at": "2026-11-10T17:31:13.341Z",
-   "error": "Overpass 504"
-  },
-  "MX|Villahermosa": {
-   "n": 1,
-   "at": "2026-11-10T21:16:01.357Z",
-   "error": "Overpass 504"
-  },
-  "MX|Ciudad Victoria": {
-   "n": 1,
-   "at": "2026-11-10T23:13:15.021Z",
-   "error": "Overpass 502"
-  },
   "AR|Formosa": {
-   "n": 1,
-   "at": "2026-11-11T13:43:57.671Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-06T13:49:49.617Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "DO|n250651467": {
-   "n": 1,
-   "at": "2026-11-11T19:34:44.816Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "MX|San Luis Río Colorado": {
-   "n": 1,
-   "at": "2026-11-12T07:51:13.378Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-06T13:51:06.589Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "SV|n4113164339": {
    "n": 1,
@@ -7947,9 +7925,123 @@
    "n": 1,
    "at": "2026-12-06T03:27:57.063Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Pénjamo": {
+   "n": 1,
+   "at": "2026-12-06T13:40:05.237Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-06T13:38:48.390Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Bosconia",
+     "found": 0,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "MX",
+     "city": "Huejutla de Reyes",
+     "found": 2,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "MX",
+     "city": "San Juan de Ocotán",
+     "found": 0,
+     "updated": 1,
+     "osm": 140
+    },
+    {
+     "cc": "AR",
+     "city": "City Bell",
+     "found": 1,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "CR",
+     "city": "Guápiles",
+     "found": 3,
+     "updated": 0,
+     "osm": 31
+    },
+    {
+     "cc": "PY",
+     "city": "San Juan Nepomuceno",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "PY",
+     "city": "San Lorenzo",
+     "found": 14,
+     "updated": 0,
+     "osm": 691
+    },
+    {
+     "cc": "CO",
+     "city": "Pereira",
+     "found": 0,
+     "updated": 0,
+     "osm": 113
+    },
+    {
+     "cc": "PE",
+     "city": "Huancayo",
+     "found": 30,
+     "updated": 0,
+     "osm": 569
+    },
+    {
+     "cc": "CO",
+     "city": "Pasto",
+     "found": 0,
+     "updated": 0,
+     "osm": 239
+    },
+    {
+     "cc": "MX",
+     "city": "Villahermosa",
+     "found": 13,
+     "updated": 1,
+     "osm": 66
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Victoria",
+     "found": 8,
+     "updated": 1,
+     "osm": 41
+    },
+    {
+     "cc": "MX",
+     "city": "San Luis Río Colorado",
+     "found": 2,
+     "updated": 0,
+     "osm": 23
+    }
+   ],
+   "added": 73,
+   "enriched": 0,
+   "photos": 6,
+   "contacts": 6,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Pénjamo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Formosa: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "DO|n250651467: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.1,
+   "total": 62694
+  },
   {
    "at": "2026-12-06T03:18:44.340Z",
    "cities": [
@@ -10114,21 +10206,6 @@
    "errors": [],
    "minutes": 14.1,
    "total": 61902
-  },
-  {
-   "at": "2026-11-20T17:00:18.385Z",
-   "cities": [],
-   "added": 0,
-   "enriched": 0,
-   "photos": 16,
-   "contacts": 17,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "PY|n333676385: The operation was aborted due to timeout"
-   ],
-   "minutes": 14.6,
-   "total": 61851
   }
  ]
 }

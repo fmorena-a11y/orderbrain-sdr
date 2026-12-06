@@ -157624,7 +157624,7 @@
   "country": "México",
   "lat": 20.697635,
   "lng": -103.464191,
-  "addr": "",
+  "addr": "Avenida Del Bajio 5901",
   "phone": "",
   "web": "",
   "email": "",
@@ -160661,7 +160661,7 @@
   "code": "308001001935",
   "padron": "MEN datos.gov.co",
   "students": 293,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "barranquilla-colegio-nuestra-senora-de-nazareth",
@@ -167462,7 +167462,7 @@
   "code": "313001001068",
   "padron": "MEN datos.gov.co",
   "students": 202,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cartagena-de-indias-gimnasio-latinoamericano",
@@ -181130,7 +181130,7 @@
    "1280635",
    "1449149"
   ],
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "trujillo-institucion-educativa-privada-salesiano-san-carlos",
@@ -181448,7 +181448,7 @@
    "1173202",
    "1171818"
   ],
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "trujillo-universidad-privada-antenor-orrego",
@@ -181610,7 +181610,7 @@
    "0631150",
    "1639129"
   ],
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "trujillo-academia-pre-militar-prepol-sinchis",
@@ -203785,7 +203785,7 @@
   "code": "354001000515",
   "padron": "MEN datos.gov.co",
   "students": 645,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cucuta-colegio-sagrado-corazon-de-jesus-de-la-salle",
@@ -207679,7 +207679,7 @@
   "code": "354001008656",
   "padron": "MEN datos.gov.co",
   "students": 82,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cucuta-colegio-bolivariano-del-norte",
@@ -208981,7 +208981,7 @@
   "code": "354001003077",
   "padron": "MEN datos.gov.co",
   "students": 735,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cucuta-institucion-adventista-de-cucuta",
@@ -209085,7 +209085,9 @@
   "code": "354001001732",
   "padron": "MEN datos.gov.co",
   "students": 157,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-11-22",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "cucuta-sem-menor-diocesano-san-jose-de-cucuta",
@@ -257248,7 +257250,7 @@
   "code": "468276800037",
   "padron": "MEN datos.gov.co",
   "students": 51,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-sem-conciliar-san-pio-x",
@@ -257466,7 +257468,7 @@
   "code": "368001005062",
   "padron": "MEN datos.gov.co",
   "students": 301,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-integd-popular",
@@ -257567,7 +257569,7 @@
   "code": "368001004651",
   "padron": "MEN datos.gov.co",
   "students": 138,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-jardin-infantil-la-ronda",
@@ -257593,7 +257595,7 @@
   "code": "368001004431",
   "padron": "MEN datos.gov.co",
   "students": 86,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-preescolar-personitas",
@@ -257643,7 +257645,7 @@
   "code": "368001004198",
   "padron": "MEN datos.gov.co",
   "students": 1072,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-san-bartolome",
@@ -257767,7 +257769,7 @@
   "code": "368001002462",
   "padron": "MEN datos.gov.co",
   "students": 298,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-san-agustin",
@@ -257942,7 +257944,7 @@
   "code": "368001000681",
   "padron": "MEN datos.gov.co",
   "students": 397,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-milit-general-santander",
@@ -258074,7 +258076,7 @@
   "code": "368406800005",
   "padron": "MEN datos.gov.co",
   "students": 142,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-fundacion-colombiana-de-aprendizaje-fucap",
@@ -258665,7 +258667,7 @@
   "code": "368307000749",
   "padron": "MEN datos.gov.co",
   "students": 336,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-unidad-psicopedag-inf",
@@ -258739,7 +258741,7 @@
   "code": "368307000307",
   "padron": "MEN datos.gov.co",
   "students": 289,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-corporacion-educativa-ars",
@@ -258786,7 +258788,7 @@
   "code": "368276800106",
   "padron": "MEN datos.gov.co",
   "students": 128,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-psicopedagogico-los-olmos-sas",
@@ -259116,7 +259118,7 @@
   "code": "368276003167",
   "padron": "MEN datos.gov.co",
   "students": 15,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-institucion-monte-carlo",
@@ -260937,7 +260939,7 @@
   "code": "368276000028",
   "padron": "MEN datos.gov.co",
   "students": 1199,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-institucion-pedag-sto-domingo",
@@ -261010,7 +261012,7 @@
   "code": "368001000567",
   "padron": "MEN datos.gov.co",
   "students": 314,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-jardin-infantil-mi-mundo-creativo",
@@ -261423,7 +261425,7 @@
   "code": "368001800024",
   "padron": "MEN datos.gov.co",
   "students": 69,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-el-nino-investigador-no2",
@@ -261520,7 +261522,7 @@
   "code": "368001007995",
   "padron": "MEN datos.gov.co",
   "students": 95,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-adventista-libertad-norte",
@@ -261649,7 +261651,7 @@
   "code": "368001007928",
   "padron": "MEN datos.gov.co",
   "students": 110,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-fundacion-educ-y-tec-hacia-el-progreso-industrial",
@@ -261778,7 +261780,7 @@
   "code": "368001007839",
   "padron": "MEN datos.gov.co",
   "students": 54,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-integl-san-paulo",
@@ -262601,7 +262603,7 @@
   "code": "368001006352",
   "padron": "MEN datos.gov.co",
   "students": 280,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-institucion-educativa-eskolatec",
@@ -262649,7 +262651,7 @@
   "code": "368001006280",
   "padron": "MEN datos.gov.co",
   "students": 103,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-integ-san-juan-bosco",
@@ -262869,7 +262871,7 @@
   "code": "368001006051",
   "padron": "MEN datos.gov.co",
   "students": 333,
-  "imgTry": "2026-11-22"
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bucaramanga-colegio-camp-nuevo-francis",
@@ -498302,7 +498304,8 @@
   "code": "311769003300",
   "found": "2026-11-19",
   "students": 102,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cali-colegio-tecnico-comercial-santa-maria-goretty",
@@ -498594,7 +498597,10 @@
   "code": "311001002282",
   "found": "2026-11-19",
   "students": 98,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573107195359",
+  "webAt": "2026-12-06"
  },
  {
   "id": "cali-liceo-napolitano",
@@ -498803,7 +498809,8 @@
   "code": "311001105341",
   "found": "2026-11-19",
   "students": 98,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-colegio-san-jose-del-juncal",
@@ -498933,7 +498940,8 @@
   "code": "311001003963",
   "found": "2026-11-19",
   "students": 564,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "pereira-colegio-americano",
@@ -498986,7 +498994,8 @@
   "code": "311001031461",
   "found": "2026-11-19",
   "students": 95,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-gimnasio-san-jose",
@@ -499171,7 +499180,8 @@
   "code": "315001003764",
   "found": "2026-11-19",
   "students": 153,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-instituto-orestes-sindici",
@@ -499250,7 +499260,10 @@
   "code": "373001007166",
   "found": "2026-11-19",
   "students": 269,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://gimnasiocampestre.edu.co/wp-content/uploads/2025/07/gimcam-pedagogia.webp",
+  "whatsapp": "+573173780954",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-liceo-comercial-las-americas",
@@ -499407,7 +499420,8 @@
   "code": "315001003756",
   "found": "2026-11-19",
   "students": 629,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "manizales-colegio-santa-ines-2",
@@ -499434,7 +499448,9 @@
   "code": "317001000121",
   "found": "2026-11-19",
   "students": 337,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-colegio-del-santisimo-rosario",
@@ -499564,7 +499580,9 @@
   "code": "373001006411",
   "found": "2026-11-19",
   "students": 264,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "cali-centro-docente-santiago-de-cali",
@@ -499798,7 +499816,10 @@
   "code": "308001004314",
   "found": "2026-11-19",
   "students": 494,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://comfamiliar.com/wp-content/uploads/2025/07/Cartilla-Digital-Concurso-de-Cuento-1.png",
+  "whatsapp": "+573172449933",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-gimnasio-integral-guatiquia",
@@ -500274,7 +500295,9 @@
   "code": "305001026343",
   "found": "2026-11-19",
   "students": 482,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "floridablanca-fund-col-uis",
@@ -500300,7 +500323,10 @@
   "code": "368001002411",
   "found": "2026-11-19",
   "students": 661,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://fcuis.edu.co/web/wp-content/uploads/2022/11/Logo-FCUIS-Oficial-1.png",
+  "whatsapp": "+573203932624",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-gimnasio-bosques-del-nogal",
@@ -500352,7 +500378,8 @@
   "code": "311769002290",
   "found": "2026-11-19",
   "students": 84,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-instituto-comercial-loreto-sede-b",
@@ -500664,7 +500691,8 @@
   "code": "376001020170",
   "found": "2026-11-19",
   "students": 83,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-gimnasio-pleyade",
@@ -500689,7 +500717,8 @@
   "code": "311001109729",
   "found": "2026-11-19",
   "students": 477,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cali-colegio-los-angeles-del-norte-de-occidente",
@@ -500873,7 +500902,8 @@
   "code": "408001016155",
   "found": "2026-11-19",
   "students": 107,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-colegio-mayor-del-claret",
@@ -501162,7 +501192,9 @@
   "code": "317001001179",
   "found": "2026-11-19",
   "students": 291,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://colgemelli.edu.co/es/dominios/colgemelli.pagegear.co/upload/caratula.jpg?v1",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-liceo-globerth-mixto",
@@ -501292,7 +501324,9 @@
   "code": "319698002057",
   "found": "2026-11-19",
   "students": 343,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-gimnasio-sabiduria-del-futuro",
@@ -501369,7 +501403,8 @@
   "code": "376001008749",
   "found": "2026-11-19",
   "students": 431,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-colegio-bilingue-real-americano",
@@ -501395,7 +501430,8 @@
   "code": "311001098549",
   "found": "2026-11-19",
   "students": 101,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "bogota-liceo-santa-ana-del-sur",
@@ -501709,7 +501745,8 @@
   "code": "311001075689",
   "found": "2026-11-19",
   "students": 437,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cali-centro-docente-horizontes-del-futuro",
@@ -501814,7 +501851,10 @@
   "code": "376001000284",
   "found": "2026-11-19",
   "students": 421,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573156552124",
+  "webAt": "2026-12-06"
  },
  {
   "id": "cali-colegio-san-jose-champagnat",
@@ -501867,7 +501907,9 @@
   "code": "315001001010",
   "found": "2026-11-19",
   "students": 503,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-colegio-de-salerno",
@@ -502131,7 +502173,8 @@
   "code": "341001005652",
   "found": "2026-11-19",
   "students": 576,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-06"
  },
  {
   "id": "cartagena-de-indias-institucion-educativa-lirio-de-los-valles",
@@ -502183,7 +502226,9 @@
   "code": "311001080160",
   "found": "2026-11-19",
   "students": 72,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.lakhumbre.edu.co/img/foto-1.min.png",
+  "webAt": "2026-12-06"
  },
  {
   "id": "rionegro-colegio-coredi",
@@ -502209,7 +502254,9 @@
   "code": "305615001711",
   "found": "2026-11-19",
   "students": 438,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "bogota-colegio-nuestra-senora-de-la-salette",
@@ -502391,7 +502438,9 @@
   "code": "373001005562",
   "found": "2026-11-19",
   "students": 202,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-06"
  },
  {
   "id": "cali-centro-educativo-comunitario-omar-torrijos",
@@ -1016051,7 +1016100,8 @@
    "27PES0116B",
    "27PPR0088C",
    "27PJN0211W"
-  ]
+  ],
+  "osm": "w445595936"
  },
  {
   "id": "paraiso-colegio-paraiso",
@@ -1129488,7 +1129538,8 @@
   "codes": [
    "28PBH0177L",
    "28PBH0421G"
-  ]
+  ],
+  "osm": "n4309678589"
  },
  {
   "id": "ciudad-victoria-escuela-preparatoria-prof-oscar-gonzalez-blackaller",
@@ -1471195,6 +1471246,1463 @@
   "private": "probable",
   "src": "osm",
   "osm": "n5652403925",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huejutla-de-reyes-universidad-tecnologica-de-la-huasteca",
+  "name": "Universidad Tecnológica de la Huasteca",
+  "city": "Huejutla de Reyes",
+  "country": "México",
+  "lat": 21.156349,
+  "lng": -98.381304,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w655488513",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huejutla-de-reyes-instituto-de-ciencias-y-estudios-superiores-de-hidalgo-campus-huejutla",
+  "name": "Instituto de Ciencias y Estudios Superiores de Hidalgo Campus Huejutla",
+  "city": "Huejutla de Reyes",
+  "country": "México",
+  "lat": 21.152577,
+  "lng": -98.388212,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1381619789",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "city-bell-colegio-san-francisco-de-asis",
+  "name": "Colegio San Francisco de Asís",
+  "city": "City Bell",
+  "country": "Argentina",
+  "lat": -34.852198,
+  "lng": -58.090624,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w192305136",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "guapiles-colegio-experimental-bilingue-de-pococi",
+  "name": "Colegio Experimental Bilingüe de Pococí",
+  "city": "Guápiles",
+  "country": "Costa Rica",
+  "lat": 10.225108,
+  "lng": -83.792764,
+  "addr": "Avenida 21",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w306278717",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "guapiles-colegio-bilingue-san-francisco-de-asis",
+  "name": "Colegio Bilingüe San Francisco de Asis",
+  "city": "Guápiles",
+  "country": "Costa Rica",
+  "lat": 10.219701,
+  "lng": -83.786068,
+  "addr": "Calle 5",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional",
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w513465616",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "guapiles-universidad-internacional-san-isidro-labrador-sede-guapiles",
+  "name": "Universidad Internacional San Isidro Labrador - Sede Guápiles",
+  "city": "Guápiles",
+  "country": "Costa Rica",
+  "lat": 10.208164,
+  "lng": -83.796924,
+  "addr": "Calle Los Ángeles",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Bilingüe o internacional",
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1311817103",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-colegio-agustin-fernando-de-pinedo",
+  "name": "Colegio Agustin Fernando de Pinedo",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.34363,
+  "lng": -57.494934,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2364699350",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-colegio-maria-auxiliadora",
+  "name": "colegio maria auxiliadora",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.351114,
+  "lng": -57.44066,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4382097391",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-4179-13988-centro-educativo-sinai",
+  "name": "4179 (13988) Centro Educativo Sinai",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.338642,
+  "lng": -57.489545,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4589715382",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-7055-instituto-del-saber",
+  "name": "(7055) Instituto del Saber",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.342088,
+  "lng": -57.511749,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4589730437",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-5555-15033-centro-educativo-san-sebastian",
+  "name": "5555 (15033) Centro Educativo San Sebastian",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.349978,
+  "lng": -57.501994,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4589730453",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-instituto-sagrada-familia",
+  "name": "Instituto Sagrada Familia",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.343347,
+  "lng": -57.509954,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n6250401785",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-colegio-nuevo-horizonte",
+  "name": "Colegio Nuevo Horizonte",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.348394,
+  "lng": -57.456749,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w174345093",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-instituto-privado-general-jose-eduvigis-diaz",
+  "name": "Instituto Privado General José Eduvigis Díaz",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.391872,
+  "lng": -57.466904,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w300724873",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-colegio-constitucion",
+  "name": "Colegio Constitución",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.355436,
+  "lng": -57.468083,
+  "addr": "De Las Flores",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w408324997",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-san-miguel-arcangel-colegio-boqueron",
+  "name": "San Miguel Arcangel Colegio Boqueron",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.378958,
+  "lng": -57.492935,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w459658512",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-universidad-iberoamericana",
+  "name": "Universidad Iberoamericana",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.340741,
+  "lng": -57.505654,
+  "addr": "Avenida Defensores del Chaco 715",
+  "phone": "+59521446148",
+  "web": "https://www.unibe.edu.py/",
+  "email": "iberoamericano@unibe.edu.py",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w460110308",
+  "found": "2026-12-06",
+  "img": "https://www.unibe.edu.py/wp-content/uploads/2018/10/logo-unibe-320x132-px.jpg",
+  "webAt": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-colegio-privado-san-roque",
+  "name": "Colegio Privado San Roque",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.360396,
+  "lng": -57.50596,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w676157610",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-colegio-emilio-cubas",
+  "name": "Colegio Emilio Cubas",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.338304,
+  "lng": -57.531447,
+  "addr": "Calle 2 De Mayo",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w723190082",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-lorenzo-universidad-tecnologica-intercontinental",
+  "name": "Universidad Tecnologica Intercontinental",
+  "city": "San Lorenzo",
+  "country": "Paraguay",
+  "lat": -25.351871,
+  "lng": -57.436998,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1413918016",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-clarer",
+  "name": "Colegio CLARER",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.087364,
+  "lng": -75.197297,
+  "addr": "Prolongacion Ancash",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4547956791",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-de-arquitectos",
+  "name": "Colegio de arquitectos",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.050886,
+  "lng": -75.224832,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4828012023",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-upla-universidad-peruana-los-andes",
+  "name": "UPLA universidad peruana los Andes",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.054322,
+  "lng": -75.212957,
+  "addr": "Calle Prolongacion Trujillo 131",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5254793654",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-politecnico-del-centro",
+  "name": "Colegio Politecnico del Centro",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.061871,
+  "lng": -75.216453,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w430228006",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-peruana-los-andes",
+  "name": "Universidad Peruana Los Andes",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.042342,
+  "lng": -75.190293,
+  "addr": "Giráldez 231",
+  "phone": "+51 64 217373",
+  "web": "https://upla.edu.pe/portal/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w430254269",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-continental",
+  "name": "Universidad Continental",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.047945,
+  "lng": -75.198708,
+  "addr": "San Carlos 1980",
+  "phone": "+51 64 481430",
+  "web": "https://ucontinental.edu.pe/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w430254276",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-san-carlos",
+  "name": "Colegío San Carlos",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.059248,
+  "lng": -75.206227,
+  "addr": "San Carlos",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w515643254",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-editum",
+  "name": "Colegío Editum",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.05833,
+  "lng": -75.205313,
+  "addr": "San Carlos",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w515644726",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-good-shepherd-high-school",
+  "name": "Good Shepherd High School",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.066238,
+  "lng": -75.221285,
+  "addr": "Los Girasoles 341",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w516271838",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-ingenieria",
+  "name": "Colegio Ingenieria",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.064027,
+  "lng": -75.213319,
+  "addr": "Calle Real 233",
+  "phone": "",
+  "web": "https://www.ingenieria.edu.pe/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w516453763",
+  "found": "2026-12-06",
+  "img": "",
+  "webAt": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-peruana-los-andes-2",
+  "name": "Universidad Peruana Los Andes",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.067809,
+  "lng": -75.208936,
+  "addr": "Giraldez",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w516458297",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-san-pedro",
+  "name": "Colegio San Pedro",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.078012,
+  "lng": -75.225507,
+  "addr": "Jirón Los Alisos",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w516479325",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-peruana-los-andes-escuela-de-posorado",
+  "name": "Universidad Peruana Los Andes Escuela de Posorado",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.065027,
+  "lng": -75.202826,
+  "addr": "Giraldez",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w516485629",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-latino",
+  "name": "Colegio Latino",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.056081,
+  "lng": -75.221991,
+  "addr": "Prolongación José Carlos Mariátegui",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w516486922",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-bertolt-brecht",
+  "name": "Colegio Bertolt Brecht",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.071128,
+  "lng": -75.212417,
+  "addr": "Jirón Lima",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w516683780",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-cenper",
+  "name": "Colegio Cenper",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.082666,
+  "lng": -75.202855,
+  "addr": "Avenida 9 de Diciembre",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w517400040",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-trilenium-internacional",
+  "name": "Trilenium Internacional",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -11.997526,
+  "lng": -75.254265,
+  "addr": "Carretera Central Sur",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w517467504",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-discovery-school",
+  "name": "Discovery School",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.052612,
+  "lng": -75.219035,
+  "addr": "Nemesio Raez",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w517694805",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-i-e-p-cosmos",
+  "name": "I.E.P. Cosmos",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.058703,
+  "lng": -75.210835,
+  "addr": "Avenida Ferrocarril 162",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w670720114",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-harvard",
+  "name": "colegio harvard",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.053698,
+  "lng": -75.212,
+  "addr": "Jirón Huayna Capac 243",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w671689319",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-instituto-san-pedro",
+  "name": "Instituto San Pedro",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.058162,
+  "lng": -75.208207,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w943059824",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-roosevelt",
+  "name": "Universidad Roosevelt",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.065357,
+  "lng": -75.204899,
+  "addr": "Giraldez 542",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w945152097",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-instituto-rossevelt",
+  "name": "Instituto Rossevelt",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.0647,
+  "lng": -75.204217,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w945152098",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-academia-zarate",
+  "name": "Academia Zárate",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.061675,
+  "lng": -75.205743,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w945152103",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-del-centro",
+  "name": "Universidad del Centro",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.06997,
+  "lng": -75.211475,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w951523689",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-instituto-eugenio-paccely",
+  "name": "Instituto Eugenio Paccely",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.058292,
+  "lng": -75.208648,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w951764438",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-tecnologica-del-peru",
+  "name": "Universidad Tecnológica del Perú",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.023016,
+  "lng": -75.234016,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1281822121",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-colegio-la-asuncion",
+  "name": "Colegio La Asuncion",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.030892,
+  "lng": -75.190514,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1415071793",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-universidad-roosevelt-2",
+  "name": "Universidad Roosevelt",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.041665,
+  "lng": -75.195589,
+  "addr": "Giraldez 542",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1424102239",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "huancayo-instituto-regional-del-marmol",
+  "name": "Instituto Regional del Mármol",
+  "city": "Huancayo",
+  "country": "Perú",
+  "lat": -12.00641,
+  "lng": -75.284144,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1537526741",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-colegio-ingles-de-villahermosa",
+  "name": "Colegio Ingles de Villahermosa",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.997507,
+  "lng": -92.949731,
+  "addr": "Prolongación 27 de Febrero 3004",
+  "phone": "+52 993 316 2388",
+  "web": "https://www.colegioingles.edu.mx/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n313597171",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-universidad-del-valle",
+  "name": "Universidad del Valle",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.968529,
+  "lng": -92.920786,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n421084714",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-colegio-lacari",
+  "name": "Colegio LACARI",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.998234,
+  "lng": -92.92396,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5033612923",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-universidad-del-valle-de-mexico",
+  "name": "Universidad del Valle de México",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.971194,
+  "lng": -92.947304,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w47007879",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-colegio-nicanor-gonzales-mendoza",
+  "name": "Colegio Nicanor Gonzales Mendoza",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.979743,
+  "lng": -92.93311,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w156206753",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-universidad-juarez-ujat",
+  "name": "Universidad Juárez (UJAT)",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 18.008448,
+  "lng": -92.92551,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w607566578",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-highland-school-neira-sanchez-alejandro",
+  "name": "Highland School Neira Sanchez Alejandro",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 18.050311,
+  "lng": -92.931528,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w614884997",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-instituto-tabasco",
+  "name": "Instituto Tabasco",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.994797,
+  "lng": -92.919119,
+  "addr": "Lino Merino",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w618109229",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-instituto-cumbres-villahermosa",
+  "name": "Instituto Cumbres Villahermosa",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 18.015507,
+  "lng": -92.991457,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w628702680",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-greenville-international-school",
+  "name": "Greenville International School",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 18.015516,
+  "lng": -93.001272,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w628711019",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-highland-school",
+  "name": "Highland School",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 18.050644,
+  "lng": -92.916373,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w628711662",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-colegio-americano",
+  "name": "Colegio Americano",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.996414,
+  "lng": -92.94966,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w887832540",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "villahermosa-universidad-juarez-autonoma-de-tabasco",
+  "name": "Universidad Juárez Autónoma de Tabasco",
+  "city": "Villahermosa",
+  "country": "México",
+  "lat": 17.982169,
+  "lng": -92.927959,
+  "addr": "Calle Centenario Instituto Juárez 125, Reforma",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1276729312",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-centro-educativo-surval",
+  "name": "Centro Educativo Surval",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.766253,
+  "lng": -99.141142,
+  "addr": "Charcos de Abajo",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3827705110",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-colegio-nuevo-santander",
+  "name": "Colegio Nuevo Santander",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.756673,
+  "lng": -99.101074,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4593127346",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-preparatoria-3",
+  "name": "Preparatoria 3",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.780669,
+  "lng": -99.160848,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10922457398",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-colegio-jose-de-escandon-la-salle",
+  "name": "Colegio José de Escandón La Salle",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.747341,
+  "lng": -99.145595,
+  "addr": "Veracruz 629",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w124825004",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-universidad-la-salle",
+  "name": "Universidad La Salle",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.779491,
+  "lng": -99.150798,
+  "addr": "5 de Mayo 3506",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w126856069",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-instituto-tecnologoco-de-ciudad-victoria",
+  "name": "Instituto Tecnológoco de Ciudad Victoria",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.754823,
+  "lng": -99.167072,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w131447337",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-universidad-la-salle-victoria-campus-de-la-salud",
+  "name": "Universidad La Salle Victoria Campus de la Salud",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.763835,
+  "lng": -99.108123,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w464168368",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "ciudad-victoria-preparatoria-carlos-adrian-aviles",
+  "name": "Preparatoria Carlos Adrián Avilés",
+  "city": "Ciudad Victoria",
+  "country": "México",
+  "lat": 23.755199,
+  "lng": -99.111923,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1175447261",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-luis-rio-colorado-colegio-kino",
+  "name": "Colegio Kino",
+  "city": "San Luis Río Colorado",
+  "country": "México",
+  "lat": 32.478426,
+  "lng": -114.781864,
+  "addr": "Avenida Francisco Eusebio Kino y 3ra",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2532860298",
+  "found": "2026-12-06"
+ },
+ {
+  "id": "san-luis-rio-colorado-universidad-tecnologica-de-san-luis-rio-colorado",
+  "name": "Universidad Tecnológica de San Luis Río Colorado",
+  "city": "San Luis Río Colorado",
+  "country": "México",
+  "lat": 32.43636,
+  "lng": -114.716083,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w262558672",
   "found": "2026-12-06"
  }
 ]
