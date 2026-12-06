@@ -7718,7 +7718,21 @@
   "CO|n309303769": "2026-12-06T13:47:11.845Z",
   "MX|Villahermosa": "2026-12-06T13:47:55.903Z",
   "MX|Ciudad Victoria": "2026-12-06T13:48:33.009Z",
-  "MX|San Luis Río Colorado": "2026-12-06T13:51:53.025Z"
+  "MX|San Luis Río Colorado": "2026-12-06T13:51:53.025Z",
+  "SV|n4113164339": "2026-12-06T21:56:31.317Z",
+  "EC|n249420749": "2026-12-06T21:57:13.953Z",
+  "AR|San Fernando del Valle de Catamarca": "2026-12-06T21:59:01.676Z",
+  "CL|Osorno": "2026-12-06T21:59:40.967Z",
+  "MX|Fresnillo": "2026-12-06T22:00:44.988Z",
+  "BO|n415165546": "2026-12-06T22:01:25.894Z",
+  "CR|Cartago": "2026-12-06T22:02:11.788Z",
+  "AR|General Roca": "2026-12-06T22:02:52.813Z",
+  "MX|Juchitán": "2026-12-06T22:03:41.987Z",
+  "CO|n703179488": "2026-12-06T22:06:30.235Z",
+  "AR|San Pedro de Jujuy": "2026-12-06T22:07:14.761Z",
+  "CO|n703168345": "2026-12-06T22:08:14.519Z",
+  "PY|n660785278": "2026-12-06T22:08:50.738Z",
+  "ES|n2375518653": "2026-12-06T22:08:59.056Z"
  },
  "failed": {
   "AR|Formosa": {
@@ -7731,80 +7745,10 @@
    "at": "2026-12-06T13:51:06.589Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
-  "SV|n4113164339": {
-   "n": 1,
-   "at": "2026-11-12T15:33:20.185Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "EC|n249420749": {
-   "n": 1,
-   "at": "2026-11-12T17:32:56.368Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "AR|San Fernando del Valle de Catamarca": {
-   "n": 1,
-   "at": "2026-11-12T23:14:50.932Z",
-   "error": "Overpass 504"
-  },
-  "CL|Osorno": {
-   "n": 1,
-   "at": "2026-11-13T07:52:24.542Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "MX|Fresnillo": {
-   "n": 1,
-   "at": "2026-11-13T11:28:15.069Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "BO|n415165546": {
-   "n": 1,
-   "at": "2026-11-14T03:25:08.104Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "CR|Cartago": {
-   "n": 1,
-   "at": "2026-11-14T17:10:45.591Z",
-   "error": "Overpass 504"
-  },
-  "AR|General Roca": {
-   "n": 1,
-   "at": "2026-11-14T19:17:34.309Z",
-   "error": "Overpass 502"
-  },
-  "MX|Juchitán": {
-   "n": 1,
-   "at": "2026-11-15T15:17:09.335Z",
-   "error": "The operation was aborted due to timeout"
-  },
   "AR|Guernica": {
-   "n": 1,
-   "at": "2026-11-16T05:56:37.299Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "CO|n703179488": {
-   "n": 1,
-   "at": "2026-11-16T19:31:56.537Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "AR|San Pedro de Jujuy": {
-   "n": 1,
-   "at": "2026-11-17T07:55:33.392Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "CO|n703168345": {
-   "n": 1,
-   "at": "2026-11-17T13:45:42.924Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "PY|n660785278": {
-   "n": 1,
-   "at": "2026-11-17T15:37:53.773Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "ES|n2375518653": {
-   "n": 1,
-   "at": "2026-11-17T17:40:50.947Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-06T22:05:40.986Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "HN|n321606235": {
    "n": 1,
@@ -7933,6 +7877,120 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-06T21:55:58.150Z",
+   "cities": [
+    {
+     "cc": "SV",
+     "city": "Santa Ana",
+     "found": 25,
+     "updated": 0,
+     "osm": 67
+    },
+    {
+     "cc": "EC",
+     "city": "Ambato",
+     "found": 59,
+     "updated": 1,
+     "osm": 114
+    },
+    {
+     "cc": "AR",
+     "city": "San Fernando del Valle de Catamarca",
+     "found": 21,
+     "updated": 0,
+     "osm": 107
+    },
+    {
+     "cc": "CL",
+     "city": "Osorno",
+     "found": 66,
+     "updated": 1,
+     "osm": 123
+    },
+    {
+     "cc": "MX",
+     "city": "Fresnillo",
+     "found": 2,
+     "updated": 0,
+     "osm": 33
+    },
+    {
+     "cc": "BO",
+     "city": "Montero",
+     "found": 9,
+     "updated": 0,
+     "osm": 23
+    },
+    {
+     "cc": "CR",
+     "city": "Cartago",
+     "found": 7,
+     "updated": 0,
+     "osm": 79
+    },
+    {
+     "cc": "AR",
+     "city": "General Roca",
+     "found": 5,
+     "updated": 0,
+     "osm": 42
+    },
+    {
+     "cc": "MX",
+     "city": "Juchitán",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "CO",
+     "city": "Copacabana",
+     "found": 0,
+     "updated": 0,
+     "osm": 75
+    },
+    {
+     "cc": "AR",
+     "city": "San Pedro de Jujuy",
+     "found": 3,
+     "updated": 0,
+     "osm": 34
+    },
+    {
+     "cc": "CO",
+     "city": "Granada",
+     "found": 3,
+     "updated": 5,
+     "osm": 41
+    },
+    {
+     "cc": "PY",
+     "city": "Presidente Franco",
+     "found": 0,
+     "updated": 0,
+     "osm": 87
+    },
+    {
+     "cc": "ES",
+     "city": "Viladecans",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    }
+   ],
+   "added": 200,
+   "enriched": 0,
+   "photos": 5,
+   "contacts": 6,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Guernica: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 13.9,
+   "total": 62894
+  },
   {
    "at": "2026-12-06T13:38:48.390Z",
    "cities": [
@@ -10115,97 +10173,6 @@
    "errors": [],
    "minutes": 17.7,
    "total": 61921
-  },
-  {
-   "at": "2026-11-21T00:01:55.937Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Azul",
-     "found": 10,
-     "updated": 0,
-     "osm": 44
-    },
-    {
-     "cc": "CO",
-     "city": "Barbacoas",
-     "found": 1,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "CO",
-     "city": "Saravena",
-     "found": 24,
-     "updated": 1,
-     "osm": 46
-    },
-    {
-     "cc": "MX",
-     "city": "Nuevo Casas Grandes",
-     "found": 1,
-     "updated": 0,
-     "osm": 6
-    },
-    {
-     "cc": "MX",
-     "city": "Pátzcuaro",
-     "found": 5,
-     "updated": 0,
-     "osm": 40
-    },
-    {
-     "cc": "AR",
-     "city": "El Jagüel",
-     "found": 5,
-     "updated": 0,
-     "osm": 107
-    },
-    {
-     "cc": "MX",
-     "city": "Zacapu",
-     "found": 1,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "CO",
-     "city": "Puerto Boyacá",
-     "found": 1,
-     "updated": 0,
-     "osm": 16
-    },
-    {
-     "cc": "CO",
-     "city": "Guarne",
-     "found": 0,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "PE",
-     "city": "Moyobamba",
-     "found": 3,
-     "updated": 0,
-     "osm": 38
-    },
-    {
-     "cc": "ES",
-     "city": "Cerdanyola del Vallès",
-     "found": 0,
-     "updated": 0,
-     "osm": 107
-    }
-   ],
-   "added": 51,
-   "enriched": 0,
-   "photos": 8,
-   "contacts": 11,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 14.1,
-   "total": 61902
   }
  ]
 }
