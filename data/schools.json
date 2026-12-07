@@ -263125,7 +263125,7 @@
   "code": "368001005615",
   "padron": "MEN datos.gov.co",
   "students": 3,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bucaramanga-colegio-nuestra-senora-del-milagro",
@@ -263277,7 +263277,7 @@
   "code": "368001000770",
   "padron": "MEN datos.gov.co",
   "students": 591,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bucaramanga-colegio-san-pedro-claver",
@@ -270221,7 +270221,7 @@
   "code": "350001001141",
   "padron": "MEN datos.gov.co",
   "students": 288,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "villavicencio-gimnasio-integral-nuevas-aventuras",
@@ -278420,7 +278420,7 @@
   "code": "373001000391",
   "padron": "MEN datos.gov.co",
   "students": 410,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "ibague-colegio-nuevo-liceo",
@@ -282056,7 +282056,7 @@
   "addr": "Avenida Luis Gonzales 1415",
   "phone": "+51 74 231631",
   "web": "https://www.cmpardo.edu.pe",
-  "email": "",
+  "email": "webmaster@cmpardo.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -282074,7 +282074,9 @@
    "0451658",
    "0344671"
   ],
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-11-23",
+  "img": "",
+  "webAt": "2026-12-07"
  },
  {
   "id": "chiclayo-universidad-de-lambayeque",
@@ -282424,7 +282426,7 @@
    "1309145",
    "1309137"
   ],
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "chiclayo-c-e-p-santa-maria-reina",
@@ -282457,7 +282459,7 @@
    "0451674",
    "0476978"
   ],
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "chiclayo-centro-pre-universidad-senor-de-sipan",
@@ -282616,7 +282618,7 @@
    "0451625",
    "1159557"
   ],
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "chiclayo-colegio-rosa-maria-checa",
@@ -287058,7 +287060,7 @@
   "code": "347001051571",
   "padron": "MEN datos.gov.co",
   "students": 184,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "santa-marta-institucion-jose-gregorio-hernandez",
@@ -287887,7 +287889,7 @@
   "code": "347001005570",
   "padron": "MEN datos.gov.co",
   "students": 215,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "santa-marta-institucion-educativa-dist-el-pantano",
@@ -288104,7 +288106,7 @@
   "code": "347001004522",
   "padron": "MEN datos.gov.co",
   "students": 173,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "santa-marta-colegio-nueva-york",
@@ -288267,7 +288269,10 @@
   "code": "347001001914",
   "padron": "MEN datos.gov.co",
   "students": 351,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-11-23",
+  "img": "",
+  "whatsapp": "+3004002636",
+  "webAt": "2026-12-07"
  },
  {
   "id": "santa-marta-escuela-san-martin-de-porres",
@@ -288474,7 +288479,7 @@
   "code": "347001000721",
   "padron": "MEN datos.gov.co",
   "students": 455,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "santa-marta-colegio-eucaristico",
@@ -295429,7 +295434,7 @@
   "code": "366170002134",
   "padron": "MEN datos.gov.co",
   "students": 302,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "pereira-universidad-del-quindio-sede-pereira",
@@ -298396,7 +298401,7 @@
   "code": "323001800080",
   "padron": "MEN datos.gov.co",
   "students": 45,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "monteria-centro-educativo-villa-nueva",
@@ -307854,7 +307859,7 @@
   "code": "352001800098",
   "padron": "MEN datos.gov.co",
   "students": 368,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "pasto-institucion-politecnico-sur-andino",
@@ -308301,7 +308306,7 @@
   "code": "352001000903",
   "padron": "MEN datos.gov.co",
   "students": 1300,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "pasto-universidad-mariana",
@@ -311908,7 +311913,7 @@
   "code": "341001004265",
   "padron": "MEN datos.gov.co",
   "students": 128,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "neiva-colegio-san-miguel-arcangel",
@@ -311982,7 +311987,7 @@
   "code": "341001005431",
   "padron": "MEN datos.gov.co",
   "students": 811,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "neiva-aspaen-gimnasio-yumana",
@@ -315404,7 +315409,7 @@
   "code": "376520002456",
   "padron": "MEN datos.gov.co",
   "students": 284,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "palmira-colegio-rosa-virginia",
@@ -326643,7 +326648,7 @@
   "code": "319001004715",
   "padron": "MEN datos.gov.co",
   "students": 511,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "popayan-institucion-educ-jardin-inf-castillo-del-saber",
@@ -340086,7 +340091,7 @@
   "code": "344001800141",
   "padron": "MEN datos.gov.co",
   "students": 160,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "riohacha-colegio-cristiano-psicopedagogico",
@@ -353402,7 +353407,7 @@
   "code": "468547800020",
   "padron": "MEN datos.gov.co",
   "students": 175,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "floridablanca-colegio-liceo-bilingue-rodolfo-llinas",
@@ -353427,7 +353432,7 @@
   "code": "468547800011",
   "padron": "MEN datos.gov.co",
   "students": 69,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "floridablanca-aspaen-gimnasio-cantillana",
@@ -353519,7 +353524,7 @@
   "code": "368547002170",
   "padron": "MEN datos.gov.co",
   "students": 51,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "floridablanca-colegio-ciudad-inf-quinta-granada",
@@ -388289,7 +388294,7 @@
   "code": "315001001923",
   "padron": "MEN datos.gov.co",
   "students": 347,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "tunja-universidad-de-boyaca",
@@ -419772,7 +419777,9 @@
   "code": "305045800046",
   "padron": "MEN datos.gov.co",
   "students": 185,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-11-23",
+  "img": "https://compartiruraba.org/wp-content/uploads/2026/12/Navidad-Solidaria-de-COMPARTIR.png",
+  "webAt": "2026-12-07"
  },
  {
   "id": "apartado-institucion-de-educacion-formal-centro-de-sistemas",
@@ -423884,7 +423891,7 @@
   "code": "441551002728",
   "padron": "MEN datos.gov.co",
   "students": 365,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "pitalito-colegio-gimnasio-colina-campestre",
@@ -424083,7 +424090,7 @@
   "code": "341551002260",
   "padron": "MEN datos.gov.co",
   "students": 212,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "pitalito-colegio-hogar-infantil",
@@ -426503,7 +426510,7 @@
   "code": "305615000294",
   "padron": "MEN datos.gov.co",
   "students": 656,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "rionegro-colegio-holss-sas",
@@ -426591,7 +426598,7 @@
   "code": "305615800045",
   "padron": "MEN datos.gov.co",
   "students": 15,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "rionegro-centro-educativo-casita-alegre-sede-alterna",
@@ -426637,7 +426644,7 @@
   "code": "305615001690",
   "padron": "MEN datos.gov.co",
   "students": 76,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "rionegro-centro-educativo-maria-montessori",
@@ -429380,7 +429387,7 @@
   "code": "305837006849",
   "padron": "MEN datos.gov.co",
   "students": 215,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "turbo-colegio-diocesano-nuestra-senora-del-carmen",
@@ -429408,7 +429415,7 @@
   "code": "305837005871",
   "padron": "MEN datos.gov.co",
   "students": 536,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "turbo-escuela-san-francisco-de-asis",
@@ -429480,7 +429487,7 @@
   "code": "305837002201",
   "padron": "MEN datos.gov.co",
   "students": 396,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "turbo-universidad-de-antioquia",
@@ -429528,7 +429535,7 @@
   "code": "305837004565",
   "padron": "MEN datos.gov.co",
   "students": 154,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "turbo-colegio-sagrado-corazon",
@@ -438005,7 +438012,7 @@
   "code": "368547000568",
   "padron": "MEN datos.gov.co",
   "students": 1487,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "piedecuesta-colegio-balbino-garcia",
@@ -454869,7 +454876,7 @@
   "code": "305154002036",
   "padron": "MEN datos.gov.co",
   "students": 725,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "andahuaylas-colegio-militar-el-anccohuayllo",
@@ -471408,7 +471415,7 @@
    "0307314",
    "0226365"
   ],
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "moquegua-colegio-fernando-belaunde-terry",
@@ -475178,7 +475185,10 @@
   "code": "391001000844",
   "padron": "MEN datos.gov.co",
   "students": 152,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-11-23",
+  "img": "",
+  "whatsapp": "+573127847349",
+  "webAt": "2026-12-07"
  },
  {
   "id": "leticia-liceo-los-angeles",
@@ -483023,7 +483033,7 @@
   "code": "370708000801",
   "padron": "MEN datos.gov.co",
   "students": 417,
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "san-marcos-colegio-maria-auxiliadora",
@@ -485395,7 +485405,9 @@
   "found": "2026-11-19",
   "students": 1021,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-11-23",
+  "img": "",
+  "webAt": "2026-12-07"
  },
  {
   "id": "bogota-liceo-tecnico-bilingue-paulo-freire",
@@ -485452,7 +485464,7 @@
   "found": "2026-11-19",
   "students": 939,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "cali-colegio-bilingue-diana-oese",
@@ -485656,7 +485668,7 @@
   "found": "2026-11-19",
   "students": 649,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-colegio-san-mateo-apostol-bilingue-internacional",
@@ -485685,7 +485697,7 @@
   "found": "2026-11-19",
   "students": 629,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-colegio-bilingue-san-juan-de-avila",
@@ -485801,7 +485813,7 @@
   "found": "2026-11-19",
   "students": 478,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-colegio-bilingue-reino-unido",
@@ -485829,7 +485841,7 @@
   "found": "2026-11-19",
   "students": 458,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "sincelejo-institucion-educativa-colegio-altair-bilingue",
@@ -485857,7 +485869,7 @@
   "found": "2026-11-19",
   "students": 589,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-colegio-bilingue-integral",
@@ -486057,7 +486069,7 @@
   "found": "2026-11-19",
   "students": 318,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-liceo-de-colombia-bilingue",
@@ -486169,7 +486181,7 @@
   "found": "2026-11-19",
   "students": 1619,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "medellin-colegio-san-jose-de-las-vegas-3",
@@ -486197,7 +486209,7 @@
   "found": "2026-11-19",
   "students": 1577,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "cali-colegio-ciudad-cordoba",
@@ -486366,7 +486378,7 @@
   "found": "2026-11-19",
   "students": 2153,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "medellin-instituto-salesiano-pedro-justo-berrio",
@@ -486393,7 +486405,7 @@
   "found": "2026-11-19",
   "students": 1277,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "barranquilla-colegio-boston-internacional-ltda",
@@ -486504,7 +486516,7 @@
   "found": "2026-11-19",
   "students": 1251,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "pereira-colegio-fundacion-lic-ingles",
@@ -486590,7 +486602,7 @@
   "found": "2026-11-19",
   "students": 274,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "cali-colegio-san-antonio-maria-claret",
@@ -486647,7 +486659,7 @@
   "found": "2026-11-19",
   "students": 272,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-colegio-colsubsidio-norte-2",
@@ -486674,7 +486686,7 @@
   "found": "2026-11-19",
   "students": 1121,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-centro-educativo-sagrada-familia-de-nazareth",
@@ -486701,7 +486713,7 @@
   "found": "2026-11-19",
   "students": 1089,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "barranquilla-colegio-aleman-de-barranquilla",
@@ -486814,7 +486826,7 @@
   "found": "2026-11-19",
   "students": 1029,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-externado-porfirio-barba-jacob",
@@ -486841,7 +486853,7 @@
   "found": "2026-11-19",
   "students": 1012,
   "approx": "1km",
-  "imgTry": "2026-11-23"
+  "imgTry": "2026-12-07"
  },
  {
   "id": "bogota-liceo-de-cervantes-2",
@@ -1476691,5 +1476703,126 @@
   "found": "2026-12-06",
   "img": "",
   "webAt": "2026-12-06"
+ },
+ {
+  "id": "heroica-caborca-universidad-de-sonora",
+  "name": "Universidad de Sonora",
+  "city": "Heroica Caborca",
+  "country": "México",
+  "lat": 30.723519,
+  "lng": -112.15719,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w675753098",
+  "found": "2026-12-07"
+ },
+ {
+  "id": "la-lima-escuela-internacional-sampedrana-campus-eill",
+  "name": "Escuela Internacional Sampedrana - Campus EILL",
+  "city": "La Lima",
+  "country": "Honduras",
+  "lat": 15.439226,
+  "lng": -87.922036,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w323172968",
+  "found": "2026-12-07"
+ },
+ {
+  "id": "la-lima-timonel-bilincual-school-and-kinder-garden",
+  "name": "Timonel Bilincual School and Kinder Garden",
+  "city": "La Lima",
+  "country": "Honduras",
+  "lat": 15.436046,
+  "lng": -87.914073,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w420567552",
+  "found": "2026-12-07"
+ },
+ {
+  "id": "la-lima-instituto-guadalupano",
+  "name": "Instituto Guadalupano",
+  "city": "La Lima",
+  "country": "Honduras",
+  "lat": 15.435009,
+  "lng": -87.928021,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w754409656",
+  "found": "2026-12-07"
+ },
+ {
+  "id": "la-lima-instituto-oficial-patria",
+  "name": "Instituto Oficial Patria",
+  "city": "La Lima",
+  "country": "Honduras",
+  "lat": 15.432478,
+  "lng": -87.926882,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w754410257",
+  "found": "2026-12-07"
+ },
+ {
+  "id": "centenario-instituto-salesiano-virgen-de-lujan",
+  "name": "Instituto Salesiano Virgen de Luján",
+  "city": "Centenario",
+  "country": "Argentina",
+  "lat": -38.828319,
+  "lng": -68.12661,
+  "addr": "Ingeniero Ballester",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w376760869",
+  "found": "2026-12-07"
  }
 ]

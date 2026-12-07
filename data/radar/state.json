@@ -7732,7 +7732,13 @@
   "AR|San Pedro de Jujuy": "2026-12-06T22:07:14.761Z",
   "CO|n703168345": "2026-12-06T22:08:14.519Z",
   "PY|n660785278": "2026-12-06T22:08:50.738Z",
-  "ES|n2375518653": "2026-12-06T22:08:59.056Z"
+  "ES|n2375518653": "2026-12-06T22:08:59.056Z",
+  "MX|Heroica Caborca": "2026-12-07T03:36:13.607Z",
+  "HN|n275955378": "2026-12-07T03:42:04.891Z",
+  "PE|Huamachuco": "2026-12-07T03:42:45.761Z",
+  "AR|Centenario": "2026-12-07T03:44:51.420Z",
+  "CO|n703168220": "2026-12-07T03:45:51.490Z",
+  "ES|n1470838500": "2026-12-07T03:46:35.365Z"
  },
  "failed": {
   "AR|Formosa": {
@@ -7751,64 +7757,34 @@
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "HN|n321606235": {
-   "n": 1,
-   "at": "2026-11-18T13:47:16.031Z",
-   "error": "Overpass 504"
-  },
-  "MX|Heroica Caborca": {
-   "n": 1,
-   "at": "2026-11-18T16:08:08.457Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-07T03:35:41.298Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Chiapa de Corzo": {
-   "n": 1,
-   "at": "2026-11-20T07:46:31.613Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-07T03:37:30.774Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "PY|n333676385": {
-   "n": 1,
-   "at": "2026-11-20T17:14:08.837Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-07T03:38:48.257Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Papantla de Olarte": {
-   "n": 1,
-   "at": "2026-11-21T21:56:39.006Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "HN|n275955378": {
-   "n": 1,
-   "at": "2026-11-22T02:33:54.731Z",
-   "error": "The operation was aborted due to timeout"
-  },
-  "PE|Huamachuco": {
-   "n": 1,
-   "at": "2026-11-23T18:54:35.506Z",
-   "error": "Overpass 502"
+   "n": 2,
+   "at": "2026-12-07T03:40:05.747Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Zumpango": {
-   "n": 1,
-   "at": "2026-11-23T19:29:20.997Z",
-   "error": "Overpass 504"
-  },
-  "AR|Centenario": {
-   "n": 1,
-   "at": "2026-11-26T14:10:41.036Z",
-   "error": "Overpass 504"
-  },
-  "CO|n703168220": {
-   "n": 1,
-   "at": "2026-11-27T08:59:15.871Z",
-   "error": "fetch failed"
-  },
-  "ES|n1470838500": {
-   "n": 1,
-   "at": "2026-11-28T02:58:22.272Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-07T03:44:02.916Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Tierra Blanca": {
-   "n": 1,
-   "at": "2026-11-28T13:25:57.580Z",
-   "error": "The operation was aborted due to timeout"
+   "n": 2,
+   "at": "2026-12-07T03:48:28.374Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "CO|n703168216": {
    "n": 1,
@@ -7877,6 +7853,69 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-07T03:34:23.996Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Heroica Caborca",
+     "found": 1,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "HN",
+     "city": "La Lima",
+     "found": 4,
+     "updated": 0,
+     "osm": 28
+    },
+    {
+     "cc": "PE",
+     "city": "Huamachuco",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "AR",
+     "city": "Centenario",
+     "found": 1,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "CO",
+     "city": "Dagua",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "ES",
+     "city": "Mairena del Aljarafe",
+     "found": 0,
+     "updated": 0,
+     "osm": 60
+    }
+   ],
+   "added": 6,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 3,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "HN|n321606235: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Chiapa de Corzo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PY|n333676385: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Papantla de Olarte: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Zumpango: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Tierra Blanca: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.5,
+   "total": 62900
+  },
   {
    "at": "2026-12-06T21:55:58.150Z",
    "cities": [
@@ -10096,83 +10135,6 @@
    "errors": [],
    "minutes": 15,
    "total": 61959
-  },
-  {
-   "at": "2026-11-21T07:21:15.320Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Sabinas",
-     "found": 0,
-     "updated": 0,
-     "osm": 7
-    },
-    {
-     "cc": "ES",
-     "city": "Aranjuez",
-     "found": 6,
-     "updated": 0,
-     "osm": 24
-    },
-    {
-     "cc": "ES",
-     "city": "San Vicente del Raspeig",
-     "found": 1,
-     "updated": 0,
-     "osm": 97
-    },
-    {
-     "cc": "AR",
-     "city": "Barranqueras",
-     "found": 0,
-     "updated": 0,
-     "osm": 60
-    },
-    {
-     "cc": "AR",
-     "city": "Belén de Escobar",
-     "found": 4,
-     "updated": 0,
-     "osm": 14
-    },
-    {
-     "cc": "PE",
-     "city": "Barranca",
-     "found": 1,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "DO",
-     "city": "San Antonio de Guerra",
-     "found": 1,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "NI",
-     "city": "Bluefields",
-     "found": 6,
-     "updated": 1,
-     "osm": 35
-    },
-    {
-     "cc": "AR",
-     "city": "9 de Abril",
-     "found": 0,
-     "updated": 0,
-     "osm": 49
-    }
-   ],
-   "added": 19,
-   "enriched": 0,
-   "photos": 5,
-   "contacts": 12,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 17.7,
-   "total": 61921
   }
  ]
 }
