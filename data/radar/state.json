@@ -7738,7 +7738,11 @@
   "PE|Huamachuco": "2026-12-07T03:42:45.761Z",
   "AR|Centenario": "2026-12-07T03:44:51.420Z",
   "CO|n703168220": "2026-12-07T03:45:51.490Z",
-  "ES|n1470838500": "2026-12-07T03:46:35.365Z"
+  "ES|n1470838500": "2026-12-07T03:46:35.365Z",
+  "CO|n703168216": "2026-12-07T15:38:37.957Z",
+  "BO|n415166392": "2026-12-07T15:42:08.038Z",
+  "CO|n356654422": "2026-12-07T15:46:47.895Z",
+  "AR|San Antonio de Padua": "2026-12-07T15:50:25.426Z"
  },
  "failed": {
   "AR|Formosa": {
@@ -7786,64 +7790,44 @@
    "at": "2026-12-07T03:48:28.374Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
-  "CO|n703168216": {
-   "n": 1,
-   "at": "2026-11-29T03:20:27.425Z",
-   "error": "Overpass 504"
-  },
   "MX|Jerez": {
-   "n": 1,
-   "at": "2026-12-02T06:05:48.844Z",
-   "error": "Overpass 502"
-  },
-  "ES|n3553769308": {
-   "n": 1,
-   "at": "2026-12-04T07:02:14.204Z",
+   "n": 2,
+   "at": "2026-12-07T15:39:56.405Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
-  "BO|n415166392": {
-   "n": 1,
-   "at": "2026-12-04T07:04:47.614Z",
+  "ES|n3553769308": {
+   "n": 2,
+   "at": "2026-12-07T15:41:14.031Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "UY|Artigas": {
-   "n": 1,
-   "at": "2026-12-04T17:09:48.304Z",
+   "n": 2,
+   "at": "2026-12-07T15:43:25.059Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "PR|n3277859961": {
-   "n": 1,
-   "at": "2026-12-04T17:13:26.519Z",
+   "n": 2,
+   "at": "2026-12-07T15:44:42.473Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Camargo": {
-   "n": 1,
-   "at": "2026-12-05T11:03:12.865Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "CO|n356654422": {
-   "n": 1,
-   "at": "2026-12-05T20:40:46.870Z",
+   "n": 2,
+   "at": "2026-12-07T15:45:59.762Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "SV|n2512895232": {
-   "n": 1,
-   "at": "2026-12-06T03:20:35.871Z",
+   "n": 2,
+   "at": "2026-12-07T15:48:04.899Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Pánuco": {
-   "n": 1,
-   "at": "2026-12-06T03:21:52.599Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "AR|San Antonio de Padua": {
-   "n": 1,
-   "at": "2026-12-06T03:23:09.330Z",
+   "n": 2,
+   "at": "2026-12-07T15:49:22.181Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "AR|Zapala": {
-   "n": 1,
-   "at": "2026-12-06T03:27:57.063Z",
+   "n": 2,
+   "at": "2026-12-07T15:51:42.528Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Pénjamo": {
@@ -7853,6 +7837,57 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-07T15:37:53.199Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Pradera",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "BO",
+     "city": "Cobija",
+     "found": 24,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "CO",
+     "city": "Zarzal",
+     "found": 2,
+     "updated": 0,
+     "osm": 6
+    },
+    {
+     "cc": "AR",
+     "city": "San Antonio de Padua",
+     "found": 0,
+     "updated": 0,
+     "osm": 216
+    }
+   ],
+   "added": 26,
+   "enriched": 0,
+   "photos": 3,
+   "contacts": 4,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Jerez: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "ES|n3553769308: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "UY|Artigas: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PR|n3277859961: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Camargo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "SV|n2512895232: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Pánuco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Zapala: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.5,
+   "total": 62926
+  },
   {
    "at": "2026-12-07T03:34:23.996Z",
    "cities": [
@@ -10043,97 +10078,6 @@
     "MX|Papantla de Olarte: The operation was aborted due to timeout"
    ],
    "minutes": 15.6,
-   "total": 61959
-  },
-  {
-   "at": "2026-11-21T16:12:36.617Z",
-   "cities": [
-    {
-     "cc": "ES",
-     "city": "Ibiza",
-     "found": 2,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "VE",
-     "city": "Trujillo",
-     "found": 4,
-     "updated": 0,
-     "osm": 28
-    },
-    {
-     "cc": "MX",
-     "city": "San Miguel Zinacantepec",
-     "found": 3,
-     "updated": 0,
-     "osm": 162
-    },
-    {
-     "cc": "ES",
-     "city": "Huesca",
-     "found": 10,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "CO",
-     "city": "Riosucio",
-     "found": 0,
-     "updated": 0,
-     "osm": 1
-    },
-    {
-     "cc": "CO",
-     "city": "La Ceja",
-     "found": 7,
-     "updated": 2,
-     "osm": 25
-    },
-    {
-     "cc": "CO",
-     "city": "El Tambo",
-     "found": 3,
-     "updated": 1,
-     "osm": 31
-    },
-    {
-     "cc": "ES",
-     "city": "Elda",
-     "found": 6,
-     "updated": 0,
-     "osm": 28
-    },
-    {
-     "cc": "MX",
-     "city": "Coatepec",
-     "found": 0,
-     "updated": 0,
-     "osm": 56
-    },
-    {
-     "cc": "DO",
-     "city": "Neiba",
-     "found": 2,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "CO",
-     "city": "Tibú",
-     "found": 1,
-     "updated": 1,
-     "osm": 23
-    }
-   ],
-   "added": 38,
-   "enriched": 0,
-   "photos": 12,
-   "contacts": 9,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 15,
    "total": 61959
   }
  ]
