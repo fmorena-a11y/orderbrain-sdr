@@ -7742,62 +7742,35 @@
   "CO|n703168216": "2026-12-07T15:38:37.957Z",
   "BO|n415166392": "2026-12-07T15:42:08.038Z",
   "CO|n356654422": "2026-12-07T15:46:47.895Z",
-  "AR|San Antonio de Padua": "2026-12-07T15:50:25.426Z"
+  "AR|San Antonio de Padua": "2026-12-07T15:50:25.426Z",
+  "MX|Pénjamo": "2026-12-08T05:08:34.436Z",
+  "AR|Formosa": "2026-12-08T05:09:26.961Z",
+  "DO|n250651467": "2026-12-08T05:10:15.815Z",
+  "MX|Chiapa de Corzo": "2026-12-08T05:14:46.569Z",
+  "PY|n333676385": "2026-12-08T05:15:36.424Z",
+  "MX|Papantla de Olarte": "2026-12-08T05:16:45.939Z",
+  "MX|Zumpango": "2026-12-08T05:17:43.328Z",
+  "MX|Jerez": "2026-12-08T05:20:13.645Z"
  },
  "failed": {
-  "AR|Formosa": {
-   "n": 2,
-   "at": "2026-12-06T13:49:49.617Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "DO|n250651467": {
-   "n": 2,
-   "at": "2026-12-06T13:51:06.589Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
   "AR|Guernica": {
-   "n": 2,
-   "at": "2026-12-06T22:05:40.986Z",
+   "n": 3,
+   "at": "2026-12-08T05:12:41.081Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "HN|n321606235": {
-   "n": 2,
-   "at": "2026-12-07T03:35:41.298Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Chiapa de Corzo": {
-   "n": 2,
-   "at": "2026-12-07T03:37:30.774Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "PY|n333676385": {
-   "n": 2,
-   "at": "2026-12-07T03:38:48.257Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Papantla de Olarte": {
-   "n": 2,
-   "at": "2026-12-07T03:40:05.747Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Zumpango": {
-   "n": 2,
-   "at": "2026-12-07T03:44:02.916Z",
+   "n": 3,
+   "at": "2026-12-08T05:13:58.604Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "MX|Tierra Blanca": {
-   "n": 2,
-   "at": "2026-12-07T03:48:28.374Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Jerez": {
-   "n": 2,
-   "at": "2026-12-07T15:39:56.405Z",
+   "n": 3,
+   "at": "2026-12-08T05:19:00.460Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "ES|n3553769308": {
-   "n": 2,
-   "at": "2026-12-07T15:41:14.031Z",
+   "n": 3,
+   "at": "2026-12-08T05:21:30.781Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
   "UY|Artigas": {
@@ -7829,14 +7802,84 @@
    "n": 2,
    "at": "2026-12-07T15:51:42.528Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Pénjamo": {
-   "n": 1,
-   "at": "2026-12-06T13:40:05.237Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-08T05:07:41.096Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Pénjamo",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "AR",
+     "city": "Formosa",
+     "found": 21,
+     "updated": 0,
+     "osm": 146
+    },
+    {
+     "cc": "DO",
+     "city": "San Cristóbal",
+     "found": 7,
+     "updated": 0,
+     "osm": 57
+    },
+    {
+     "cc": "MX",
+     "city": "Chiapa de Corzo",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "PY",
+     "city": "Horqueta",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "MX",
+     "city": "Papantla de Olarte",
+     "found": 5,
+     "updated": 1,
+     "osm": 85
+    },
+    {
+     "cc": "MX",
+     "city": "Zumpango",
+     "found": 4,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "MX",
+     "city": "Jerez",
+     "found": 3,
+     "updated": 0,
+     "osm": 12
+    }
+   ],
+   "added": 40,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Guernica: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "HN|n321606235: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Tierra Blanca: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "ES|n3553769308: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 15.5,
+   "total": 62966
+  },
   {
    "at": "2026-12-07T15:37:53.199Z",
    "cities": [
@@ -10064,21 +10107,6 @@
    ],
    "minutes": 16.8,
    "total": 61961
-  },
-  {
-   "at": "2026-11-21T21:42:05.072Z",
-   "cities": [],
-   "added": 0,
-   "enriched": 0,
-   "photos": 19,
-   "contacts": 14,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Papantla de Olarte: The operation was aborted due to timeout"
-   ],
-   "minutes": 15.6,
-   "total": 61959
   }
  ]
 }

@@ -2309,7 +2309,7 @@
   "osm": "n1301470754",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-colegio-santa-angela",
@@ -3728,7 +3728,7 @@
   "osm": "n3379539178",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-liceo-naval-almirante-guise",
@@ -4333,7 +4333,7 @@
   "osm": "n4517915708",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-iep-reynaldo-de-vivanco",
@@ -4425,7 +4425,7 @@
   "lat": -12.16599,
   "lng": -77.025771,
   "addr": "Felipe Pardo",
-  "phone": "",
+  "phone": "+51964300122",
   "web": "https://www.pucp.edu.pe/",
   "email": "",
   "levels": [],
@@ -4435,7 +4435,9 @@
   "osm": "n4732161822",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-11-24",
+  "whatsapp": "+51964300122",
+  "webAt": "2026-12-08"
  },
  {
   "id": "lima-universidad-privada-telesup",
@@ -4836,7 +4838,7 @@
   "osm": "n5501991472",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-academia-cesar-vallejo",
@@ -6448,7 +6450,7 @@
   "osm": "w160442525",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-colegio-sagrados-corazones-recoleta",
@@ -6738,7 +6740,7 @@
   "osm": "w238774724",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-universidad-san-martin-de-porres-facultad-de-ciencias-de-la-comunicaci",
@@ -7505,7 +7507,7 @@
   "lat": -12.069213,
   "lng": -77.080548,
   "addr": "Avenida Universitaria 1801",
-  "phone": "",
+  "phone": "+51964300122",
   "web": "https://www.pucp.edu.pe",
   "email": "",
   "levels": [
@@ -7520,7 +7522,9 @@
   "osm": "w387031740",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-11-24",
+  "whatsapp": "+51964300122",
+  "webAt": "2026-12-08"
  },
  {
   "id": "lima-colegio-salamanca",
@@ -7796,7 +7800,7 @@
   "osm": "w403117999",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-facultad-de-derecho",
@@ -7821,7 +7825,7 @@
   "osm": "w403120494",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-st-george-s-college",
@@ -8349,7 +8353,7 @@
   "osm": "w434735704",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-i-e-p-coronel-cesar-diez-canseco",
@@ -9847,7 +9851,7 @@
   "osm": "w437361588",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-colegio-divino-nino",
@@ -11605,7 +11609,7 @@
   "osm": "w440532147",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-universidad-peruana-cayetano-heredia-campus-este",
@@ -11629,7 +11633,7 @@
   "osm": "w440545637",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-instituto-educativo-reino-de-espana",
@@ -11671,7 +11675,7 @@
   "osm": "w441935349",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-colegio-nuestra-senora-de-la-merced",
@@ -11968,7 +11972,7 @@
   "osm": "w445592477",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-iep-santo-domingo-el-predicador",
@@ -12278,7 +12282,7 @@
   "osm": "w450660966",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-colegio-hiram-bingham",
@@ -12736,7 +12740,7 @@
   "osm": "w473647657",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-colegio-santa-angela-merici",
@@ -13189,7 +13193,7 @@
   "osm": "w517487985",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-colegio-santa-elena",
@@ -13852,7 +13856,7 @@
   "osm": "w653674956",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-instituto-superior-libertador",
@@ -14919,7 +14923,7 @@
   "src": "osm",
   "osm": "w1462523833",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-instituto-roncalli-del-peru",
@@ -14963,7 +14967,7 @@
   "src": "osm",
   "osm": "r9105033",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "lima-universidad-alas-peruanas",
@@ -15713,7 +15717,7 @@
   "src": "osm",
   "osm": "n4251996569",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-d-lambert",
@@ -16482,7 +16486,7 @@
   "src": "osm",
   "osm": "n5553506324",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-instituto-doctoral-universitario",
@@ -17932,7 +17936,7 @@
   "src": "osm",
   "osm": "n12511447549",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-jean-piaget",
@@ -17999,7 +18003,7 @@
   "src": "osm",
   "osm": "n12511766955",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-instituto-lua",
@@ -18018,7 +18022,7 @@
   "src": "osm",
   "osm": "n12513238413",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-hebreo-monte-sinai",
@@ -18042,7 +18046,7 @@
   "src": "osm",
   "osm": "n12513253718",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PES0692N",
   "padron": "SEP CCT",
   "codes": [
@@ -18098,7 +18102,7 @@
   "src": "osm",
   "osm": "n12516961235",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PES0869K",
   "padron": "SEP CCT",
   "codes": [
@@ -18448,7 +18452,7 @@
   "src": "osm",
   "osm": "n12528291126",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-alfred-novel-primaria",
@@ -18622,7 +18626,7 @@
   "src": "osm",
   "osm": "n12539729666",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-centro-educativo-mozart",
@@ -18690,7 +18694,7 @@
   "src": "osm",
   "osm": "n12542631743",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-americano-lorenzo-filho-primaria",
@@ -18880,7 +18884,7 @@
   "src": "osm",
   "osm": "n12542993354",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-reino-americano",
@@ -19099,7 +19103,7 @@
   "src": "osm",
   "osm": "n12544838401",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-nueva-raza",
@@ -19120,7 +19124,7 @@
   "src": "osm",
   "osm": "n12544894198",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PPR1532N",
   "padron": "SEP CCT"
  },
@@ -20204,7 +20208,7 @@
   "src": "osm",
   "osm": "n12597173311",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-colegio-internacional-de-mexico",
@@ -21056,7 +21060,7 @@
   "src": "osm",
   "osm": "n14208264702",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PBH1914K",
   "padron": "SEP CCT"
  },
@@ -22827,7 +22831,7 @@
   "src": "osm",
   "osm": "w534389189",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PBH0036Y",
   "padron": "SEP CCT",
   "codes": [
@@ -22856,7 +22860,7 @@
   "src": "osm",
   "osm": "w536539214",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PES0956F",
   "padron": "SEP CCT"
  },
@@ -23514,7 +23518,7 @@
   "src": "osm",
   "osm": "w568761925",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PES0957E",
   "padron": "SEP CCT",
   "codes": [
@@ -23799,7 +23803,7 @@
   "src": "osm",
   "osm": "w689172030",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PBH0152O",
   "padron": "SEP CCT",
   "codes": [
@@ -23833,7 +23837,7 @@
   "src": "osm",
   "osm": "w702964034",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PBH3011J",
   "padron": "SEP CCT",
   "codes": [
@@ -24192,7 +24196,7 @@
   "src": "osm",
   "osm": "w768641631",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-kinder-cyan",
@@ -27158,7 +27162,7 @@
   "src": "osm",
   "osm": "r16771153",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "ciudad-de-mexico-universidad-latina-2",
@@ -27224,7 +27228,7 @@
   "src": "osm",
   "osm": "r18658774",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24",
+  "imgTry": "2026-12-08",
   "code": "09PPR1465F",
   "padron": "SEP CCT",
   "codes": [
@@ -28307,7 +28311,7 @@
   "src": "osm",
   "osm": "n906401915",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-colegio-politecnico-aleman-albert-einst",
@@ -30605,7 +30609,7 @@
   "src": "osm",
   "osm": "n906421654",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-escuela-basica-particular-n-23-colegio-santa-ana",
@@ -31834,7 +31838,7 @@
   "src": "osm",
   "osm": "n906435081",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-instituto-nuevo-bilbao",
@@ -32951,7 +32955,7 @@
   "src": "osm",
   "osm": "n3011667433",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-colegio-juan-calvino",
@@ -34350,7 +34354,7 @@
   "src": "osm",
   "osm": "n10997275095",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-instituto-profesional-de-artes-culinarias-y-servicios-sede-santiago-nu",
@@ -35867,7 +35871,7 @@
   "src": "osm",
   "osm": "n11954817370",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-escuela-particular-papelucho",
@@ -36643,7 +36647,7 @@
   "src": "osm",
   "osm": "w40530986",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-colegio-el-raco",
@@ -39116,7 +39120,7 @@
   "src": "osm",
   "osm": "w180081148",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-colegio-san-francisco-javier-de-huechuraba",
@@ -39551,7 +39555,7 @@
   "osm": "w221517271",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-instituto-miguel-leon-prado",
@@ -40044,7 +40048,7 @@
   "src": "osm",
   "osm": "w247973368",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-colegio-san-nicolas-diacono",
@@ -40225,7 +40229,7 @@
   "src": "osm",
   "osm": "w263488149",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-colegio-boston-college-maipu",
@@ -40397,7 +40401,7 @@
   "src": "osm",
   "osm": "w274716782",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-colegio-manuel-arriaran-barros",
@@ -42713,7 +42717,7 @@
   "src": "osm",
   "osm": "w447311622",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-santa-cruz-college",
@@ -42885,7 +42889,7 @@
   "src": "osm",
   "osm": "w447775514",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-universidad-san-sebastian-2",
@@ -44898,7 +44902,7 @@
   "src": "osm",
   "osm": "w543922587",
   "found": "2026-11-09",
-  "imgTry": "2026-11-24"
+  "imgTry": "2026-12-08"
  },
  {
   "id": "santiago-the-kent-school",
@@ -1032596,7 +1032600,8 @@
    "30PES0043N",
    "30PPR1631Q",
    "30PJN0458B"
-  ]
+  ],
+  "osm": "w325983389"
  },
  {
   "id": "coatepec-centro-escolar-del-tajin-nivel-secundaria",
@@ -1477356,5 +1477361,865 @@
   "src": "osm",
   "osm": "w613858119",
   "found": "2026-12-07"
+ },
+ {
+  "id": "formosa-escuela-salesiana-santo-domingo-savio",
+  "name": "Escuela Salesiana Santo Domingo Savio",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.197878,
+  "lng": -58.198076,
+  "addr": "Juan Bautista Alberdi",
+  "phone": "",
+  "web": "https://www.facebook.com/profile.php?id=1788865678",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n3739760119",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-universidad-de-la-cuenca-del-plata",
+  "name": "Universidad de la Cuenca del Plata",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.193676,
+  "lng": -58.215455,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4866638022",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-superior-luis-jorge-fontana",
+  "name": "Instituto Superior Luis Jorge Fontana",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.172814,
+  "lng": -58.175512,
+  "addr": "Carlos Castañeda 290",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7076471983",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-colegio-privado-de-nivel-secundario-espacios",
+  "name": "Colegio Privado De Nivel Secundario Espacios",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.183752,
+  "lng": -58.177894,
+  "addr": "Saavedra",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7096616952",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-superior-juan-manuel-de-rosas-federacion-economica-formosa",
+  "name": "Instituto Superior Juan Manuel De Rosas Federación Económica Formosa",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.182443,
+  "lng": -58.169441,
+  "addr": "España",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7096616953",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-colegio-privado-la-ribera",
+  "name": "Colegio Privado La Ribera",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.185072,
+  "lng": -58.17736,
+  "addr": "España",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7096616954",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-colegio-privado-alas",
+  "name": "Colegio Privado Alas",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.187721,
+  "lng": -58.161004,
+  "addr": "Ayacucho Este 64",
+  "phone": "+54 370 4424529",
+  "web": "https://www.alas.edu.ar/",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231607",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-escuela-privada-nivel-medio-don-bosco",
+  "name": "Escuela Privada Nivel Medio Don Bosco",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.188521,
+  "lng": -58.174065,
+  "addr": "Hipólito Yrigoyen y Sarmiento",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231609",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-colegio-privado-doctor-esteban-l-maradona",
+  "name": "Colegio privado Doctor Esteban L. Maradona",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.183458,
+  "lng": -58.165467,
+  "addr": "José María Uriburu 157",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231626",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-centro-educativo-pastoral-salesiano-escuela-hogar-don-bosco",
+  "name": "Centro Educativo Pastoral Salesiano Escuela Hogar Don Bosco",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.18891,
+  "lng": -58.173242,
+  "addr": "Avenida 9 de Julio 1115",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231635",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-privado-union-del-personal-civil-de-la-nacion",
+  "name": "Instituto Privado Unión del Personal Civil de la Nación",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.177688,
+  "lng": -58.167273,
+  "addr": "Manuel Belgrano 365",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231642",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-superior-privado-santa-rita",
+  "name": "Instituto Superior Privado Santa Rita",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.182885,
+  "lng": -58.168565,
+  "addr": "Deán Funes 772",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231644",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-superior-formosa",
+  "name": "Instituto Superior Formosa",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.18369,
+  "lng": -58.178046,
+  "addr": "Saavedra 1105",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231645",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-superior-de-sanidad-profesor-doctor-ramon-carrillo",
+  "name": "Instituto Superior De Sanidad Profesor Doctor Ramón Carrillo",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.182681,
+  "lng": -58.179548,
+  "addr": "Córdoba 447",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231646",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-privado-incorporado-san-francisco-de-asis-11",
+  "name": "Instituto Privado Incorporado San Francisco De Asis 11",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.174245,
+  "lng": -58.185462,
+  "addr": "Obispo Scozzina 1415",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n7103231647",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-adventista-de-formosa",
+  "name": "Instituto Adventista de Formosa",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.187209,
+  "lng": -58.196922,
+  "addr": "Juan José Silva 2620",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w244459538",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-pedagogico-provincial",
+  "name": "Instituto Pedagógico Provincial",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.144435,
+  "lng": -58.155183,
+  "addr": "Avenida Vilagi",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w440225832",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-escuela-privada-catolica-maria-auxiliadora-paredes",
+  "name": "Escuela Privada Catolica Maria Auxiliadora Paredes",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.154951,
+  "lng": -58.182326,
+  "addr": "Florentino Ameghino 631",
+  "phone": "+54 3717 15414604",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w505154145",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-santa-isabel",
+  "name": "Instituto Santa Isabel",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.183188,
+  "lng": -58.17034,
+  "addr": "Avenida 25 de Mayo 519",
+  "phone": "+54 3717 42-1832",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w758603206",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-instituto-privado-san-martin",
+  "name": "Instituto Privado San Martín",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.183346,
+  "lng": -58.184879,
+  "addr": "Avenida Pantaleón Gómez",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w758603207",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "formosa-escuela-evangelica-privada-juan-enrique-dring",
+  "name": "Escuela Evangelica Privada Juan Enrique Dring",
+  "city": "Formosa",
+  "country": "Argentina",
+  "lat": -26.184264,
+  "lng": -58.170102,
+  "addr": "Avenida 25 de Mayo 544",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1150466180",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "san-cristobal-instituto-preparatorio-de-menores",
+  "name": "Instituto Preparatorio de Menores",
+  "city": "San Cristóbal",
+  "country": "República Dominicana",
+  "lat": 18.411974,
+  "lng": -70.117772,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa",
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2444562020",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "san-cristobal-colegio-oficializado-san-rafael",
+  "name": "Colegio Oficializado San Rafael",
+  "city": "San Cristóbal",
+  "country": "República Dominicana",
+  "lat": 18.413435,
+  "lng": -70.110394,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w236431225",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "san-cristobal-liceo-julio-cesar-de-jesus-asencio",
+  "name": "LICEO Julio César de Jesús Asencio",
+  "city": "San Cristóbal",
+  "country": "República Dominicana",
+  "lat": 18.430776,
+  "lng": -70.117301,
+  "addr": "Calle Principal la Toma",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w408964251",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "san-cristobal-liceo-fundacion",
+  "name": "Liceo Fundación",
+  "city": "San Cristóbal",
+  "country": "República Dominicana",
+  "lat": 18.428244,
+  "lng": -70.123286,
+  "addr": "Manzana 3",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w409004761",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "san-cristobal-instituto-politecnico-loyola",
+  "name": "Instituto Politécnico Loyola",
+  "city": "San Cristóbal",
+  "country": "República Dominicana",
+  "lat": 18.410475,
+  "lng": -70.112142,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w414288964",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "san-cristobal-liceo",
+  "name": "liceo",
+  "city": "San Cristóbal",
+  "country": "República Dominicana",
+  "lat": 18.425149,
+  "lng": -70.13364,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w468756208",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "san-cristobal-colegio",
+  "name": "Colegio",
+  "city": "San Cristóbal",
+  "country": "República Dominicana",
+  "lat": 18.427335,
+  "lng": -70.132785,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w471126644",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "papantla-de-olarte-instituto-de-especialidades-en-computacion",
+  "name": "Instituto De Especialidades En Computacion",
+  "city": "Papantla de Olarte",
+  "country": "México",
+  "lat": 20.446468,
+  "lng": -97.320994,
+  "addr": "Lázaro Muñoz 105",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3360056001",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "papantla-de-olarte-universidad-pedagogica-veracruzana-centro-papantla",
+  "name": "Universidad Pedagogica Veracruzana Centro Papantla",
+  "city": "Papantla de Olarte",
+  "country": "México",
+  "lat": 20.447446,
+  "lng": -97.324596,
+  "addr": "5 de Mayo 201",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3360056004",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "papantla-de-olarte-primaria-general-instituto-pedagogico-veracruz",
+  "name": "Primaria General Instituto Pedagogico Veracruz",
+  "city": "Papantla de Olarte",
+  "country": "México",
+  "lat": 20.449414,
+  "lng": -97.327573,
+  "addr": "Francisco I. Madero 605",
+  "phone": "+52 784 842 1846",
+  "web": "",
+  "email": "SEVPRIM001C@gmail.com",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5269083617",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "papantla-de-olarte-primaria-indigena-lic-miguel-aleman",
+  "name": "Primaria Indigena Lic. Miguel Aleman",
+  "city": "Papantla de Olarte",
+  "country": "México",
+  "lat": 20.458147,
+  "lng": -97.317017,
+  "addr": "Calle Platas SN",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5269084166",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "papantla-de-olarte-bachillerato-tecnologico-colegio-de-estudios-cientificos-y-tecnologico",
+  "name": "Bachillerato Tecnológico \"COLEGIO DE ESTUDIOS CIENTIFICOS Y TECNOLOGICOS UNIDAD PAPANTLA\"",
+  "city": "Papantla de Olarte",
+  "country": "México",
+  "lat": 20.452063,
+  "lng": -97.306499,
+  "addr": "Acceso al CECyTEV s/n",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w329172278",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "zumpango-colegio-cicilia",
+  "name": "Colegio Cicilia",
+  "city": "Zumpango",
+  "country": "México",
+  "lat": 19.806576,
+  "lng": -99.097413,
+  "addr": "",
+  "phone": "91 712 23",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3785011442",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "zumpango-preparatoria",
+  "name": "Preparatoria",
+  "city": "Zumpango",
+  "country": "México",
+  "lat": 19.839252,
+  "lng": -99.088089,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n7838632668",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "zumpango-kinder-irma-rosa-fuenlabrada-velazquez",
+  "name": "Kinder Irma Rosa Fuenlabrada Velazquez",
+  "city": "Zumpango",
+  "country": "México",
+  "lat": 19.834332,
+  "lng": -99.093899,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n7838666540",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "zumpango-kinder-dra-silvia-schmelkes-del-valle",
+  "name": "Kinder Dra. Silvia Schmelkes Del Valle",
+  "city": "Zumpango",
+  "country": "México",
+  "lat": 19.834292,
+  "lng": -99.090492,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n7838666554",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "jerez-preparatoria-francisco-garcia-salinas",
+  "name": "Preparatoria Francisco Garcia Salinas",
+  "city": "Jerez",
+  "country": "México",
+  "lat": 22.634563,
+  "lng": -102.992957,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n6422085454",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "jerez-universidad-metropolitana-del-centro-instituto-maxwell",
+  "name": "Universidad  Metropolitana del Centro Instituto Maxwell",
+  "city": "Jerez",
+  "country": "México",
+  "lat": 22.645588,
+  "lng": -103.010921,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n6426170128",
+  "found": "2026-12-08"
+ },
+ {
+  "id": "jerez-unidad-academica-de-preparatoria-plantel-5-uaz",
+  "name": "Unidad Académica de Preparatoria Plantel 5 UAZ",
+  "city": "Jerez",
+  "country": "México",
+  "lat": 22.649287,
+  "lng": -103.005895,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14131996106",
+  "found": "2026-12-08"
  }
 ]
