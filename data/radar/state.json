@@ -7755,36 +7755,64 @@
   "PR|n3277859961": "2026-12-08T18:44:05.699Z",
   "MX|Camargo": "2026-12-08T18:44:39.871Z",
   "SV|n2512895232": "2026-12-08T18:45:18.848Z",
-  "MX|Pánuco": "2026-12-08T18:45:57.734Z"
+  "MX|Pánuco": "2026-12-08T18:45:57.734Z",
+  "AR|Guernica": "2026-12-09T21:17:47.774Z",
+  "HN|n321606235": "2026-12-09T21:19:06.092Z",
+  "MX|Tierra Blanca": "2026-12-09T21:19:47.581Z",
+  "AR|Zapala": "2026-12-09T21:22:02.578Z"
  },
  "failed": {
-  "AR|Guernica": {
-   "n": 3,
-   "at": "2026-12-08T05:12:41.081Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "HN|n321606235": {
-   "n": 3,
-   "at": "2026-12-08T05:13:58.604Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Tierra Blanca": {
-   "n": 3,
-   "at": "2026-12-08T05:19:00.460Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
   "ES|n3553769308": {
-   "n": 3,
-   "at": "2026-12-08T05:21:30.781Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "AR|Zapala": {
-   "n": 3,
-   "at": "2026-12-08T18:47:14.696Z",
+   "n": 4,
+   "at": "2026-12-09T21:21:04.218Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-09T21:16:58.259Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Guernica",
+     "found": 0,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "HN",
+     "city": "Siguatepeque",
+     "found": 1,
+     "updated": 0,
+     "osm": 16
+    },
+    {
+     "cc": "MX",
+     "city": "Tierra Blanca",
+     "found": 2,
+     "updated": 0,
+     "osm": 16
+    },
+    {
+     "cc": "AR",
+     "city": "Zapala",
+     "found": 5,
+     "updated": 0,
+     "osm": 31
+    }
+   ],
+   "added": 8,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n3553769308: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 7,
+   "total": 62989
+  },
   {
    "at": "2026-12-09T04:51:59.017Z",
    "cities": [],
@@ -10009,48 +10037,6 @@
    "errors": [],
    "minutes": 16.1,
    "total": 62063
-  },
-  {
-   "at": "2026-11-22T20:45:14.915Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Viedma",
-     "found": 11,
-     "updated": 1,
-     "osm": 70
-    },
-    {
-     "cc": "CO",
-     "city": "San Andrés",
-     "found": 1,
-     "updated": 0,
-     "osm": 4
-    },
-    {
-     "cc": "ES",
-     "city": "Cuenca",
-     "found": 10,
-     "updated": 1,
-     "osm": 27
-    },
-    {
-     "cc": "CO",
-     "city": "Tuchín",
-     "found": 0,
-     "updated": 1,
-     "osm": 4
-    }
-   ],
-   "added": 22,
-   "enriched": 0,
-   "photos": 12,
-   "contacts": 11,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 16.6,
-   "total": 62032
   }
  ]
 }
