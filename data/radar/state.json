@@ -7786,6 +7786,19 @@
  },
  "runs": [
   {
+   "at": "2026-12-09T04:51:59.017Z",
+   "cities": [],
+   "added": 0,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 1.4,
+   "total": 62981
+  },
+  {
    "at": "2026-12-08T18:42:35.384Z",
    "cities": [
     {
@@ -10038,83 +10051,6 @@
    "errors": [],
    "minutes": 16.6,
    "total": 62032
-  },
-  {
-   "at": "2026-11-22T12:40:28.898Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Mariano Acosta",
-     "found": 3,
-     "updated": 0,
-     "osm": 72
-    },
-    {
-     "cc": "CO",
-     "city": "Riosucio",
-     "found": 0,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "AR",
-     "city": "Los Polvorines",
-     "found": 0,
-     "updated": 0,
-     "osm": 75
-    },
-    {
-     "cc": "DO",
-     "city": "Yaguate",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "ES",
-     "city": "Chiclana de la Frontera",
-     "found": 22,
-     "updated": 0,
-     "osm": 30
-    },
-    {
-     "cc": "AR",
-     "city": "Río Tercero",
-     "found": 4,
-     "updated": 0,
-     "osm": 17
-    },
-    {
-     "cc": "MX",
-     "city": "Rioverde",
-     "found": 3,
-     "updated": 2,
-     "osm": 22
-    },
-    {
-     "cc": "PY",
-     "city": "San Estanislao",
-     "found": 9,
-     "updated": 0,
-     "osm": 13
-    },
-    {
-     "cc": "CO",
-     "city": "San José del Guaviare",
-     "found": 8,
-     "updated": 0,
-     "osm": 44
-    }
-   ],
-   "added": 49,
-   "enriched": 0,
-   "photos": 12,
-   "contacts": 9,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 15.1,
-   "total": 62010
   }
  ]
 }

@@ -135421,7 +135421,7 @@
   "src": "osm",
   "osm": "n8923673702",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25",
+  "imgTry": "2026-12-09",
   "img": ""
  },
  {
@@ -135441,7 +135441,7 @@
   "src": "osm",
   "osm": "n8972662980",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cali-gimnasio-los-farallones",
@@ -136046,7 +136046,7 @@
   "src": "osm",
   "osm": "w1102474107",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cali-universidad-san-buenaventura-de-cali",
@@ -136331,7 +136331,7 @@
   "src": "osm",
   "osm": "r6151643",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cali-colegio-guias",
@@ -136497,7 +136497,7 @@
   "src": "osm",
   "osm": "r6775328",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cali-universidad-icesi",
@@ -137231,7 +137231,7 @@
   "src": "osm",
   "osm": "r17511688",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cali-universidad-ecci",
@@ -137273,7 +137273,8 @@
   "osm": "n14312980846",
   "found": "2026-11-10",
   "img": "https://static.cdninstagram.com/rsrc.php/v4/yD/r/R0fBIMurK8v.png",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-11-25",
+  "webAt": "2026-12-09"
  },
  {
   "id": "cali-colegio-bilingue-lancaser",
@@ -139879,7 +139880,7 @@
   "src": "osm",
   "osm": "w66757608",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "maracaibo-colegio-el-naranjal",
@@ -144842,7 +144843,7 @@
   "src": "osm",
   "osm": "w83552775",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cordoba-universidad-catolica-de-cordoba",
@@ -146091,7 +146092,7 @@
   "src": "osm",
   "osm": "w1343490660",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "ecatepec-de-morelos-universidad-tecnologica-de-tecamac",
@@ -148059,7 +148060,7 @@
   "src": "osm",
   "osm": "n10616881773",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "puebla-de-zaragoza-idepca-instituto-de-desarrollo-profesional-y-capacitacion",
@@ -148488,7 +148489,7 @@
   "src": "osm",
   "osm": "w151776086",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25",
+  "imgTry": "2026-12-09",
   "code": "21PBH0023P",
   "padron": "SEP CCT",
   "codes": [
@@ -149371,7 +149372,7 @@
   "src": "osm",
   "osm": "w136892655",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "ciudad-juarez-instituto-de-arquitectura-diseno-y-arte-iada-instituto-de-ingenieria-y",
@@ -150543,7 +150544,7 @@
   "src": "osm",
   "osm": "w797144123",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "maracay-liceo-militar-libertador",
@@ -158541,7 +158542,7 @@
   "src": "osm",
   "osm": "w238090326",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "barranquilla-colegio-buen-consejo",
@@ -159943,7 +159944,7 @@
   "src": "osm",
   "osm": "w842260219",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "barranquilla-universidad-sergio-arboleda-sede-barranquilla",
@@ -161725,7 +161726,7 @@
   "src": "osm",
   "osm": "n10899514887",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "montevideo-colegio-divina-providencia",
@@ -162374,7 +162375,7 @@
   "src": "osm",
   "osm": "w456239673",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "montevideo-colegio-y-liceo-misericordista",
@@ -163713,7 +163714,7 @@
   "src": "osm",
   "osm": "n9877067884",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "rosario-escuela-1178-padre-claret",
@@ -164420,7 +164421,7 @@
   "src": "osm",
   "osm": "w474265323",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "rosario-colegio-medalla-milagrosa",
@@ -164702,7 +164703,7 @@
   "src": "osm",
   "osm": "w941137386",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "rosario-colegio-san-miguel-arcangel",
@@ -165126,7 +165127,7 @@
   "osm": "w1383537592",
   "found": "2026-11-10",
   "img": "",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "rosario-anexo-escuela-3066-san-pablo",
@@ -168724,7 +168725,7 @@
   "src": "osm",
   "osm": "n12833875759",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cartagena-de-indias-corpoacademyc",
@@ -168809,7 +168810,7 @@
   "src": "osm",
   "osm": "w64881697",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cartagena-de-indias-universidad-tecnologica-de-bolivar",
@@ -168977,7 +168978,7 @@
   "src": "osm",
   "osm": "w96025492",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cartagena-de-indias-colegio-gutierrez-de-pineres",
@@ -169504,7 +169505,7 @@
   "src": "osm",
   "osm": "w1206315584",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cartagena-de-indias-colegio-nuestra-senora-de-la-consolara-nsc",
@@ -169903,7 +169904,7 @@
   "src": "osm",
   "osm": "w1359920751",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cartagena-de-indias-instituto-angelitos-alegres",
@@ -170119,7 +170120,7 @@
   "src": "osm",
   "osm": "w1525917191",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25",
+  "imgTry": "2026-12-09",
   "code": "313001801154",
   "padron": "MEN datos.gov.co",
   "students": 61
@@ -170261,7 +170262,7 @@
   "src": "osm",
   "osm": "n4046063137",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "arequipa-maria-montessori",
@@ -170726,7 +170727,7 @@
   "src": "osm",
   "osm": "w327170134",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "arequipa-universidad-de-san-martin-de-porres",
@@ -172267,7 +172268,7 @@
   "src": "osm",
   "osm": "w833686169",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "panama-colegio-bilingue-santo-domingo-savio",
@@ -172677,7 +172678,7 @@
   "src": "osm",
   "osm": "w1053821129",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "panama-lycee-francais-international-de-panama",
@@ -172855,7 +172856,7 @@
   "src": "osm",
   "osm": "w1282225411",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "panama-the-king-s-school",
@@ -174334,7 +174335,7 @@
   "src": "osm",
   "osm": "n5550507021",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "santo-domingo-instituto-superior-de-formacion-docente-salome-urena-recinto-eugenio-m",
@@ -177582,7 +177583,7 @@
   "src": "osm",
   "osm": "w933884322",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "santo-domingo-instituto-tecnologico-profesor-simon-orozco",
@@ -177986,7 +177987,7 @@
   "src": "osm",
   "osm": "n2595625967",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "mendoza-instituto-de-biologia-agricola-mendoza-ibam",
@@ -178023,7 +178024,7 @@
   "src": "osm",
   "osm": "n2595625969",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "mendoza-instituto-de-histologia-y-embriologia-ihem",
@@ -178042,7 +178043,7 @@
   "src": "osm",
   "osm": "n2595625970",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "mendoza-instituto-de-medicina-y-biologia-experimental-de-cuyo-imbecu",
@@ -179527,7 +179528,7 @@
   "src": "osm",
   "osm": "w498693175",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "mendoza-colegio-portezuelo",
@@ -179546,7 +179547,7 @@
   "src": "osm",
   "osm": "w499304005",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "mendoza-escuela-tecnica-de-la-universidad-de-mendoza",
@@ -182656,7 +182657,7 @@
   "src": "osm",
   "osm": "n12115463939",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25",
+  "imgTry": "2026-12-09",
   "code": "23PES0137S",
   "padron": "SEP CCT",
   "codes": [
@@ -182918,7 +182919,7 @@
   "src": "osm",
   "osm": "w1316050526",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "cancun-instituto-americano-leonardo-da-vinci",
@@ -188587,7 +188588,7 @@
   "src": "osm",
   "osm": "w284875628",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "mexicali-centro-escolar-ingles",
@@ -188697,7 +188698,7 @@
   "src": "osm",
   "osm": "w1175210972",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "mexicali-colegio-anglo-americano-nuestra-senora-de-la-paz",
@@ -193690,7 +193691,7 @@
   "src": "osm",
   "osm": "n9791528292",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25",
+  "imgTry": "2026-12-09",
   "code": "24PES0050M",
   "padron": "SEP CCT",
   "codes": [
@@ -194650,7 +194651,7 @@
   "src": "osm",
   "osm": "w527109244",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "ciudad-guayana-u-e-fe-y-alegria-virgen-nina",
@@ -196220,7 +196221,7 @@
   "src": "osm",
   "osm": "w1130829901",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25",
+  "imgTry": "2026-12-09",
   "code": "25PBH0176P",
   "padron": "SEP CCT",
   "codes": [
@@ -199674,7 +199675,7 @@
   "src": "osm",
   "osm": "w778694367",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "san-salvador-instituto-de-ciudad-credisa",
@@ -212491,7 +212492,7 @@
   "src": "osm",
   "osm": "w273096614",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "asuncion-st-anne-s-school",
@@ -214686,7 +214687,7 @@
   "src": "osm",
   "osm": "w1471986482",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "san-pedro-sula-ipc-instituto-politecnico-centroamericano",
@@ -214865,7 +214866,7 @@
   "src": "osm",
   "osm": "n1819067246",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "managua-colegio-calasanz",
@@ -214922,7 +214923,7 @@
   "src": "osm",
   "osm": "n2339946939",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "managua-colegio-liceo-franciscano",
@@ -217394,7 +217395,9 @@
   "src": "osm",
   "osm": "w1154825569",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-11-25",
+  "img": "https://covanic.com/og-image.png",
+  "webAt": "2026-12-09"
  },
  {
   "id": "managua-universidad-central-de-nicaragua",
@@ -217457,7 +217460,7 @@
   "src": "osm",
   "osm": "r5876011",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "managua-universidad-de-managua-udem",
@@ -222380,7 +222383,7 @@
   "src": "osm",
   "osm": "n3757433145",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "madrid-universidad-nebrija-campus-de-madrid-princesa",
@@ -222529,7 +222532,7 @@
   "src": "osm",
   "osm": "n4913017293",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "madrid-academia-aprobando",
@@ -225956,7 +225959,7 @@
   "src": "osm",
   "osm": "w29083468",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "madrid-centro-privado-de-educacion-infantil-primaria-y-secundaria-santa-maria-5",
@@ -226911,7 +226914,7 @@
   "src": "osm",
   "osm": "w33770017",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "madrid-colegio-de-educacion-infantil-y-primaria-el-olivar",
@@ -230208,7 +230211,7 @@
   "src": "osm",
   "osm": "w262419205",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "madrid-colegio-de-educacion-especial-santiago-ramon-y-cajal",
@@ -232363,7 +232366,7 @@
   "src": "osm",
   "osm": "w324862180",
   "found": "2026-11-10",
-  "imgTry": "2026-11-25"
+  "imgTry": "2026-12-09"
  },
  {
   "id": "madrid-colegio-corpus-christi",
