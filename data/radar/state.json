@@ -6738,19 +6738,19 @@
   "ES": "2026-11-10T05:25:10.690Z"
  },
  "scanned": {
-  "PE|Lima": "2026-11-09T23:57:25.294Z",
+  "PE|Lima": "2026-12-10T10:30:12.792Z",
   "MX|Ciudad de México": "2026-11-09T23:58:05.657Z",
-  "CL|Santiago": "2026-11-09T23:58:47.609Z",
-  "AR|Buenos Aires": "2026-11-09T23:59:34.714Z",
+  "CL|Santiago": "2026-12-10T10:32:52.556Z",
+  "AR|Buenos Aires": "2026-12-10T10:33:37.370Z",
   "CO|n671806634": "2026-11-10T00:39:58.300Z",
-  "EC|n249424015": "2026-11-10T00:40:30.577Z",
+  "EC|n249424015": "2026-12-10T10:35:20.679Z",
   "EC|n58950371": "2026-11-10T00:41:11.884Z",
-  "GT|Ciudad de Guatemala": "2026-11-10T00:47:45.101Z",
-  "CO|n344799743": "2026-11-10T00:55:15.692Z",
-  "VE|n914310439": "2026-11-10T01:29:52.492Z",
-  "VE|n7179881094": "2026-11-10T01:30:26.973Z",
-  "CO|n274021463": "2026-11-10T01:31:10.005Z",
-  "BO|n415163462": "2026-11-10T01:31:51.780Z",
+  "GT|Ciudad de Guatemala": "2026-12-10T10:37:33.226Z",
+  "CO|n344799743": "2026-12-10T10:38:16.529Z",
+  "VE|n914310439": "2026-12-10T10:38:51.354Z",
+  "VE|n7179881094": "2026-12-10T10:40:50.504Z",
+  "CO|n274021463": "2026-12-10T10:41:45.547Z",
+  "BO|n415163462": "2026-12-10T10:42:45.383Z",
   "VE|n4556016892": "2026-11-10T01:32:30.974Z",
   "MX|Tijuana": "2026-11-10T01:33:08.560Z",
   "AR|Córdoba": "2026-11-10T01:33:45.710Z",
@@ -7766,9 +7766,112 @@
    "n": 4,
    "at": "2026-12-09T21:21:04.218Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Ciudad de México": {
+   "n": 1,
+   "at": "2026-12-10T10:32:12.374Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n671806634": {
+   "n": 1,
+   "at": "2026-12-10T10:34:54.322Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "EC|n58950371": {
+   "n": 1,
+   "at": "2026-12-10T10:36:37.565Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-10T10:29:39.772Z",
+   "cities": [
+    {
+     "cc": "PE",
+     "city": "Lima",
+     "found": 25,
+     "updated": 3,
+     "osm": 6174
+    },
+    {
+     "cc": "CL",
+     "city": "Santiago",
+     "found": 110,
+     "updated": 6,
+     "osm": 3369
+    },
+    {
+     "cc": "AR",
+     "city": "Buenos Aires",
+     "found": 99,
+     "updated": 3,
+     "osm": 4132
+    },
+    {
+     "cc": "EC",
+     "city": "Guayaquil",
+     "found": 0,
+     "updated": 0,
+     "osm": 1073
+    },
+    {
+     "cc": "GT",
+     "city": "Ciudad de Guatemala",
+     "found": 1,
+     "updated": 0,
+     "osm": 465
+    },
+    {
+     "cc": "CO",
+     "city": "Medellín",
+     "found": 0,
+     "updated": 0,
+     "osm": 1393
+    },
+    {
+     "cc": "VE",
+     "city": "Caracas",
+     "found": 2,
+     "updated": 0,
+     "osm": 740
+    },
+    {
+     "cc": "VE",
+     "city": "Valencia",
+     "found": 0,
+     "updated": 0,
+     "osm": 413
+    },
+    {
+     "cc": "CO",
+     "city": "Cali",
+     "found": 0,
+     "updated": 0,
+     "osm": 302
+    },
+    {
+     "cc": "BO",
+     "city": "Santa Cruz de la Sierra",
+     "found": 0,
+     "updated": 0,
+     "osm": 444
+    }
+   ],
+   "added": 237,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Ciudad de México: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n671806634: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "EC|n58950371: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.7,
+   "total": 63226
+  },
   {
    "at": "2026-12-09T21:16:58.259Z",
    "cities": [
@@ -9932,111 +10035,6 @@
    ],
    "minutes": 19.3,
    "total": 62091
-  },
-  {
-   "at": "2026-11-23T02:53:13.243Z",
-   "cities": [
-    {
-     "cc": "ES",
-     "city": "Mollet del Vallès",
-     "found": 0,
-     "updated": 0,
-     "osm": 67
-    },
-    {
-     "cc": "NI",
-     "city": "Juigalpa",
-     "found": 2,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "MX",
-     "city": "Tizimín",
-     "found": 0,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "AR",
-     "city": "Clorinda",
-     "found": 4,
-     "updated": 0,
-     "osm": 45
-    },
-    {
-     "cc": "PA",
-     "city": "Pacora",
-     "found": 2,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "ES",
-     "city": "Vila-real",
-     "found": 2,
-     "updated": 0,
-     "osm": 36
-    },
-    {
-     "cc": "ES",
-     "city": "Linares",
-     "found": 12,
-     "updated": 0,
-     "osm": 24
-    },
-    {
-     "cc": "MX",
-     "city": "Taxco",
-     "found": 0,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "PY",
-     "city": "Villa Hayes",
-     "found": 4,
-     "updated": 0,
-     "osm": 15
-    },
-    {
-     "cc": "AR",
-     "city": "Villa Constitución",
-     "found": 0,
-     "updated": 0,
-     "osm": 8
-    },
-    {
-     "cc": "AR",
-     "city": "Plottier",
-     "found": 3,
-     "updated": 0,
-     "osm": 27
-    },
-    {
-     "cc": "MX",
-     "city": "Arandas",
-     "found": 2,
-     "updated": 0,
-     "osm": 57
-    },
-    {
-     "cc": "ES",
-     "city": "Las Rozas de Madrid",
-     "found": 0,
-     "updated": 0,
-     "osm": 70
-    }
-   ],
-   "added": 31,
-   "enriched": 0,
-   "photos": 8,
-   "contacts": 11,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 16.1,
-   "total": 62063
   }
  ]
 }

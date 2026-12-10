@@ -1983,7 +1983,9 @@
   "lng": -70.6555967,
   "addr": "Padre Alonso de Ovalle 1452",
   "phone": "+56 2 2367 8500",
-  "id": "santiago-colegio-san-ignacio"
+  "id": "santiago-colegio-san-ignacio",
+  "email": "colegio.sanignacio@siao.cl",
+  "osm": "w1183780446"
  },
  {
   "name": "Colegio San Juan de Las Condes",
@@ -45035,8 +45037,8 @@
   "lat": -33.441314,
   "lng": -70.607366,
   "addr": "Avenida Pedro de Valdivia 1999",
-  "phone": "",
-  "web": "",
+  "phone": "+56224207100",
+  "web": "https://uft.cl/",
   "email": "",
   "levels": [
    "Universidad"
@@ -45047,7 +45049,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w544669634",
-  "found": "2026-11-09"
+  "found": "2026-11-09",
+  "img": "https://finis.cl/wp-content/uploads/2026/08/carreras.webp",
+  "webAt": "2026-12-10"
  },
  {
   "id": "santiago-colegio-nazaret-de-la-florida",
@@ -48131,7 +48135,7 @@
   "country": "Chile",
   "lat": -33.451458,
   "lng": -70.656752,
-  "addr": "",
+  "addr": "Vidaurre 1550",
   "phone": "",
   "web": "",
   "email": "",
@@ -55885,7 +55889,12 @@
   "phone": "",
   "web": "",
   "email": "",
-  "levels": [],
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
   "opp": [],
   "private": "probable",
   "src": "osm",
@@ -60079,7 +60088,7 @@
   "country": "Argentina",
   "lat": -34.594056,
   "lng": -58.398078,
-  "addr": "",
+  "addr": "Presidente José Evaristo Uriburu 1222",
   "phone": "+54 11 4822-1320",
   "web": "",
   "email": "arcoiris@websail.com.ar",
@@ -67459,7 +67468,12 @@
   "phone": "",
   "web": "",
   "email": "",
-  "levels": [],
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
   "opp": [],
   "private": "probable",
   "src": "osm",
@@ -293625,7 +293639,7 @@
   "src": "osm",
   "osm": "w352006811",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "murcia-colegio-de-educacion-infantil-y-primaria-luis-costa",
@@ -297448,7 +297462,7 @@
   "src": "osm",
   "osm": "w1123138618",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "monteria-colegio-cecilia-de-llleras-primaria",
@@ -298860,7 +298874,7 @@
   "src": "osm",
   "osm": "w547141859",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "monteria-gimnasio-el-recreo",
@@ -300265,7 +300279,7 @@
   "src": "osm",
   "osm": "w761516913",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "30PBH0025V",
   "padron": "SEP CCT",
   "codes": [
@@ -300293,7 +300307,7 @@
   "src": "osm",
   "osm": "w761516914",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "xalapa-enriquez-colegio-comenius",
@@ -301080,7 +301094,7 @@
   "src": "osm",
   "osm": "w530703426",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "puerto-ordaz-u-e-colegio-monte-carmelo",
@@ -301145,7 +301159,7 @@
   "src": "osm",
   "osm": "w530820019",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "puerto-ordaz-u-e-colegio-violeta-parra",
@@ -308993,7 +309007,7 @@
   "src": "osm",
   "osm": "n10312997042",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "resistencia-instituto-superior-dardo-rocha",
@@ -309057,7 +309071,7 @@
   "src": "osm",
   "osm": "n10315955573",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "resistencia-unidad-educativa-de-gestion-privada-132-instituto-superior-de-diseno",
@@ -309202,7 +309216,7 @@
   "src": "osm",
   "osm": "n10554845016",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "resistencia-instituto-superior-de-neuropsicologia",
@@ -311669,7 +311683,7 @@
   "src": "osm",
   "osm": "n8060585129",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "buenaventura-colegio-naval-jose-prudencio-padilla",
@@ -311951,7 +311965,7 @@
   "src": "osm",
   "osm": "w338901371",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "neiva-colegio-cooperativo-utrahuilca",
@@ -313970,7 +313984,7 @@
   "src": "osm",
   "osm": "w41733143",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "bilbao-centro-privado-de-ensenanza-infantil-primaria-y-secundaria-san-vicente",
@@ -314267,7 +314281,7 @@
   "src": "osm",
   "osm": "w174482524",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "bilbao-colegio-el-carmen-indautxu",
@@ -315938,7 +315952,7 @@
   "src": "osm",
   "osm": "w145478722",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-colegio-ingles-san-jose",
@@ -315981,7 +315995,7 @@
   "src": "osm",
   "osm": "w145482270",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-the-antofagasta-baptist-college",
@@ -316135,7 +316149,7 @@
   "src": "osm",
   "osm": "w186985268",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-eagle-school",
@@ -316214,7 +316228,7 @@
   "src": "osm",
   "osm": "w192544104",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-colegio-universitario-antonio-rendic",
@@ -316276,7 +316290,7 @@
   "src": "osm",
   "osm": "w199258417",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-instituto-profesional-aiep",
@@ -316320,7 +316334,7 @@
   "src": "osm",
   "osm": "w298410216",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-universidad-del-alba-campus-ossa",
@@ -316365,7 +316379,7 @@
   "src": "osm",
   "osm": "w305207847",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-instituto-santa-maria-antofagasta",
@@ -316427,7 +316441,7 @@
   "src": "osm",
   "osm": "w305808992",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-colegio-misionero-jose-lancaster",
@@ -316560,7 +316574,7 @@
   "src": "osm",
   "osm": "w1086337393",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "antofagasta-universidad-de-catolica-del-norte",
@@ -316625,7 +316639,7 @@
   "src": "osm",
   "osm": "w61358956",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "san-jose-universidad-latinoamericana-de-ciencia-y-tecnologia-ulacit",
@@ -316649,7 +316663,7 @@
   "src": "osm",
   "osm": "w64765759",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "san-jose-lincoln-school",
@@ -316775,7 +316789,7 @@
   "src": "osm",
   "osm": "w321523735",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "san-jose-colegio-bilingue-la-sabana",
@@ -317141,7 +317155,7 @@
   "src": "osm",
   "osm": "w1164194413",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "san-jose-hometwo-montessori",
@@ -317316,7 +317330,7 @@
   "src": "osm",
   "osm": "n3129672602",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "cuernavaca-colegio-williams",
@@ -317357,7 +317371,7 @@
   "src": "osm",
   "osm": "n8978824152",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "17PES0287O",
   "padron": "SEP CCT",
   "codes": [
@@ -318535,7 +318549,7 @@
   "src": "osm",
   "osm": "n10047620259",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "vina-del-mar-colegio-espanol",
@@ -319995,7 +320009,7 @@
   "src": "osm",
   "osm": "w313491847",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "vina-del-mar-universidad-adolfo-ibanez-campus-vina-del-mar",
@@ -320980,7 +320994,7 @@
   "src": "osm",
   "osm": "w675898110",
   "found": "2026-11-10",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "vina-del-mar-colegio-roberto-bravo",
@@ -322480,7 +322494,7 @@
   "src": "osm",
   "osm": "w91877805",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "palma-colegio-de-san-cayetano",
@@ -325263,7 +325277,7 @@
   "src": "osm",
   "osm": "n5902350185",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "popayan-colegio",
@@ -328561,7 +328575,7 @@
   "src": "osm",
   "osm": "w107867325",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "popayan-laboratorio-y-oficinas-de-la-universidad-del-cauca",
@@ -331659,7 +331673,7 @@
   "src": "osm",
   "osm": "w834350122",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "las-palmas-de-gran-canaria-colegio-de-educacion-infantil-y-primaria-valencia",
@@ -332688,7 +332702,7 @@
   "src": "osm",
   "osm": "w626261719",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "25PST0001V",
   "padron": "SEP CCT",
   "codes": [
@@ -333573,7 +333587,7 @@
   "src": "osm",
   "osm": "w1416995124",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "pachuca-colegio-real-de-minas-2",
@@ -333866,7 +333880,7 @@
   "src": "osm",
   "osm": "n5176145442",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "valladolid-universidad-isabel-i",
@@ -337277,7 +337291,7 @@
   "src": "osm",
   "osm": "w1085883775",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "cordoba-colegio-cordoba",
@@ -337567,7 +337581,7 @@
   "src": "osm",
   "osm": "n10897819254",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "neuquen-instituto-isiv",
@@ -337588,7 +337602,7 @@
   "src": "osm",
   "osm": "n10897819255",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "neuquen-instituto-terciario-de-la-patagonia",
@@ -337726,7 +337740,7 @@
   "src": "osm",
   "osm": "n13699108049",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "neuquen-instituto-jean-piaget",
@@ -337750,7 +337764,7 @@
   "src": "osm",
   "osm": "w176493973",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "neuquen-colegio-confluencia",
@@ -338072,7 +338086,7 @@
   "src": "osm",
   "osm": "w1061509564",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "neuquen-colegio-santa-teresa-de-jesus",
@@ -338623,7 +338637,7 @@
   "src": "osm",
   "osm": "w1210046774",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "neuquen-escuela-argentina-de-estudios-superiores",
@@ -342389,7 +342403,7 @@
   "src": "osm",
   "osm": "w441537970",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "ica-colegio-maria-faustina-kowalska",
@@ -346322,7 +346336,7 @@
   "src": "osm",
   "osm": "n13821345020",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "posadas-instituto-superior-bora-brasil-misiones",
@@ -347636,7 +347650,7 @@
   "src": "osm",
   "osm": "w404175495",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "santo-domingo-de-los-tsachilas-unidad-educativa-fernando-horacio-chavez-reyes",
@@ -349303,7 +349317,7 @@
   "src": "osm",
   "osm": "n3641698495",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "20PES0131A",
   "padron": "SEP CCT"
  },
@@ -349673,7 +349687,7 @@
   "src": "osm",
   "osm": "n12417942380",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "20PES0112M",
   "padron": "SEP CCT",
   "codes": [
@@ -350225,7 +350239,7 @@
   "src": "osm",
   "osm": "n12439030454",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "oaxaca-de-juarez-colegio-leonardo-fibonacci",
@@ -350306,7 +350320,7 @@
   "src": "osm",
   "osm": "n12441735343",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "oaxaca-de-juarez-instituto-tecnologico-y-de-estudios-de-monterrey-campus-oaxaca",
@@ -350580,7 +350594,7 @@
   "src": "osm",
   "osm": "n12445983107",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "20PBH3009R",
   "padron": "SEP CCT",
   "codes": [
@@ -350651,7 +350665,7 @@
   "src": "osm",
   "osm": "n12446100075",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "oaxaca-de-juarez-colegio-mundo-edukrte-primaria",
@@ -350843,7 +350857,7 @@
   "src": "osm",
   "osm": "n12451340672",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "20PES0166Q",
   "padron": "SEP CCT",
   "codes": [
@@ -350913,7 +350927,7 @@
   "src": "osm",
   "osm": "n12452402970",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-10",
   "code": "20PES0016J",
   "padron": "SEP CCT",
   "codes": [
@@ -351418,7 +351432,7 @@
   "src": "osm",
   "osm": "n12462448469",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "oaxaca-de-juarez-escuela-preparatoria-general-lazaro-cardenas-del-rio",
@@ -351892,7 +351906,7 @@
   "src": "osm",
   "osm": "n12465998289",
   "found": "2026-11-11",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-10"
  },
  {
   "id": "oaxaca-de-juarez-colegio-mundo-feliz",
@@ -1171565,7 +1171579,8 @@
    "0210385",
    "0215186",
    "1193879"
-  ]
+  ],
+  "osm": "w436795839"
  },
  {
   "id": "lima-iep-mi-amigo-jesus-2",
@@ -1194416,7 +1194431,7 @@
   "lng": -76.99944,
   "addr": "Alameda Alameda Don Alfonso 125, Chorrillos",
   "phone": "+51 1 2553232",
-  "web": "",
+  "web": "https://limavillacollege.edu.pe/",
   "email": "",
   "levels": [
    "Preescolar",
@@ -1194434,7 +1194449,8 @@
    "0522979",
    "0500561",
    "0765495"
-  ]
+  ],
+  "osm": "w487777024"
  },
  {
   "id": "lima-iep-san-jose-de-cluny-barranco",
@@ -1303943,9 +1303959,9 @@
   "lat": -12.11345,
   "lng": -77.04079,
   "addr": "Avenida Angamos Oeste 1155, Miraflores",
-  "phone": "",
-  "web": "",
-  "email": "",
+  "phone": "+51 1 4426149",
+  "web": "https://www.icslima.org/",
+  "email": "admissions@icslima.org",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1303963,7 +1303979,8 @@
    "1723741",
    "1431691",
    "1431683"
-  ]
+  ],
+  "osm": "w570066785"
  },
  {
   "id": "lima-iep-innova-schools-chorrillos-faisanes",
@@ -1478719,5 +1478736,4858 @@
   "src": "osm",
   "osm": "w1151592706",
   "found": "2026-12-09"
+ },
+ {
+  "id": "lima-colegio-juventud-cientifica",
+  "name": "Colegio Juventud Cientifica",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.005115,
+  "lng": -77.006087,
+  "addr": "Avenida Proceres de la Independencia 1722",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1966842402",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-nino-carmelo",
+  "name": "Colegio Niño Carmelo",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -11.999653,
+  "lng": -77.014448,
+  "addr": "Los Ombues 614",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1966842455",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-santa-cuaresma",
+  "name": "Colegio Santa Cuaresma",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.002788,
+  "lng": -77.006592,
+  "addr": "Las Perlas 1871",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1966842501",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-santa-rita-del-carmen",
+  "name": "Colegio Santa Rita del Carmen",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.022898,
+  "lng": -76.991591,
+  "addr": "Villac Umo 1238",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1966842509",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-venerado-nino-jesus-de-praga",
+  "name": "Colegio Venerado Niño Jesus de Praga",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.023334,
+  "lng": -77.007362,
+  "addr": "Pasaje Felipe Pinglo Alva 1983",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n1966842531",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-fedor-dostoievsky",
+  "name": "Colegio Fedor Dostoievsky",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.06261,
+  "lng": -77.05039,
+  "addr": "Avenida Jorge Chavez 1379",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2054044544",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-la-merced-de-brena",
+  "name": "Colegio La Merced de Breña",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.06108,
+  "lng": -77.04893,
+  "addr": "Independencia 481",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2054044554",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-santa-rita-de-casia-2",
+  "name": "Colegio Santa Rita de Casia",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.07408,
+  "lng": -77.05264,
+  "addr": "Avenida Brasil 1441",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n2068560843",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-iep-ingenieria-jose-granda",
+  "name": "IEP Ingeniería José Granda",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.023935,
+  "lng": -77.074985,
+  "addr": "Pasaje Los Angeles 410",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5577172011",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-gonsales-vigil",
+  "name": "Colegio Gonsales Vigil",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.184583,
+  "lng": -76.997753,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5664693422",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-universidad-peruana-de-ciencias-aplicadas-3",
+  "name": "Universidad Peruana de Ciencias Aplicadas",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.10412,
+  "lng": -76.963067,
+  "addr": "Avenida Primavera",
+  "phone": "",
+  "web": "https://www.upc.edu.pe/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w293085744",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-instituto-san-francisco-de-asis",
+  "name": "Instituto San Francisco de Asis",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.19095,
+  "lng": -76.935789,
+  "addr": "Instituto Superior Tecnológico Público San Francisco de Asis",
+  "phone": "+511 767 3939",
+  "web": "https://instels-sfa.blogspot.com/",
+  "email": "secdocistpsfa@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w371382143",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-san-german",
+  "name": "Colegio San Germán",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.227242,
+  "lng": -76.973036,
+  "addr": "Carretera Panamericana Sur Km. 19.900",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w371941306",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-instituto-arzobispo-loayza-4",
+  "name": "Instituto Arzobispo Loayza",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.052965,
+  "lng": -77.03873,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w435505669",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-instituto-de-education-superior-clinica-ricardo-palma",
+  "name": "Instituto de Education Superior Clínica Ricardo Palma",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.090457,
+  "lng": -77.017252,
+  "addr": "Avenida Javier Prado Este",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w435852470",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-santo-domingo-de-guzman",
+  "name": "Colegio Santo Domingo de Guzmán",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.204685,
+  "lng": -77.011495,
+  "addr": "Calle Villa Mar",
+  "phone": "",
+  "web": "https://sdch.edu.pe/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w437335528",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-pamer-2",
+  "name": "Colegio Pamer",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -11.991123,
+  "lng": -77.080376,
+  "addr": "Avenida Carlos Alberto Izaguirre",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w438862765",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-mixto-santa-teresita",
+  "name": "Colegio Mixto Santa Teresita",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.144251,
+  "lng": -76.997659,
+  "addr": "Avenida Surco 255",
+  "phone": "+51 1 4481111",
+  "web": "https://santateresita.edu.pe/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w458012542",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-nuestra-senora-de-la-alegria",
+  "name": "Colegio Nuestra Señora de la Alegria",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.116429,
+  "lng": -77.023687,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w627189759",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-universidad-peruana-union",
+  "name": "Universidad Peruana Unión",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -11.990241,
+  "lng": -76.839921,
+  "addr": "Km 19 Carretera Central, Ñaña, Lurigancho, Lima 15, Perú",
+  "phone": "+511 6186300",
+  "web": "https://www.upeu.edu.pe/",
+  "email": "informes@upeu.edu.pe",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w701396579",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-universidad-privada-telesup-4",
+  "name": "Universidad Privada Telesup",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -11.982373,
+  "lng": -77.005381,
+  "addr": "Avenida Proceres de la Independencia 2948",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1021349399",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-instituto-de-educacion-superior-tecnologico-privado-peru-pacifico",
+  "name": "Instituto de Educación Superior Tecnológico Privado Perú Pacífico",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.072089,
+  "lng": -77.051863,
+  "addr": "Avenida Brasil 1306",
+  "phone": "+51 1 6528344",
+  "web": "http://www.perupacifico.edu.pe",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1033798632",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-san-felipe",
+  "name": "Colegio San Felipe",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.127555,
+  "lng": -77.011743,
+  "addr": "",
+  "phone": "",
+  "web": "http://www.sanfelipe.edu.pe/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1037111780",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-colegio-hermanas-misioneras-del-perpetuo-socorro",
+  "name": "Colegio Hermanas Misioneras del Perpetuo Socorro",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.032971,
+  "lng": -76.891397,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1592587697",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "lima-instituto-superior-tecnologico-argentina",
+  "name": "Instituto Superior Tecnológico Argentina",
+  "city": "Lima",
+  "country": "Perú",
+  "lat": -12.052081,
+  "lng": -77.041779,
+  "addr": "Avenida Alfonso Ugarte Cdra. 9",
+  "phone": "+51 1 433 3802",
+  "web": "https://www.istpargentina.edu.pe/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "r7140905",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-hansel-y-gretel",
+  "name": "Escuela Particular Hansel Y Gretel",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.507676,
+  "lng": -70.665667,
+  "addr": "Séptima Avenida 1521",
+  "phone": "",
+  "web": "",
+  "email": "escuelahanselygretel@yahoo.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n906402910",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-basica-particular-jacqueline-kennedy",
+  "name": "Escuela Básica Particular Jacqueline Kennedy",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.479418,
+  "lng": -70.670023,
+  "addr": "Andrea Doria 2638",
+  "phone": "",
+  "web": "",
+  "email": "cpino_5@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n906407579",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-santa-teresita-del-nino-jesus",
+  "name": "Colegio Santa Teresita del Niño Jesús",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.43519,
+  "lng": -70.666324,
+  "addr": "General Baquedano 762",
+  "phone": "",
+  "web": "",
+  "email": "sta-teresita@educarchile.cl",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n906413751",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-polivalente-funcase-de-puente-alto",
+  "name": "Colegio Polivalente Funcase De Puente Alto",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.624849,
+  "lng": -70.580919,
+  "addr": "Las Achiras 655",
+  "phone": "",
+  "web": "",
+  "email": "colegiofuncase@gmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n906416039",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-children-s-college",
+  "name": "Escuela Particular Children's College",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.545246,
+  "lng": -70.660817,
+  "addr": "Eleuterio Ramírez 9344",
+  "phone": "",
+  "web": "",
+  "email": "fabiolablanco@123mail.cl",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n906418745",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-liceo-comercial-javiera-y-jose-l-carrera",
+  "name": "Liceo Comercial Javiera Y Jose L.Carrera",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.515496,
+  "lng": -70.637639,
+  "addr": "Bermann 518",
+  "phone": "",
+  "web": "",
+  "email": "jjlcarrera@hotmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n906421468",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-san-sebastian-de-providencia",
+  "name": "Instituto San Sebastián De Providencia",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.43459,
+  "lng": -70.633016,
+  "addr": "Alberto Reyes 075",
+  "phone": "",
+  "web": "http://www.institutosansebastian.cl/",
+  "email": "iss_providencia@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n906435094",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-quimay",
+  "name": "Colegio Quimay",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.425508,
+  "lng": -70.572822,
+  "addr": "Calle Isabel La Católica 4774",
+  "phone": "",
+  "web": "",
+  "email": "admision@colegioquimay.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n906435713",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-altair",
+  "name": "Colegio Altair",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.561998,
+  "lng": -70.791461,
+  "addr": "La Piramide 952",
+  "phone": "+56 2 8340946",
+  "web": "",
+  "email": "santarosa.Escuela@gmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n6904379833",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-especial-aloa",
+  "name": "Escuela Particular Especial Aloa",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.392539,
+  "lng": -70.671482,
+  "addr": "Teniente Ponce 1639",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n10961758204",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-santiago-de-chile",
+  "name": "Escuela Particular Santiago De Chile",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.510314,
+  "lng": -70.578985,
+  "addr": "Avenida Departamental 5306",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n10965810315",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-divina-pastora-2",
+  "name": "Colegio Divina Pastora",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.459257,
+  "lng": -70.605384,
+  "addr": "Avenida Pedro de Valdivia 4000",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10971081357",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-renacer-tp",
+  "name": "Colegio Renacer TP",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.623945,
+  "lng": -70.580309,
+  "addr": "Uruguay 984",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10974329557",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-profesional-del-valle-central-santiago",
+  "name": "Instituto Profesional del Valle Central Santiago",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.449166,
+  "lng": -70.65856,
+  "addr": "Dieciocho 193",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10997296947",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-profesional-los-leones-sedes-santiago",
+  "name": "Instituto Profesional Los Leones sedes Santiago",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.449595,
+  "lng": -70.667712,
+  "addr": "República 70",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10997692006",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-profesional-vertical",
+  "name": "Instituto Profesional Vertical",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.447349,
+  "lng": -70.662009,
+  "addr": "Avenida Ejército Libertador 27",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n10997699330",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-metodista",
+  "name": "Colegio Metodista",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.468285,
+  "lng": -70.647534,
+  "addr": "Sargento Aldea 1021",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11429099578",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-especial-particular-rayito-de-luz",
+  "name": "Escuela Especial Particular Rayito De Luz",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.384254,
+  "lng": -70.671481,
+  "addr": "Avenida Diego Silva Henríquez 1470",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n11429105640",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-el-roble",
+  "name": "Colegio El Roble",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.458555,
+  "lng": -70.610418,
+  "addr": "Crescente Errázuriz 2077",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11429557611",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-industrial-particular-lautaro",
+  "name": "Escuela Industrial Particular Lautaro",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.499114,
+  "lng": -70.655319,
+  "addr": "",
+  "phone": "",
+  "web": "https://escuela-lautaro.cl/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n11959135849",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-especial-hospitalario-con-todo-el-corazon",
+  "name": "Colegio Especial Hospitalario “Con todo el Corazón”",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.429986,
+  "lng": -70.614438,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n12015926934",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-alexander",
+  "name": "Colegio Alexander",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.426239,
+  "lng": -70.572412,
+  "addr": "Avenida Isabel La Católica 4827",
+  "phone": "",
+  "web": "https://colegiowaldorfalexander.cl/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n12216902739",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-el-bosque",
+  "name": "Colegio El Bosque",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.598997,
+  "lng": -70.579376,
+  "addr": "Avenida Concha y Toro 1298",
+  "phone": "",
+  "web": "",
+  "email": "administracion@celbosque.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w28411094",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-san-nicolas-de-myra",
+  "name": "Colegio San Nicolás de Myra",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.39333,
+  "lng": -70.504865,
+  "addr": "República de Honduras 12737",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w31798512",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-cordillera",
+  "name": "Colegio Cordillera",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.601955,
+  "lng": -70.579911,
+  "addr": "Avenida Domingo Tocornal 193",
+  "phone": "",
+  "web": "",
+  "email": "cordi@ctcinternet.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w39611043",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-nueva-era-siglo-xxi",
+  "name": "Colegio Nueva Era Siglo XXI",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.602219,
+  "lng": -70.587713,
+  "addr": "Independencia 894",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w39611053",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-educacional-particular-compania-de-maria-puente-alto",
+  "name": "Colegio Educacional Particular Compañía de María Puente Alto",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.590246,
+  "lng": -70.578504,
+  "addr": "Avenida Concha y Toro 2411",
+  "phone": "",
+  "web": "",
+  "email": "coordinacionsanjose@hotmail.co",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w39621854",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-siglo-xxi-2",
+  "name": "Colegio Siglo XXI",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.602129,
+  "lng": -70.58865,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w40645864",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-el-sembrador",
+  "name": "Colegio El Sembrador",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.58348,
+  "lng": -70.57455,
+  "addr": "Avenida Gabriela Oriente 01450",
+  "phone": "",
+  "web": "",
+  "email": "mpalomo@ctcinternet.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w74846036",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-el-sembrador-anexo-2",
+  "name": "Colegio El Sembrador Anexo 2",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.583087,
+  "lng": -70.573324,
+  "addr": "Germán Ebbinghauss 2976",
+  "phone": "",
+  "web": "",
+  "email": "mpalomo@ctcinteret.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w74846095",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-parroquial-santa-rosa-de-lo-barnechea",
+  "name": "Colegio Parroquial Santa Rosa De Lo Barnechea",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.361792,
+  "lng": -70.504363,
+  "addr": "Avenida Raúl Labbé 13799",
+  "phone": "",
+  "web": "",
+  "email": "cparroquialsantarosa@gmail.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w95666614",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-tupahue",
+  "name": "Colegio Tupahue",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.602812,
+  "lng": -70.583901,
+  "addr": "Avenida Domingo Tocornal 543",
+  "phone": "+56 2 8490509",
+  "web": "",
+  "email": "colegiotupahue@tie.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w96065487",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-adolfo-ibanez",
+  "name": "Universidad Adolfo Ibáñez",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.421428,
+  "lng": -70.591623,
+  "addr": "Avenida Presidente Errázuriz 3485",
+  "phone": "",
+  "web": "https://www.uai.cl/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w162157989",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-saint-gabriel-s-school",
+  "name": "Colegio Saint Gabriel's School",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.432055,
+  "lng": -70.585761,
+  "addr": "Avenida Francisco Bilbao 3070",
+  "phone": "",
+  "web": "",
+  "email": "sgabriel@sangabriel.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w170928354",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-industrial-particular-don-orione",
+  "name": "Colegio Industrial Particular Don Orione",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.502774,
+  "lng": -70.713185,
+  "addr": "Avenida Pedro Aguirre Cerda 7335",
+  "phone": "",
+  "web": "",
+  "email": "eiorione@ctcreuna.cl",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w177051810",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-profesional-esucomex",
+  "name": "Instituto Profesional Esucomex",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.448701,
+  "lng": -70.661981,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w180833830",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-saint-gaspar-college",
+  "name": "Colegio Saint Gaspar College",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.460696,
+  "lng": -70.604872,
+  "addr": "Suárez Mujica 2577",
+  "phone": "",
+  "web": "",
+  "email": "unidadesacademicas@saintgaspar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w238748376",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-teresiano-enrique-de-osso",
+  "name": "Colegio Teresiano Enrique de Ossó",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.442633,
+  "lng": -70.570814,
+  "addr": "Avenida Ossa 1157",
+  "phone": "",
+  "web": "",
+  "email": "computacion@teresiano.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w238952155",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-leonardo-da-vinci",
+  "name": "Colegio Leonardo Da Vinci",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.400902,
+  "lng": -70.564682,
+  "addr": "Cerro Altar 6611",
+  "phone": "+56 2 2113570",
+  "web": "https://www.corplascondes.cl/educacion-ldv.php",
+  "email": "col.leonardodavinci@corplascon",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w249571938",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-de-nuestra-senora-del-carmen-de-maipu",
+  "name": "Colegio de Nuestra Señora del Carmen de Maipú",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.512707,
+  "lng": -70.768434,
+  "addr": "San Alberto Hurtado 1891",
+  "phone": "",
+  "web": "",
+  "email": "Colegiocnsc@yahoo.es",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w279682843",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-diego-portales",
+  "name": "Universidad Diego Portales",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.450617,
+  "lng": -70.667388,
+  "addr": "Avenida Manuel Rodríguez Sur 253",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w292328354",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-iberoamericana",
+  "name": "Universidad Iberoamericana",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.448821,
+  "lng": -70.657419,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w302801596",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-dunalastair-penalolen",
+  "name": "Colegio Dunalastair Peñalolén",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.5013,
+  "lng": -70.550318,
+  "addr": "Avenida Quilín 8669",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w405539126",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-de-parvulos-san-leonardo",
+  "name": "Colegio de Parvulos San Leonardo",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.500977,
+  "lng": -70.751809,
+  "addr": "General Manuel Baquedano",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w446881411",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-parroquial-san-miguel",
+  "name": "Colegio Parroquial San Miguel",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.486881,
+  "lng": -70.649754,
+  "addr": "Gran Avenida José Miguel Carrera 3548",
+  "phone": "",
+  "web": "",
+  "email": "cpsm@vtr.net",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w448177187",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-de-porfesores-metropolitano",
+  "name": "Colegio de Porfesores Metropolitano",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.438915,
+  "lng": -70.670199,
+  "addr": "General Bulnes",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w448192600",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-la-republica",
+  "name": "Universidad La República",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.44175,
+  "lng": -70.662537,
+  "addr": "Agustinas",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w448513570",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-santiago-de-pudahuel",
+  "name": "Colegio Santiago de Pudahuel",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.456351,
+  "lng": -70.755732,
+  "addr": "Avenida Oceanía 434",
+  "phone": "",
+  "web": "",
+  "email": "mariaisabel_baeza@yahoo.com.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w448577288",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-andres-bello-2",
+  "name": "Universidad Andrés Bello",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.451591,
+  "lng": -70.668161,
+  "addr": "Sazié 2212",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w448577493",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-aiep",
+  "name": "Instituto AIEP",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.433288,
+  "lng": -70.624436,
+  "addr": "Eliodoro Yáñez",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w448598515",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-san-lazaro-de-la-salle",
+  "name": "Escuela Particular San Lazaro de La Salle",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.454887,
+  "lng": -70.661611,
+  "addr": "Vergara 601",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w448722266",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-santo-tomas",
+  "name": "Universidad Santo Tomás",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.448884,
+  "lng": -70.660623,
+  "addr": "Avenida Manuel Rodríguez Sur 67",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w448859912",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-diferencial-cerrillos",
+  "name": "Colegio Diferencial Cerrillos",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.497158,
+  "lng": -70.718341,
+  "addr": "Avenida Lo Errázuriz 777",
+  "phone": "",
+  "web": "http://colegiodiferencialcerrillos.cl/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w449934073",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-terra-nova",
+  "name": "Colegio Terra Nova",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.442062,
+  "lng": -70.568681,
+  "addr": "La Cañada 6240",
+  "phone": "",
+  "web": "",
+  "email": "secretaria@colegioterranova.cl",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w450901927",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-emaus",
+  "name": "Colegio Emaus",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.39823,
+  "lng": -70.559994,
+  "addr": "Gerónimo de Alderete 481",
+  "phone": "",
+  "web": "",
+  "email": "cemaus@ctcinternet.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w451977303",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-andino-antillanca",
+  "name": "Colegio Andino Antillanca",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.425563,
+  "lng": -70.569824,
+  "addr": "Sebastián Elcano 1590",
+  "phone": "",
+  "web": "",
+  "email": "coordinacion@coledionadino.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w452091911",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-familia-de-nazareth",
+  "name": "Colegio Familia de Nazareth",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.547397,
+  "lng": -70.601084,
+  "addr": "Avenida Trinidad 954",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w452524146",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-particular-san-francisco-de-asis",
+  "name": "Colegio Particular San Francisco De Asís",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.558327,
+  "lng": -70.591989,
+  "addr": "General Arriagada 600",
+  "phone": "",
+  "web": "",
+  "email": "sanasis@vtr.net",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w452578144",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-las-condes",
+  "name": "Colegio Las Condes",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.374693,
+  "lng": -70.519992,
+  "addr": "Avenida Las Condes 12167",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w461595977",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-siembra",
+  "name": "Colegio Siembra",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.625514,
+  "lng": -70.608248,
+  "addr": "La Lechería 2976",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w551307660",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-chileno-britanico-de-cultura-sede-las-condes",
+  "name": "Instituto Chileno Británico de Cultura SeDe Las Condes",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.419664,
+  "lng": -70.582553,
+  "addr": "Avenida Américo Vespucio Sur 631",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Bilingüe o internacional",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w555274749",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-likankura",
+  "name": "Colegio Likankura",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.47319,
+  "lng": -70.546834,
+  "addr": "Palena 1741",
+  "phone": "+56229397790",
+  "web": "https://www.cormup.cl/educacion/reduca/likankura/",
+  "email": "likankura@cormup.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w555764106",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-maria-imaculada",
+  "name": "Colegio María Imaculada",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.552485,
+  "lng": -70.675042,
+  "addr": "Luis Barros Borgoño 92",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w557877067",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-san-leonardo",
+  "name": "Colegio San Leonardo",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.499789,
+  "lng": -70.756586,
+  "addr": "Avenida Central Gonzalo Pérez Llona 60",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w576419137",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-ecole-noel",
+  "name": "Escuela Particular Ecole Noel",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.497101,
+  "lng": -70.662966,
+  "addr": "San Nicolás 1530",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w577517324",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-kendal-english-school-2",
+  "name": "Colegio Kendal English School",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.454793,
+  "lng": -70.589157,
+  "addr": "Pedro Torres 60",
+  "phone": "",
+  "web": "",
+  "email": "ptorres@kendal.cl",
+  "levels": [],
+  "opp": [
+   "Bilingüe o internacional"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w584062402",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-alcantara-de-la-cordillera",
+  "name": "Colegio Alcántara de la Cordillera",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.521995,
+  "lng": -70.586164,
+  "addr": "Avenida Walker Martínez 1106",
+  "phone": "",
+  "web": "",
+  "email": "colegio@cordillera.alcantara.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w601431369",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-polivalente-santo-tomas",
+  "name": "Colegio Polivalente Santo Tomas",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.559471,
+  "lng": -70.627835,
+  "addr": "Sofía Eastman de Hunneus 10735",
+  "phone": "",
+  "web": "",
+  "email": "miturrieta@ceas.cl",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w618693630",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-parroquial-domingo-savio",
+  "name": "Escuela Particular Parroquial Domingo Savio",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.537886,
+  "lng": -70.646517,
+  "addr": "Bolivia 1574",
+  "phone": "",
+  "web": "",
+  "email": "dgosavio@gmail.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w620756791",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-el-greco",
+  "name": "Escuela Particular El Greco",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.497049,
+  "lng": -70.665834,
+  "addr": "Lazo 1687",
+  "phone": "",
+  "web": "",
+  "email": "ruthicita20@gmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w625789213",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-philippe-cousteau",
+  "name": "Colegio Philippe Cousteau",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.552669,
+  "lng": -70.591602,
+  "addr": "Avenida San José de La Estrella 415",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w627490191",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-claudio-matte",
+  "name": "Escuela Particular Claudio Matte",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.520005,
+  "lng": -70.633104,
+  "addr": "Padre Esteban Gumucio Vives 140",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w636187629",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-barrie-montessori",
+  "name": "Colegio Barrie Montessori",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.469348,
+  "lng": -70.524552,
+  "addr": "Álvaro Casanova 701",
+  "phone": "+562 2279 0146",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w651617598",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-santa-maria",
+  "name": "Colegio Santa María",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.513139,
+  "lng": -70.610158,
+  "addr": "Avenida Vicuña Mackenna Poniente 6185",
+  "phone": "",
+  "web": "",
+  "email": "sesmaria@ctcinternet.cl",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w663219526",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-castengaldolfo",
+  "name": "Colegio Castengaldolfo",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.562674,
+  "lng": -70.79053,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w737453784",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-particular-politecnico-eyzaguirre",
+  "name": "Colegio Particular Politécnico Eyzaguirre",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.615306,
+  "lng": -70.608863,
+  "addr": "Avenida Eyzaguirre 2865",
+  "phone": "",
+  "web": "",
+  "email": "eyzaguirreuap@gmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w835875013",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-politecnico-san-miguel-arcangel",
+  "name": "Instituto Politécnico San Miguel Arcángel",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.487196,
+  "lng": -70.649525,
+  "addr": "Gran Avenida José Miguel Carrera 3592",
+  "phone": "",
+  "web": "",
+  "email": "ipsma@hma.cl",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w860693781",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-preciosa-sangre-nunoa",
+  "name": "Colegio Preciosa Sangre – Ñuñoa",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.458974,
+  "lng": -70.60499,
+  "addr": "Alcalde Eduardo Castillo Velasco 2525",
+  "phone": "+56 2 2453 3709",
+  "web": "https://cpsnunoa.cl/",
+  "email": "colegiopreciosasangre@cpsnunoa.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w860858417",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-alcantara-la-florida",
+  "name": "Colegio Alcántara La Florida",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.510597,
+  "lng": -70.610434,
+  "addr": "Avenida Vicuña Mackenna Oriente 6081",
+  "phone": "",
+  "web": "",
+  "email": "Colegio@laflorida.alcantara.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w896752511",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-mayor-4",
+  "name": "Universidad Mayor",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.448253,
+  "lng": -70.667409,
+  "addr": "Avenida Libertador Bernardo O'Higgins 2240",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w906330131",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-universidad-pedro-de-valdivia",
+  "name": "Universidad Pedro de Valdivia",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.448272,
+  "lng": -70.666933,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w923175637",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-australian-college",
+  "name": "Colegio Australian College",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.354874,
+  "lng": -70.739682,
+  "addr": "Rigoberto Jara 051",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w976798411",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-profesional-iacc",
+  "name": "Instituto Profesional IACC",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.445181,
+  "lng": -70.622385,
+  "addr": "Avenida Salvador 1318",
+  "phone": "",
+  "web": "https://www.iacc.cl/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1065968371",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-araucarias-cordillera",
+  "name": "Colegio Araucarias Cordillera",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.586151,
+  "lng": -70.574622,
+  "addr": "Avenida Luis Matte Larraín",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1110929408",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-betterland-school",
+  "name": "Colegio Betterland School",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.363907,
+  "lng": -70.497397,
+  "addr": "San Josemaría Escrivá de Balaguer 14630",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1123784013",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-polivalente-humboldt",
+  "name": "Colegio Polivalente Humboldt",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.622203,
+  "lng": -70.62861,
+  "addr": "Los Plátanos 535",
+  "phone": "",
+  "web": "",
+  "email": "chumboldt@gmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1129346352",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-san-fidel",
+  "name": "Escuela Particular San Fidel",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.403381,
+  "lng": -70.705983,
+  "addr": "Avenida José Manuel Balmaceda 4159",
+  "phone": "",
+  "web": "",
+  "email": "eleste55@vtr.net",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1132082111",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-instituto-profesional-los-leones",
+  "name": "Instituto Profesional Los Leones",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.448689,
+  "lng": -70.650129,
+  "addr": "Arturo Prat 269",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1154111265",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-basica-particular-deutschland",
+  "name": "Escuela Básica Particular Deutschland",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.517906,
+  "lng": -70.643829,
+  "addr": "Avenida Lo Ovalle 1295",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1178197115",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-polivalente-saint-peter-college",
+  "name": "Colegio Polivalente Saint Peter College",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.627124,
+  "lng": -70.608552,
+  "addr": "La Bodega 0806",
+  "phone": "",
+  "web": "",
+  "email": "saintpeter@educarchile.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1181006581",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-particular-san-felix",
+  "name": "Colegio Particular San Félix",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.500049,
+  "lng": -70.750455,
+  "addr": "Avenida Central Gonzalo Pérez Llona 568",
+  "phone": "",
+  "web": "",
+  "email": "sanfelix01_@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1182374225",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-horizonte",
+  "name": "Escuela Particular Horizonte",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.416924,
+  "lng": -70.745615,
+  "addr": "Darío Salazar 1740",
+  "phone": "",
+  "web": "",
+  "email": "escuelahorizonte2@gmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1195944854",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-colegio-balmaceda-de-renca",
+  "name": "Escuela Particular Colegio Balmaceda De Renca",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.402156,
+  "lng": -70.717884,
+  "addr": "General Velásquez 1497",
+  "phone": "",
+  "web": "",
+  "email": "cbalmacedar@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1200985896",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-colegio-chileno",
+  "name": "Escuela Particular Colegio Chileno",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.430782,
+  "lng": -70.732094,
+  "addr": "Yerbas Buenas 1334",
+  "phone": "",
+  "web": "",
+  "email": "Colegio_chileno@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1205200555",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-especial-particular-esperanza",
+  "name": "Escuela Especial Particular Esperanza",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.405082,
+  "lng": -70.706036,
+  "addr": "Pasaje Ernesto Mouat 4181",
+  "phone": "",
+  "web": "",
+  "email": "esperanzarenca.dl@gmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1207086628",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-monteverde-anexo",
+  "name": "Colegio Monteverde Anexo",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.472328,
+  "lng": -70.551483,
+  "addr": "Tagua Tagua 7575",
+  "phone": "",
+  "web": "",
+  "email": "colegios@colegiomonteverde.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1211085776",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-particular-sagrada-familia",
+  "name": "Escuela Particular Sagrada Familia",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.447176,
+  "lng": -70.697131,
+  "addr": "Blanco Garcés 459",
+  "phone": "",
+  "web": "",
+  "email": "clopez@ceas.cl",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1228298874",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-escuela-charles-school-diurna",
+  "name": "Escuela Charles School-Diurna",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.433244,
+  "lng": -70.729912,
+  "addr": "Cardenal Raúl Silva Henríquez 1209",
+  "phone": "",
+  "web": "",
+  "email": "charlesschool674@yahoo.es",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1228754275",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-santa-barbara-college",
+  "name": "Colegio Santa Barbara College",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.575034,
+  "lng": -70.663427,
+  "addr": "General Silva 12039",
+  "phone": "+56 2 5284825",
+  "web": "",
+  "email": "fcalderon5298@latinmail.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1231149064",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-rosita-sanchez",
+  "name": "Colegio Rosita Sánchez",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.526674,
+  "lng": -70.772046,
+  "addr": "Río Éufrates 138",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1233449645",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-hermanos-carrera-de-chile",
+  "name": "Colegio Hermanos Carrera de Chile",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.503978,
+  "lng": -70.763377,
+  "addr": "Chile 572",
+  "phone": "+56 2 7933425",
+  "web": "",
+  "email": "profesormarcos@hotmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1233449666",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-lorenzo-sazie",
+  "name": "Colegio Lorenzo Sazie",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.449653,
+  "lng": -70.664241,
+  "addr": "Almirante Latorre 160",
+  "phone": "",
+  "web": "",
+  "email": "clsazie@ctcinternet.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1248949370",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-liceo-san-pedro-poveda",
+  "name": "Liceo San Pedro Poveda",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.495817,
+  "lng": -70.761119,
+  "addr": "General Bueras 255",
+  "phone": "",
+  "web": "",
+  "email": "lpoveda@vtr.net",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1274639625",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-alberto-perez",
+  "name": "Colegio Alberto Pérez",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.499178,
+  "lng": -70.758858,
+  "addr": "Centenario 147",
+  "phone": "",
+  "web": "",
+  "email": "albertoperez@vtr.net",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1274639637",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-polivalente-york",
+  "name": "Colegio Polivalente York",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.465824,
+  "lng": -70.57335,
+  "addr": "Egaña 1350",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1301846985",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-doctor-willis-hoover-kirk",
+  "name": "Colegio Doctor Willis Hoover Kirk",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.466012,
+  "lng": -70.557724,
+  "addr": "Diego Rojas 1051",
+  "phone": "",
+  "web": "https://fwh.cl/penalolen/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1302619395",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-manantial-de-la-florida",
+  "name": "Colegio Manantial de La Florida",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.521277,
+  "lng": -70.558862,
+  "addr": "Andalién 7366",
+  "phone": "",
+  "web": "",
+  "email": "maneduc@ctcinternet.cl",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1320139920",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-lo-boza",
+  "name": "Colegio Lo Boza",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.403493,
+  "lng": -70.739409,
+  "addr": "Ecuador 1553",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1372513880",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-adventista-la-florida",
+  "name": "Colegio Adventista La Florida",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.536499,
+  "lng": -70.576403,
+  "addr": "Avenida México 9262",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1459131464",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "santiago-colegio-el-carmen-teresiano-i",
+  "name": "Colegio El Carmen Teresiano I",
+  "city": "Santiago",
+  "country": "Chile",
+  "lat": -33.379604,
+  "lng": -70.570547,
+  "addr": "Avenida Luis Pasteur 6700",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "r6646851",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-escuela-del-nuevo-sol",
+  "name": "Escuela del Nuevo Sol",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.615379,
+  "lng": -58.436062,
+  "addr": "",
+  "phone": "+54 11 4904-0772",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n1393147615",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-jose-de-villa-del-parque",
+  "name": "Instituto San José de Villa del Parque",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.600794,
+  "lng": -58.494686,
+  "addr": "Pedro Lozano 3151",
+  "phone": "+54 11 4503-9248",
+  "web": "",
+  "email": "secretariamediasanjose_up@hotmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n1492110367",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-umet-universidad-metropolitana-para-la-educacion-y-el-trabajo",
+  "name": "UMET - Universidad Metropolitana para la Educación y el Trabajo",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.605796,
+  "lng": -58.395798,
+  "addr": "Sarmiento 2037",
+  "phone": "",
+  "web": "https://umet.edu.ar/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4740127024",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-del-prof-don-bosco",
+  "name": "Instituto Superior del Prof. Don Bosco",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.614407,
+  "lng": -58.42183,
+  "addr": "",
+  "phone": "+54 11 4981-1337",
+  "web": "",
+  "email": "secretaria@cesbaires.edu.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5113900029",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-educativo-paulo-freire",
+  "name": "Instituto Educativo Paulo Freire",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.603127,
+  "lng": -58.464975,
+  "addr": "",
+  "phone": "+54 11 4583-3834",
+  "web": "",
+  "email": "iepaulofreire@yahoo.com.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117402549",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-virginio-f-grego",
+  "name": "Instituto Virginio F. Grego",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.632826,
+  "lng": -58.458007,
+  "addr": "",
+  "phone": "+54 11 4631-6351",
+  "web": "",
+  "email": "grego@instituto.net.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117402567",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-de-los-ninos",
+  "name": "Colegio de los Niños",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.586447,
+  "lng": -58.41923,
+  "addr": "Palermo",
+  "phone": "+54 11 4833-2607",
+  "web": "",
+  "email": "primaria@childrens-boston.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117402589",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-escuela-de-la-paz",
+  "name": "Escuela de la Paz",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.613842,
+  "lng": -58.431519,
+  "addr": "",
+  "phone": "+54 11 4904-3033",
+  "web": "",
+  "email": "escueladelapaz@fibertel.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117406344",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-maria-bianchi-de-copello",
+  "name": "Instituto María Bianchi de Copello",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.587958,
+  "lng": -58.399228,
+  "addr": "",
+  "phone": "+54 11 4806-9135",
+  "web": "",
+  "email": "copello364@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117406380",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-daguerre",
+  "name": "Instituto Daguerre",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.589345,
+  "lng": -58.404219,
+  "addr": "",
+  "phone": "+54 11 4824-4747",
+  "web": "",
+  "email": "institutosuperiordaguerre@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117413131",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-vocacional-argentino",
+  "name": "Instituto Vocacional Argentino",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.593101,
+  "lng": -58.408817,
+  "addr": "",
+  "phone": "+54 11 4821-5268",
+  "web": "",
+  "email": "secretaria@institutovocacional.org.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117413138",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-escuela-tea-imagen",
+  "name": "Instituto Escuela Tea Imagen",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.605293,
+  "lng": -58.397957,
+  "addr": "",
+  "phone": "+54 11 4954-0557",
+  "web": "",
+  "email": "secretaria@teaimagen.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117413143",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-centro-educativo-de-nivel-secundario-37-anexo",
+  "name": "Centro Educativo de Nivel Secundario 37 anexo",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.612481,
+  "lng": -58.425483,
+  "addr": "Rawson",
+  "phone": "+54 11 4981-0139",
+  "web": "",
+  "email": "deaa_cens37_de3@bue.edu.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117440719",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-juan-bautista-alberdi",
+  "name": "Instituto Juan Bautista Alberdi",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.630439,
+  "lng": -58.459429,
+  "addr": "",
+  "phone": "+54 11 4637-8138",
+  "web": "",
+  "email": "info@institutoalberdi.com",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117441262",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-centro-educativo-de-nivel-primario-15-suterh",
+  "name": "Centro Educativo de Nivel Primario 15 - SUTERH",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.613699,
+  "lng": -58.37094,
+  "addr": "",
+  "phone": "+54 11 4672-2684",
+  "web": "",
+  "email": "adu_centros@yahoo.com.ar",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117441309",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-educacion-para-la-salud-y-el-derecho",
+  "name": "Instituto Superior de Educación para la Salud y el Derecho",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.60146,
+  "lng": -58.394361,
+  "addr": "",
+  "phone": "+54 11 4373-6633",
+  "web": "",
+  "email": "amlinsade@yahoo.com.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117449241",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-centro-educativo-de-nivel-secundario-35",
+  "name": "Centro Educativo de Nivel Secundario 35",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.612531,
+  "lng": -58.425461,
+  "addr": "",
+  "phone": "+54 11 4982-6454",
+  "web": "",
+  "email": "deaa_cens35_de7@bue.edu.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117449267",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-asociacion-profesionales-de-medios",
+  "name": "Instituto Asociación Profesionales de Medios",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.602271,
+  "lng": -58.373808,
+  "addr": "",
+  "phone": "+54 11 4393-4741",
+  "web": "",
+  "email": "instituto@adm-online.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117454450",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-vicente-de-paul-2",
+  "name": "Instituto San Vicente de Paul",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.651803,
+  "lng": -58.504733,
+  "addr": "",
+  "phone": "+54 11 4635-3792",
+  "web": "",
+  "email": "parroquialpaulsecre@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117454924",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-calasancio-divina-pastora",
+  "name": "Instituto Calasancio Divina Pastora",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.651731,
+  "lng": -58.504656,
+  "addr": "",
+  "phone": "+54 11 4635-7435",
+  "web": "",
+  "email": "isdpprimariajardin@argentina.com",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117454925",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-rabino-jose-caro",
+  "name": "Instituto Rabino Jose Caro",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.560357,
+  "lng": -58.462092,
+  "addr": "Belgrano",
+  "phone": "+54 11 4786-7586",
+  "web": "",
+  "email": "primariamolas@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117454955",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-psicopedagogico-senderos",
+  "name": "Instituto Psicopedagógico Senderos",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.572681,
+  "lng": -58.450658,
+  "addr": "Colegiales",
+  "phone": "+54 11 4551-5624",
+  "web": "",
+  "email": "senderos@netizen.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117454962",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-marie-manoogian",
+  "name": "Instituto Marie Manoogian",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.591935,
+  "lng": -58.431267,
+  "addr": "Palermo",
+  "phone": "+54 11 4773-2820",
+  "web": "",
+  "email": "agbu_arg@fibertel.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117454969",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-asimra",
+  "name": "Instituto Superior de ASIMRA",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.601752,
+  "lng": -58.390299,
+  "addr": "",
+  "phone": "+54 11 4371-1770",
+  "web": "",
+  "email": "isasimra@gmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117497297",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-marista",
+  "name": "Instituto Superior Marista",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.596764,
+  "lng": -58.390049,
+  "addr": "",
+  "phone": "+54 11 4816-5640",
+  "web": "",
+  "email": "info@isma.edu.ar",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117497300",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-argentino-de-ensenanza-secundaria",
+  "name": "Instituto Argentino de Enseñanza Secundaria",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.603522,
+  "lng": -58.389305,
+  "addr": "",
+  "phone": "+54 11 4372-4491",
+  "web": "",
+  "email": "fundacionluisyanapirato@yahoo.com.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117497304",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-privado-del-inmaculado-corazon-de-maria-adoratrices",
+  "name": "Instituto Privado del Inmaculado Corazón de María Adoratrices",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.59822,
+  "lng": -58.38727,
+  "addr": "",
+  "phone": "+54 11 4812-1071",
+  "web": "",
+  "email": "adoratricesmedio@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117497306",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-centro-educativo-de-nivel-secundario-17",
+  "name": "Centro Educativo de Nivel Secundario 17",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.575639,
+  "lng": -58.451475,
+  "addr": "Colegiales",
+  "phone": "+54 11 5354-6600",
+  "web": "",
+  "email": "deaa_cens17_de9@bue.edu.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117498916",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-suyay",
+  "name": "Instituto Suyay",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.618184,
+  "lng": -58.45133,
+  "addr": "",
+  "phone": "+54 11 4431-8576",
+  "web": "",
+  "email": "institutosuyay2007@yahoo.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117499427",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-lyceum",
+  "name": "Instituto Superior Lyceum",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.61496,
+  "lng": -58.421453,
+  "addr": "",
+  "phone": "+54 11 4982-5400",
+  "web": "",
+  "email": "secretaria@lyceum.org.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117545818",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-de-tiempo-libre-y-recreacion",
+  "name": "Instituto de Tiempo Libre y Recreación",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.592888,
+  "lng": -58.406004,
+  "addr": "",
+  "phone": "+54 11 4824-4403",
+  "web": "",
+  "email": "secretariaistlyr@gmail.com dfts_ifts87_de2@bue.edu.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117546603",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-de-formacion-tecnica-superior-13",
+  "name": "Instituto de Formación Técnica Superior 13",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.622324,
+  "lng": -58.430235,
+  "addr": "",
+  "phone": "+54 11 4902-0976",
+  "web": "",
+  "email": "dfts_ifts13_de83@bue.edu.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117546925",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-roman",
+  "name": "Instituto San Román",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.556589,
+  "lng": -58.446068,
+  "addr": "Belgrano",
+  "phone": "+54 11 4784-2585",
+  "web": "",
+  "email": "sanroman@sanroman.Escuelaedu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117565851",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-buenos-aires-s-r-l",
+  "name": "Colegio Buenos Aires S.R.L.",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.598759,
+  "lng": -58.441286,
+  "addr": "",
+  "phone": "+54 11 4854-3882",
+  "web": "",
+  "email": "info@colegiobsaires.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117565852",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-centro-educativo-complementario-de-educacion-plastica-08",
+  "name": "Centro Educativo Complementario de Educación Plástica 08",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.632323,
+  "lng": -58.434216,
+  "addr": "",
+  "phone": "+54 11 4923-6454",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117565951",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-corazon-de-jesus",
+  "name": "Instituto Corazón de Jesús",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.603617,
+  "lng": -58.395518,
+  "addr": "",
+  "phone": "+54 11 4953-2801",
+  "web": "",
+  "email": "ccdej@fibertel.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117571509",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-sup-nueva-preparacion-fisica",
+  "name": "Instituto Sup. Nueva Preparación Física",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.607798,
+  "lng": -58.390045,
+  "addr": "Bartolomé Mitre",
+  "phone": "+54 11 4331-6698",
+  "web": "",
+  "email": "info@isade.com.ar",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117576307",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-educacion-profesional-13-de-julio",
+  "name": "Instituto Superior de Educación Profesional 13 de julio",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.611179,
+  "lng": -58.371164,
+  "addr": "",
+  "phone": "+54 11 4331-2731",
+  "web": "",
+  "email": "fundaluz@isep13dejulio.edu.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117576311",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-prof-de-ensenanza-superior-ipes",
+  "name": "Instituto Prof. de Enseñanza Superior IPES",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.609612,
+  "lng": -58.386848,
+  "addr": "",
+  "phone": "+54 11 4384-9111",
+  "web": "",
+  "email": "clau_jerez@hotmail.com",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117576320",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-prof-j-b-alberdi",
+  "name": "Instituto Superior Prof. J. B. Alberdi",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.621965,
+  "lng": -58.379543,
+  "addr": "",
+  "phone": "+54 11 4300-2147",
+  "web": "",
+  "email": "echeverria@vaneduc.edu.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117576627",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-educativo-de-la-camara-de-com-indus-y-prod-r-a",
+  "name": "Instituto Superior Educativo de la Cámara de Com., Indus. y Prod. R.A.",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.606907,
+  "lng": -58.377028,
+  "addr": "",
+  "phone": "+54 11 4328-2447",
+  "web": "",
+  "email": "cacipra@comex.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117590899",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-luis-gonzaga",
+  "name": "Instituto San Luis Gonzaga",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.606648,
+  "lng": -58.39493,
+  "addr": "",
+  "phone": "+54 11 4953-8430",
+  "web": "",
+  "email": "colsanluisgonzaga@yahoo.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117591968",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-centro-educativo-complementario-de-natacion-03",
+  "name": "Centro Educativo Complementario de Natación 03",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.564123,
+  "lng": -58.434785,
+  "addr": "Palermo",
+  "phone": "+54 11 4776-6562",
+  "web": "",
+  "email": "cec3natade9@gmail.com",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117591971",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-argentino-gallego",
+  "name": "Instituto Argentino Gallego",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.609261,
+  "lng": -58.403241,
+  "addr": "",
+  "phone": "+54 11 4954-6637",
+  "web": "",
+  "email": "colsantapostol@speedy.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117591975",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-centro-educativo-de-nivel-secundario-72",
+  "name": "Centro Educativo de Nivel Secundario 72",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.633778,
+  "lng": -58.402249,
+  "addr": "",
+  "phone": "+54 11 4942-0963",
+  "web": "",
+  "email": "deaa_cens72_de6@bue.edu.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5117592020",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-oral-modelo",
+  "name": "Instituto Oral Modelo",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.607159,
+  "lng": -58.398428,
+  "addr": "",
+  "phone": "+54 11 4951-3300",
+  "web": "",
+  "email": "info@ioma.edu.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117621842",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-schiller",
+  "name": "Instituto Schiller",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.600941,
+  "lng": -58.493543,
+  "addr": "",
+  "phone": "+54 11 4501-5929",
+  "web": "",
+  "email": "secundaria@institutoschiller.edu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117621868",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-escuela-integral-maimonides",
+  "name": "Escuela Integral Maimonides",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.623734,
+  "lng": -58.472949,
+  "addr": "",
+  "phone": "+54 11 4613-7900",
+  "web": "",
+  "email": "primariamaimonides@agudatdodim.org",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117621870",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-gregorio",
+  "name": "Instituto San Gregorio",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.591936,
+  "lng": -58.435402,
+  "addr": "Serrano",
+  "phone": "+54 11 4772-3755",
+  "web": "",
+  "email": "info@saintgregoryschool.com",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n5117621871",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-universidad-flacso",
+  "name": "Universidad FLACSO",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.602314,
+  "lng": -58.395267,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5256340721",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-tecnicaturas-para-la-salud",
+  "name": "Instituto Superior de Tecnicaturas para la Salud",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.618855,
+  "lng": -58.410803,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n6512155984",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-de-mecanica-y-electronica",
+  "name": "Instituto de Mecanica y Electronica",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.572966,
+  "lng": -58.544612,
+  "addr": "Avenida 64 - Presidente Juan Domingo Perón 3853",
+  "phone": "",
+  "web": "https://www.imesanmartin.com/",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n11153614380",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-escuela-abierta-nueva-vision",
+  "name": "Escuela Abierta Nueva Vision",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.605162,
+  "lng": -58.53052,
+  "addr": "321 - Chile 1246",
+  "phone": "+54 011 4757-0305",
+  "web": "",
+  "email": "direccionnv@gmail.com",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n13032148701",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-universidad-siglo-21",
+  "name": "Universidad Siglo 21",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.488764,
+  "lng": -58.621175,
+  "addr": "Avenida Ángel Torcuato de Alvear 2555",
+  "phone": "",
+  "web": "https://21.edu.ar/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14474088487",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-santa-brigida",
+  "name": "Instituto Santa Brígida",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.613299,
+  "lng": -58.456379,
+  "addr": "",
+  "phone": "+54 11 4581-1268",
+  "web": "",
+  "email": "sb@santabrigida.Escuelaedu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w26684427",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-monsenor-dillon",
+  "name": "Instituto Monseñor Dillon",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.614697,
+  "lng": -58.456015,
+  "addr": "",
+  "phone": "+54 11 4581-4159",
+  "web": "",
+  "email": "mdillon@monsdillon.Escuelaedu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w26684430",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-pedro-nolasco",
+  "name": "Instituto San Pedro Nolasco",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.61146,
+  "lng": -58.452602,
+  "addr": "",
+  "phone": "+54 11 4581-1968",
+  "web": "",
+  "email": "institutonolasco@ciudad.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w26684434",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-del-salvador",
+  "name": "Colegio del Salvador",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.602596,
+  "lng": -58.393279,
+  "addr": "Avenida Callao 542",
+  "phone": "+54 11 5237-2500",
+  "web": "https://colegiodelsalvador.esc.edu.ar/",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w95596692",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-paula-montal",
+  "name": "Instituto Paula Montal",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.60111,
+  "lng": -58.393911,
+  "addr": "",
+  "phone": "+54 11 4813-5691",
+  "web": "",
+  "email": "pmontal_secundario@hotmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w96018272",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-del-carmen",
+  "name": "Instituto del Carmen",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.598961,
+  "lng": -58.392362,
+  "addr": "",
+  "phone": "+54 11 4812-0739",
+  "web": "",
+  "email": "secretmedia.delcarmen@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w98049908",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-educativo-modelo",
+  "name": "Instituto Educativo Modelo",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.626274,
+  "lng": -58.450867,
+  "addr": "Avenida Juan Bautista Alberdi 1577",
+  "phone": "+54 11 4432-1150",
+  "web": "",
+  "email": "info@educativomodelo.edu.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w127537022",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-santa-ana-y-san-joaquin",
+  "name": "Instituto Santa Ana y San Joaquín",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.554839,
+  "lng": -58.448546,
+  "addr": "Belgrano",
+  "phone": "+54 11 4783-9007",
+  "web": "http://www.isabelgrano.com.ar/",
+  "email": "medio@isabelgrano.com.ar",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w202751032",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-formacion-docente-11",
+  "name": "Instituto Superior de Formacion Docente 11",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.711215,
+  "lng": -58.38305,
+  "addr": "Ituzaingó 1770",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w220545927",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-educacion-fisica-01-doctor-enrique-romero-brest",
+  "name": "Instituto Superior de Educación Física 01 Doctor Enrique Romero Brest",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.543991,
+  "lng": -58.456809,
+  "addr": "Avenida Miguel B. Sánchez 1338, Núñez",
+  "phone": "+54 11 4702-9667",
+  "web": "https://www.romerobrest.edu.ar/",
+  "email": "isef1@romerobrest.edu.ar",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w289828658",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-rafael",
+  "name": "Instituto San Rafael",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.615722,
+  "lng": -58.521856,
+  "addr": "Simbrón 5275",
+  "phone": "+54 11 4568-8121",
+  "web": "",
+  "email": "sanrafael@sanrafael.Escuelaedu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w379353094",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-resurreccion-del-senor",
+  "name": "Instituto Resurrección del Señor",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.590616,
+  "lng": -58.447292,
+  "addr": "Avenida Dorrego 894",
+  "phone": "+54 11 4855-7678",
+  "web": "",
+  "email": "resurreccion@fibertel.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w450683436",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-maria-auxiliadora-5",
+  "name": "Instituto María Auxiliadora",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.6139,
+  "lng": -58.421195,
+  "addr": "Yapeyú 142",
+  "phone": "+54 11 4981-6529",
+  "web": "",
+  "email": "patricia.ana.pat@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w463029780",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-belgrano-uno",
+  "name": "Instituto Belgrano Uno",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.55091,
+  "lng": -58.455846,
+  "addr": "Núñez",
+  "phone": "+54 11 4786-5629",
+  "web": "",
+  "email": "info@belgranouno.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w470411598",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-nuevos-aires",
+  "name": "Instituto Nuevos Aires",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.565437,
+  "lng": -58.48909,
+  "addr": "Galván",
+  "phone": "+54 11 4545-4602",
+  "web": "",
+  "email": "info@nuevosaires.edu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w470830356",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-uces-universidad-de-ciencias-empresariales-y-sociales",
+  "name": "UCES - Universidad de Ciencias Empresariales y Sociales",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.598158,
+  "lng": -58.387137,
+  "addr": "Paraguay 1401",
+  "phone": "",
+  "web": "http://www.uces.edu.ar/",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w472744914",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-tel-aviv-central",
+  "name": "Instituto Tel Aviv Central",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.601469,
+  "lng": -58.462694,
+  "addr": "Almirante Francisco José Seguí",
+  "phone": "+54 11 4581-9931",
+  "web": "",
+  "email": "info@telaviv.org.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w473077170",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-universidad-blas-pascal",
+  "name": "Universidad Blas Pascal",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.595973,
+  "lng": -58.391768,
+  "addr": "Rodríguez Peña",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w473409083",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-cardoso",
+  "name": "Instituto Cardoso",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.615066,
+  "lng": -58.423652,
+  "addr": "Avenida Hipólito Yrigoyen",
+  "phone": "+54 11 4981-2323",
+  "web": "",
+  "email": "institutocardosoa12@yahoo.com.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w477537970",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-pio-ix",
+  "name": "Instituto Pío IX",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.614112,
+  "lng": -58.422259,
+  "addr": "Yapeyú 197",
+  "phone": "+54 11 4981-1337",
+  "web": "http://casapioix.org.ar",
+  "email": "info@pioix.edu.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w477569999",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-casa-de-jesus",
+  "name": "Instituto Casa de Jesús",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.601799,
+  "lng": -58.428004,
+  "addr": "Avenida Corrientes 3845",
+  "phone": "+54 11 4862-5254",
+  "web": "",
+  "email": "casadejesus@fibertel.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w483723331",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-san-gabriel",
+  "name": "Colegio San Gabriel",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.528413,
+  "lng": -58.474571,
+  "addr": "General Güemes 1070",
+  "phone": "",
+  "web": "http://colegiosangabriel.edu.ar/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w504900913",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-de-medicos-distrito-ii",
+  "name": "Colegio de Medicos Distrito II",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.665213,
+  "lng": -58.366208,
+  "addr": "Avenida Belgrano",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w546140224",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-octubre",
+  "name": "Instituto Superior Octubre",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.613828,
+  "lng": -58.371343,
+  "addr": "",
+  "phone": "+54 11 5354-6641",
+  "web": "",
+  "email": "info@iso.edu.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w670180246",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-inmaculada-concepcion-5",
+  "name": "Instituto Inmaculada Concepción",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.620108,
+  "lng": -58.382678,
+  "addr": "",
+  "phone": "+54 11 4306-0000",
+  "web": "",
+  "email": "info@iinconcepcion.edu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w685540970",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-francisco-de-asis",
+  "name": "Instituto San Francisco de Asís",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.549338,
+  "lng": -58.469971,
+  "addr": "Crisólogo Larralde 2551, Saavedra",
+  "phone": "+54 11 47028960",
+  "web": "",
+  "email": "webmaster@isfa.edu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w839039232",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-toratenu",
+  "name": "Instituto Toratenu",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.600389,
+  "lng": -58.408511,
+  "addr": "Tomás Manuel de Anchorena 719",
+  "phone": "+54 11 4961-4656",
+  "web": "https://toratenu.edu.ar/",
+  "email": "primaria@toratenu.edu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w867882457",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-nuestra-senora-de-la-paz-2",
+  "name": "Instituto Nuestra Señora de la Paz",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.632956,
+  "lng": -58.474542,
+  "addr": "",
+  "phone": "+54 11 4611-9468",
+  "web": "",
+  "email": "direccionlapaz@hotmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w923397818",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-tea-y-deportea",
+  "name": "Instituto Tea y Deportea",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.603142,
+  "lng": -58.396648,
+  "addr": "Lavalle 2083",
+  "phone": "+54 11 4370-6464",
+  "web": "",
+  "email": "tea@teaydeportea.edu.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1049511776",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-psicologia-social",
+  "name": "Instituto Superior de Psicologia Social",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.62458,
+  "lng": -58.455549,
+  "addr": "Yerbal 1755",
+  "phone": "+54 11 4631-3582",
+  "web": "",
+  "email": "espsyc@yahoo.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1049567788",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-terciario-tamaba",
+  "name": "Instituto Terciario Tamaba",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.611772,
+  "lng": -58.394533,
+  "addr": "",
+  "phone": "+54 11 4952-9803",
+  "web": "",
+  "email": "info@tamaba.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1049836483",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-superior-de-viajantes-isv",
+  "name": "Instituto Superior de Viajantes ISV",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.610716,
+  "lng": -58.393088,
+  "addr": "",
+  "phone": "+54 11 4382-7455",
+  "web": "",
+  "email": "secretaria@eiesene.edu.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1051247636",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-mercedes-pacheco",
+  "name": "Instituto Mercedes Pacheco",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.592302,
+  "lng": -58.403766,
+  "addr": "",
+  "phone": "+54 11 4822-0508",
+  "web": "",
+  "email": "impacheco518@gmail.com",
+  "levels": [
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1052649415",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-leonardo-da-vinci",
+  "name": "Instituto Leonardo Da Vinci",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.604168,
+  "lng": -58.396023,
+  "addr": "Avenida Corrientes 2037",
+  "phone": "+54 11 5032-0055",
+  "web": "",
+  "email": "contacto@davinci.edu.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1052942009",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-tarsicio",
+  "name": "Instituto San Tarsicio",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.589988,
+  "lng": -58.40348,
+  "addr": "2619-2631",
+  "phone": "+54 11 4822-7432",
+  "web": "",
+  "email": "secretaria.secundaria@santarsicio.edu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1055047139",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-san-maximiliano-kolbe",
+  "name": "Colegio San Maximiliano Kolbe",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.570484,
+  "lng": -58.459716,
+  "addr": "Belgrano",
+  "phone": "+54 11 4551-5555",
+  "web": "",
+  "email": "info@colegio_smkolbe.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1055584193",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-don-bosco-2",
+  "name": "Colegio Don Bosco",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.611934,
+  "lng": -58.389969,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "secretariasec@donbosco.edu.ar",
+  "levels": [
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1055865877",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-griego-atenagoras",
+  "name": "Instituto Griego Atenágoras",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.596282,
+  "lng": -58.430458,
+  "addr": "",
+  "phone": "+54 11 4777-2124",
+  "web": "",
+  "email": "atenagoras1@gmail.com",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1057820902",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-privado-argentino-japones-en-buenos-aires",
+  "name": "Instituto Privado Argentino Japonés en Buenos Aires",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.609553,
+  "lng": -58.428685,
+  "addr": "Yatay 261",
+  "phone": "+54 11 4983-3310",
+  "web": "https://nichiagakuin.edu.ar/",
+  "email": "secundaria@nichiagakuin.edu.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1058832019",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-sudamericano-modelo",
+  "name": "Instituto Sudamericano Modelo",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.607664,
+  "lng": -58.430172,
+  "addr": "",
+  "phone": "+54 11 4982-4163",
+  "web": "",
+  "email": "colegio_ism@speedy.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1058880764",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-nuestra-senora-de-las-gracias",
+  "name": "Instituto Nuestra Señora de las Gracias",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.657708,
+  "lng": -58.428877,
+  "addr": "Cóndor 2132",
+  "phone": "+54 011 4918-2570",
+  "web": "https://lasgracias.wordpress.com/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1212662815",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-cristo-obrero",
+  "name": "Instituto Cristo Obrero",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.662852,
+  "lng": -58.437889,
+  "addr": "Avenida Lafuente & Tabaré",
+  "phone": "+54 11 4918-2290",
+  "web": "",
+  "email": "buenosaires@murialdo.org",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1305803811",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-nuestra-senora-de-la-misericordia-5",
+  "name": "Instituto Nuestra Señora de la Misericordia",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.632928,
+  "lng": -58.456874,
+  "addr": "",
+  "phone": "+54 11 4631-0316",
+  "web": "",
+  "email": "miseprofesoradoflores@yahoo.com.ar",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1502932154",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-instituto-san-ambrosio",
+  "name": "Instituto San Ambrosio",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.580678,
+  "lng": -58.423926,
+  "addr": "Darregueyra 2445, Palermo",
+  "phone": "+54 11 4899-0577",
+  "web": "",
+  "email": "sanambrosio399@yahoo.com.ar",
+  "levels": [
+   "Secundaria",
+   "Prepa"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1568519648",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "buenos-aires-colegio-marista-macnab-bernal",
+  "name": "Colegio Marista Macnab Bernal",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.690556,
+  "lng": -58.47744,
+  "addr": "",
+  "phone": "+54 11 4601-0498",
+  "web": "",
+  "email": "maristaslugano@macnabernal.com.ar",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1592355441",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "ciudad-de-guatemala-colegio-san-sebastian",
+  "name": "Colegio San Sebastián",
+  "city": "Ciudad de Guatemala",
+  "country": "Guatemala",
+  "lat": 14.646498,
+  "lng": -90.512536,
+  "addr": "2a Calle 6-56",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w835906212",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "caracas-universidad-de-la-musica-jose-antonio-abreu",
+  "name": "Universidad de la Música José Antonio Abreu",
+  "city": "Caracas",
+  "country": "Venezuela",
+  "lat": 10.492822,
+  "lng": -66.926838,
+  "addr": "Avenida Sanabria",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w822407117",
+  "found": "2026-12-10"
+ },
+ {
+  "id": "caracas-u-e-colegio-jesus-de-nazareth",
+  "name": "U.E. Colegio Jesús de Nazareth",
+  "city": "Caracas",
+  "country": "Venezuela",
+  "lat": 10.351049,
+  "lng": -67.043967,
+  "addr": "Calle Ricaurte",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1588414683",
+  "found": "2026-12-10"
  }
 ]
