@@ -6751,25 +6751,25 @@
   "VE|n7179881094": "2026-12-10T10:40:50.504Z",
   "CO|n274021463": "2026-12-10T10:41:45.547Z",
   "BO|n415163462": "2026-12-10T10:42:45.383Z",
-  "VE|n4556016892": "2026-11-10T01:32:30.974Z",
-  "MX|Tijuana": "2026-11-10T01:33:08.560Z",
-  "AR|Córdoba": "2026-11-10T01:33:45.710Z",
-  "MX|Ecatepec de Morelos": "2026-11-10T01:34:19.428Z",
-  "MX|León": "2026-11-10T01:34:58.739Z",
+  "VE|n4556016892": "2026-12-11T05:58:00.289Z",
+  "MX|Tijuana": "2026-12-11T05:58:31.148Z",
+  "AR|Córdoba": "2026-12-11T05:59:04.473Z",
+  "MX|Ecatepec de Morelos": "2026-12-11T05:59:39.764Z",
+  "MX|León": "2026-12-11T06:00:14.239Z",
   "MX|Puebla de Zaragoza": "2026-11-10T01:35:30.593Z",
-  "MX|Ciudad Juárez": "2026-11-10T01:36:10.496Z",
-  "VE|n333000089": "2026-11-10T01:36:46.095Z",
-  "MX|Guadalajara": "2026-11-10T01:37:16.707Z",
-  "CO|n5399542329": "2026-11-10T01:37:53.181Z",
-  "UY|Montevideo": "2026-11-10T01:38:28.259Z",
-  "AR|Rosario": "2026-11-10T01:39:00.830Z",
-  "CO|n266642215": "2026-11-10T01:39:33.337Z",
-  "PE|Arequipa": "2026-11-10T01:40:13.839Z",
-  "PA|n1242998122": "2026-11-10T02:40:32.901Z",
-  "DO|n315342451": "2026-11-10T02:41:14.063Z",
-  "AR|Mendoza": "2026-11-10T02:41:54.326Z",
-  "MX|Chihuahua": "2026-11-10T02:42:31.849Z",
-  "MX|Mérida": "2026-11-10T02:43:11.552Z",
+  "MX|Ciudad Juárez": "2026-12-11T06:02:15.038Z",
+  "VE|n333000089": "2026-12-11T06:02:55.208Z",
+  "MX|Guadalajara": "2026-12-11T06:03:32.583Z",
+  "CO|n5399542329": "2026-12-11T06:04:21.716Z",
+  "UY|Montevideo": "2026-12-11T06:04:59.203Z",
+  "AR|Rosario": "2026-12-11T06:05:46.226Z",
+  "CO|n266642215": "2026-12-11T06:06:21.088Z",
+  "PE|Arequipa": "2026-12-11T06:07:08.551Z",
+  "PA|n1242998122": "2026-12-11T06:07:48.028Z",
+  "DO|n315342451": "2026-12-11T06:08:22.874Z",
+  "AR|Mendoza": "2026-12-11T06:09:24.053Z",
+  "MX|Chihuahua": "2026-12-11T06:10:07.176Z",
+  "MX|Mérida": "2026-12-11T06:11:06.629Z",
   "PE|Trujillo": "2026-11-10T02:43:51.820Z",
   "MX|Cancún": "2026-11-10T02:44:40.449Z",
   "MX|Saltillo": "2026-11-10T02:45:18.772Z",
@@ -7781,9 +7781,156 @@
    "n": 1,
    "at": "2026-12-10T10:36:37.565Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Puebla de Zaragoza": {
+   "n": 1,
+   "at": "2026-12-11T06:01:32.221Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-11T05:57:36.454Z",
+   "cities": [
+    {
+     "cc": "VE",
+     "city": "Maracaibo",
+     "found": 0,
+     "updated": 0,
+     "osm": 103
+    },
+    {
+     "cc": "MX",
+     "city": "Tijuana",
+     "found": 0,
+     "updated": 0,
+     "osm": 1154
+    },
+    {
+     "cc": "AR",
+     "city": "Córdoba",
+     "found": 0,
+     "updated": 1,
+     "osm": 449
+    },
+    {
+     "cc": "MX",
+     "city": "Ecatepec de Morelos",
+     "found": 0,
+     "updated": 0,
+     "osm": 1112
+    },
+    {
+     "cc": "MX",
+     "city": "León",
+     "found": 0,
+     "updated": 0,
+     "osm": 96
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Juárez",
+     "found": 0,
+     "updated": 0,
+     "osm": 166
+    },
+    {
+     "cc": "VE",
+     "city": "Maracay",
+     "found": 1,
+     "updated": 0,
+     "osm": 122
+    },
+    {
+     "cc": "MX",
+     "city": "Guadalajara",
+     "found": 0,
+     "updated": 2,
+     "osm": 2920
+    },
+    {
+     "cc": "CO",
+     "city": "Barranquilla",
+     "found": 0,
+     "updated": 0,
+     "osm": 416
+    },
+    {
+     "cc": "UY",
+     "city": "Montevideo",
+     "found": 0,
+     "updated": 0,
+     "osm": 608
+    },
+    {
+     "cc": "AR",
+     "city": "Rosario",
+     "found": 0,
+     "updated": 0,
+     "osm": 449
+    },
+    {
+     "cc": "CO",
+     "city": "Cartagena de Indias",
+     "found": 0,
+     "updated": 0,
+     "osm": 408
+    },
+    {
+     "cc": "PE",
+     "city": "Arequipa",
+     "found": 0,
+     "updated": 0,
+     "osm": 1008
+    },
+    {
+     "cc": "PA",
+     "city": "Panamá",
+     "found": 2,
+     "updated": 1,
+     "osm": 294
+    },
+    {
+     "cc": "DO",
+     "city": "Santo Domingo",
+     "found": 1,
+     "updated": 0,
+     "osm": 492
+    },
+    {
+     "cc": "AR",
+     "city": "Mendoza",
+     "found": 0,
+     "updated": 0,
+     "osm": 436
+    },
+    {
+     "cc": "MX",
+     "city": "Chihuahua",
+     "found": 1,
+     "updated": 0,
+     "osm": 201
+    },
+    {
+     "cc": "MX",
+     "city": "Mérida",
+     "found": 0,
+     "updated": 0,
+     "osm": 207
+    }
+   ],
+   "added": 5,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Puebla de Zaragoza: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.6,
+   "total": 63231
+  },
   {
    "at": "2026-12-10T10:29:39.772Z",
    "cities": [
@@ -9984,57 +10131,6 @@
    ],
    "minutes": 19.3,
    "total": 62101
-  },
-  {
-   "at": "2026-11-23T14:50:43.189Z",
-   "cities": [
-    {
-     "cc": "ES",
-     "city": "Arrecife",
-     "found": 12,
-     "updated": 0,
-     "osm": 24
-    },
-    {
-     "cc": "ES",
-     "city": "Roquetas de Mar",
-     "found": 14,
-     "updated": 0,
-     "osm": 28
-    },
-    {
-     "cc": "MX",
-     "city": "San Luis de la Paz",
-     "found": 2,
-     "updated": 0,
-     "osm": 35
-    },
-    {
-     "cc": "ES",
-     "city": "Arganda del Rey",
-     "found": 0,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "ES",
-     "city": "Tres Cantos",
-     "found": 0,
-     "updated": 0,
-     "osm": 23
-    }
-   ],
-   "added": 28,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CO|n424725068: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.3,
-   "total": 62091
   }
  ]
 }
