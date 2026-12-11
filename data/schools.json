@@ -1392,7 +1392,7 @@
   "pitch": "Perfil bilingüe.",
   "zone": "Centro-oeste",
   "id": "piura-colegio-peruano-canadiense",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "name": "Colegio Salesiano Don Bosco",
@@ -1509,7 +1509,7 @@
   "pitch": "Colegio de mujeres, hermano de Turicará.",
   "zone": "Norte",
   "id": "piura-colegio-vallesol",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-11",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -3952,7 +3952,7 @@
   "osm": "n4331307092",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-universidad-sergio-bernales",
@@ -4175,7 +4175,7 @@
   "osm": "n4423757189",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-11",
   "code": "0449553",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -4980,7 +4980,7 @@
   "osm": "n5567128884",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-11",
   "code": "1243955",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -5199,7 +5199,7 @@
   "osm": "n5594896485",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-colegio-san-luis",
@@ -5458,7 +5458,7 @@
   "osm": "n5631686922",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-colegio-el-buen-maestro",
@@ -5631,7 +5631,7 @@
   "osm": "n5923245389",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-iep-san-judas-tadeo",
@@ -5741,7 +5741,7 @@
   "osm": "n7561201969",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-instituto-santa-rosa-2",
@@ -6081,7 +6081,7 @@
   "osm": "w52967820",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-universidad-peruana-cayetano-heredia-campo-central",
@@ -6508,7 +6508,7 @@
   "osm": "w160698066",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-instituto-san-ignacio-de-loyola",
@@ -6787,7 +6787,7 @@
   "osm": "w257348902",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-11",
   "code": "0322818",
   "padron": "ESCALE MINEDU"
  },
@@ -6913,7 +6913,7 @@
   "osm": "w285827604",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-universidad-tecnologica-del-peru",
@@ -7071,7 +7071,7 @@
   "osm": "w310523619",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-centro-de-idiomas-britanico",
@@ -7186,7 +7186,7 @@
   "osm": "w360056176",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-fetzer-academy",
@@ -7343,7 +7343,7 @@
   "osm": "w370732346",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-11",
   "code": "0874313",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -7881,7 +7881,7 @@
   "osm": "w403719147",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-11-26",
+  "imgTry": "2026-12-11",
   "code": "1513571",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -189163,8 +189163,8 @@
   "country": "Bolivia",
   "lat": -16.514506,
   "lng": -68.129089,
-  "addr": "",
-  "phone": "",
+  "addr": "Calle Méndez Arcos, Sopocachi",
+  "phone": "+591 76204935",
   "web": "",
   "email": "",
   "levels": [
@@ -405975,7 +405975,7 @@
   "src": "osm",
   "osm": "w1003309057",
   "found": "2026-11-12",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "albacete-colegio-de-educacion-infantil-y-primaria-pedro-simon-abril",
@@ -407258,7 +407258,7 @@
   "src": "osm",
   "osm": "w406840666",
   "found": "2026-11-12",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "bayamon-colegio-marista",
@@ -407827,7 +407827,7 @@
   "src": "osm",
   "osm": "n12217024295",
   "found": "2026-11-12",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "chillan-instituto-profesional-valle-central-chillan",
@@ -409041,7 +409041,7 @@
   "src": "osm",
   "osm": "n4459477189",
   "found": "2026-11-12",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "ciudad-acuna-universidad-vizcaya-de-las-americas",
@@ -415285,7 +415285,7 @@
   "src": "osm",
   "osm": "w1222775010",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "logrono-colegio-alcaste",
@@ -415500,7 +415500,7 @@
   "src": "osm",
   "osm": "w127310360",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-e-e-nuestra-senora-del-carmen",
@@ -415557,7 +415557,7 @@
   "src": "osm",
   "osm": "w141901728",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-ofra-vistabella",
@@ -415576,7 +415576,7 @@
   "src": "osm",
   "osm": "w167536153",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-de-educacion-infantil-y-primaria-rafael-gavino-del-bosque",
@@ -415661,7 +415661,7 @@
   "src": "osm",
   "osm": "w190221566",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-cisneros",
@@ -415680,7 +415680,7 @@
   "src": "osm",
   "osm": "w190289841",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-hispano-ingles",
@@ -415763,7 +415763,7 @@
   "src": "osm",
   "osm": "w198529461",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-de-educacion-infantil-y-primaria-las-chumberas",
@@ -415900,7 +415900,7 @@
   "src": "osm",
   "osm": "r2570020",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-rodriguez-alberto",
@@ -416787,7 +416787,7 @@
   "src": "osm",
   "osm": "w413120492",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "quilpue-colegio-nehuen-de-quilpue",
@@ -418649,7 +418649,7 @@
   "src": "osm",
   "osm": "w564437580",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "villa-de-alvarez-colegio-adonai",
@@ -418716,7 +418716,7 @@
   "src": "osm",
   "osm": "w784086812",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "villa-de-alvarez-colegio-ingles-de-colima",
@@ -419107,7 +419107,7 @@
   "src": "osm",
   "osm": "n677091429",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "salamanca-colegio-amor-de-dios",
@@ -419613,7 +419613,7 @@
   "src": "osm",
   "osm": "r929539",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "salamanca-colegio-salesiano-san-jose",
@@ -421716,7 +421716,7 @@
   "src": "osm",
   "osm": "n13602903701",
   "found": "2026-11-13",
-  "imgTry": "2026-11-27"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "la-romana-colegio-saint-matthew",
@@ -822490,7 +822490,8 @@
   "private": "seguro",
   "src": "SEP CCT",
   "code": "01PBH0049J",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "osm": "n3802269023"
  },
  {
   "id": "aguascalientes-instituto-casa-blanca-junior-high-school",
@@ -822512,7 +822513,8 @@
   "private": "seguro",
   "src": "SEP CCT",
   "code": "01PES0045Q",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "osm": "n3802272433"
  },
  {
   "id": "ciudad-de-mexico-jardin-de-ninos-frida-kahlo-3",
@@ -1461721,7 +1461723,9 @@
   "src": "osm",
   "osm": "w446093059",
   "found": "2026-11-25",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-11-26",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "estepona-colegio-diocesano-juan-xxiii",
@@ -1461742,7 +1461746,7 @@
   "src": "osm",
   "osm": "w1070057707",
   "found": "2026-11-25",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "estepona-colegio-de-educacion-infantil-y-primaria-maria-espinosa",
@@ -1461765,7 +1461769,9 @@
   "src": "osm",
   "osm": "w1459792873",
   "found": "2026-11-25",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-11-26",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "pamplona-centro-educativo-centro-de-estimulacion-educativo-infantil-magic-time-",
@@ -1463036,7 +1463042,7 @@
   "src": "osm",
   "osm": "w187034127",
   "found": "2026-11-25",
-  "imgTry": "2026-11-26"
+  "imgTry": "2026-12-11"
  },
  {
   "id": "segovia-colegio-claret",
@@ -1478648,7 +1478654,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n10691941575",
-  "found": "2026-12-09"
+  "found": "2026-12-09",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "zapala-centro-de-aprendizaje-universitario-siglo-21-zapala",
@@ -1478671,7 +1478678,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n10708263974",
-  "found": "2026-12-09"
+  "found": "2026-12-09",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "zapala-colegio-nuestra-senora-del-rosario-de-san-nicolas",
@@ -1478727,7 +1478735,7 @@
   "lat": -38.897538,
   "lng": -70.061039,
   "addr": "Bernardo Houssay 1158",
-  "phone": "",
+  "phone": "2994220288",
   "web": "https://ifes.edu.ar/",
   "email": "",
   "levels": [],
@@ -1478737,7 +1478745,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w1151592706",
-  "found": "2026-12-09"
+  "found": "2026-12-09",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "lima-colegio-juventud-cientifica",
@@ -1478935,7 +1478945,7 @@
   "lat": -12.10412,
   "lng": -76.963067,
   "addr": "Avenida Primavera",
-  "phone": "",
+  "phone": "+51914666655",
   "web": "https://www.upc.edu.pe/",
   "email": "",
   "levels": [
@@ -1478947,7 +1478957,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w293085744",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "https://www.upc.edu.pe/img/share-portal.jpg",
+  "whatsapp": "+51914666655",
+  "webAt": "2026-12-11"
  },
  {
   "id": "lima-instituto-san-francisco-de-asis",
@@ -1479038,7 +1479051,7 @@
   "addr": "Calle Villa Mar",
   "phone": "",
   "web": "https://sdch.edu.pe/",
-  "email": "",
+  "email": "informes@sdch.edu.pe",
   "levels": [],
   "opp": [
    "Confesional (puede ser parte de una red)"
@@ -1479046,7 +1479059,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w437335528",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "lima-colegio-pamer-2",
@@ -1479188,7 +1479203,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1037111780",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "lima-colegio-hermanas-misioneras-del-perpetuo-socorro",
@@ -1479360,7 +1479376,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "n906435094",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santiago-colegio-quimay",
@@ -1479614,7 +1479631,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n11959135849",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santiago-colegio-especial-hospitalario-con-todo-el-corazon",
@@ -1479644,9 +1479662,9 @@
   "lat": -33.426239,
   "lng": -70.572412,
   "addr": "Avenida Isabel La Católica 4827",
-  "phone": "",
+  "phone": "56931080431",
   "web": "https://colegiowaldorfalexander.cl/",
-  "email": "",
+  "email": "colegiowaldorfalexander@gmail.com",
   "levels": [],
   "opp": [
    "Confesional (puede ser parte de una red)"
@@ -1479654,7 +1479672,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n12216902739",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "santiago-colegio-el-bosque",
@@ -1479851,7 +1479871,7 @@
   "lat": -33.421428,
   "lng": -70.591623,
   "addr": "Avenida Presidente Errázuriz 3485",
-  "phone": "",
+  "phone": "+56223311000",
   "web": "https://www.uai.cl/",
   "email": "",
   "levels": [
@@ -1479863,7 +1479883,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w162157989",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "https://uai.cdn7pm.net/media/23854/Captura-de-pantalla-2026-11-26-165543.png?fit=crop&crop=center,center",
+  "webAt": "2026-12-11"
  },
  {
   "id": "santiago-colegio-saint-gabriel-s-school",
@@ -1480249,7 +1480271,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w449934073",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santiago-colegio-terra-nova",
@@ -1480830,7 +1480853,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1065968371",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "santiago-colegio-araucarias-cordillera",
@@ -1481258,15 +1481282,17 @@
   "lat": -33.466012,
   "lng": -70.557724,
   "addr": "Diego Rojas 1051",
-  "phone": "",
+  "phone": "222923197",
   "web": "https://fwh.cl/penalolen/",
-  "email": "",
+  "email": "contacto@colegiohooverpenalolen.cl",
   "levels": [],
   "opp": [],
   "private": "probable",
   "src": "osm",
   "osm": "w1302619395",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "santiago-colegio-manantial-de-la-florida",
@@ -1481401,7 +1481427,7 @@
   "lat": -34.605796,
   "lng": -58.395798,
   "addr": "Sarmiento 2037",
-  "phone": "",
+  "phone": "0810-222-8638",
   "web": "https://umet.edu.ar/",
   "email": "",
   "levels": [
@@ -1481413,7 +1481439,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n4740127024",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJVTUVUIiwidGVtcGxhdGUiOiJoaWdod2F5IiwiZm9udCI6IiIsImJsb2dfaWQiOjE1NDc0NTc3Nn0.QuPFNR666D956f3Z4nIaE9utug3gOcSDcRRa7y2pZC8MQ",
+  "whatsapp": "+5491157983418",
+  "webAt": "2026-12-11"
  },
  {
   "id": "buenos-aires-instituto-superior-del-prof-don-bosco",
@@ -1482457,7 +1482486,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n11153614380",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "buenos-aires-escuela-abierta-nueva-vision",
@@ -1482489,7 +1482520,7 @@
   "lat": -34.488764,
   "lng": -58.621175,
   "addr": "Avenida Ángel Torcuato de Alvear 2555",
-  "phone": "",
+  "phone": "+543513972573",
   "web": "https://21.edu.ar/",
   "email": "",
   "levels": [
@@ -1482501,7 +1482532,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n14474088487",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "whatsapp": "+543513972573",
+  "webAt": "2026-12-11"
  },
  {
   "id": "buenos-aires-instituto-santa-brigida",
@@ -1482867,9 +1482901,9 @@
   "lat": -34.598158,
   "lng": -58.387137,
   "addr": "Paraguay 1401",
-  "phone": "",
+  "phone": "+541148149292",
   "web": "http://www.uces.edu.ar/",
-  "email": "",
+  "email": "ingreso@uces.edu.ar",
   "levels": [
    "Universidad"
   ],
@@ -1482879,7 +1482913,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w472744914",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "whatsapp": "+5491123458237",
+  "webAt": "2026-12-11"
  },
  {
   "id": "buenos-aires-instituto-tel-aviv-central",
@@ -1483013,7 +1483050,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w504900913",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "buenos-aires-colegio-de-medicos-distrito-ii",
@@ -1483608,7 +1483647,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1587499747",
-  "found": "2026-12-11"
+  "found": "2026-12-11",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "panama-instituto-sun-yat-sen",
@@ -1483628,7 +1483668,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w963087001",
-  "found": "2026-12-11"
+  "found": "2026-12-11",
+  "img": "",
+  "webAt": "2026-12-11"
  },
  {
   "id": "panama-universidad-maritima-internacional-de-panama",
@@ -1483671,7 +1483713,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1579837943",
-  "found": "2026-12-11"
+  "found": "2026-12-11",
+  "imgTry": "2026-12-11"
  },
  {
   "id": "chihuahua-instituto-superior-de-arquitectura-y-diseno",
@@ -1483693,6 +1483736,47 @@
   "private": "probable",
   "src": "osm",
   "osm": "w317845949",
+  "found": "2026-12-11"
+ },
+ {
+  "id": "san-luis-potosi-estancia-infantil-jardin-de-ninos-y-primaria-c-e-i-centro-educativo-in",
+  "name": "Estancia Infantil.Jardín De Niños y Primaria C.E.I Centro Educativo Integral",
+  "city": "San Luis Potosí",
+  "country": "México",
+  "lat": 22.126255,
+  "lng": -100.93259,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n7899136823",
+  "found": "2026-12-11"
+ },
+ {
+  "id": "san-salvador-kinder-guarderia",
+  "name": "Kinder Guarderia",
+  "city": "San Salvador",
+  "country": "El Salvador",
+  "lat": 13.683187,
+  "lng": -89.196626,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Preescolar"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w395672027",
   "found": "2026-12-11"
  }
 ]

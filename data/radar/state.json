@@ -6770,21 +6770,21 @@
   "AR|Mendoza": "2026-12-11T06:09:24.053Z",
   "MX|Chihuahua": "2026-12-11T06:10:07.176Z",
   "MX|Mérida": "2026-12-11T06:11:06.629Z",
-  "PE|Trujillo": "2026-11-10T02:43:51.820Z",
+  "PE|Trujillo": "2026-12-11T23:42:31.049Z",
   "MX|Cancún": "2026-11-10T02:44:40.449Z",
-  "MX|Saltillo": "2026-11-10T02:45:18.772Z",
-  "MX|Aguascalientes": "2026-11-10T02:45:55.259Z",
-  "MX|Hermosillo": "2026-11-10T02:46:36.005Z",
+  "MX|Saltillo": "2026-12-11T23:45:13.629Z",
+  "MX|Aguascalientes": "2026-12-11T23:46:17.636Z",
+  "MX|Hermosillo": "2026-12-11T23:46:26.841Z",
   "MX|Mexicali": "2026-11-10T02:47:18.210Z",
-  "BO|n568203308": "2026-11-10T02:47:51.452Z",
-  "MX|San Luis Potosí": "2026-11-10T02:48:32.529Z",
-  "VE|n313507201": "2026-11-10T02:49:08.097Z",
-  "MX|Culiacán": "2026-11-10T02:49:54.870Z",
+  "BO|n568203308": "2026-12-11T23:48:48.013Z",
+  "MX|San Luis Potosí": "2026-12-11T23:49:52.093Z",
+  "VE|n313507201": "2026-12-11T23:50:36.883Z",
+  "MX|Culiacán": "2026-12-11T23:51:16.313Z",
   "AR|La Plata": "2026-11-10T02:50:32.286Z",
-  "SV|n13230123412": "2026-11-10T03:03:45.979Z",
-  "HN|n13230187123": "2026-11-10T03:04:20.614Z",
-  "MX|Santiago de Querétaro": "2026-11-10T03:05:01.075Z",
-  "CO|n703166743": "2026-11-10T03:05:35.046Z",
+  "SV|n13230123412": "2026-12-11T23:53:12.465Z",
+  "HN|n13230187123": "2026-12-11T23:53:49.471Z",
+  "MX|Santiago de Querétaro": "2026-12-11T23:54:28.931Z",
+  "CO|n703166743": "2026-12-11T23:55:15.633Z",
   "MX|Morelia": "2026-11-10T03:06:10.873Z",
   "PY|n249854726": "2026-11-10T03:06:52.301Z",
   "HN|n13231517587": "2026-11-10T03:14:27.793Z",
@@ -7786,9 +7786,126 @@
    "n": 1,
    "at": "2026-12-11T06:01:32.221Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Cancún": {
+   "n": 1,
+   "at": "2026-12-11T23:44:39.153Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Mexicali": {
+   "n": 1,
+   "at": "2026-12-11T23:47:51.162Z",
+   "error": "Overpass 502"
+  },
+  "AR|La Plata": {
+   "n": 1,
+   "at": "2026-12-11T23:52:32.604Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-11T23:41:31.169Z",
+   "cities": [
+    {
+     "cc": "PE",
+     "city": "Trujillo",
+     "found": 0,
+     "updated": 0,
+     "osm": 725
+    },
+    {
+     "cc": "MX",
+     "city": "Saltillo",
+     "found": 0,
+     "updated": 0,
+     "osm": 80
+    },
+    {
+     "cc": "MX",
+     "city": "Aguascalientes",
+     "found": 0,
+     "updated": 2,
+     "osm": 792
+    },
+    {
+     "cc": "MX",
+     "city": "Hermosillo",
+     "found": 0,
+     "updated": 0,
+     "osm": 222
+    },
+    {
+     "cc": "BO",
+     "city": "El Alto",
+     "found": 0,
+     "updated": 1,
+     "osm": 704
+    },
+    {
+     "cc": "MX",
+     "city": "San Luis Potosí",
+     "found": 1,
+     "updated": 0,
+     "osm": 191
+    },
+    {
+     "cc": "VE",
+     "city": "Ciudad Guayana",
+     "found": 0,
+     "updated": 0,
+     "osm": 203
+    },
+    {
+     "cc": "MX",
+     "city": "Culiacán",
+     "found": 0,
+     "updated": 0,
+     "osm": 90
+    },
+    {
+     "cc": "SV",
+     "city": "San Salvador",
+     "found": 1,
+     "updated": 0,
+     "osm": 374
+    },
+    {
+     "cc": "HN",
+     "city": "Tegucigalpa",
+     "found": 0,
+     "updated": 0,
+     "osm": 298
+    },
+    {
+     "cc": "MX",
+     "city": "Santiago de Querétaro",
+     "found": 0,
+     "updated": 0,
+     "osm": 239
+    },
+    {
+     "cc": "CO",
+     "city": "Cúcuta",
+     "found": 0,
+     "updated": 0,
+     "osm": 586
+    }
+   ],
+   "added": 2,
+   "enriched": 0,
+   "photos": 3,
+   "contacts": 9,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Cancún: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Mexicali: Overpass 502",
+    "AR|La Plata: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 15.2,
+   "total": 63233
+  },
   {
    "at": "2026-12-11T05:57:36.454Z",
    "cities": [
@@ -10087,50 +10204,6 @@
    ],
    "minutes": 17.3,
    "total": 62106
-  },
-  {
-   "at": "2026-11-23T18:18:57.535Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Chinchiná",
-     "found": 1,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "CO",
-     "city": "San Pelayo",
-     "found": 1,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "AR",
-     "city": "Presidente Derqui",
-     "found": 0,
-     "updated": 0,
-     "osm": 38
-    },
-    {
-     "cc": "DO",
-     "city": "Esperanza",
-     "found": 8,
-     "updated": 0,
-     "osm": 15
-    }
-   ],
-   "added": 10,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|Bosques: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.3,
-   "total": 62101
   }
  ]
 }
