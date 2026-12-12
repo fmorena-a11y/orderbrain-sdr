@@ -6785,25 +6785,25 @@
   "HN|n13230187123": "2026-12-11T23:53:49.471Z",
   "MX|Santiago de Querétaro": "2026-12-11T23:54:28.931Z",
   "CO|n703166743": "2026-12-11T23:55:15.633Z",
-  "MX|Morelia": "2026-11-10T03:06:10.873Z",
-  "PY|n249854726": "2026-11-10T03:06:52.301Z",
-  "HN|n13231517587": "2026-11-10T03:14:27.793Z",
-  "NI|n13230029220": "2026-11-10T03:51:37.216Z",
-  "MX|Reynosa": "2026-11-10T03:53:22.862Z",
-  "MX|Torreón": "2026-11-10T03:55:39.892Z",
-  "ES|n21068295": "2026-11-10T05:25:51.249Z",
-  "ES|n152364165": "2026-11-10T05:26:18.747Z",
-  "ES|n34105607": "2026-11-10T05:31:09.511Z",
-  "ES|n248820656": "2026-11-10T05:31:50.333Z",
-  "ES|n266776249": "2026-11-10T05:32:24.094Z",
+  "MX|Morelia": "2026-12-12T14:54:33.560Z",
+  "PY|n249854726": "2026-12-12T14:55:09.405Z",
+  "HN|n13231517587": "2026-12-12T14:55:50.553Z",
+  "NI|n13230029220": "2026-12-12T14:56:20.134Z",
+  "MX|Reynosa": "2026-12-12T14:56:52.451Z",
+  "MX|Torreón": "2026-12-12T14:57:24.382Z",
+  "ES|n21068295": "2026-12-12T14:58:06.220Z",
+  "ES|n152364165": "2026-12-12T14:58:42.232Z",
+  "ES|n34105607": "2026-12-12T14:59:17.126Z",
+  "ES|n248820656": "2026-12-12T14:59:58.749Z",
+  "ES|n266776249": "2026-12-12T15:00:30.346Z",
   "BO|n313811401": "2026-11-10T07:31:55.530Z",
-  "AR|Mar del Plata": "2026-11-10T07:32:35.366Z",
-  "MX|Acapulco": "2026-11-10T07:33:24.714Z",
-  "MX|Guadalupe": "2026-11-10T07:34:03.364Z",
-  "MX|Monterrey": "2026-11-10T07:34:33.713Z",
-  "CO|n1282585464": "2026-11-10T07:35:15.316Z",
-  "GT|Villa Nueva": "2026-11-10T07:35:46.304Z",
-  "MX|Durango": "2026-11-10T07:36:19.111Z",
+  "AR|Mar del Plata": "2026-12-12T15:02:28.434Z",
+  "MX|Acapulco": "2026-12-12T15:03:06.360Z",
+  "MX|Guadalupe": "2026-12-12T15:04:40.297Z",
+  "MX|Monterrey": "2026-12-12T15:05:15.821Z",
+  "CO|n1282585464": "2026-12-12T15:06:09.285Z",
+  "GT|Villa Nueva": "2026-12-12T15:06:37.306Z",
+  "MX|Durango": "2026-12-12T15:07:08.281Z",
   "MX|Chimalhuacán": "2026-11-10T07:36:52.268Z",
   "DO|n252996132": "2026-11-10T07:37:21.665Z",
   "MX|Tuxtla Gutiérrez": "2026-11-10T07:37:56.905Z",
@@ -7801,9 +7801,163 @@
    "n": 1,
    "at": "2026-12-11T23:52:32.604Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "BO|n313811401": {
+   "n": 1,
+   "at": "2026-12-12T15:01:48.783Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-12T14:54:00.305Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Morelia",
+     "found": 0,
+     "updated": 0,
+     "osm": 179
+    },
+    {
+     "cc": "PY",
+     "city": "Asunción",
+     "found": 0,
+     "updated": 0,
+     "osm": 589
+    },
+    {
+     "cc": "HN",
+     "city": "San Pedro Sula",
+     "found": 0,
+     "updated": 0,
+     "osm": 154
+    },
+    {
+     "cc": "NI",
+     "city": "Managua",
+     "found": 3,
+     "updated": 3,
+     "osm": 328
+    },
+    {
+     "cc": "MX",
+     "city": "Reynosa",
+     "found": 0,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "MX",
+     "city": "Torreón",
+     "found": 0,
+     "updated": 0,
+     "osm": 118
+    },
+    {
+     "cc": "ES",
+     "city": "Madrid",
+     "found": 5,
+     "updated": 1,
+     "osm": 2401
+    },
+    {
+     "cc": "ES",
+     "city": "Barcelona",
+     "found": 0,
+     "updated": 0,
+     "osm": 1302
+    },
+    {
+     "cc": "ES",
+     "city": "Valencia",
+     "found": 1,
+     "updated": 0,
+     "osm": 520
+    },
+    {
+     "cc": "ES",
+     "city": "Sevilla",
+     "found": 0,
+     "updated": 0,
+     "osm": 448
+    },
+    {
+     "cc": "ES",
+     "city": "Zaragoza",
+     "found": 0,
+     "updated": 0,
+     "osm": 311
+    },
+    {
+     "cc": "AR",
+     "city": "Mar del Plata",
+     "found": 0,
+     "updated": 0,
+     "osm": 111
+    },
+    {
+     "cc": "MX",
+     "city": "Acapulco",
+     "found": 0,
+     "updated": 0,
+     "osm": 555
+    },
+    {
+     "cc": "MX",
+     "city": "Guadalupe",
+     "found": 0,
+     "updated": 0,
+     "osm": 330
+    },
+    {
+     "cc": "MX",
+     "city": "Guadalupe",
+     "found": 3,
+     "updated": 1,
+     "osm": 31
+    },
+    {
+     "cc": "MX",
+     "city": "Monterrey",
+     "found": 0,
+     "updated": 0,
+     "osm": 347
+    },
+    {
+     "cc": "CO",
+     "city": "Bucaramanga",
+     "found": 1,
+     "updated": 0,
+     "osm": 589
+    },
+    {
+     "cc": "GT",
+     "city": "Villa Nueva",
+     "found": 0,
+     "updated": 0,
+     "osm": 248
+    },
+    {
+     "cc": "MX",
+     "city": "Durango",
+     "found": 0,
+     "updated": 0,
+     "osm": 105
+    }
+   ],
+   "added": 13,
+   "enriched": 0,
+   "photos": 4,
+   "contacts": 4,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "BO|n313811401: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.6,
+   "total": 63246
+  },
   {
    "at": "2026-12-11T23:41:31.169Z",
    "cities": [
@@ -10173,36 +10327,6 @@
     "MX|Zumpango: Overpass 504"
    ],
    "minutes": 18.4,
-   "total": 62106
-  },
-  {
-   "at": "2026-11-23T18:38:55.638Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Bosques",
-     "found": 2,
-     "updated": 0,
-     "osm": 96
-    },
-    {
-     "cc": "CO",
-     "city": "Girardota",
-     "found": 3,
-     "updated": 1,
-     "osm": 37
-    }
-   ],
-   "added": 5,
-   "enriched": 0,
-   "photos": 13,
-   "contacts": 9,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "PE|Huamachuco: Overpass 502"
-   ],
-   "minutes": 17.3,
    "total": 62106
   }
  ]
