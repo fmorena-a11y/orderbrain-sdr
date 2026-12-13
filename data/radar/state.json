@@ -6804,22 +6804,22 @@
   "CO|n1282585464": "2026-12-12T15:06:09.285Z",
   "GT|Villa Nueva": "2026-12-12T15:06:37.306Z",
   "MX|Durango": "2026-12-12T15:07:08.281Z",
-  "MX|Chimalhuacán": "2026-11-10T07:36:52.268Z",
-  "DO|n252996132": "2026-11-10T07:37:21.665Z",
+  "MX|Chimalhuacán": "2026-12-13T06:30:06.988Z",
+  "DO|n252996132": "2026-12-13T06:30:56.526Z",
   "MX|Tuxtla Gutiérrez": "2026-11-10T07:37:56.905Z",
-  "VE|n313508522": "2026-11-10T07:38:35.310Z",
-  "DO|n250447778": "2026-11-10T07:39:09.512Z",
-  "VE|n333655403": "2026-11-10T07:39:50.128Z",
-  "CO|n703166714": "2026-11-10T07:40:24.419Z",
-  "ES|n21750065": "2026-11-10T07:40:51.631Z",
-  "MX|Apodaca": "2026-11-10T07:41:21.159Z",
-  "AR|Salta": "2026-11-10T07:41:54.072Z",
-  "CO|n9863038666": "2026-11-10T07:42:27.079Z",
-  "AR|San Miguel de Tucumán": "2026-11-10T07:42:57.737Z",
-  "PE|Chiclayo": "2026-11-10T07:43:35.114Z",
-  "AR|San Juan": "2026-11-10T07:44:02.752Z",
-  "VE|n333673827": "2026-11-10T07:44:32.716Z",
-  "MX|Matamoros": "2026-11-10T09:09:39.111Z",
+  "VE|n313508522": "2026-12-13T06:33:09.495Z",
+  "DO|n250447778": "2026-12-13T06:33:52.658Z",
+  "VE|n333655403": "2026-12-13T06:34:35.841Z",
+  "CO|n703166714": "2026-12-13T06:35:20.538Z",
+  "ES|n21750065": "2026-12-13T06:35:59.195Z",
+  "MX|Apodaca": "2026-12-13T06:37:01.313Z",
+  "AR|Salta": "2026-12-13T06:38:12.806Z",
+  "CO|n9863038666": "2026-12-13T06:38:46.276Z",
+  "AR|San Miguel de Tucumán": "2026-12-13T06:39:16.684Z",
+  "PE|Chiclayo": "2026-12-13T06:39:57.723Z",
+  "AR|San Juan": "2026-12-13T06:40:49.576Z",
+  "VE|n333673827": "2026-12-13T06:41:49.104Z",
+  "MX|Matamoros": "2026-12-13T06:42:36.354Z",
   "CO|n298024011": "2026-11-10T09:10:19.596Z",
   "EC|n9911249241": "2026-11-10T09:11:00.025Z",
   "CO|n312257491": "2026-11-10T09:11:27.770Z",
@@ -7806,9 +7806,135 @@
    "n": 1,
    "at": "2026-12-12T15:01:48.783Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Tuxtla Gutiérrez": {
+   "n": 1,
+   "at": "2026-12-13T06:32:14.655Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-13T06:29:29.176Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Chimalhuacán",
+     "found": 0,
+     "updated": 0,
+     "osm": 373
+    },
+    {
+     "cc": "DO",
+     "city": "San Juan de la Maguana",
+     "found": 0,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "VE",
+     "city": "Ciudad Bolívar",
+     "found": 0,
+     "updated": 0,
+     "osm": 161
+    },
+    {
+     "cc": "DO",
+     "city": "Santiago de los Caballeros",
+     "found": 0,
+     "updated": 0,
+     "osm": 105
+    },
+    {
+     "cc": "VE",
+     "city": "Barcelona",
+     "found": 0,
+     "updated": 0,
+     "osm": 354
+    },
+    {
+     "cc": "CO",
+     "city": "Villavicencio",
+     "found": 0,
+     "updated": 0,
+     "osm": 395
+    },
+    {
+     "cc": "ES",
+     "city": "Málaga",
+     "found": 0,
+     "updated": 0,
+     "osm": 260
+    },
+    {
+     "cc": "MX",
+     "city": "Apodaca",
+     "found": 0,
+     "updated": 0,
+     "osm": 196
+    },
+    {
+     "cc": "AR",
+     "city": "Salta",
+     "found": 1,
+     "updated": 0,
+     "osm": 171
+    },
+    {
+     "cc": "CO",
+     "city": "Ibagué",
+     "found": 0,
+     "updated": 0,
+     "osm": 113
+    },
+    {
+     "cc": "AR",
+     "city": "San Miguel de Tucumán",
+     "found": 0,
+     "updated": 0,
+     "osm": 465
+    },
+    {
+     "cc": "PE",
+     "city": "Chiclayo",
+     "found": 0,
+     "updated": 0,
+     "osm": 205
+    },
+    {
+     "cc": "AR",
+     "city": "San Juan",
+     "found": 0,
+     "updated": 0,
+     "osm": 452
+    },
+    {
+     "cc": "VE",
+     "city": "Maturín",
+     "found": 0,
+     "updated": 0,
+     "osm": 67
+    },
+    {
+     "cc": "MX",
+     "city": "Matamoros",
+     "found": 0,
+     "updated": 0,
+     "osm": 36
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Tuxtla Gutiérrez: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 13.8,
+   "total": 63247
+  },
   {
    "at": "2026-12-12T14:54:00.305Z",
    "cities": [
@@ -10305,29 +10431,6 @@
    "errors": [],
    "minutes": 14.4,
    "total": 62111
-  },
-  {
-   "at": "2026-11-23T19:12:19.158Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Acayucan",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 15,
-   "contacts": 10,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Zumpango: Overpass 504"
-   ],
-   "minutes": 18.4,
-   "total": 62106
   }
  ]
 }
