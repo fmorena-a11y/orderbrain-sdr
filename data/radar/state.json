@@ -6820,21 +6820,21 @@
   "AR|San Juan": "2026-12-13T06:40:49.576Z",
   "VE|n333673827": "2026-12-13T06:41:49.104Z",
   "MX|Matamoros": "2026-12-13T06:42:36.354Z",
-  "CO|n298024011": "2026-11-10T09:10:19.596Z",
-  "EC|n9911249241": "2026-11-10T09:11:00.025Z",
-  "CO|n312257491": "2026-11-10T09:11:27.770Z",
+  "CO|n298024011": "2026-12-13T23:53:51.052Z",
+  "EC|n9911249241": "2026-12-13T23:54:28.424Z",
+  "CO|n312257491": "2026-12-13T23:55:20.701Z",
   "MX|Ciudad López Mateos": "2026-11-10T09:12:10.517Z",
-  "MX|Cuautitlán Izcalli": "2026-11-10T11:27:23.183Z",
-  "ES|n260380069": "2026-11-10T11:35:01.659Z",
-  "PE|Piura": "2026-11-10T13:26:31.189Z",
-  "PE|Iquitos": "2026-11-10T13:27:01.953Z",
-  "CO|n284074373": "2026-11-10T13:30:20.754Z",
-  "MX|General Escobedo": "2026-11-10T13:39:49.052Z",
-  "CO|n676777722": "2026-11-10T14:13:52.679Z",
-  "MX|Irapuato": "2026-11-10T14:14:40.659Z",
+  "MX|Cuautitlán Izcalli": "2026-12-13T23:57:11.433Z",
+  "ES|n260380069": "2026-12-13T23:57:55.413Z",
+  "PE|Piura": "2026-12-13T23:58:31.686Z",
+  "PE|Iquitos": "2026-12-13T23:59:11.324Z",
+  "CO|n284074373": "2026-12-13T23:59:49.182Z",
+  "MX|General Escobedo": "2026-12-14T00:00:27.175Z",
+  "CO|n676777722": "2026-12-14T00:01:30.670Z",
+  "MX|Irapuato": "2026-12-14T00:02:17.288Z",
   "MX|Xalapa-Enríquez": "2026-11-10T14:15:16.045Z",
   "MX|Tonalá": "2026-11-10T14:15:50.869Z",
-  "MX|Mazatlán": "2026-11-10T14:16:31.558Z",
+  "MX|Mazatlán": "2026-12-14T00:06:34.611Z",
   "VE|n313507005": "2026-11-10T14:17:10.449Z",
   "DO|n3710926351": "2026-11-10T14:17:45.258Z",
   "AR|Corrientes": "2026-11-10T14:18:22.606Z",
@@ -7811,9 +7811,126 @@
    "n": 1,
    "at": "2026-12-13T06:32:14.655Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Ciudad López Mateos": {
+   "n": 1,
+   "at": "2026-12-13T23:56:37.005Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Xalapa-Enríquez": {
+   "n": 1,
+   "at": "2026-12-14T00:04:42.124Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Tonalá": {
+   "n": 1,
+   "at": "2026-12-14T00:05:58.638Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-13T23:53:16.048Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Santa Marta",
+     "found": 0,
+     "updated": 0,
+     "osm": 342
+    },
+    {
+     "cc": "EC",
+     "city": "Cuenca",
+     "found": 0,
+     "updated": 0,
+     "osm": 336
+    },
+    {
+     "cc": "CO",
+     "city": "Valledupar",
+     "found": 0,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "MX",
+     "city": "Cuautitlán Izcalli",
+     "found": 0,
+     "updated": 0,
+     "osm": 296
+    },
+    {
+     "cc": "ES",
+     "city": "Murcia",
+     "found": 0,
+     "updated": 0,
+     "osm": 285
+    },
+    {
+     "cc": "PE",
+     "city": "Piura",
+     "found": 2,
+     "updated": 0,
+     "osm": 379
+    },
+    {
+     "cc": "PE",
+     "city": "Iquitos",
+     "found": 0,
+     "updated": 0,
+     "osm": 231
+    },
+    {
+     "cc": "CO",
+     "city": "Manizales",
+     "found": 0,
+     "updated": 0,
+     "osm": 92
+    },
+    {
+     "cc": "MX",
+     "city": "General Escobedo",
+     "found": 0,
+     "updated": 0,
+     "osm": 165
+    },
+    {
+     "cc": "CO",
+     "city": "Montería",
+     "found": 0,
+     "updated": 0,
+     "osm": 183
+    },
+    {
+     "cc": "MX",
+     "city": "Irapuato",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "MX",
+     "city": "Mazatlán",
+     "found": 0,
+     "updated": 0,
+     "osm": 91
+    }
+   ],
+   "added": 2,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Ciudad López Mateos: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Xalapa-Enríquez: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Tonalá: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.4,
+   "total": 63249
+  },
   {
    "at": "2026-12-13T06:29:29.176Z",
    "cities": [
@@ -10410,27 +10527,6 @@
    "errors": [],
    "minutes": 15.5,
    "total": 62131
-  },
-  {
-   "at": "2026-11-24T02:56:28.253Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "San Lorenzo",
-     "found": 5,
-     "updated": 0,
-     "osm": 39
-    }
-   ],
-   "added": 5,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 14.4,
-   "total": 62111
   }
  ]
 }
