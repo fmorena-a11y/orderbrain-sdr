@@ -6835,20 +6835,20 @@
   "MX|Xalapa-Enríquez": "2026-11-10T14:15:16.045Z",
   "MX|Tonalá": "2026-11-10T14:15:50.869Z",
   "MX|Mazatlán": "2026-12-14T00:06:34.611Z",
-  "VE|n313507005": "2026-11-10T14:17:10.449Z",
+  "VE|n313507005": "2026-12-14T14:26:57.536Z",
   "DO|n3710926351": "2026-11-10T14:17:45.258Z",
-  "AR|Corrientes": "2026-11-10T14:18:22.606Z",
+  "AR|Corrientes": "2026-12-14T14:28:59.748Z",
   "PE|Cuzco": "2026-11-10T14:19:02.254Z",
-  "MX|Nuevo Laredo": "2026-11-10T15:15:22.160Z",
-  "DO|n2322572886": "2026-11-10T15:15:57.339Z",
-  "MX|Veracruz": "2026-11-10T15:16:28.974Z",
+  "MX|Nuevo Laredo": "2026-12-14T14:31:20.355Z",
+  "DO|n2322572886": "2026-12-14T14:32:03.098Z",
+  "MX|Veracruz": "2026-12-14T14:33:06.227Z",
   "AR|Santa Fe": "2026-11-10T15:17:07.080Z",
-  "AR|Resistencia": "2026-11-10T19:17:15.699Z",
-  "MX|Celaya": "2026-11-10T19:17:47.231Z",
-  "VE|n333675723": "2026-11-10T19:18:20.778Z",
-  "MX|Tepic": "2026-11-10T19:18:52.923Z",
-  "CO|n703168221": "2026-11-10T19:20:22.617Z",
-  "CO|n3377581135": "2026-11-10T19:21:46.317Z",
+  "AR|Resistencia": "2026-12-14T14:35:05.536Z",
+  "MX|Celaya": "2026-12-14T14:35:47.655Z",
+  "VE|n333675723": "2026-12-14T14:36:27.072Z",
+  "MX|Tepic": "2026-12-14T14:36:44.552Z",
+  "CO|n703168221": "2026-12-14T14:37:21.871Z",
+  "CO|n3377581135": "2026-12-14T14:38:22.996Z",
   "MX|Uruapan": "2026-11-10T19:29:20.064Z",
   "MX|Xico": "2026-11-10T19:29:56.152Z",
   "PE|Chimbote": "2026-11-10T21:02:17.655Z",
@@ -7826,9 +7826,125 @@
    "n": 1,
    "at": "2026-12-14T00:05:58.638Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "DO|n3710926351": {
+   "n": 1,
+   "at": "2026-12-14T14:28:14.368Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PE|Cuzco": {
+   "n": 1,
+   "at": "2026-12-14T14:30:16.462Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Santa Fe": {
+   "n": 1,
+   "at": "2026-12-14T14:34:23.009Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Uruapan": {
+   "n": 1,
+   "at": "2026-12-14T14:39:39.754Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-14T14:25:55.195Z",
+   "cities": [
+    {
+     "cc": "VE",
+     "city": "Puerto Ordaz",
+     "found": 0,
+     "updated": 0,
+     "osm": 132
+    },
+    {
+     "cc": "AR",
+     "city": "Corrientes",
+     "found": 0,
+     "updated": 0,
+     "osm": 296
+    },
+    {
+     "cc": "MX",
+     "city": "Nuevo Laredo",
+     "found": 0,
+     "updated": 0,
+     "osm": 43
+    },
+    {
+     "cc": "DO",
+     "city": "Santo Domingo Oeste",
+     "found": 0,
+     "updated": 0,
+     "osm": 338
+    },
+    {
+     "cc": "MX",
+     "city": "Veracruz",
+     "found": 0,
+     "updated": 0,
+     "osm": 476
+    },
+    {
+     "cc": "AR",
+     "city": "Resistencia",
+     "found": 0,
+     "updated": 0,
+     "osm": 262
+    },
+    {
+     "cc": "MX",
+     "city": "Celaya",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "VE",
+     "city": "Cumaná",
+     "found": 0,
+     "updated": 0,
+     "osm": 42
+    },
+    {
+     "cc": "MX",
+     "city": "Tepic",
+     "found": 2,
+     "updated": 0,
+     "osm": 350
+    },
+    {
+     "cc": "CO",
+     "city": "Buenaventura",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "CO",
+     "city": "Neiva",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    }
+   ],
+   "added": 2,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "DO|n3710926351: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PE|Cuzco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Santa Fe: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Uruapan: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 15.7,
+   "total": 63251
+  },
   {
    "at": "2026-12-13T23:53:16.048Z",
    "cities": [
@@ -10478,55 +10594,6 @@
    "errors": [],
    "minutes": 17.1,
    "total": 62166
-  },
-  {
-   "at": "2026-11-24T14:57:24.311Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "San Vicente del Caguán",
-     "found": 4,
-     "updated": 1,
-     "osm": 29
-    },
-    {
-     "cc": "PY",
-     "city": "San Ignacio Guazú",
-     "found": 3,
-     "updated": 0,
-     "osm": 19
-    },
-    {
-     "cc": "DO",
-     "city": "Sabana Grande de Boyá",
-     "found": 3,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "AR",
-     "city": "Marcos Paz",
-     "found": 4,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "CO",
-     "city": "Chaparral",
-     "found": 6,
-     "updated": 0,
-     "osm": 15
-    }
-   ],
-   "added": 20,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 6,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 15.5,
-   "total": 62131
   }
  ]
 }
