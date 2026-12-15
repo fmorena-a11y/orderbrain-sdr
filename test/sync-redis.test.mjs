@@ -43,6 +43,29 @@ test("sync: la primera vez lee todo de a tandas; después solo los ids cambiados
   assert.equal(store.getMatch(ids[3]).status, "client");
 });
 
+test("foto de los cruces: la primera lectura la deja en Redis; una instancia nueva baja la foto y lo cambiado después, sin HSCAN", async () => {
+  const meta = JSON.parse(R.run(["GET", K("match:snap")]));
+  assert.ok(meta.n >= 1 && meta.count >= 2, `foto: ${JSON.stringify(meta)}`);
+  // después de la foto, otra instancia cambia un cruce
+  R.run(["HSET", K("match"), ids[4], JSON.stringify({ status: "lost", orgId: 7, v: 4, checkedAt: new Date(Date.now() + 2000).toISOString() })]); R.run(["ZADD", K("match:at"), String(Date.now()), ids[4]]);
+  R.log.length = 0;
+  const fresh = await import("../lib/store.js?instancia-nueva"); // otra instancia: el módulo de cero, sin nada en memoria
+  await fresh.sync({ force: true });
+  assert.ok(!R.log.some(c => c[0] === "HSCAN"), "no lee el hash entero");
+  assert.ok(R.log.some(c => c[0] === "GET" && c[1] === K(`match:snap:${meta.gen}:0`)), "baja la foto");
+  assert.equal(fresh.getMatch(ids[1]).orgId, 1, "lo que estaba en la foto");
+  assert.equal(fresh.getMatch(ids[3]).status, "client", "lo que estaba en la foto");
+  assert.equal(fresh.getMatch(ids[4]).status, "lost", "lo cambiado después de la foto");
+  // foto rota (falta una parte): vuelve al hash entero, y la rehace
+  R.run(["DEL", K(`match:snap:${meta.gen}:0`)]);
+  R.log.length = 0;
+  const other = await import("../lib/store.js?instancia-con-foto-rota");
+  await other.sync({ force: true });
+  assert.ok(R.log.some(c => c[0] === "HSCAN"), "sin foto, el hash entero");
+  assert.equal(other.getMatch(ids[4]).status, "lost");
+  assert.notEqual(JSON.parse(R.run(["GET", K("match:snap")])).gen, meta.gen, "y deja una foto nueva");
+});
+
 test("la masiva no pisa lo que otra instancia guardó mientras cruzaba (lo lee justo antes de escribir cada tanda)", async () => {
   const victim = [...store.schools].sort((a, b) => (a.id < b.id ? -1 : 1))[50].id;
   let done = false;
