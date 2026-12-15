@@ -6850,18 +6850,18 @@
   "CO|n703168221": "2026-12-14T14:37:21.871Z",
   "CO|n3377581135": "2026-12-14T14:38:22.996Z",
   "MX|Uruapan": "2026-11-10T19:29:20.064Z",
-  "MX|Xico": "2026-11-10T19:29:56.152Z",
-  "PE|Chimbote": "2026-11-10T21:02:17.655Z",
+  "MX|Xico": "2026-12-15T12:47:39.053Z",
+  "PE|Chimbote": "2026-12-15T12:48:14.863Z",
   "ES|n21323935": "2026-11-10T21:02:51.894Z",
-  "ES|n27000762": "2026-11-10T21:03:26.132Z",
-  "CO|n4323485991": "2026-11-10T21:03:57.668Z",
-  "CL|Antofagasta": "2026-11-10T21:04:46.608Z",
+  "ES|n27000762": "2026-12-15T12:50:25.508Z",
+  "CO|n4323485991": "2026-12-15T12:51:26.110Z",
+  "CL|Antofagasta": "2026-12-15T12:52:19.719Z",
   "CR|San José": "2026-11-10T21:05:28.131Z",
   "MX|Cuernavaca": "2026-11-10T21:06:03.549Z",
-  "CL|Viña del Mar": "2026-11-10T22:59:28.006Z",
+  "CL|Viña del Mar": "2026-12-15T12:55:35.331Z",
   "MX|Ensenada": "2026-11-11T01:25:59.793Z",
-  "ES|n289643197": "2026-11-11T01:26:32.003Z",
-  "MX|Ciudad Obregón": "2026-11-11T01:27:04.790Z",
+  "ES|n289643197": "2026-12-15T12:57:39.080Z",
+  "MX|Ciudad Obregón": "2026-12-15T12:58:28.173Z",
   "PE|Pucallpa": "2026-11-11T01:27:33.151Z",
   "PR|n53200527": "2026-11-11T01:28:13.798Z",
   "MX|Ixtapaluca": "2026-11-11T01:28:44.751Z",
@@ -7846,9 +7846,110 @@
    "n": 1,
    "at": "2026-12-14T14:39:39.754Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n21323935": {
+   "n": 1,
+   "at": "2026-12-15T12:49:32.449Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CR|San José": {
+   "n": 1,
+   "at": "2026-12-15T12:53:36.374Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Cuernavaca": {
+   "n": 1,
+   "at": "2026-12-15T12:54:53.395Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Ensenada": {
+   "n": 1,
+   "at": "2026-12-15T12:56:52.033Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PE|Pucallpa": {
+   "n": 1,
+   "at": "2026-12-15T13:00:31.661Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-15T12:46:57.478Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Xico",
+     "found": 1,
+     "updated": 0,
+     "osm": 78
+    },
+    {
+     "cc": "PE",
+     "city": "Chimbote",
+     "found": 0,
+     "updated": 0,
+     "osm": 185
+    },
+    {
+     "cc": "ES",
+     "city": "Bilbao",
+     "found": 0,
+     "updated": 0,
+     "osm": 219
+    },
+    {
+     "cc": "CO",
+     "city": "Palmira",
+     "found": 0,
+     "updated": 0,
+     "osm": 45
+    },
+    {
+     "cc": "CL",
+     "city": "Antofagasta",
+     "found": 0,
+     "updated": 0,
+     "osm": 129
+    },
+    {
+     "cc": "CL",
+     "city": "Viña del Mar",
+     "found": 0,
+     "updated": 1,
+     "osm": 389
+    },
+    {
+     "cc": "ES",
+     "city": "Palma",
+     "found": 0,
+     "updated": 0,
+     "osm": 155
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Obregón",
+     "found": 0,
+     "updated": 0,
+     "osm": 40
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n21323935: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CR|San José: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Cuernavaca: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Ensenada: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PE|Pucallpa: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.6,
+   "total": 63252
+  },
   {
    "at": "2026-12-14T14:25:55.195Z",
    "cities": [
@@ -10538,62 +10639,6 @@
    ],
    "minutes": 19.3,
    "total": 62167
-  },
-  {
-   "at": "2026-11-25T00:51:03.066Z",
-   "cities": [
-    {
-     "cc": "HN",
-     "city": "Gracias",
-     "found": 1,
-     "updated": 0,
-     "osm": 12
-    },
-    {
-     "cc": "ES",
-     "city": "Estepona",
-     "found": 5,
-     "updated": 0,
-     "osm": 12
-    },
-    {
-     "cc": "CO",
-     "city": "Pamplona",
-     "found": 16,
-     "updated": 1,
-     "osm": 51
-    },
-    {
-     "cc": "CR",
-     "city": "San Isidro de El General",
-     "found": 3,
-     "updated": 0,
-     "osm": 47
-    },
-    {
-     "cc": "CR",
-     "city": "Alajuela",
-     "found": 8,
-     "updated": 0,
-     "osm": 96
-    },
-    {
-     "cc": "VE",
-     "city": "Bejuma",
-     "found": 2,
-     "updated": 0,
-     "osm": 6
-    }
-   ],
-   "added": 35,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 17.1,
-   "total": 62166
   }
  ]
 }
