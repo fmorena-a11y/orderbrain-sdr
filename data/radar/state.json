@@ -6863,20 +6863,20 @@
   "ES|n289643197": "2026-12-15T12:57:39.080Z",
   "MX|Ciudad Obregón": "2026-12-15T12:58:28.173Z",
   "PE|Pucallpa": "2026-11-11T01:27:33.151Z",
-  "PR|n53200527": "2026-11-11T01:28:13.798Z",
-  "MX|Ixtapaluca": "2026-11-11T01:28:44.751Z",
-  "PY|n319466986": "2026-11-11T01:29:19.172Z",
-  "CO|n299736407": "2026-11-11T01:29:47.545Z",
-  "CO|n293168610": "2026-11-11T01:30:24.403Z",
-  "MX|Benito Juárez": "2026-11-11T01:30:58.747Z",
+  "PR|n53200527": "2026-12-16T07:02:15.339Z",
+  "MX|Ixtapaluca": "2026-12-16T07:03:24.426Z",
+  "PY|n319466986": "2026-12-16T07:04:36.163Z",
+  "CO|n299736407": "2026-12-16T07:05:40.989Z",
+  "CO|n293168610": "2026-12-16T07:06:25.417Z",
+  "MX|Benito Juárez": "2026-12-16T07:07:13.624Z",
   "MX|Playa del Carmen": "2026-11-11T01:37:04.374Z",
-  "MX|Santa Catarina": "2026-11-11T01:37:39.662Z",
-  "ES|n29333339": "2026-11-11T01:38:08.457Z",
-  "MX|Gómez Palacio": "2026-11-11T01:38:48.478Z",
-  "AR|Bahía Blanca": "2026-11-11T03:08:44.924Z",
+  "MX|Santa Catarina": "2026-12-16T07:09:14.539Z",
+  "ES|n29333339": "2026-12-16T07:09:58.191Z",
+  "MX|Gómez Palacio": "2026-12-16T07:10:47.663Z",
+  "AR|Bahía Blanca": "2026-12-16T07:11:29.070Z",
   "EC|n249597057": "2026-11-11T03:09:20.896Z",
   "PY|n2647252986": "2026-11-11T03:15:42.201Z",
-  "VE|n333554748": "2026-11-11T03:16:28.211Z",
+  "VE|n333554748": "2026-12-16T07:14:22.315Z",
   "MX|Los Mochis": "2026-11-11T03:17:09.274Z",
   "MX|Pachuca": "2026-11-11T03:17:42.212Z",
   "MX|Tampico": "2026-11-11T03:18:33.153Z",
@@ -7871,9 +7871,119 @@
    "n": 1,
    "at": "2026-12-15T13:00:31.661Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Playa del Carmen": {
+   "n": 1,
+   "at": "2026-12-16T07:08:29.898Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "EC|n249597057": {
+   "n": 1,
+   "at": "2026-12-16T07:12:45.385Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PY|n2647252986": {
+   "n": 1,
+   "at": "2026-12-16T07:14:01.944Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-16T07:01:21.017Z",
+   "cities": [
+    {
+     "cc": "PR",
+     "city": "San Juan",
+     "found": 0,
+     "updated": 0,
+     "osm": 149
+    },
+    {
+     "cc": "MX",
+     "city": "Ixtapaluca",
+     "found": 0,
+     "updated": 0,
+     "osm": 80
+    },
+    {
+     "cc": "PY",
+     "city": "Ciudad del Este",
+     "found": 0,
+     "updated": 1,
+     "osm": 217
+    },
+    {
+     "cc": "CO",
+     "city": "Popayán",
+     "found": 0,
+     "updated": 0,
+     "osm": 309
+    },
+    {
+     "cc": "CO",
+     "city": "Armenia",
+     "found": 0,
+     "updated": 0,
+     "osm": 138
+    },
+    {
+     "cc": "MX",
+     "city": "Benito Juárez",
+     "found": 0,
+     "updated": 0,
+     "osm": 45
+    },
+    {
+     "cc": "MX",
+     "city": "Santa Catarina",
+     "found": 0,
+     "updated": 0,
+     "osm": 107
+    },
+    {
+     "cc": "ES",
+     "city": "Las Palmas de Gran Canaria",
+     "found": 0,
+     "updated": 0,
+     "osm": 186
+    },
+    {
+     "cc": "MX",
+     "city": "Gómez Palacio",
+     "found": 0,
+     "updated": 0,
+     "osm": 65
+    },
+    {
+     "cc": "AR",
+     "city": "Bahía Blanca",
+     "found": 0,
+     "updated": 0,
+     "osm": 81
+    },
+    {
+     "cc": "VE",
+     "city": "Cabimas",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Playa del Carmen: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "EC|n249597057: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PY|n2647252986: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 15.2,
+   "total": 63252
+  },
   {
    "at": "2026-12-15T12:46:57.478Z",
    "cities": [
@@ -10616,29 +10726,6 @@
    "errors": [],
    "minutes": 15,
    "total": 62205
-  },
-  {
-   "at": "2026-11-25T11:26:14.895Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Los Reyes de Salgado",
-     "found": 1,
-     "updated": 0,
-     "osm": 5
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CO|n352934496: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.3,
-   "total": 62167
   }
  ]
 }
