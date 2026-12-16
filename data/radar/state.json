@@ -6877,19 +6877,19 @@
   "EC|n249597057": "2026-11-11T03:09:20.896Z",
   "PY|n2647252986": "2026-11-11T03:15:42.201Z",
   "VE|n333554748": "2026-12-16T07:14:22.315Z",
-  "MX|Los Mochis": "2026-11-11T03:17:09.274Z",
+  "MX|Los Mochis": "2026-12-16T18:59:51.671Z",
   "MX|Pachuca": "2026-11-11T03:17:42.212Z",
   "MX|Tampico": "2026-11-11T03:18:33.153Z",
-  "ES|n29272534": "2026-11-11T03:19:06.555Z",
-  "CO|n9632105989": "2026-11-11T03:19:38.445Z",
+  "ES|n29272534": "2026-12-16T19:03:22.827Z",
+  "CO|n9632105989": "2026-12-16T19:04:02.526Z",
   "MX|Tehuacán": "2026-11-11T03:20:36.543Z",
-  "ES|n21750062": "2026-11-11T03:21:16.455Z",
-  "AR|Neuquén": "2026-11-11T05:17:53.641Z",
-  "CO|n1834139017": "2026-11-11T05:18:33.782Z",
-  "PE|Tacna": "2026-11-11T05:19:17.194Z",
+  "ES|n21750062": "2026-12-16T19:07:14.542Z",
+  "AR|Neuquén": "2026-12-16T19:07:57.387Z",
+  "CO|n1834139017": "2026-12-16T19:08:37.732Z",
+  "PE|Tacna": "2026-12-16T19:09:20.582Z",
   "VE|n373782315": "2026-11-11T05:25:59.297Z",
-  "PE|Ica": "2026-11-11T05:26:37.163Z",
-  "MX|Ciudad Nicolás Romero": "2026-11-11T05:27:07.380Z",
+  "PE|Ica": "2026-12-16T19:11:15.585Z",
+  "MX|Ciudad Nicolás Romero": "2026-12-16T19:12:07.235Z",
   "PA|n339209702": "2026-11-11T05:27:46.499Z",
   "CO|n285481028": "2026-11-11T05:28:19.504Z",
   "AR|Posadas": "2026-11-11T05:28:55.565Z",
@@ -7886,9 +7886,111 @@
    "n": 1,
    "at": "2026-12-16T07:14:01.944Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Pachuca": {
+   "n": 1,
+   "at": "2026-12-16T19:01:08.384Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Tampico": {
+   "n": 1,
+   "at": "2026-12-16T19:02:25.318Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Tehuacán": {
+   "n": 1,
+   "at": "2026-12-16T19:06:12.649Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n373782315": {
+   "n": 1,
+   "at": "2026-12-16T19:10:37.196Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-16T18:58:51.227Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Los Mochis",
+     "found": 0,
+     "updated": 0,
+     "osm": 33
+    },
+    {
+     "cc": "ES",
+     "city": "Valladolid",
+     "found": 0,
+     "updated": 1,
+     "osm": 167
+    },
+    {
+     "cc": "CO",
+     "city": "Arauca",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "ES",
+     "city": "Córdoba",
+     "found": 1,
+     "updated": 1,
+     "osm": 148
+    },
+    {
+     "cc": "AR",
+     "city": "Neuquén",
+     "found": 0,
+     "updated": 0,
+     "osm": 239
+    },
+    {
+     "cc": "CO",
+     "city": "Riohacha",
+     "found": 0,
+     "updated": 0,
+     "osm": 218
+    },
+    {
+     "cc": "PE",
+     "city": "Tacna",
+     "found": 0,
+     "updated": 0,
+     "osm": 205
+    },
+    {
+     "cc": "PE",
+     "city": "Ica",
+     "found": 0,
+     "updated": 0,
+     "osm": 248
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Nicolás Romero",
+     "found": 0,
+     "updated": 0,
+     "osm": 144
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Pachuca: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Tampico: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Tehuacán: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "VE|n373782315: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.6,
+   "total": 63253
+  },
   {
    "at": "2026-12-16T07:01:21.017Z",
    "cities": [
@@ -10649,83 +10751,6 @@
    "errors": [],
    "minutes": 15.1,
    "total": 62221
-  },
-  {
-   "at": "2026-11-25T21:48:11.159Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Arauquita",
-     "found": 1,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "ES",
-     "city": "Vic",
-     "found": 1,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "NI",
-     "city": "Chichigalpa",
-     "found": 1,
-     "updated": 0,
-     "osm": 8
-    },
-    {
-     "cc": "AR",
-     "city": "Concepción",
-     "found": 5,
-     "updated": 0,
-     "osm": 36
-    },
-    {
-     "cc": "CL",
-     "city": "Coyhaique",
-     "found": 20,
-     "updated": 0,
-     "osm": 41
-    },
-    {
-     "cc": "CO",
-     "city": "San Onofre",
-     "found": 0,
-     "updated": 0,
-     "osm": 12
-    },
-    {
-     "cc": "ES",
-     "city": "Segovia",
-     "found": 7,
-     "updated": 0,
-     "osm": 41
-    },
-    {
-     "cc": "MX",
-     "city": "Apizaco",
-     "found": 2,
-     "updated": 0,
-     "osm": 19
-    },
-    {
-     "cc": "AR",
-     "city": "San Martín",
-     "found": 1,
-     "updated": 0,
-     "osm": 36
-    }
-   ],
-   "added": 38,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 15,
-   "total": 62205
   }
  ]
 }
