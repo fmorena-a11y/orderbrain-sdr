@@ -6931,20 +6931,20 @@
   "ES|n240423025": "2026-12-17T16:51:51.818Z",
   "ES|n288139569": "2026-12-17T16:52:52.862Z",
   "MX|Chilpancingo de los Bravo": "2026-11-11T20:58:39.182Z",
-  "MX|Puerto Vallarta": "2026-11-11T21:06:16.637Z",
-  "PY|n1438326327": "2026-11-11T21:06:59.779Z",
-  "MX|Toluca": "2026-11-11T21:07:44.719Z",
-  "MX|Silao": "2026-11-11T21:08:20.492Z",
-  "DO|n250447847": "2026-11-11T21:08:55.350Z",
+  "MX|Puerto Vallarta": "2026-12-17T22:13:49.808Z",
+  "PY|n1438326327": "2026-12-17T22:14:36.619Z",
+  "MX|Toluca": "2026-12-17T22:15:46.168Z",
+  "MX|Silao": "2026-12-17T22:16:36.902Z",
+  "DO|n250447847": "2026-12-17T22:17:10.583Z",
   "VE|n1257860038": "2026-11-11T21:09:44.551Z",
-  "ES|n260379284": "2026-11-11T21:10:32.573Z",
-  "EC|n2163462352": "2026-11-11T21:51:04.769Z",
-  "MX|Tapachula": "2026-11-11T22:04:17.203Z",
-  "CL|Concepción": "2026-11-11T23:14:27.398Z",
-  "DO|n250651104": "2026-11-11T23:15:21.287Z",
+  "ES|n260379284": "2026-12-17T22:19:38.420Z",
+  "EC|n2163462352": "2026-12-17T22:19:46.524Z",
+  "MX|Tapachula": "2026-12-17T22:20:45.621Z",
+  "CL|Concepción": "2026-12-17T22:21:53.273Z",
+  "DO|n250651104": "2026-12-17T22:22:54.225Z",
   "PE|Ayacucho": "2026-11-11T23:15:56.233Z",
-  "BO|n4098894827": "2026-11-11T23:16:42.926Z",
-  "ES|n1235110932": "2026-11-11T23:17:30.670Z",
+  "BO|n4098894827": "2026-12-17T22:24:57.872Z",
+  "ES|n1235110932": "2026-12-17T22:25:40.915Z",
   "VE|n333674478": "2026-11-11T23:18:08.179Z",
   "MX|Coatzacoalcos": "2026-11-11T23:24:27.443Z",
   "VE|n4415327350": "2026-11-12T01:34:30.505Z",
@@ -7961,9 +7961,126 @@
    "n": 1,
    "at": "2026-12-17T16:54:13.169Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n1257860038": {
+   "n": 1,
+   "at": "2026-12-17T22:18:27.528Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PE|Ayacucho": {
+   "n": 1,
+   "at": "2026-12-17T22:24:15.252Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n333674478": {
+   "n": 1,
+   "at": "2026-12-17T22:26:57.786Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-17T22:13:12.118Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Puerto Vallarta",
+     "found": 0,
+     "updated": 0,
+     "osm": 203
+    },
+    {
+     "cc": "PY",
+     "city": "Luque",
+     "found": 0,
+     "updated": 0,
+     "osm": 293
+    },
+    {
+     "cc": "MX",
+     "city": "Toluca",
+     "found": 1,
+     "updated": 0,
+     "osm": 927
+    },
+    {
+     "cc": "MX",
+     "city": "Silao",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "DO",
+     "city": "La Vega",
+     "found": 0,
+     "updated": 0,
+     "osm": 56
+    },
+    {
+     "cc": "ES",
+     "city": "Cartagena",
+     "found": 0,
+     "updated": 0,
+     "osm": 100
+    },
+    {
+     "cc": "EC",
+     "city": "Manta",
+     "found": 2,
+     "updated": 0,
+     "osm": 56
+    },
+    {
+     "cc": "MX",
+     "city": "Tapachula",
+     "found": 0,
+     "updated": 0,
+     "osm": 44
+    },
+    {
+     "cc": "CL",
+     "city": "Concepción",
+     "found": 0,
+     "updated": 0,
+     "osm": 242
+    },
+    {
+     "cc": "DO",
+     "city": "San Pedro de Macorís",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "BO",
+     "city": "Tarija",
+     "found": 0,
+     "updated": 0,
+     "osm": 176
+    },
+    {
+     "cc": "ES",
+     "city": "La Coruña",
+     "found": 0,
+     "updated": 0,
+     "osm": 123
+    }
+   ],
+   "added": 3,
+   "enriched": 0,
+   "photos": 10,
+   "contacts": 8,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "VE|n1257860038: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PE|Ayacucho: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "VE|n333674478: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 15.2,
+   "total": 63261
+  },
   {
    "at": "2026-12-17T16:41:01.262Z",
    "cities": [
@@ -10927,29 +11044,6 @@
    "studies": 0,
    "errors": [],
    "minutes": 16.6,
-   "total": 62248
-  },
-  {
-   "at": "2026-11-27T08:45:06.634Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Ezeiza",
-     "found": 1,
-     "updated": 0,
-     "osm": 52
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 4,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CO|n703168220: fetch failed"
-   ],
-   "minutes": 15.6,
    "total": 62248
   }
  ]
