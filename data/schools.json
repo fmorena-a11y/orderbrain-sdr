@@ -82027,7 +82027,7 @@
   "code": "411769000895",
   "padron": "MEN datos.gov.co",
   "students": 609,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "bogota-universidad-de-san-buenaventura",
@@ -82076,7 +82076,7 @@
   "code": "311848000812",
   "padron": "MEN datos.gov.co",
   "students": 546,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "bogota-colegio-carmen-teresiano",
@@ -123825,7 +123825,7 @@
   "code": "305001004633",
   "padron": "MEN datos.gov.co",
   "students": 974,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "medellin-colegio-antares",
@@ -124275,7 +124275,7 @@
   "code": "305001011516",
   "padron": "MEN datos.gov.co",
   "students": 716,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "medellin-colegio-la-presentacion-2",
@@ -158799,7 +158799,7 @@
   "code": "308001002052",
   "padron": "MEN datos.gov.co",
   "students": 535,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "barranquilla-colegio-americano",
@@ -159664,7 +159664,7 @@
   "code": "308758000081",
   "padron": "MEN datos.gov.co",
   "students": 675,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "barranquilla-centro-educativo-san-pablo-apostol",
@@ -272209,7 +272209,7 @@
   "code": "350001007590",
   "padron": "MEN datos.gov.co",
   "students": 220,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "villavicencio-colegio-nuestra-senora-de-fatima",
@@ -282438,7 +282438,7 @@
    "0451856",
    "0344739"
   ],
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "chiclayo-institucion-educativa-fe-y-alegria-28",
@@ -315373,7 +315373,7 @@
   "code": "376520007151",
   "padron": "MEN datos.gov.co",
   "students": 364,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "palmira-liceo-la-ensenanza",
@@ -328688,7 +328688,7 @@
   "code": "319001003212",
   "padron": "MEN datos.gov.co",
   "students": 349,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "popayan-colegio-comercial-del-norte",
@@ -353104,7 +353104,7 @@
   "country": "España",
   "lat": 43.535624,
   "lng": -5.649175,
-  "addr": "",
+  "addr": "Calle General Suarez Valdés",
   "phone": "",
   "web": "",
   "email": "",
@@ -353143,16 +353143,19 @@
   "country": "España",
   "lat": 43.513767,
   "lng": -5.610932,
-  "addr": "",
-  "phone": "",
-  "web": "",
-  "email": "",
+  "addr": "Camín del Barreo 203",
+  "phone": "+34 683178194",
+  "web": "https://www.colegioandolina.org/",
+  "email": "info@colegioandolina.org",
   "levels": [],
   "opp": [],
   "private": "probable",
   "src": "osm",
   "osm": "w1168198210",
-  "found": "2026-11-11"
+  "found": "2026-11-11",
+  "img": "https://www.colegioandolina.org/images/og-andolina.png",
+  "whatsapp": "+34683178194",
+  "webAt": "2026-12-17"
  },
  {
   "id": "gijon-colegio-de-la-inmaculada",
@@ -353239,7 +353242,7 @@
   "country": "España",
   "lat": 43.548206,
   "lng": -5.664854,
-  "addr": "",
+  "addr": "Calle Honesto Batalon 24",
   "phone": "",
   "web": "",
   "email": "",
@@ -377797,7 +377800,7 @@
   "src": "osm",
   "osm": "w1086665089",
   "found": "2026-11-11",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "tarija-unidad-educativa-san-mateo",
@@ -378117,7 +378120,7 @@
   "src": "osm",
   "osm": "w559794561",
   "found": "2026-11-11",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "la-coruna-centro-de-educacion-especial-privado-nosa-senora-de-lourdes-aspronaga",
@@ -379173,7 +379176,7 @@
   "src": "osm",
   "osm": "n3750966847",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "gualeguaychu-instituto-de-profesorado-sedes-sapientiae",
@@ -382894,7 +382897,7 @@
   "src": "osm",
   "osm": "n266166999",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "alcala-de-henares-colegio-san-francisco-de-asis",
@@ -384941,7 +384944,7 @@
   "src": "osm",
   "osm": "w162095634",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "vigo-colexio-privado-plurilingue-rosalia-de-castro",
@@ -385488,7 +385491,7 @@
   "src": "osm",
   "osm": "r2436217",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "vigo-colegio-miralba",
@@ -388149,7 +388152,7 @@
   "src": "osm",
   "osm": "n4367040790",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "tunja-colegio-de-la-policia-nuestra-senora-de-fatima",
@@ -388208,7 +388211,7 @@
   "src": "osm",
   "osm": "n6283215414",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30",
+  "imgTry": "2026-12-17",
   "code": "315001003047",
   "padron": "MEN datos.gov.co",
   "students": 325
@@ -389438,7 +389441,7 @@
   "src": "osm",
   "osm": "w150618094",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "elche-laude-newton-college",
@@ -393101,7 +393104,7 @@
   "src": "osm",
   "osm": "w392865126",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "carupano-universidad-pedagogica-experimental-libertador",
@@ -393258,7 +393261,7 @@
   "src": "osm",
   "osm": "w23671451",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "oviedo-colegio-santa-teresa-de-jesus",
@@ -393462,7 +393465,7 @@
   "src": "osm",
   "osm": "w155698601",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "oviedo-colegio-auseva",
@@ -398483,7 +398486,7 @@
   "src": "osm",
   "osm": "w369177684",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "tarapoto-instituto-tecnologico-nororiental-de-la-selva",
@@ -400626,7 +400629,7 @@
   "src": "osm",
   "osm": "w533398581",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "almeria-colegio-ciudad-de-almeria",
@@ -407081,7 +407084,7 @@
   "src": "osm",
   "osm": "w220176484",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "bayamon-universidad-de-puerto-rico-bayamon",
@@ -407342,7 +407345,7 @@
   "src": "osm",
   "osm": "w407031060",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "bayamon-caribbean-university",
@@ -408505,7 +408508,7 @@
   "src": "osm",
   "osm": "w480101740",
   "found": "2026-11-12",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "chillan-colegio-gabriela-mistral",
@@ -409215,7 +409218,7 @@
   "src": "osm",
   "osm": "n6415483358",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30",
+  "imgTry": "2026-12-17",
   "code": "376364001797",
   "padron": "MEN datos.gov.co",
   "students": 171
@@ -409241,7 +409244,7 @@
   "src": "osm",
   "osm": "n6415483359",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "jamundi-colegio-alas",
@@ -413889,7 +413892,7 @@
   "src": "osm",
   "osm": "w480450137",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "valdivia-colegio-adventista-de-valdivia",
@@ -414215,7 +414218,7 @@
   "src": "osm",
   "osm": "n5010449964",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "concordia-colegio-los-naranjos-de-la-concordia",
@@ -415172,7 +415175,7 @@
   "src": "osm",
   "osm": "w317426465",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "logrono-colegio-la-guindalera",
@@ -417703,7 +417706,9 @@
   "src": "osm",
   "osm": "w113509791",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-11-30",
+  "img": "",
+  "webAt": "2026-12-17"
  },
  {
   "id": "talcahuano-colegio-claudio-matte-perez",
@@ -417819,7 +417824,7 @@
   "src": "osm",
   "osm": "w427304155",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "talcahuano-colegio-arturo-prat",
@@ -419171,7 +419176,7 @@
   "src": "osm",
   "osm": "n677091445",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "salamanca-instituto-de-ensenanzas-aplicadas",
@@ -419228,7 +419233,7 @@
   "src": "osm",
   "osm": "n3496537078",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "salamanca-academia",
@@ -419323,7 +419328,9 @@
   "src": "osm",
   "osm": "w47454604",
   "found": "2026-11-13",
-  "imgTry": "2026-11-30"
+  "imgTry": "2026-11-30",
+  "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkt4ppMSdt7WPo3wozh6Or2KQv_YwiVPEO2YmSMWKaVLgZ2Qy6cmfEuBRQKj9qOCgbnscWpi_L59RO3alx__xSBPSR-ULlEzY4QRQ-aa9_rN8qrWCVLdlSc-of_Esy0Rd_qvaon8tXTa0/s1600/LOGO+COLE+COLOR.png",
+  "webAt": "2026-12-17"
  },
  {
   "id": "salamanca-colegio-santa-teresa-de-jesus",
@@ -431317,7 +431324,7 @@
   "code": "325269000313",
   "padron": "MEN datos.gov.co",
   "students": 465,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "facatativa-instituto-tecnico-industrial-de-facatativa-itif-sede-talleres",
@@ -439319,7 +439326,7 @@
   "code": "325307000055",
   "padron": "MEN datos.gov.co",
   "students": 422,
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "girardot-colegio-cristiano-mi-primer-amor",
@@ -482468,7 +482475,7 @@
   "src": "osm",
   "osm": "n12716708170",
   "found": "2026-11-19",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "punta-alta-instituto-canossiano-sagrado-corazon",
@@ -483936,7 +483943,7 @@
   "src": "osm",
   "osm": "w35599667",
   "found": "2026-11-19",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "latacunga-instituto-de-educacion-especial-cotopaxi",
@@ -484683,7 +484690,7 @@
   "src": "osm",
   "osm": "w544140094",
   "found": "2026-11-19",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "talagante-colegio-leonardo-da-vinci",
@@ -484777,14 +484784,16 @@
   "addr": "Calle 33 D",
   "phone": "",
   "web": "https://www.sylvanasplace.com/",
-  "email": "",
+  "email": "info@itaorbis.com",
   "levels": [],
   "opp": [],
   "private": "probable",
   "src": "osm",
   "osm": "n4310081899",
   "found": "2026-11-19",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-03",
+  "img": "",
+  "webAt": "2026-12-17"
  },
  {
   "id": "valladolid-escuela-preparatoria-modelo-valladolid",
@@ -526521,7 +526530,7 @@
   "found": "2026-11-19",
   "students": 2149,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "cali-instituto-tecnico-comercial-santo-tomas",
@@ -530502,7 +530511,7 @@
   "found": "2026-11-19",
   "students": 914,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "zipaquira-gimnasio-pedagogico-nuestra-senora-de-lourdes",
@@ -531094,7 +531103,7 @@
   "found": "2026-11-19",
   "students": 875,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "cucuta-centro-educativo-arco-iris-del-saber",
@@ -533564,7 +533573,7 @@
   "found": "2026-11-19",
   "students": 654,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "bogota-colegio-nuestra-senora-del-carmen",
@@ -535925,7 +535934,7 @@
   "found": "2026-11-19",
   "students": 853,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "ibague-colegio-ingles-suramericano",
@@ -539021,7 +539030,7 @@
   "found": "2026-11-19",
   "students": 518,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "barranquilla-jardin-infantil-campanitas",
@@ -539148,7 +539157,7 @@
   "found": "2026-11-19",
   "students": 373,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "bogota-gimnasio-nueva-andalucia",
@@ -541049,7 +541058,7 @@
   "found": "2026-11-19",
   "students": 310,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "cali-liceo-educativo-aposento-alto",
@@ -542033,7 +542042,7 @@
   "found": "2026-11-19",
   "students": 273,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "buenaventura-instituto-silvia-zaynab",
@@ -543141,7 +543150,7 @@
   "found": "2026-11-19",
   "students": 679,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "medellin-preescolar-gimnasio-infantil-pepe-grillo",
@@ -544839,7 +544848,7 @@
   "found": "2026-11-19",
   "students": 686,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "palmira-colegio-forjadores-de-sabiduria",
@@ -546110,7 +546119,7 @@
   "found": "2026-11-19",
   "students": 179,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "florida-colegio-ricardo-nieto",
@@ -547610,7 +547619,7 @@
   "found": "2026-11-19",
   "students": 411,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "tunja-liceo-san-francisco-tunja",
@@ -549687,7 +549696,7 @@
   "lat": 4.43,
   "lng": -75.24,
   "addr": "Km 2 Vía al Totumo - Finca La Esperanza",
-  "phone": "",
+  "phone": "+3173824404",
   "web": "https://www.paideiaschool.edu.co",
   "email": "corporacionpaideiaschool@gmail.com",
   "levels": [
@@ -549704,7 +549713,10 @@
   "found": "2026-11-19",
   "students": 361,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-03",
+  "img": "https://irp.cdn-website.com/c79cc493/dms3rep/multi/opt/Grupo_padre3-1920w.png",
+  "whatsapp": "+3173824404",
+  "webAt": "2026-12-17"
  },
  {
   "id": "bucaramanga-jardin-infantil-minimundo",
@@ -555273,7 +555285,7 @@
   "found": "2026-11-19",
   "students": 322,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "tunja-colegio-pedagogico-jairo-anibal-nino",
@@ -559971,7 +559983,7 @@
   "found": "2026-11-19",
   "students": 164,
   "approx": "1km",
-  "imgTry": "2026-12-03"
+  "imgTry": "2026-12-17"
  },
  {
   "id": "medellin-centro-infantil-mi-edad-feliz",
@@ -1484255,5 +1484267,101 @@
   "src": "osm",
   "osm": "w555651064",
   "found": "2026-12-16"
+ },
+ {
+  "id": "puerto-la-cruz-unidad-educativa-don-juan-de-dios-picon",
+  "name": "unidad educativa don juan de dios picón",
+  "city": "Puerto La Cruz",
+  "country": "Venezuela",
+  "lat": 10.201506,
+  "lng": -64.636836,
+  "addr": "Avenida Bolivar",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1036050439",
+  "found": "2026-12-17"
+ },
+ {
+  "id": "santo-domingo-de-los-tsachilas-unidad-educativa-cesar-guaman-cando",
+  "name": "Unidad Educativa Cesar Guaman Cando",
+  "city": "Santo Domingo de los Tsáchilas",
+  "country": "Ecuador",
+  "lat": -0.261825,
+  "lng": -79.225979,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n4534783626",
+  "found": "2026-12-17"
+ },
+ {
+  "id": "santo-domingo-de-los-tsachilas-ex-unidad-educativa-libre-ecuador",
+  "name": "EX Unidad Educativa Libre Ecuador",
+  "city": "Santo Domingo de los Tsáchilas",
+  "country": "Ecuador",
+  "lat": -0.242038,
+  "lng": -79.201052,
+  "addr": "Hungria",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w994923983",
+  "found": "2026-12-17"
+ },
+ {
+  "id": "gijon-liceo-la-corolla-infantil-y-primaria",
+  "name": "Liceo La Corolla - Infantil y Primaria",
+  "city": "Gijón",
+  "country": "España",
+  "lat": 43.538826,
+  "lng": -5.619718,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w375954022",
+  "found": "2026-12-17"
+ },
+ {
+  "id": "gijon-campus-universitario-universidad-de-oviedo",
+  "name": "Campus Universitario - Universidad de Oviedo",
+  "city": "Gijón",
+  "country": "España",
+  "lat": 43.524192,
+  "lng": -5.626826,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "r1531449",
+  "found": "2026-12-17"
  }
 ]

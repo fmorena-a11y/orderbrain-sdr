@@ -6890,21 +6890,21 @@
   "VE|n373782315": "2026-11-11T05:25:59.297Z",
   "PE|Ica": "2026-12-16T19:11:15.585Z",
   "MX|Ciudad Nicolás Romero": "2026-12-16T19:12:07.235Z",
-  "PA|n339209702": "2026-11-11T05:27:46.499Z",
-  "CO|n285481028": "2026-11-11T05:28:19.504Z",
+  "PA|n339209702": "2026-12-17T01:28:09.572Z",
+  "CO|n285481028": "2026-12-17T01:29:35.216Z",
   "AR|Posadas": "2026-11-11T05:28:55.565Z",
-  "VE|n792183738": "2026-11-11T05:29:28.699Z",
-  "VE|n110331573": "2026-11-11T05:30:02.699Z",
-  "EC|n249599781": "2026-11-11T05:30:39.834Z",
-  "PE|Juliaca": "2026-11-11T07:36:36.995Z",
-  "BO|n319780564": "2026-11-11T07:37:07.212Z",
-  "VE|n1958966047": "2026-11-11T07:37:32.678Z",
-  "MX|Heroica Nogales": "2026-11-11T07:38:02.593Z",
-  "MX|Oaxaca de Juárez": "2026-11-11T07:38:34.048Z",
+  "VE|n792183738": "2026-12-17T01:31:34.890Z",
+  "VE|n110331573": "2026-12-17T01:31:50.618Z",
+  "EC|n249599781": "2026-12-17T01:31:53.238Z",
+  "PE|Juliaca": "2026-12-17T01:32:29.956Z",
+  "BO|n319780564": "2026-12-17T01:33:20.760Z",
+  "VE|n1958966047": "2026-12-17T01:34:21.803Z",
+  "MX|Heroica Nogales": "2026-12-17T01:36:19.698Z",
+  "MX|Oaxaca de Juárez": "2026-12-17T01:37:24.721Z",
   "PA|n3422725352": "2026-11-11T07:39:04.080Z",
-  "ES|n529391484": "2026-11-11T07:39:24.246Z",
-  "ES|n27000791": "2026-11-11T07:39:49.229Z",
-  "CO|n311485508": "2026-11-11T07:46:43.913Z",
+  "ES|n529391484": "2026-12-17T01:38:59.135Z",
+  "ES|n27000791": "2026-12-17T01:39:45.284Z",
+  "CO|n311485508": "2026-12-17T01:40:26.925Z",
   "AR|Santiago del Estero": "2026-11-11T07:47:18.059Z",
   "CL|Valparaíso": "2026-11-11T07:47:47.274Z",
   "DO|n250651421": "2026-11-11T07:48:13.849Z",
@@ -7906,9 +7906,127 @@
    "n": 1,
    "at": "2026-12-16T19:10:37.196Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Posadas": {
+   "n": 1,
+   "at": "2026-12-17T01:30:52.413Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PA|n3422725352": {
+   "n": 1,
+   "at": "2026-12-17T01:38:41.955Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-17T01:27:24.425Z",
+   "cities": [
+    {
+     "cc": "PA",
+     "city": "Colón",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "CO",
+     "city": "Sincelejo",
+     "found": 0,
+     "updated": 0,
+     "osm": 197
+    },
+    {
+     "cc": "VE",
+     "city": "Punto Fijo",
+     "found": 0,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "VE",
+     "city": "Puerto La Cruz",
+     "found": 1,
+     "updated": 0,
+     "osm": 231
+    },
+    {
+     "cc": "EC",
+     "city": "Santo Domingo de los Tsáchilas",
+     "found": 2,
+     "updated": 0,
+     "osm": 165
+    },
+    {
+     "cc": "PE",
+     "city": "Juliaca",
+     "found": 0,
+     "updated": 0,
+     "osm": 207
+    },
+    {
+     "cc": "BO",
+     "city": "Oruro",
+     "found": 0,
+     "updated": 0,
+     "osm": 80
+    },
+    {
+     "cc": "VE",
+     "city": "Guarenas",
+     "found": 0,
+     "updated": 0,
+     "osm": 31
+    },
+    {
+     "cc": "MX",
+     "city": "Heroica Nogales",
+     "found": 0,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "MX",
+     "city": "Oaxaca de Juárez",
+     "found": 0,
+     "updated": 0,
+     "osm": 549
+    },
+    {
+     "cc": "ES",
+     "city": "Gijón",
+     "found": 2,
+     "updated": 3,
+     "osm": 102
+    },
+    {
+     "cc": "ES",
+     "city": "Vitoria",
+     "found": 0,
+     "updated": 0,
+     "osm": 104
+    },
+    {
+     "cc": "CO",
+     "city": "Floridablanca",
+     "found": 0,
+     "updated": 0,
+     "osm": 441
+    }
+   ],
+   "added": 5,
+   "enriched": 0,
+   "photos": 3,
+   "contacts": 3,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Posadas: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PA|n3422725352: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.5,
+   "total": 63258
+  },
   {
    "at": "2026-12-16T18:58:51.227Z",
    "cities": [
@@ -10681,76 +10799,6 @@
    ],
    "minutes": 17.1,
    "total": 62227
-  },
-  {
-   "at": "2026-11-26T04:12:19.289Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "San Agustín",
-     "found": 3,
-     "updated": 3,
-     "osm": 80
-    },
-    {
-     "cc": "DO",
-     "city": "Bisonó",
-     "found": 1,
-     "updated": 0,
-     "osm": 4
-    },
-    {
-     "cc": "ES",
-     "city": "Motril",
-     "found": 4,
-     "updated": 0,
-     "osm": 30
-    },
-    {
-     "cc": "AR",
-     "city": "Gobernador Julio A. Costa",
-     "found": 0,
-     "updated": 0,
-     "osm": 129
-    },
-    {
-     "cc": "AR",
-     "city": "Perico",
-     "found": 1,
-     "updated": 0,
-     "osm": 14
-    },
-    {
-     "cc": "AR",
-     "city": "Villaguay",
-     "found": 4,
-     "updated": 0,
-     "osm": 31
-    },
-    {
-     "cc": "ES",
-     "city": "Figueres",
-     "found": 3,
-     "updated": 0,
-     "osm": 29
-    },
-    {
-     "cc": "MX",
-     "city": "San Pedro de las Colonias",
-     "found": 0,
-     "updated": 0,
-     "osm": 5
-    }
-   ],
-   "added": 16,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 15.1,
-   "total": 62221
   }
  ]
 }
