@@ -6906,20 +6906,20 @@
   "ES|n27000791": "2026-12-17T01:39:45.284Z",
   "CO|n311485508": "2026-12-17T01:40:26.925Z",
   "AR|Santiago del Estero": "2026-11-11T07:47:18.059Z",
-  "CL|Valparaíso": "2026-11-11T07:47:47.274Z",
-  "DO|n250651421": "2026-11-11T07:48:13.849Z",
+  "CL|Valparaíso": "2026-12-17T08:35:54.495Z",
+  "DO|n250651421": "2026-12-17T08:36:34.707Z",
   "VE|n268928372": "2026-11-11T07:48:49.631Z",
-  "MX|La Paz": "2026-11-11T07:49:23.119Z",
+  "MX|La Paz": "2026-12-17T08:38:34.389Z",
   "VE|n4655472352": "2026-11-11T09:14:11.707Z",
-  "MX|San Francisco de Campeche": "2026-11-11T09:14:38.400Z",
-  "AR|Gregorio de Laferrere": "2026-11-11T09:15:15.222Z",
-  "AR|Paraná": "2026-11-11T09:20:09.452Z",
+  "MX|San Francisco de Campeche": "2026-12-17T08:40:04.252Z",
+  "AR|Gregorio de Laferrere": "2026-12-17T08:40:52.252Z",
+  "AR|Paraná": "2026-12-17T08:41:40.592Z",
   "DO|n1898769269": "2026-11-11T09:20:50.029Z",
-  "VE|n3575721762": "2026-11-11T09:21:17.573Z",
-  "PE|Chosica": "2026-11-11T09:28:51.610Z",
-  "BO|n313764484": "2026-11-11T11:22:25.644Z",
+  "VE|n3575721762": "2026-12-17T08:43:33.690Z",
+  "PE|Chosica": "2026-12-17T08:44:22.438Z",
+  "BO|n313764484": "2026-12-17T08:45:28.335Z",
   "MX|Monclova": "2026-11-11T11:23:11.911Z",
-  "VE|n416823077": "2026-11-11T11:23:49.271Z",
+  "VE|n416823077": "2026-12-17T08:47:21.701Z",
   "CL|Temuco": "2026-11-11T11:24:34.333Z",
   "MX|García": "2026-11-11T11:32:03.307Z",
   "DO|n250651118": "2026-11-11T15:16:29.807Z",
@@ -7916,9 +7916,124 @@
    "n": 1,
    "at": "2026-12-17T01:38:41.955Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Santiago del Estero": {
+   "n": 1,
+   "at": "2026-12-17T08:35:05.917Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n268928372": {
+   "n": 1,
+   "at": "2026-12-17T08:37:51.352Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n4655472352": {
+   "n": 1,
+   "at": "2026-12-17T08:39:51.150Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "DO|n1898769269": {
+   "n": 1,
+   "at": "2026-12-17T08:42:57.301Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Monclova": {
+   "n": 1,
+   "at": "2026-12-17T08:46:45.003Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-17T08:33:49.225Z",
+   "cities": [
+    {
+     "cc": "CL",
+     "city": "Valparaíso",
+     "found": 0,
+     "updated": 0,
+     "osm": 302
+    },
+    {
+     "cc": "DO",
+     "city": "Baní",
+     "found": 0,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "MX",
+     "city": "La Paz",
+     "found": 0,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "MX",
+     "city": "San Francisco de Campeche",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "AR",
+     "city": "Gregorio de Laferrere",
+     "found": 0,
+     "updated": 0,
+     "osm": 240
+    },
+    {
+     "cc": "AR",
+     "city": "Paraná",
+     "found": 0,
+     "updated": 0,
+     "osm": 191
+    },
+    {
+     "cc": "VE",
+     "city": "Ciudad Ojeda",
+     "found": 0,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "PE",
+     "city": "Chosica",
+     "found": 0,
+     "updated": 0,
+     "osm": 79
+    },
+    {
+     "cc": "BO",
+     "city": "Sucre",
+     "found": 0,
+     "updated": 0,
+     "osm": 72
+    },
+    {
+     "cc": "VE",
+     "city": "El Tigre",
+     "found": 0,
+     "updated": 0,
+     "osm": 46
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Santiago del Estero: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "VE|n268928372: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "VE|n4655472352: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "DO|n1898769269: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Monclova: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 15.4,
+   "total": 63258
+  },
   {
    "at": "2026-12-17T01:27:24.425Z",
    "cities": [
@@ -10776,29 +10891,6 @@
    "errors": [],
    "minutes": 17.1,
    "total": 62247
-  },
-  {
-   "at": "2026-11-26T13:59:45.883Z",
-   "cities": [
-    {
-     "cc": "CL",
-     "city": "Machalí",
-     "found": 6,
-     "updated": 0,
-     "osm": 24
-    }
-   ],
-   "added": 6,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 3,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|Centenario: Overpass 504"
-   ],
-   "minutes": 17.1,
-   "total": 62227
   }
  ]
 }
