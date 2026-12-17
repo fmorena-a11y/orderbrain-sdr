@@ -6921,15 +6921,15 @@
   "MX|Monclova": "2026-11-11T11:23:11.911Z",
   "VE|n416823077": "2026-12-17T08:47:21.701Z",
   "CL|Temuco": "2026-11-11T11:24:34.333Z",
-  "MX|García": "2026-11-11T11:32:03.307Z",
-  "DO|n250651118": "2026-11-11T15:16:29.807Z",
+  "MX|García": "2026-12-17T16:43:54.555Z",
+  "DO|n250651118": "2026-12-17T16:44:56.728Z",
   "DO|n250651548": "2026-11-11T15:23:44.760Z",
   "AR|José C. Paz": "2026-11-11T17:16:58.925Z",
-  "HN|n1055485024": "2026-11-11T17:17:45.732Z",
-  "CL|Rancagua": "2026-11-11T17:25:20.722Z",
-  "AR|San Salvador de Jujuy": "2026-11-11T17:33:07.765Z",
-  "ES|n240423025": "2026-11-11T19:20:09.626Z",
-  "ES|n288139569": "2026-11-11T20:57:58.799Z",
+  "HN|n1055485024": "2026-12-17T16:49:01.878Z",
+  "CL|Rancagua": "2026-12-17T16:49:58.839Z",
+  "AR|San Salvador de Jujuy": "2026-12-17T16:50:53.819Z",
+  "ES|n240423025": "2026-12-17T16:51:51.818Z",
+  "ES|n288139569": "2026-12-17T16:52:52.862Z",
   "MX|Chilpancingo de los Bravo": "2026-11-11T20:58:39.182Z",
   "MX|Puerto Vallarta": "2026-11-11T21:06:16.637Z",
   "PY|n1438326327": "2026-11-11T21:06:59.779Z",
@@ -7941,9 +7941,97 @@
    "n": 1,
    "at": "2026-12-17T08:46:45.003Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CL|Temuco": {
+   "n": 1,
+   "at": "2026-12-17T16:43:02.657Z",
+   "error": "Overpass 504"
+  },
+  "DO|n250651548": {
+   "n": 1,
+   "at": "2026-12-17T16:47:08.485Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|José C. Paz": {
+   "n": 1,
+   "at": "2026-12-17T16:48:24.982Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Chilpancingo de los Bravo": {
+   "n": 1,
+   "at": "2026-12-17T16:54:13.169Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-17T16:41:01.262Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "García",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "DO",
+     "city": "Higüey",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "HN",
+     "city": "Choloma",
+     "found": 0,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "CL",
+     "city": "Rancagua",
+     "found": 0,
+     "updated": 0,
+     "osm": 180
+    },
+    {
+     "cc": "AR",
+     "city": "San Salvador de Jujuy",
+     "found": 0,
+     "updated": 0,
+     "osm": 125
+    },
+    {
+     "cc": "ES",
+     "city": "Granada",
+     "found": 0,
+     "updated": 0,
+     "osm": 225
+    },
+    {
+     "cc": "ES",
+     "city": "Terrassa",
+     "found": 0,
+     "updated": 0,
+     "osm": 120
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 7,
+   "contacts": 7,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CL|Temuco: Overpass 504",
+    "DO|n250651548: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|José C. Paz: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Chilpancingo de los Bravo: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.3,
+   "total": 63258
+  },
   {
    "at": "2026-12-17T08:33:49.225Z",
    "cities": [
@@ -10863,34 +10951,6 @@
    ],
    "minutes": 15.6,
    "total": 62248
-  },
-  {
-   "at": "2026-11-26T23:03:41.672Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "San Andrés de Sotavento",
-     "found": 2,
-     "updated": 0,
-     "osm": 12
-    },
-    {
-     "cc": "CL",
-     "city": "Angol",
-     "found": 18,
-     "updated": 0,
-     "osm": 30
-    }
-   ],
-   "added": 20,
-   "enriched": 0,
-   "photos": 3,
-   "contacts": 5,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 17.1,
-   "total": 62247
   }
  ]
 }
