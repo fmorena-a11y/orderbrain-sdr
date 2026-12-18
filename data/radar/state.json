@@ -6946,26 +6946,26 @@
   "BO|n4098894827": "2026-12-17T22:24:57.872Z",
   "ES|n1235110932": "2026-12-17T22:25:40.915Z",
   "VE|n333674478": "2026-11-11T23:18:08.179Z",
-  "MX|Coatzacoalcos": "2026-11-11T23:24:27.443Z",
+  "MX|Coatzacoalcos": "2026-12-18T01:33:18.060Z",
   "VE|n4415327350": "2026-11-12T01:34:30.505Z",
-  "ES|n28849760": "2026-11-12T01:34:58.681Z",
-  "AR|Gualeguaychú": "2026-11-12T01:35:31.415Z",
-  "VE|n1658452186": "2026-11-12T01:36:07.610Z",
-  "VE|n332585440": "2026-11-12T01:36:37.916Z",
-  "MX|Buenavista": "2026-11-12T01:37:13.271Z",
-  "CL|Talca": "2026-11-12T01:37:39.574Z",
-  "VE|n2412772675": "2026-11-12T01:38:15.498Z",
-  "CL|Coquimbo": "2026-11-12T01:38:53.475Z",
-  "AR|San Luis": "2026-11-12T01:39:27.609Z",
-  "ES|n252566396": "2026-11-12T01:39:57.252Z",
-  "MX|Cabo San Lucas": "2026-11-12T01:40:35.952Z",
-  "ES|n209144042": "2026-11-12T01:41:18.140Z",
-  "CL|Arica": "2026-11-12T01:41:52.374Z",
-  "VE|n2612591260": "2026-11-12T01:42:33.164Z",
-  "ES|n84550790": "2026-11-12T01:43:04.945Z",
-  "PE|Cajamarca": "2026-11-12T01:43:50.589Z",
-  "AR|Comodoro Rivadavia": "2026-11-12T01:44:28.109Z",
-  "ES|n306524430": "2026-11-12T01:45:02.264Z",
+  "ES|n28849760": "2026-12-18T01:35:21.215Z",
+  "AR|Gualeguaychú": "2026-12-18T01:36:00.930Z",
+  "VE|n1658452186": "2026-12-18T01:36:37.209Z",
+  "VE|n332585440": "2026-12-18T01:37:11.662Z",
+  "MX|Buenavista": "2026-12-18T01:37:52.236Z",
+  "CL|Talca": "2026-12-18T01:38:22.656Z",
+  "VE|n2412772675": "2026-12-18T01:39:05.268Z",
+  "CL|Coquimbo": "2026-12-18T01:39:43.931Z",
+  "AR|San Luis": "2026-12-18T01:40:20.933Z",
+  "ES|n252566396": "2026-12-18T01:40:53.801Z",
+  "MX|Cabo San Lucas": "2026-12-18T01:41:26.681Z",
+  "ES|n209144042": "2026-12-18T01:42:15.355Z",
+  "CL|Arica": "2026-12-18T01:42:52.440Z",
+  "VE|n2612591260": "2026-12-18T01:43:41.857Z",
+  "ES|n84550790": "2026-12-18T01:44:19.088Z",
+  "PE|Cajamarca": "2026-12-18T01:44:55.126Z",
+  "AR|Comodoro Rivadavia": "2026-12-18T01:45:24.965Z",
+  "ES|n306524430": "2026-12-18T01:46:26.740Z",
   "CO|n306361598": "2026-11-12T01:45:31.991Z",
   "CO|n474938031": "2026-11-12T01:46:06.507Z",
   "CO|n5548746213": "2026-11-12T01:46:42.759Z",
@@ -7976,9 +7976,163 @@
    "n": 1,
    "at": "2026-12-17T22:26:57.786Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n4415327350": {
+   "n": 1,
+   "at": "2026-12-18T01:34:35.863Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-18T01:32:39.937Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Coatzacoalcos",
+     "found": 0,
+     "updated": 0,
+     "osm": 53
+    },
+    {
+     "cc": "ES",
+     "city": "Pamplona",
+     "found": 0,
+     "updated": 0,
+     "osm": 122
+    },
+    {
+     "cc": "AR",
+     "city": "Gualeguaychú",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "VE",
+     "city": "Guatire",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "VE",
+     "city": "Puerto Cabello",
+     "found": 0,
+     "updated": 0,
+     "osm": 60
+    },
+    {
+     "cc": "MX",
+     "city": "Buenavista",
+     "found": 0,
+     "updated": 0,
+     "osm": 182
+    },
+    {
+     "cc": "CL",
+     "city": "Talca",
+     "found": 0,
+     "updated": 0,
+     "osm": 155
+    },
+    {
+     "cc": "VE",
+     "city": "Acarigua",
+     "found": 0,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "CL",
+     "city": "Coquimbo",
+     "found": 0,
+     "updated": 0,
+     "osm": 125
+    },
+    {
+     "cc": "AR",
+     "city": "San Luis",
+     "found": 0,
+     "updated": 0,
+     "osm": 52
+    },
+    {
+     "cc": "ES",
+     "city": "Sabadell",
+     "found": 0,
+     "updated": 0,
+     "osm": 230
+    },
+    {
+     "cc": "MX",
+     "city": "Cabo San Lucas",
+     "found": 0,
+     "updated": 0,
+     "osm": 33
+    },
+    {
+     "cc": "ES",
+     "city": "Alcalá de Henares",
+     "found": 0,
+     "updated": 0,
+     "osm": 141
+    },
+    {
+     "cc": "CL",
+     "city": "Arica",
+     "found": 0,
+     "updated": 0,
+     "osm": 118
+    },
+    {
+     "cc": "VE",
+     "city": "Calabozo",
+     "found": 0,
+     "updated": 0,
+     "osm": 38
+    },
+    {
+     "cc": "ES",
+     "city": "Vigo",
+     "found": 0,
+     "updated": 0,
+     "osm": 173
+    },
+    {
+     "cc": "PE",
+     "city": "Cajamarca",
+     "found": 0,
+     "updated": 0,
+     "osm": 212
+    },
+    {
+     "cc": "AR",
+     "city": "Comodoro Rivadavia",
+     "found": 0,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "ES",
+     "city": "Móstoles",
+     "found": 0,
+     "updated": 0,
+     "osm": 288
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "VE|n4415327350: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.1,
+   "total": 63261
+  },
   {
    "at": "2026-12-17T22:13:12.118Z",
    "cities": [
@@ -11003,48 +11157,6 @@
    ],
    "minutes": 14.3,
    "total": 62260
-  },
-  {
-   "at": "2026-11-27T19:30:22.946Z",
-   "cities": [
-    {
-     "cc": "PE",
-     "city": "Catacaos",
-     "found": 0,
-     "updated": 0,
-     "osm": 42
-    },
-    {
-     "cc": "MX",
-     "city": "Valle Hermoso",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "MX",
-     "city": "Xalisco",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "MX",
-     "city": "Pesquería",
-     "found": 0,
-     "updated": 0,
-     "osm": 14
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 3,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 16.6,
-   "total": 62248
   }
  ]
 }
