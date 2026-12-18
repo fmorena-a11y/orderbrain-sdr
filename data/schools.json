@@ -492405,7 +492405,7 @@
   "found": "2026-11-19",
   "students": 273,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "pasto-liceo-de-la-merced-maridiaz",
@@ -492486,7 +492486,7 @@
   "found": "2026-11-19",
   "students": 264,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cali-liceo-benalcazar",
@@ -492513,7 +492513,7 @@
   "found": "2026-11-19",
   "students": 262,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-mandalay",
@@ -492540,7 +492540,7 @@
   "found": "2026-11-19",
   "students": 265,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-nuestra-senora-de-fatima-polinal",
@@ -492593,7 +492593,7 @@
   "found": "2026-11-19",
   "students": 255,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-isaac-newton",
@@ -492954,7 +492954,7 @@
   "found": "2026-11-19",
   "students": 405,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-superior-de-occidente",
@@ -492981,7 +492981,7 @@
   "found": "2026-11-19",
   "students": 252,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-san-angel",
@@ -493063,7 +493063,7 @@
   "found": "2026-11-19",
   "students": 241,
   "approx": "1km",
-  "imgTry": "2026-12-04"
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cartagena-de-indias-conc-escolar-bertha-suttner",
@@ -539793,7 +539793,9 @@
   "code": "341551002995",
   "found": "2026-11-19",
   "students": 66,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "bogota-jardin-infantil-taller-de-arte-arco-iris",
@@ -539817,7 +539819,9 @@
   "code": "311001104492",
   "found": "2026-11-19",
   "students": 34,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://static.wixstatic.com/media/7e9c94_9de94948d7884ea8acc8cefaf446a9fd%7Emv2.png/v1/fit/w_2500,h_1330,al_c/7e9c94_9de94948d7884ea8acc8cefaf446a9fd%7Emv2.png",
+  "webAt": "2026-12-18"
  },
  {
   "id": "buenaventura-el-milagroso",
@@ -540094,7 +540098,8 @@
   "code": "305001016101",
   "found": "2026-11-19",
   "students": 81,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "ibague-instituto-doc-caritas-alegres",
@@ -540242,7 +540247,8 @@
   "code": "317001005174",
   "found": "2026-11-19",
   "students": 127,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-pedagogico-daniel-felipe",
@@ -540340,7 +540346,8 @@
   "code": "311001108625",
   "found": "2026-11-19",
   "students": 33,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cartagena-de-indias-gimnasio-integral-cygni-de-cartagena",
@@ -540696,7 +540703,8 @@
   "code": "311001100110",
   "found": "2026-11-19",
   "students": 32,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "neiva-colegio-agustiniano",
@@ -540745,7 +540753,10 @@
   "code": "311001044341",
   "found": "2026-11-19",
   "students": 32,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573142458508",
+  "webAt": "2026-12-18"
  },
  {
   "id": "ibague-liceo-rafael-garcia-herreros",
@@ -540844,7 +540855,9 @@
   "code": "311001099162",
   "found": "2026-11-19",
   "students": 32,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "bogota-jardin-infantil-el-taller-de-los-artistas",
@@ -540868,7 +540881,8 @@
   "code": "311001046476",
   "found": "2026-11-19",
   "students": 32,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "ibague-colegio-santa-maria",
@@ -540968,7 +540982,8 @@
   "code": "311001088403",
   "found": "2026-11-19",
   "students": 31,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "buenaventura-patricio-symes",
@@ -541019,7 +541034,8 @@
   "code": "347001051806",
   "found": "2026-11-19",
   "students": 423,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bucaramanga-jardin-infantil-kid-s-park",
@@ -541043,7 +541059,8 @@
   "code": "368001006506",
   "found": "2026-11-19",
   "students": 31,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "monteria-gimnasio-aventuras-del-saber",
@@ -541092,7 +541109,8 @@
   "code": "311001104069",
   "found": "2026-11-19",
   "students": 30,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-jardin-infantil-el-rosal-de-mi-infancia",
@@ -541420,7 +541438,8 @@
   "code": "311001093229",
   "found": "2026-11-19",
   "students": 29,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "yopal-academia-pedagogica-genios-y-talentos-2",
@@ -541948,7 +541967,9 @@
   "code": "311001101591",
   "found": "2026-11-19",
   "students": 27,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "el-cerrito-colegio-rafael-pombo",
@@ -542099,7 +542120,8 @@
   "code": "311001109621",
   "found": "2026-11-19",
   "students": 27,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "turbaco-institucion-educativa-el-salvador-chispitas-alegres",
@@ -542304,7 +542326,9 @@
   "code": "311001109818",
   "found": "2026-11-19",
   "students": 26,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "fundacion-centro-educativo-shaddai",
@@ -542703,7 +542727,9 @@
   "code": "168001007864",
   "found": "2026-11-19",
   "students": 147,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://incad.edu.co/wp-content/uploads/2024/11/Instituto-tecnico-en-Bucaramanga.webp",
+  "webAt": "2026-12-18"
  },
  {
   "id": "valledupar-instituto-murgas",
@@ -542932,7 +542958,8 @@
   "code": "311001109401",
   "found": "2026-11-19",
   "students": 25,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "sogamoso-colegio-ciudad-del-sol",
@@ -543260,7 +543287,8 @@
   "code": "325307001931",
   "found": "2026-11-19",
   "students": 62,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "barranquilla-centro-educativo-chicos-creativos",
@@ -543556,7 +543584,8 @@
   "code": "311001051526",
   "found": "2026-11-19",
   "students": 23,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-gimnasio-mis-chiccos",
@@ -543777,7 +543806,9 @@
   "code": "305001018481",
   "found": "2026-11-19",
   "students": 23,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://pequenospersonajes.com/wp-content/uploads/2026/08/Tape-Stickers-Collection-11-scaled.png",
+  "webAt": "2026-12-18"
  },
  {
   "id": "ibague-jardin-infantil-dias-felices",
@@ -544000,7 +544031,8 @@
   "code": "305001013675",
   "found": "2026-11-19",
   "students": 22,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "tunja-liceo-latinoamericano",
@@ -544124,7 +544156,8 @@
   "code": "311001091404",
   "found": "2026-11-19",
   "students": 22,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "pereira-liceo-brillante",
@@ -544277,7 +544310,9 @@
   "code": "325899001008",
   "found": "2026-11-19",
   "students": 108,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "tunja-colegio-crayola-magica",
@@ -544879,7 +544914,8 @@
   "code": "368001007375",
   "found": "2026-11-19",
   "students": 20,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cali-jardin-parroquial-corazon-de-maria",
@@ -545655,7 +545691,9 @@
   "code": "311001102627",
   "found": "2026-11-19",
   "students": 18,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "bogota-colegio-bogotano-mixto",
@@ -546254,7 +546292,9 @@
   "code": "376001027565",
   "found": "2026-11-19",
   "students": 17,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "barranquilla-colegio-el-divino-nino",
@@ -546381,7 +546421,8 @@
   "code": "311001038660",
   "found": "2026-11-19",
   "students": 17,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "santander-de-quilichao-colegio-santander",
@@ -546428,7 +546469,9 @@
   "code": "325899800105",
   "found": "2026-11-19",
   "students": 657,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "bucaramanga-unid-preesc-personitas",
@@ -546829,7 +546872,8 @@
   "code": "311001106380",
   "found": "2026-11-19",
   "students": 2,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cali-preescolar-bam-bam",
@@ -546853,7 +546897,8 @@
   "code": "376001036831",
   "found": "2026-11-19",
   "students": 16,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "neiva-colegio-gimn-mi-patria",
@@ -546952,7 +546997,8 @@
   "code": "311001108871",
   "found": "2026-11-19",
   "students": 16,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "palmira-liceo-estrellas-del-saber",
@@ -548549,7 +548595,8 @@
   "code": "350001006917",
   "found": "2026-11-19",
   "students": 185,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-gimnasio-ninos-felices",
@@ -549593,7 +549640,9 @@
   "code": "311001051305",
   "found": "2026-11-19",
   "students": 12,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "medellin-centro-educativo-la-motica",
@@ -550400,7 +550449,8 @@
   "code": "311001108854",
   "found": "2026-11-19",
   "students": 11,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "popayan-colegio-bolivariano-popayan",
@@ -550816,7 +550866,8 @@
   "code": "325290001940",
   "found": "2026-11-19",
   "students": 83,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-jardin-infantil-charly-brown-sas",
@@ -551235,7 +551286,8 @@
   "code": "311001109192",
   "found": "2026-11-19",
   "students": 10,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "armenia-institucion-educativa-colegio-americano",
@@ -551258,7 +551310,8 @@
   "code": "463001800001",
   "found": "2026-11-19",
   "students": 49,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "manizales-liceo-san-marcos",
@@ -551281,7 +551334,9 @@
   "code": "317001800128",
   "found": "2026-11-19",
   "students": 229,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://liceosanmarcos.edu.co/wp-content/uploads/2026/09/liceo-san-marcos-imagen-social.webp.webp",
+  "webAt": "2026-12-18"
  },
  {
   "id": "bogota-jardin-infantil-paola-isabel",
@@ -552362,7 +552417,9 @@
   "code": "366001004225",
   "found": "2026-11-19",
   "students": 26,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://static.wixstatic.com/media/bb06ca_56d3a1e581284d92981b19ad26841772~mv2_d_5184_3456_s_4_2.jpg/v1/fill/w_2500,h_1666,al_c/bb06ca_56d3a1e581284d92981b19ad26841772~mv2_d_5184_3456_s_4_2.jpg",
+  "webAt": "2026-12-18"
  },
  {
   "id": "santa-marta-colegio-integral-creciendo",
@@ -553544,7 +553601,9 @@
   "code": "476001800153",
   "found": "2026-11-19",
   "students": 48,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-lorenza-a-perez",
@@ -554282,7 +554341,9 @@
   "code": "311001098166",
   "found": "2026-11-19",
   "students": 7,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "riohacha-colegio-sagrada-familia",
@@ -554455,7 +554516,8 @@
   "code": "317001004453",
   "found": "2026-11-19",
   "students": 28,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "santa-marta-instituto-maria-mediadora",
@@ -555147,7 +555209,8 @@
   "code": "313836000518",
   "found": "2026-11-19",
   "students": 310,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cali-los-pitufos-jardin-infantil",
@@ -556473,7 +556536,8 @@
   "code": "368001005861",
   "found": "2026-11-19",
   "students": 122,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "villavicencio-liceo-campestre-de-las-americas",
@@ -557645,7 +557709,8 @@
   "code": "325307002023",
   "found": "2026-11-19",
   "students": 87,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "tunja-jardin-infantil-mis-pequenos-genios",
@@ -558940,7 +559005,8 @@
   "code": "311001039402",
   "found": "2026-11-19",
   "students": 27,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-liceo-moderno-mi-mundo-ideal",
@@ -559257,7 +559323,8 @@
   "code": "363001800022",
   "found": "2026-11-19",
   "students": 96,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "la-dorada-gimnasio-palma-real",
@@ -559453,7 +559520,9 @@
   "code": "318001004166",
   "found": "2026-11-19",
   "students": 186,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "barranquilla-colegio-leon-dorado-de-barranquilla-monarca",
@@ -561843,7 +561912,9 @@
   "code": "368001002870",
   "found": "2026-11-19",
   "students": 69,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://www.colegiosanpatricio.edu.co/wp-content/uploads/2026/12/san-patricio-admisiones-2027-social.jpg",
+  "webAt": "2026-12-18"
  },
  {
   "id": "turbaco-colegio-la-nueva-esperanza",
@@ -562036,7 +562107,8 @@
   "code": "341001005547",
   "found": "2026-11-19",
   "students": 4,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cajica-liceo-san-carlos-de-cajica",
@@ -1484583,5 +1484655,41 @@
   "src": "osm",
   "osm": "w610379443",
   "found": "2026-12-17"
+ },
+ {
+  "id": "tunja-colegio-de-boyaca-sede-integrada",
+  "name": "Colegio de Boyacá sede integrada",
+  "city": "Tunja",
+  "country": "Colombia",
+  "lat": 5.534267,
+  "lng": -73.360614,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14480141301",
+  "found": "2026-12-18"
+ },
+ {
+  "id": "tunja-colegio-de-boyaca-sede-rafael-londono",
+  "name": "Colegio de Boyacá, sede Rafael Londoño",
+  "city": "Tunja",
+  "country": "Colombia",
+  "lat": 5.540831,
+  "lng": -73.355013,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14484585101",
+  "found": "2026-12-18"
  }
 ]

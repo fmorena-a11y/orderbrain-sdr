@@ -6966,17 +6966,17 @@
   "PE|Cajamarca": "2026-12-18T01:44:55.126Z",
   "AR|Comodoro Rivadavia": "2026-12-18T01:45:24.965Z",
   "ES|n306524430": "2026-12-18T01:46:26.740Z",
-  "CO|n306361598": "2026-11-12T01:45:31.991Z",
-  "CO|n474938031": "2026-11-12T01:46:06.507Z",
-  "CO|n5548746213": "2026-11-12T01:46:42.759Z",
-  "CO|n703168249": "2026-11-12T01:47:16.961Z",
-  "BO|n277381654": "2026-11-12T03:08:57.248Z",
-  "ES|n203701688": "2026-11-12T03:09:27.580Z",
-  "VE|n2172770131": "2026-11-12T03:10:01.987Z",
-  "HN|n304624288": "2026-11-12T03:17:34.689Z",
+  "CO|n306361598": "2026-12-18T08:26:14.491Z",
+  "CO|n474938031": "2026-12-18T08:27:23.303Z",
+  "CO|n5548746213": "2026-12-18T08:28:07.295Z",
+  "CO|n703168249": "2026-12-18T08:28:52.063Z",
+  "BO|n277381654": "2026-12-18T08:30:28.718Z",
+  "ES|n203701688": "2026-12-18T08:31:29.503Z",
+  "VE|n2172770131": "2026-12-18T08:32:23.638Z",
+  "HN|n304624288": "2026-12-18T08:33:12.062Z",
   "PE|Huánuco": "2026-11-12T03:25:08.181Z",
   "CL|La Serena": "2026-11-12T05:19:44.798Z",
-  "VE|n1676439371": "2026-11-12T05:20:23.050Z",
+  "VE|n1676439371": "2026-12-18T08:36:27.638Z",
   "ES|n3763482580": "2026-11-12T05:20:57.200Z",
   "BO|n415162589": "2026-11-12T05:21:23.531Z",
   "MX|Ciudad del Carmen": "2026-11-12T05:21:59.157Z",
@@ -7981,9 +7981,105 @@
    "n": 1,
    "at": "2026-12-18T01:34:35.863Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PE|Huánuco": {
+   "n": 1,
+   "at": "2026-12-18T08:34:29.297Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CL|La Serena": {
+   "n": 1,
+   "at": "2026-12-18T08:35:46.734Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n3763482580": {
+   "n": 1,
+   "at": "2026-12-18T08:38:44.047Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-18T08:25:36.713Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Barrancabermeja",
+     "found": 0,
+     "updated": 0,
+     "osm": 184
+    },
+    {
+     "cc": "CO",
+     "city": "San Luis de Palenque",
+     "found": 0,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "CO",
+     "city": "Tunja",
+     "found": 2,
+     "updated": 0,
+     "osm": 59
+    },
+    {
+     "cc": "CO",
+     "city": "Tuluá",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    },
+    {
+     "cc": "BO",
+     "city": "Potosí",
+     "found": 0,
+     "updated": 0,
+     "osm": 73
+    },
+    {
+     "cc": "ES",
+     "city": "Elche",
+     "found": 0,
+     "updated": 0,
+     "osm": 72
+    },
+    {
+     "cc": "VE",
+     "city": "Tocuyito",
+     "found": 0,
+     "updated": 0,
+     "osm": 52
+    },
+    {
+     "cc": "HN",
+     "city": "La Ceiba",
+     "found": 0,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "VE",
+     "city": "Guacara",
+     "found": 0,
+     "updated": 0,
+     "osm": 80
+    }
+   ],
+   "added": 2,
+   "enriched": 0,
+   "photos": 6,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "PE|Huánuco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CL|La Serena: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "ES|n3763482580: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.1,
+   "total": 63263
+  },
   {
    "at": "2026-12-18T01:32:39.937Z",
    "cities": [
@@ -11127,36 +11223,6 @@
    ],
    "minutes": 16.3,
    "total": 62264
-  },
-  {
-   "at": "2026-11-28T02:46:31.576Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Santa Ana Chiautempan",
-     "found": 8,
-     "updated": 0,
-     "osm": 61
-    },
-    {
-     "cc": "CO",
-     "city": "Carepa",
-     "found": 4,
-     "updated": 0,
-     "osm": 19
-    }
-   ],
-   "added": 12,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 5,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "ES|n1470838500: The operation was aborted due to timeout"
-   ],
-   "minutes": 14.3,
-   "total": 62260
   }
  ]
 }
