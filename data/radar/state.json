@@ -6979,19 +6979,19 @@
   "VE|n1676439371": "2026-12-18T08:36:27.638Z",
   "ES|n3763482580": "2026-11-12T05:20:57.200Z",
   "BO|n415162589": "2026-11-12T05:21:23.531Z",
-  "MX|Ciudad del Carmen": "2026-11-12T05:21:59.157Z",
-  "AR|González Catán": "2026-11-12T05:22:36.135Z",
-  "VE|n3864357775": "2026-11-12T05:23:10.248Z",
-  "ES|n493395619": "2026-11-12T05:23:40.602Z",
+  "MX|Ciudad del Carmen": "2026-12-18T16:23:17.402Z",
+  "AR|González Catán": "2026-12-18T16:24:00.081Z",
+  "VE|n3864357775": "2026-12-18T16:25:03.927Z",
+  "ES|n493395619": "2026-12-18T16:26:04.242Z",
   "CL|Iquique": "2026-11-12T05:24:12.809Z",
-  "AR|Isidro Casanova": "2026-11-12T05:24:46.707Z",
-  "ES|n3230345391": "2026-11-12T05:25:11.399Z",
-  "PE|Sullana": "2026-11-12T05:25:48.346Z",
-  "MX|San Cristóbal": "2026-11-12T05:26:14.726Z",
-  "PE|Chincha Alta": "2026-11-12T05:26:39.526Z",
-  "EC|n249597621": "2026-11-12T05:27:13.417Z",
-  "EC|n4729574707": "2026-11-12T05:27:41.074Z",
-  "AR|Virrey del Pino": "2026-11-12T05:28:21.622Z",
+  "AR|Isidro Casanova": "2026-12-18T16:28:38.017Z",
+  "ES|n3230345391": "2026-12-18T16:29:50.670Z",
+  "PE|Sullana": "2026-12-18T16:30:32.747Z",
+  "MX|San Cristóbal": "2026-12-18T16:31:30.794Z",
+  "PE|Chincha Alta": "2026-12-18T16:32:19.520Z",
+  "EC|n249597621": "2026-12-18T16:32:50.182Z",
+  "EC|n4729574707": "2026-12-18T16:34:03.054Z",
+  "AR|Virrey del Pino": "2026-12-18T16:34:38.526Z",
   "AR|La Rioja": "2026-11-12T05:28:51.191Z",
   "MX|Poza Rica": "2026-11-12T05:33:58.471Z",
   "MX|San Juan del Río": "2026-11-12T07:40:45.409Z",
@@ -7996,9 +7996,120 @@
    "n": 1,
    "at": "2026-12-18T08:38:44.047Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "BO|n415162589": {
+   "n": 1,
+   "at": "2026-12-18T16:22:38.161Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CL|Iquique": {
+   "n": 1,
+   "at": "2026-12-18T16:27:24.944Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-18T16:21:21.325Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Ciudad del Carmen",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "AR",
+     "city": "González Catán",
+     "found": 0,
+     "updated": 0,
+     "osm": 219
+    },
+    {
+     "cc": "VE",
+     "city": "Carúpano",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "ES",
+     "city": "Oviedo",
+     "found": 0,
+     "updated": 0,
+     "osm": 104
+    },
+    {
+     "cc": "AR",
+     "city": "Isidro Casanova",
+     "found": 0,
+     "updated": 0,
+     "osm": 359
+    },
+    {
+     "cc": "ES",
+     "city": "San Sebastián",
+     "found": 0,
+     "updated": 0,
+     "osm": 154
+    },
+    {
+     "cc": "PE",
+     "city": "Sullana",
+     "found": 0,
+     "updated": 0,
+     "osm": 132
+    },
+    {
+     "cc": "MX",
+     "city": "San Cristóbal",
+     "found": 0,
+     "updated": 0,
+     "osm": 37
+    },
+    {
+     "cc": "PE",
+     "city": "Chincha Alta",
+     "found": 0,
+     "updated": 0,
+     "osm": 174
+    },
+    {
+     "cc": "EC",
+     "city": "Portoviejo",
+     "found": 0,
+     "updated": 0,
+     "osm": 106
+    },
+    {
+     "cc": "EC",
+     "city": "Loja",
+     "found": 1,
+     "updated": 0,
+     "osm": 119
+    },
+    {
+     "cc": "AR",
+     "city": "Virrey del Pino",
+     "found": 0,
+     "updated": 0,
+     "osm": 86
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 16,
+   "contacts": 8,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "BO|n415162589: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CL|Iquique: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.3,
+   "total": 63264
+  },
   {
    "at": "2026-12-18T08:25:36.713Z",
    "cities": [
@@ -11200,29 +11311,6 @@
    ],
    "minutes": 19.4,
    "total": 62278
-  },
-  {
-   "at": "2026-11-28T13:11:44.598Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Chinú",
-     "found": 4,
-     "updated": 1,
-     "osm": 24
-    }
-   ],
-   "added": 4,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Tierra Blanca: The operation was aborted due to timeout"
-   ],
-   "minutes": 16.3,
-   "total": 62264
   }
  ]
 }

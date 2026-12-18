@@ -562870,7 +562870,8 @@
   "code": "376147001584",
   "found": "2026-11-19",
   "students": 106,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "manizales-jardin-infantil-semillita",
@@ -564749,7 +564750,9 @@
   "code": "347001007751",
   "found": "2026-11-19",
   "students": 33,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "barranquilla-centro-educativo-abraham-kuyper",
@@ -567141,7 +567144,8 @@
   "code": "305001800350",
   "found": "2026-11-19",
   "students": 728,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cali-jardin-infantil-escuela-maternal-paty-paticos",
@@ -567921,7 +567925,8 @@
   "code": "305001800414",
   "found": "2026-11-19",
   "students": 614,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cali-jardin-infantil-juegos-artes-y-letras",
@@ -568209,7 +568214,8 @@
   "code": "305001800384",
   "found": "2026-11-19",
   "students": 590,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-mis-corazoncito",
@@ -568734,7 +568740,8 @@
   "code": "105837006062",
   "found": "2026-11-19",
   "students": 73,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "buenaventura-centro-educativo-betania",
@@ -569995,7 +570002,9 @@
   "code": "311001800405",
   "found": "2026-11-19",
   "students": 373,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://fe63399566.cbaul-cdnwnd.com/42dfe650651456429e45c43dbf5d4ba1/200000006-1b7c91b7cb/700/Diapositiva1.PNG?ph=fe63399566",
+  "webAt": "2026-12-18"
  },
  {
   "id": "bogota-instituto-genesis",
@@ -570017,7 +570026,9 @@
   "code": "311001801151",
   "found": "2026-11-19",
   "students": 371,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "fusagasuga-colegio-maravillas-infantiles",
@@ -570596,7 +570607,8 @@
   "code": "376520800077",
   "found": "2026-11-19",
   "students": 28,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-montehelena-bilingue",
@@ -571103,7 +571115,10 @@
   "code": "376001011936",
   "found": "2026-11-19",
   "students": 301,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "whatsapp": "+573206321366",
+  "webAt": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-alegria-de-los-ninos",
@@ -571791,7 +571806,8 @@
   "code": "325307800043",
   "found": "2026-11-19",
   "students": 48,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "montelibano-colegio-bernardo-ospina-villa",
@@ -571861,7 +571877,8 @@
   "code": "311848003102",
   "found": "2026-11-19",
   "students": 44,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "barranquilla-jardin-infantil-el-rincon-de-los-carinosos",
@@ -571909,7 +571926,8 @@
   "code": "347001053078",
   "found": "2026-11-19",
   "students": 58,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "sogamoso-liceo-cooperativo-campestre",
@@ -572025,7 +572043,9 @@
   "code": "311001801356",
   "found": "2026-11-19",
   "students": 251,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "ibague-liceo-inf-manantial-del-saber",
@@ -572293,7 +572313,8 @@
   "code": "368276800024",
   "found": "2026-11-19",
   "students": 25,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "sincelejo-centro-educativo-gimnasio-del-sur",
@@ -572509,7 +572530,8 @@
   "code": "125307001788",
   "found": "2026-11-19",
   "students": 43,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "buga-colegio-santa-teresita",
@@ -572703,7 +572725,8 @@
   "code": "311001801364",
   "found": "2026-11-19",
   "students": 232,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cucuta-instituto-tec-urbano-jesus-obrero",
@@ -574048,7 +574071,9 @@
   "code": "311001800988",
   "found": "2026-11-19",
   "students": 159,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-fisher-school",
@@ -574291,7 +574316,8 @@
   "code": "368001800199",
   "found": "2026-11-19",
   "students": 145,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "aguachica-liceo-del-sur",
@@ -574335,7 +574361,8 @@
   "code": "363001800066",
   "found": "2026-11-19",
   "students": 500,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "jamundi-colegio-senderos",
@@ -574408,7 +574435,9 @@
   "code": "320001791791",
   "found": "2026-11-19",
   "students": 21,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-mi-mundo-escolar",
@@ -574882,7 +574911,10 @@
   "code": "311001801381",
   "found": "2026-11-19",
   "students": 31,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://framerusercontent.com/images/TRdUeCLz0B1zRmNWxmnbV9Fp6dY.jpg",
+  "whatsapp": "+573108061637",
+  "webAt": "2026-12-18"
  },
  {
   "id": "barranquilla-institucion-docente-maria-concepcion",
@@ -575338,7 +575370,8 @@
   "code": "405615800023",
   "found": "2026-11-19",
   "students": 691,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-alfred-marshall",
@@ -575498,7 +575531,10 @@
   "code": "311001800863",
   "found": "2026-11-19",
   "students": 112,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://www.colegiomontehelena.edu.co/wp-content/uploads/2022/10/Estudiantes-corto-C.png",
+  "whatsapp": "+573133889053",
+  "webAt": "2026-12-18"
  },
  {
   "id": "monteria-centro-educativo-rafael-nunez",
@@ -576100,7 +576136,10 @@
   "code": "347001053400",
   "found": "2026-11-19",
   "students": 98,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://cotemag.edu.co/wp-content/uploads/2026/01/logo5.png",
+  "whatsapp": "+573004813444",
+  "webAt": "2026-12-18"
  },
  {
   "id": "pereira-liceo-bilingue-comfamiliar-risaralda",
@@ -577752,7 +577791,8 @@
   "code": "311001800880",
   "found": "2026-11-19",
   "students": 62,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-centro-educativo-pro-educar",
@@ -577820,7 +577860,9 @@
   "code": "476001043549",
   "found": "2026-11-19",
   "students": 10,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://jardincreart.com/images/imagen-hero.png",
+  "webAt": "2026-12-18"
  },
  {
   "id": "bogota-colegio-marco-aurelio",
@@ -579738,7 +579780,8 @@
   "code": "305360000180",
   "found": "2026-11-19",
   "students": 1083,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "ibague-liceo-andaluz",
@@ -580808,7 +580851,9 @@
   "code": "476001800196",
   "found": "2026-11-19",
   "students": 27,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://michin.edu.co/wp-content/uploads/2025/11/cropped-LogoMichin-1-e1763961523937.jpg",
+  "webAt": "2026-12-18"
  },
  {
   "id": "palmira-jardin-infantil-mundo-magico",
@@ -581607,7 +581652,8 @@
   "code": "325899800024",
   "found": "2026-11-19",
   "students": 1,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "barranquilla-liceo-mixto-eyes",
@@ -581747,7 +581793,9 @@
   "code": "315238800066",
   "found": "2026-11-19",
   "students": 99,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "palmira-liceo-pedagogico-mis-primeras-aventuras",
@@ -581899,7 +581947,10 @@
   "code": "305631000121",
   "found": "2026-11-19",
   "students": 660,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://aspaen.edu.co/alcazares/wp-content/uploads/sites/24/2024/12/WhatsApp-Image-2024-11-05-at-2.31.05-PM-1024x600.jpeg",
+  "whatsapp": "+573167438766",
+  "webAt": "2026-12-18"
  },
  {
   "id": "candelaria-liceo-pinochitos",
@@ -582670,7 +582721,9 @@
   "code": "325899800211",
   "found": "2026-11-19",
   "students": 120,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://www.whatachildhood.com/wp-content/uploads/2021/09/Diseno-sin-titulo-2.jpg",
+  "webAt": "2026-12-18"
  },
  {
   "id": "barranquilla-centro-educativo-mi-pequeno-mundo",
@@ -583259,7 +583312,8 @@
   "code": "308001013054",
   "found": "2026-11-19",
   "students": 507,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bogota-colegio-en-conexion-chicala",
@@ -583761,7 +583815,9 @@
   "code": "425126048263",
   "found": "2026-11-19",
   "students": 35,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://static.wixstatic.com/media/a8f214_fb65da452eca4dd59f1a7b28abc4bec4~mv2.png/v1/fill/w_1353,h_1000,al_c/a8f214_fb65da452eca4dd59f1a7b28abc4bec4~mv2.png",
+  "webAt": "2026-12-18"
  },
  {
   "id": "fusagasuga-beinderhase-gimnasio-campestre",
@@ -585546,7 +585602,8 @@
   "code": "305045800020",
   "found": "2026-11-19",
   "students": 108,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "cali-forkids-jardin-infantil-y-centro-de-estimulacion",
@@ -585708,7 +585765,8 @@
   "code": "305001003688",
   "found": "2026-11-19",
   "students": 1742,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "envigado-colegio-la-salle-envigado",
@@ -585735,7 +585793,8 @@
   "code": "305266000541",
   "found": "2026-11-19",
   "students": 1449,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "piedecuesta-colegio-campestre-genios-del-xxi",
@@ -586040,7 +586099,8 @@
   "code": "425175032739",
   "found": "2026-11-19",
   "students": 293,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "yopal-colegio-empresarial-nuestro-horizonte",
@@ -586578,7 +586638,8 @@
   "code": "325260000019",
   "found": "2026-11-19",
   "students": 1122,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "neiva-colegio-artistico-el-cedral",
@@ -586792,7 +586853,8 @@
   "code": "366170000085",
   "found": "2026-11-19",
   "students": 1095,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "san-marcos-jardin-infantil-los-pequenos-reyes-del-saber",
@@ -586978,7 +587040,9 @@
   "code": "376834004951",
   "found": "2026-11-19",
   "students": 79,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-los-caciques",
@@ -587070,7 +587134,9 @@
   "code": "325307800214",
   "found": "2026-11-19",
   "students": 110,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://formarinnovarcolegio.com/wp-content/uploads/2025/07/Logo-FOrmar-Innovar-Colegio-Campestre.webp",
+  "webAt": "2026-12-18"
  },
  {
   "id": "rionegro-colegio-adventista-libertad",
@@ -587170,7 +587236,10 @@
   "code": "325754001841",
   "found": "2026-11-19",
   "students": 1031,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://lipecun.edu.co/wp-content/uploads/2026/11/AMARILLA-UNO-I-.jpg",
+  "whatsapp": "+573185168401",
+  "webAt": "2026-12-18"
  },
  {
   "id": "villavicencio-los-pampanos-pre-school",
@@ -587355,7 +587424,8 @@
   "code": "325754001361",
   "found": "2026-11-19",
   "students": 232,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-el-mundo-de-los-ninos",
@@ -587407,7 +587477,8 @@
   "code": "325817000246",
   "found": "2026-11-19",
   "students": 937,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "buenaventura-armonia-de-leer",
@@ -587501,7 +587572,9 @@
   "code": "450001800627",
   "found": "2026-11-19",
   "students": 6,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://colegiogimnasiosansebastian.edu.co/wp-content/uploads/2024/09/ninos-volviendo-juntos-escuela.png",
+  "webAt": "2026-12-18"
  },
  {
   "id": "villa-del-rosario-gimnasio-campestre-comfaoriente",
@@ -587527,7 +587600,10 @@
   "code": "354001004758",
   "found": "2026-11-19",
   "students": 917,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://comfaoriente.com/wp-content/uploads/2024/01/133810432_2891739734382291_5298466144900171849_n.jpg",
+  "whatsapp": "+573183492815",
+  "webAt": "2026-12-18"
  },
  {
   "id": "santa-marta-jardin-infantil-costa-caribe",
@@ -587670,7 +587746,8 @@
   "code": "325430000230",
   "found": "2026-11-19",
   "students": 889,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "soacha-colegio-bolivar",
@@ -587696,7 +587773,9 @@
   "code": "325754001891",
   "found": "2026-11-19",
   "students": 880,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "santa-marta-centro-educativo-integral-nueva-generacion",
@@ -587792,7 +587871,8 @@
   "code": "325843000238",
   "found": "2026-11-19",
   "students": 863,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "bello-colegio-bethlemitas",
@@ -587818,7 +587898,9 @@
   "code": "305088001325",
   "found": "2026-11-19",
   "students": 858,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "pasto-centro-de-estimulacion-infantil-travesuras-de-mafalda",
@@ -587866,7 +587948,8 @@
   "code": "305088000272",
   "found": "2026-11-19",
   "students": 836,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-salomon-del-norte",
@@ -588053,7 +588136,9 @@
   "code": "425175032208",
   "found": "2026-11-19",
   "students": 182,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-18"
  },
  {
   "id": "buga-liceo-infantil-carrusel",
@@ -588104,7 +588189,9 @@
   "code": "405607000476",
   "found": "2026-11-19",
   "students": 746,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://vermontmedellin.edu.co/wp-content/uploads/sites/35/2026/08/WhatsApp_Image_2026-07-29_at_9.47.19_AM-removebg-preview.png?w=407",
+  "webAt": "2026-12-18"
  },
  {
   "id": "pereira-jardin-infantil-amiguitos",
@@ -588179,7 +588266,9 @@
   "code": "417873000544",
   "found": "2026-11-19",
   "students": 759,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://granadino.edu.co/wp-content/uploads/2024/11/Logo-Granadino.png",
+  "webAt": "2026-12-18"
  },
  {
   "id": "valledupar-colegio-divina-pastora",
@@ -588828,7 +588917,8 @@
   "code": "305360000040",
   "found": "2026-11-19",
   "students": 665,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "dosquebradas-colegio-colombo-britanico",
@@ -588855,7 +588945,8 @@
   "code": "366170001979",
   "found": "2026-11-19",
   "students": 156,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "armenia-el-descanso-de-mama",
@@ -588998,7 +589089,8 @@
   "code": "308433000131",
   "found": "2026-11-19",
   "students": 648,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-18"
  },
  {
   "id": "valledupar-jardin-infantil-pequenas-travesuras",
@@ -589050,7 +589142,10 @@
   "code": "308573000531",
   "found": "2026-11-19",
   "students": 641,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.colsanfrancisco.edu.co/web/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-28-at-12.20.49-PM.jpeg",
+  "whatsapp": "+573145533330",
+  "webAt": "2026-12-18"
  },
  {
   "id": "villavicencio-gimnasio-campestre-victorioso",
@@ -1484690,6 +1484785,24 @@
   "private": "probable",
   "src": "osm",
   "osm": "n14484585101",
+  "found": "2026-12-18"
+ },
+ {
+  "id": "loja-sendero-unidad-educativa",
+  "name": "Sendero Unidad Educativa",
+  "city": "Loja",
+  "country": "Ecuador",
+  "lat": -3.96163,
+  "lng": -79.224657,
+  "addr": "P. Pacheco",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14379031901",
   "found": "2026-12-18"
  }
 ]
