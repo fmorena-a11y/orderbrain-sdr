@@ -493663,7 +493663,7 @@
   "found": "2026-11-19",
   "students": 830,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bogota-colegio-san-bonifacio",
@@ -493798,7 +493798,7 @@
   "found": "2026-11-19",
   "students": 215,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bogota-gimnasio-kaipore-centro-de-desarrollo-temprano",
@@ -493825,7 +493825,7 @@
   "found": "2026-11-19",
   "students": 218,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "cali-colegio-parroquial-san-juan-bautista",
@@ -493908,7 +493908,7 @@
   "found": "2026-11-19",
   "students": 736,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "cali-colegio-los-andes",
@@ -493989,7 +493989,7 @@
   "found": "2026-11-19",
   "students": 209,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bogota-colegio-gimnasio-la-salette",
@@ -494393,7 +494393,9 @@
   "found": "2026-11-19",
   "students": 193,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "barranquilla-colegio-comunal-mixto",
@@ -494606,7 +494608,7 @@
   "found": "2026-11-19",
   "students": 185,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "cartagena-de-indias-instituto-colombo-holandes",
@@ -494659,7 +494661,7 @@
   "found": "2026-11-19",
   "students": 183,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "cali-colegio-leonistico-la-merced",
@@ -495413,7 +495415,7 @@
   "found": "2026-11-19",
   "students": 169,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bogota-gimnasio-psicopedagogico-suba",
@@ -495757,7 +495759,7 @@
   "found": "2026-11-19",
   "students": 156,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bogota-centro-comercial-de-educacion-media-margarita-bosco",
@@ -496290,7 +496292,7 @@
   "found": "2026-11-19",
   "students": 148,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "medellin-colegio-campestre-manzanares",
@@ -496532,7 +496534,7 @@
   "found": "2026-11-19",
   "students": 142,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "barranquilla-colegio-nuestra-senora-del-buen-consejo",
@@ -497358,7 +497360,7 @@
   "found": "2026-11-19",
   "students": 120,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "barranquilla-colegio-para-el-desarrollo-integral-glenn-doman",
@@ -497729,7 +497731,7 @@
   "found": "2026-11-19",
   "students": 112,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "cali-colegio-academico-el-poblado",
@@ -498180,7 +498182,7 @@
   "found": "2026-11-19",
   "students": 104,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bogota-colegio-psicopedagogico-la-acacia",
@@ -498390,7 +498392,7 @@
   "found": "2026-11-19",
   "students": 102,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bogota-colegio-jonathan-swift",
@@ -597892,7 +597894,9 @@
   "code": "325769000433",
   "found": "2026-11-19",
   "students": 102,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "malambo-centro-pedagogico-la-inmaculada",
@@ -598250,7 +598254,9 @@
   "code": "325430001384",
   "found": "2026-11-19",
   "students": 97,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "aguachica-colegio-carita-sonriente",
@@ -598980,7 +598986,8 @@
   "code": "305686001228",
   "found": "2026-11-19",
   "students": 480,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "pital-colegio-coop-domingo-savio",
@@ -599798,7 +599805,8 @@
   "code": "425175032328",
   "found": "2026-11-19",
   "students": 78,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "saravena-institucion-educativa-adventista-bethel",
@@ -601300,7 +601308,8 @@
   "code": "325486000151",
   "found": "2026-11-19",
   "students": 64,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "barranquilla-centro-educativo-grandes-triunfadores",
@@ -601586,7 +601595,9 @@
   "code": "325754004351",
   "found": "2026-11-19",
   "students": 60,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "puerto-libertador-instituto-educativo-la-esperanza",
@@ -601842,7 +601853,8 @@
   "code": "325754001531",
   "found": "2026-11-19",
   "students": 334,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "buenaventura-mi-mundo-escolar",
@@ -602336,7 +602348,9 @@
   "code": "325430001295",
   "found": "2026-11-19",
   "students": 313,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "valledupar-centro-educativo-valle-del-saber",
@@ -602551,7 +602565,9 @@
   "code": "405697000551",
   "found": "2026-11-19",
   "students": 301,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "chinu-instituto-mixto-de-cultura-imdec",
@@ -602603,7 +602619,8 @@
   "code": "325754004911",
   "found": "2026-11-19",
   "students": 52,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "malambo-fundacion-educativa-instituto-ensenanza-moderna",
@@ -602800,7 +602817,8 @@
   "found": "2026-11-19",
   "students": 287,
   "approx": "1km",
-  "osm": "n12487353347"
+  "osm": "n12487353347",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "ventaquemada-institucion-educativa-manuel-antonio-florez",
@@ -603772,7 +603790,9 @@
   "code": "325754001751",
   "found": "2026-11-19",
   "students": 236,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "buenaventura-institucion-educativa-nuevo-horizonte",
@@ -603915,7 +603935,8 @@
   "code": "305400000510",
   "found": "2026-11-19",
   "students": 228,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "giron-colegio-psicopedagogico-suramericano",
@@ -603989,7 +604010,9 @@
   "code": "376563001607",
   "found": "2026-11-19",
   "students": 40,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soacha-colegio-cristiano-semida",
@@ -604212,7 +604235,8 @@
   "code": "305237000299",
   "found": "2026-11-19",
   "students": 214,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "agustin-codazzi-centro-educativo-gabriel-garcia-marquez",
@@ -604510,7 +604534,8 @@
   "code": "425175032704",
   "found": "2026-11-19",
   "students": 206,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "yumbo-colegio-principe-de-paz",
@@ -604739,7 +604764,8 @@
   "code": "325175032106",
   "found": "2026-11-19",
   "students": 42,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "vistahermosa-colegio-adventista-de-vistahermosa",
@@ -605407,7 +605433,9 @@
   "code": "305308000813",
   "found": "2026-11-19",
   "students": 144,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "tarqui-colegio-manuel-de-jesus-iriarte",
@@ -605603,7 +605631,9 @@
   "code": "425843000704",
   "found": "2026-11-19",
   "students": 131,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "valledupar-colegio-tecnico-de-la-costa-coltecos",
@@ -605991,7 +606021,9 @@
   "code": "425175032488",
   "found": "2026-11-19",
   "students": 123,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "valledupar-colegio-chicos-ingeniosos",
@@ -606226,7 +606258,8 @@
   "code": "305893001901",
   "found": "2026-11-19",
   "students": 117,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "sachica-institucion-educativa-maria-montessori",
@@ -606427,7 +606460,10 @@
   "code": "425175032763",
   "found": "2026-11-19",
   "students": 354,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://www.gcmeryland.edu.co/assets/hero-color-nov30-1600.webp",
+  "whatsapp": "+573102522367",
+  "webAt": "2026-12-19"
  },
  {
   "id": "villavicencio-colegio-juan-de-dios",
@@ -607077,7 +607113,8 @@
   "code": "308758076321",
   "found": "2026-11-19",
   "students": 88,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "baranoa-institucion-educativa-jerome-bruner",
@@ -607207,7 +607244,8 @@
   "code": "325754005323",
   "found": "2026-11-19",
   "students": 88,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "villavicencio-san-benigno-de-todi",
@@ -608022,7 +608060,9 @@
   "code": "305129007023",
   "found": "2026-11-19",
   "students": 386,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.comfama.com/static/e71fca112259fb06af131181890852ca/logo_1x1.png",
+  "webAt": "2026-12-19"
  },
  {
   "id": "villamaria-liceo-infantil-angeles",
@@ -608591,7 +608631,8 @@
   "code": "366170003149",
   "found": "2026-11-19",
   "students": 61,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "puerto-boyaca-liceo-los-angeles",
@@ -608744,7 +608785,9 @@
   "code": "305001021163",
   "found": "2026-11-19",
   "students": 800,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "funza-fundacion-creciendo-por-colombia",
@@ -609353,7 +609396,8 @@
   "code": "425175032542",
   "found": "2026-11-19",
   "students": 159,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "chiriguana-colegio-maria-auxiliadora",
@@ -610120,7 +610164,8 @@
   "code": "305308000775",
   "found": "2026-11-19",
   "students": 252,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-bernardo-del-viento-liceo-san-bernardo",
@@ -610324,7 +610369,9 @@
   "code": "325430001376",
   "found": "2026-11-19",
   "students": 603,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://colegiosminutodedios.edu.co/hubfs/Minuto%20de%20Dios%20-%20Main%20Theme/Fotos/DESTACADAS%20CEMID/logo-destacada-colegios-minuto-de-dios.jpg",
+  "webAt": "2026-12-19"
  },
  {
   "id": "malambo-centro-educativo-santa-marta",
@@ -610477,7 +610524,8 @@
   "code": "308758078871",
   "found": "2026-11-19",
   "students": 43,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "florencia-sky-kid-s-school",
@@ -611235,7 +611283,9 @@
   "code": "305237000256",
   "found": "2026-11-19",
   "students": 209,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "chia-gimnasio-britanico",
@@ -611587,7 +611637,8 @@
   "code": "425799000653",
   "found": "2026-11-19",
   "students": 205,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "agustin-codazzi-colegio-gimnasio-de-la-sabiduria",
@@ -612114,7 +612165,8 @@
   "code": "305541000438",
   "found": "2026-11-19",
   "students": 185,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "algeciras-colegio-adventista-de-algeciras",
@@ -612189,7 +612241,9 @@
   "code": "305266020011",
   "found": "2026-11-19",
   "students": 190,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://www.cumbresmedellin.edu.co/wp-content/uploads/2026/10/cumbres-site-image-1200x675-1.jpg",
+  "webAt": "2026-12-19"
  },
  {
   "id": "retiro-centro-educativo-santa-juana",
@@ -613102,7 +613156,9 @@
   "code": "319573000834",
   "found": "2026-11-19",
   "students": 28,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "cartagena-de-indias-gimnasio-nova-school",
@@ -614269,7 +614325,8 @@
   "code": "325200002411",
   "found": "2026-11-19",
   "students": 317,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soacha-gimnasio-pedagogico-abraham-maslow",
@@ -614451,7 +614508,9 @@
   "code": "305631000458",
   "found": "2026-11-19",
   "students": 22,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "orito-centro-educativo-aprendamos-jugando",
@@ -614648,7 +614707,8 @@
   "code": "305266001717",
   "found": "2026-11-19",
   "students": 126,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-jose-del-guaviare-colegio-pequenos-creativos",
@@ -615119,7 +615179,10 @@
   "code": "305631000288",
   "found": "2026-11-19",
   "students": 119,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://aspaen.edu.co/alcazares/wp-content/uploads/sites/24/2024/12/WhatsApp-Image-2024-11-05-at-2.31.05-PM-1024x600.jpeg",
+  "whatsapp": "+573167438766",
+  "webAt": "2026-12-19"
  },
  {
   "id": "san-gil-colegio-para-el-desarrollo-integral-codi",
@@ -615271,7 +615334,9 @@
   "code": "325260000574",
   "found": "2026-11-19",
   "students": 275,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soledad-instituto-mixto-psicopedagogico",
@@ -616517,7 +616582,10 @@
   "code": "476892100092",
   "found": "2026-11-19",
   "students": 218,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://colegionisi.com.co/wp-content/uploads/2026/05/Diseno-sin-titulo-2.png",
+  "whatsapp": "+573108296238",
+  "webAt": "2026-12-19"
  },
  {
   "id": "madrid-colegio-infantil-el-mundo-magico-de-los-ninos",
@@ -616541,7 +616609,8 @@
   "code": "325430001392",
   "found": "2026-11-19",
   "students": 91,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "zona-bananera-cenro-educativo-jean-piaget",
@@ -616720,7 +616789,8 @@
   "code": "325430001422",
   "found": "2026-11-19",
   "students": 86,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "el-santuario-centro-educativo-villa-maria",

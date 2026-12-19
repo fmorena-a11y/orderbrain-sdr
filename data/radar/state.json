@@ -7038,21 +7038,21 @@
   "VE|n4582620978": "2026-12-19T08:14:08.097Z",
   "AR|Concordia": "2026-12-19T08:14:40.435Z",
   "VE|n345808512": "2026-12-19T08:15:16.099Z",
-  "ES|n257352079": "2026-11-13T05:28:32.673Z",
-  "ES|n29015863": "2026-11-13T05:29:11.985Z",
-  "VE|n829834635": "2026-11-13T05:29:51.491Z",
-  "CL|Quilpué": "2026-11-13T05:30:27.383Z",
-  "CL|Talcahuano": "2026-11-13T05:30:59.572Z",
-  "MX|Villa de Álvarez": "2026-11-13T09:17:50.974Z",
-  "DO|n11610553782": "2026-11-13T09:24:06.713Z",
-  "PY|n2625331790": "2026-11-13T09:24:38.251Z",
-  "VE|n844625993": "2026-11-13T09:25:03.622Z",
-  "ES|n240423010": "2026-11-13T09:32:44.738Z",
-  "CO|n703176077": "2026-11-13T11:15:38.965Z",
-  "ES|n240423022": "2026-11-13T11:16:10.571Z",
+  "ES|n257352079": "2026-12-19T14:18:29.510Z",
+  "ES|n29015863": "2026-12-19T14:20:22.184Z",
+  "VE|n829834635": "2026-12-19T14:21:22.511Z",
+  "CL|Quilpué": "2026-12-19T14:21:55.935Z",
+  "CL|Talcahuano": "2026-12-19T14:22:27.728Z",
+  "MX|Villa de Álvarez": "2026-12-19T14:23:17.592Z",
+  "DO|n11610553782": "2026-12-19T14:24:21.600Z",
+  "PY|n2625331790": "2026-12-19T14:25:52.232Z",
+  "VE|n844625993": "2026-12-19T14:26:30.478Z",
+  "ES|n240423010": "2026-12-19T14:27:13.325Z",
+  "CO|n703176077": "2026-12-19T14:27:21.519Z",
+  "ES|n240423022": "2026-12-19T14:28:13.948Z",
   "CL|Los Ángeles": "2026-11-13T13:30:21.506Z",
-  "ES|n230421116": "2026-11-13T13:31:08.650Z",
-  "ES|n124083658": "2026-11-13T13:38:44.979Z",
+  "ES|n230421116": "2026-12-19T14:30:30.267Z",
+  "ES|n124083658": "2026-12-19T14:31:44.853Z",
   "AR|Monte Grande": "2026-11-13T13:39:28.216Z",
   "EC|n249596683": "2026-11-13T13:39:56.102Z",
   "MX|Kanasín": "2026-11-13T13:40:30.293Z",
@@ -8031,9 +8031,128 @@
    "n": 1,
    "at": "2026-12-18T22:22:01.083Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CL|Los Ángeles": {
+   "n": 1,
+   "at": "2026-12-19T14:29:31.194Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-19T14:17:52.754Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "Logroño",
+     "found": 0,
+     "updated": 0,
+     "osm": 65
+    },
+    {
+     "cc": "ES",
+     "city": "Santa Cruz de Tenerife",
+     "found": 0,
+     "updated": 0,
+     "osm": 90
+    },
+    {
+     "cc": "VE",
+     "city": "Tucupita",
+     "found": 0,
+     "updated": 0,
+     "osm": 16
+    },
+    {
+     "cc": "CL",
+     "city": "Quilpué",
+     "found": 0,
+     "updated": 0,
+     "osm": 132
+    },
+    {
+     "cc": "CL",
+     "city": "Talcahuano",
+     "found": 0,
+     "updated": 0,
+     "osm": 63
+    },
+    {
+     "cc": "MX",
+     "city": "Villa de Álvarez",
+     "found": 0,
+     "updated": 0,
+     "osm": 272
+    },
+    {
+     "cc": "DO",
+     "city": "Puerto Plata",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "PY",
+     "city": "Caaguazú",
+     "found": 0,
+     "updated": 0,
+     "osm": 65
+    },
+    {
+     "cc": "VE",
+     "city": "El Vigía",
+     "found": 0,
+     "updated": 0,
+     "osm": 16
+    },
+    {
+     "cc": "ES",
+     "city": "Salamanca",
+     "found": 0,
+     "updated": 0,
+     "osm": 128
+    },
+    {
+     "cc": "CO",
+     "city": "Apartadó",
+     "found": 0,
+     "updated": 0,
+     "osm": 54
+    },
+    {
+     "cc": "ES",
+     "city": "Huelva",
+     "found": 0,
+     "updated": 0,
+     "osm": 62
+    },
+    {
+     "cc": "ES",
+     "city": "Torrejón de Ardoz",
+     "found": 0,
+     "updated": 0,
+     "osm": 52
+    },
+    {
+     "cc": "ES",
+     "city": "Lérida",
+     "found": 0,
+     "updated": 0,
+     "osm": 75
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 6,
+   "contacts": 3,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CL|Los Ángeles: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.9,
+   "total": 63268
+  },
   {
    "at": "2026-12-19T08:01:47.885Z",
    "cities": [
@@ -11520,41 +11639,6 @@
    "errors": [],
    "minutes": 16.3,
    "total": 62341
-  },
-  {
-   "at": "2026-11-29T21:48:53.279Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "El Carmen de Viboral",
-     "found": 5,
-     "updated": 0,
-     "osm": 30
-    },
-    {
-     "cc": "MX",
-     "city": "Tlapa de Comonfort",
-     "found": 0,
-     "updated": 0,
-     "osm": 17
-    },
-    {
-     "cc": "CO",
-     "city": "Ayapel",
-     "found": 2,
-     "updated": 1,
-     "osm": 16
-    }
-   ],
-   "added": 7,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 17.8,
-   "total": 62319
   }
  ]
 }
