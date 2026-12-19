@@ -616816,7 +616816,8 @@
   "code": "305697000360",
   "found": "2026-11-19",
   "students": 14,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "villa-de-san-diego-de-ubate-colegio-francisco-de-paula-santander",
@@ -617793,7 +617794,8 @@
   "code": "425001000412",
   "found": "2026-11-19",
   "students": 64,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "chia-colegio-santo-tomas-de-chia",
@@ -618051,7 +618053,10 @@
   "code": "366170800090",
   "found": "2026-11-19",
   "students": 333,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://comfamiliar.com/wp-content/uploads/2025/07/img-banner.png",
+  "whatsapp": "+573172449933",
+  "webAt": "2026-12-19"
  },
  {
   "id": "san-jose-del-guaviare-colegio-mafalda",
@@ -618200,7 +618205,8 @@
   "code": "305266001555",
   "found": "2026-11-19",
   "students": 56,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-centro-educativo-escalando-peldanos",
@@ -618474,7 +618480,10 @@
   "code": "305001014701",
   "found": "2026-11-19",
   "students": 120,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "whatsapp": "+573137483645",
+  "webAt": "2026-12-19"
  },
  {
   "id": "sopo-colegio-cooperativo-de-sopo",
@@ -618576,7 +618585,10 @@
   "code": "405380019558",
   "found": "2026-11-19",
   "students": 51,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://jardininfantilmimunequero.edu.co/wp-content/uploads/2023/07/muneca-1.png",
+  "whatsapp": "+573117471322",
+  "webAt": "2026-12-19"
  },
  {
   "id": "la-estrella-colegio-carlos-castro-saavedra",
@@ -618598,7 +618610,9 @@
   "code": "305380800000",
   "found": "2026-11-19",
   "students": 286,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "facatativa-jardin-infantil-goticas-de-alegria",
@@ -618664,7 +618678,9 @@
   "code": "325430001015",
   "found": "2026-11-19",
   "students": 283,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://gcmontessori.edu.co/wp-content/uploads/2026/01/aro.png",
+  "webAt": "2026-12-19"
  },
  {
   "id": "malaga-liceo-nuestra-senora-de-fatima",
@@ -618712,7 +618728,8 @@
   "code": "305631017172",
   "found": "2026-11-19",
   "students": 49,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "malambo-coorporacion-educativa-tecnica-del-caribe",
@@ -618835,7 +618852,8 @@
   "code": "225488000057",
   "found": "2026-11-19",
   "students": 272,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "cimitarra-centro-educativo-juan-bosco-cedbosco",
@@ -618910,7 +618928,8 @@
   "code": "319548000871",
   "found": "2026-11-19",
   "students": 48,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soacha-gimnasio-tequendama",
@@ -619040,7 +619059,8 @@
   "code": "325175032599",
   "found": "2026-11-19",
   "students": 45,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "ipiales-liceo-pedagogico-municipal-goticas-de-colores",
@@ -619164,7 +619184,8 @@
   "code": "105308000059",
   "found": "2026-11-19",
   "students": 240,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "subachoque-colegio-eucaristico-campestre",
@@ -619483,7 +619504,8 @@
   "code": "366170002835",
   "found": "2026-11-19",
   "students": 39,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "la-calera-colegio-la-nueva-esperanza",
@@ -619862,7 +619884,10 @@
   "code": "425175800019",
   "found": "2026-11-19",
   "students": 36,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "https://mimundoverdejardinygranja.edu.co/wp-content/uploads/2024/02/mimundoverde-jardininfantil-niveles.jpg",
+  "whatsapp": "+573204120789",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soledad-instituto-luis-sanchez-porto",
@@ -619912,7 +619937,10 @@
   "code": "305376000686",
   "found": "2026-11-19",
   "students": 198,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573107192630",
+  "webAt": "2026-12-19"
  },
  {
   "id": "plato-colegio-el-buen-consejo",
@@ -620354,7 +620382,8 @@
   "code": "405664800004",
   "found": "2026-11-19",
   "students": 178,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bello-institucion-educativa-de-formacion-para-la-vida-cevida",
@@ -620406,7 +620435,8 @@
   "code": "305266020002",
   "found": "2026-11-19",
   "students": 30,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "flandes-liceo-campestre-divino-nino",
@@ -620766,7 +620796,9 @@
   "code": "425175032335",
   "found": "2026-11-19",
   "students": 157,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "el-rosal-colegio-casa-de-dios-sion",
@@ -621222,7 +621254,9 @@
   "code": "305266001679",
   "found": "2026-11-19",
   "students": 25,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "sesquile-liceo-semillas-de-fe",
@@ -621365,7 +621399,8 @@
   "code": "305034001362",
   "found": "2026-11-19",
   "students": 137,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "restrepo-colegio-los-portales",
@@ -621518,7 +621553,8 @@
   "code": "405607000352",
   "found": "2026-11-19",
   "students": 22,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "sibate-fundacion-de-prevencion-infantil",
@@ -621564,7 +621600,8 @@
   "code": "325175800111",
   "found": "2026-11-19",
   "students": 128,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "puerto-berrio-centro-educativo-el-mundo-de-los-ninos",
@@ -622639,7 +622676,8 @@
   "code": "325754004971",
   "found": "2026-11-19",
   "students": 2,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "agustin-codazzi-jardin-infantil-ninos-exploradores",
@@ -622685,7 +622723,8 @@
   "code": "325843000912",
   "found": "2026-11-19",
   "students": 93,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "cajica-jardin-campestre-mi-casita-magica",
@@ -622981,7 +623020,9 @@
   "code": "425430800001",
   "found": "2026-11-19",
   "students": 89,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "espinal-liceo-moderno-semillas-de-alegria",
@@ -623218,7 +623259,8 @@
   "code": "476892001019",
   "found": "2026-11-19",
   "students": 14,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "samaca-colegio-sagrado-corazon-de-jesus",
@@ -624010,7 +624052,8 @@
   "found": "2026-11-19",
   "students": 309,
   "approx": "1km",
-  "osm": "n12479786519"
+  "osm": "n12479786519",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "palmira-jardin-infantil-suenos-de-dios",
@@ -624083,7 +624126,9 @@
   "code": "415500800009",
   "found": "2026-11-19",
   "students": 69,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "campoalegre-liceo-genios-huilenses",
@@ -624200,7 +624245,10 @@
   "code": "305887002101",
   "found": "2026-11-19",
   "students": 65,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573107192630",
+  "webAt": "2026-12-19"
  },
  {
   "id": "puerto-boyaca-colegio-santa-teresita",
@@ -626032,7 +626080,8 @@
   "code": "325175800031",
   "found": "2026-11-19",
   "students": 47,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "chia-preescolar-aspaen-navios",
@@ -626054,7 +626103,9 @@
   "code": "425175800086",
   "found": "2026-11-19",
   "students": 47,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "espinal-nuevo-lic-colombo-ingles",
@@ -626841,7 +626892,10 @@
   "code": "425200800002",
   "found": "2026-11-19",
   "students": 40,
-  "approx": "1km"
+  "approx": "1km",
+  "img": "",
+  "whatsapp": "+573223222640",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soledad-colegio-mixto-miguel-de-cervantes-saavedra",
@@ -627712,7 +627766,8 @@
   "code": "405266800045",
   "found": "2026-11-19",
   "students": 614,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bosconia-instituto-letras-y-artes",
@@ -627836,7 +627891,8 @@
   "code": "311769003491",
   "found": "2026-11-19",
   "students": 13,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "la-mesa-nuevo-gimnasio-los-ocobos",
@@ -628298,7 +628354,8 @@
   "code": "425175800078",
   "found": "2026-11-19",
   "students": 31,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "santa-marta-colegio-jardin-sagrada-familia",
@@ -628956,7 +629013,8 @@
   "code": "325175800049",
   "found": "2026-11-19",
   "students": 26,
-  "approx": "1km"
+  "approx": "1km",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "la-ceja-centro-educativo-dominique",
@@ -629641,7 +629699,8 @@
   "code": "319050004348",
   "found": "2026-11-19",
   "students": 55,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "bello-centro-educativo-cosmo-schools",
@@ -630620,7 +630679,8 @@
   "code": "325200002454",
   "found": "2026-11-19",
   "students": 46,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "villamaria-gimnasio-nuevo-mundo",
@@ -631917,7 +631977,8 @@
   "code": "325754800018",
   "found": "2026-11-19",
   "students": 281,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "dosquebradas-jardin-infantil-liceo-psicopedagogico-montebonito",
@@ -633612,7 +633673,10 @@
   "code": "325754800400",
   "found": "2026-11-19",
   "students": 735,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://celestinfreinet.edu.co/_astro/ciudad-verde-06.BnxP_RnD_2lpnlI.jpg",
+  "whatsapp": "+573175108832",
+  "webAt": "2026-12-19"
  },
  {
   "id": "nobsa-centro-educativo-camilo-torres",
@@ -634275,7 +634339,8 @@
   "code": "368689003192",
   "found": "2026-11-19",
   "students": 103,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "baranoa-institucion-educativa-baranoa-interamerican-school",
@@ -635327,7 +635392,9 @@
   "code": "305631800170",
   "found": "2026-11-19",
   "students": 104,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "chaparral-liceo-pedagogico-de-la-divina-misericordia-instituto-eutiquio-leal",
@@ -635823,7 +635890,9 @@
   "code": "405266800037",
   "found": "2026-11-19",
   "students": 366,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://static.wixstatic.com/media/51b8ad_b4cedb5aaf8040d69df6956c18bc200a%7Emv2.png/v1/fit/w_2500,h_1330,al_c/51b8ad_b4cedb5aaf8040d69df6956c18bc200a%7Emv2.png",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soledad-centro-educativo-san-francisco-de-asis",
@@ -636218,7 +636287,9 @@
   "code": "405607800006",
   "found": "2026-11-19",
   "students": 329,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "tame-colegio-adventista-libertad-horeb",
@@ -636793,7 +636864,9 @@
   "code": "405266800088",
   "found": "2026-11-19",
   "students": 269,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "espinal-liceo-educ-el-tesoro-del-saber",
@@ -637061,7 +637134,9 @@
   "code": "305376800020",
   "found": "2026-11-19",
   "students": 237,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://mibachilleratovirtual.com/wp-content/uploads/2024/03/BANNER-HOME-01.jpg",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soledad-institucion-educativa-formando-y-transformando-atlantico",
@@ -637631,7 +637706,10 @@
   "code": "325754800042",
   "found": "2026-11-19",
   "students": 209,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "whatsapp": "+573108092989",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soledad-jardin-infantil-mi-rebano",
@@ -637777,7 +637855,9 @@
   "code": "325286001226",
   "found": "2026-11-19",
   "students": 36,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "san-juan-del-cesar-colegio-francisco-palau-y-quer",
@@ -637825,7 +637905,9 @@
   "code": "325754800263",
   "found": "2026-11-19",
   "students": 199,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "florida-jardin-infantil-mis-primeras-huellas",
@@ -637986,7 +638068,8 @@
   "code": "305266800114",
   "found": "2026-11-19",
   "students": 191,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-colegio-nazareno",
@@ -638161,7 +638244,9 @@
   "code": "305237800015",
   "found": "2026-11-19",
   "students": 181,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "sopo-gimnasio-pedagogico-integral-waldermar-de-gregori",
@@ -638577,7 +638662,9 @@
   "code": "325754005561",
   "found": "2026-11-19",
   "students": 164,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "natagaima-colegio-san-juan-bosco",
@@ -639899,7 +639986,10 @@
   "code": "325754800418",
   "found": "2026-11-19",
   "students": 98,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "whatsapp": "+570000000000",
+  "webAt": "2026-12-19"
  },
  {
   "id": "agua-de-dios-jardin-infantil-picardias",
@@ -639996,7 +640086,8 @@
   "code": "325754800344",
   "found": "2026-11-19",
   "students": 95,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-h-g-expertos-school-s-a-s-antiguo-centro-educativo-hansel-y-gretel-exp",
@@ -640163,7 +640254,9 @@
   "code": "325754800085",
   "found": "2026-11-19",
   "students": 88,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "santa-rosa-de-cabal-colegio-la-sabiduria",
@@ -640279,7 +640372,8 @@
   "code": "425175800132",
   "found": "2026-11-19",
   "students": 80,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "itagui-centro-educativo-cristiano-marcelino-y-sus-amigos",
@@ -640348,7 +640442,10 @@
   "code": "325486800019",
   "found": "2026-11-19",
   "students": 77,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "whatsapp": "+573162350842",
+  "webAt": "2026-12-19"
  },
  {
   "id": "hatonuevo-institucion-educativa-comfamiliar-de-la-guajira-no-1",
@@ -640630,7 +640727,10 @@
   "code": "325754005501",
   "found": "2026-11-19",
   "students": 67,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "whatsapp": "+3017037405",
+  "webAt": "2026-12-19"
  },
  {
   "id": "caqueza-colegio-santiago-gutierrez",
@@ -640918,7 +641018,9 @@
   "code": "325754800026",
   "found": "2026-11-19",
   "students": 56,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "https://static.wixstatic.com/media/615556_abf04423c2f14ac1a542b63fb8c6b047%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/615556_abf04423c2f14ac1a542b63fb8c6b047%7Emv2.jpg",
+  "webAt": "2026-12-19"
  },
  {
   "id": "chia-colegio-trikele",
@@ -1485060,6 +1485162,24 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n12480804621",
+  "found": "2026-12-19"
+ },
+ {
+  "id": "la-romana-colegio-evangelico-sinai",
+  "name": "Colegio Evangélico Sinaí",
+  "city": "La Romana",
+  "country": "República Dominicana",
+  "lat": 18.423097,
+  "lng": -68.968432,
+  "addr": "Avenida Santa Rosa 16",
+  "phone": "809-556-4874",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w329571301",
   "found": "2026-12-19"
  }
 ]
