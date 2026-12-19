@@ -403060,7 +403060,7 @@
   "country": "Chile",
   "lat": -41.459706,
   "lng": -72.952073,
-  "addr": "",
+  "addr": "Magallanes 397",
   "phone": "",
   "web": "",
   "email": "",
@@ -620032,7 +620032,7 @@
   "found": "2026-11-19",
   "students": 340,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "la-dorada-colegio-cervantes",
@@ -620089,7 +620089,7 @@
   "lat": 4.89,
   "lng": -74.01,
   "addr": "Km 24 Autopista Norte, Vereda Yerbabuena",
-  "phone": "",
+  "phone": "3152063987",
   "web": "https://www.sanjosedecalasanz.edu.co",
   "email": "colsanjosedecalasanz@yahoo.es",
   "levels": [
@@ -620107,7 +620107,9 @@
   "found": "2026-11-19",
   "students": 328,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "maicao-centro-educativo-mundo-magico-miss-rosita",
@@ -620233,7 +620235,7 @@
   "found": "2026-11-19",
   "students": 315,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-pedro-liceo-campestre",
@@ -620260,7 +620262,7 @@
   "found": "2026-11-19",
   "students": 317,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-pedro-colegio-lekgs",
@@ -620865,7 +620867,7 @@
   "found": "2026-11-19",
   "students": 271,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "envigado-genesis-centro-infantil-de-educacion-integral",
@@ -620971,7 +620973,7 @@
   "found": "2026-11-19",
   "students": 264,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "anolaima-colegio-campestre-santo-domingo-savio",
@@ -621349,7 +621351,7 @@
   "found": "2026-11-19",
   "students": 237,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "villamaria-jardin-inf-geniecitos",
@@ -621784,7 +621786,7 @@
   "found": "2026-11-19",
   "students": 206,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-institucion-educativa-monteblanco",
@@ -622394,7 +622396,7 @@
   "found": "2026-11-19",
   "students": 176,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-centro-educativo-y-tecnologico-bill-gates",
@@ -623052,7 +623054,7 @@
   "found": "2026-11-19",
   "students": 153,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "barranquilla-centro-educativo-ciudad-de-ninos",
@@ -623517,7 +623519,7 @@
   "found": "2026-11-19",
   "students": 140,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "funza-colegio-pedagogico-san-jose-de-calasanz",
@@ -623740,7 +623742,7 @@
   "found": "2026-11-19",
   "students": 134,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "suesca-liceo-moderno",
@@ -624325,7 +624327,7 @@
   "found": "2026-11-19",
   "students": 147,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "flandes-institucion-educativa-caldas",
@@ -626723,7 +626725,7 @@
   "found": "2026-11-19",
   "students": 411,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-gil-colegio-adventista-libertad",
@@ -628136,7 +628138,7 @@
   "found": "2026-11-19",
   "students": 56,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-jose-del-guaviare-colegio-los-lagos",
@@ -628840,7 +628842,7 @@
   "found": "2026-11-19",
   "students": 64,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "agustin-codazzi-colegio-la-santisima-trinidad",
@@ -629594,7 +629596,7 @@
   "found": "2026-11-19",
   "students": 1338,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "ventaquemada-institucion-educativa-pedro-pascasio-martinez",
@@ -630064,7 +630066,7 @@
   "found": "2026-11-19",
   "students": 223,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "villa-rica-liceo-el-bosque-alegre",
@@ -631678,7 +631680,7 @@
   "found": "2026-11-19",
   "students": 505,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "santa-rosa-de-cabal-taller-experimental-monserrate",
@@ -633278,7 +633280,7 @@
   "found": "2026-11-19",
   "students": 101,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "envigado-gimnasio-campestre-el-tesoro",
@@ -633758,7 +633760,7 @@
   "found": "2026-11-19",
   "students": 88,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "nueva-granada-escuela-plaza-sesamo",
@@ -633933,7 +633935,7 @@
   "found": "2026-11-19",
   "students": 83,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "hatonuevo-jardin-infantil-mis-pequenos-genios",
@@ -635166,7 +635168,7 @@
   "found": "2026-11-19",
   "students": 61,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "tena-jardin-infantil-edificando-suenos",
@@ -636029,7 +636031,7 @@
   "found": "2026-11-19",
   "students": 7,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "puerto-colombia-colegio-la-sabiduria",
@@ -637061,7 +637063,7 @@
   "found": "2026-11-19",
   "students": 170,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "baranoa-centro-educativo-salesiano-de-baranoa",
@@ -637213,7 +637215,7 @@
   "found": "2026-11-19",
   "students": 394,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "santa-rosa-de-cabal-liceo-campestre-san-jose",
@@ -637966,7 +637968,7 @@
   "found": "2026-11-19",
   "students": 331,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "tona-colegio-adventista-los-andes",
@@ -638042,7 +638044,7 @@
   "found": "2026-11-19",
   "students": 135,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "simijaca-instituto-rafael-pombo",
@@ -638238,7 +638240,7 @@
   "found": "2026-11-19",
   "students": 303,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "nobsa-colegio-nuestra-senora-de-belencito",
@@ -638727,7 +638729,7 @@
   "found": "2026-11-19",
   "students": 111,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "pamplona-jardin-infantil-mis-primeros-pasitos",
@@ -639780,7 +639782,7 @@
   "found": "2026-11-19",
   "students": 180,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-colegio-beato-mariano-de-jesus-eusse",
@@ -639852,7 +639854,7 @@
   "found": "2026-11-19",
   "students": 71,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "malambo-centro-educativo-jorge-washigton",
@@ -640824,7 +640826,7 @@
   "found": "2026-11-19",
   "students": 235,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soacha-cencosistemas-soacha",
@@ -641914,7 +641916,7 @@
   "found": "2026-11-19",
   "students": 350,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "dolores-instituto-de-educacion-formal-cecontec-dolores",
@@ -645868,7 +645870,7 @@
   "found": "2026-11-19",
   "students": 53,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "el-copey-institucion-educativa-cima-del-norte",
@@ -648247,7 +648249,7 @@
   "found": "2026-11-19",
   "students": 5,
   "approx": "1km",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "guacari-instituto-comercial-juan-pablo-ii",
@@ -650119,7 +650121,7 @@
   "found": "2026-11-19",
   "students": 2672,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-antonio-jardin-psicopedagogico-starkids",
@@ -650991,7 +650993,7 @@
   "found": "2026-11-19",
   "students": 27,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "la-primavera-centro-educativo-juan-sebastian",
@@ -651948,7 +651950,7 @@
   "found": "2026-11-19",
   "students": 69,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-instituto-educativo-y-pedagogico-del-atlantico-antiguo-centro-educativ",
@@ -652225,7 +652227,7 @@
   "found": "2026-11-19",
   "students": 55,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "la-calera-jardin-infantil-platero-y-yo",
@@ -652635,7 +652637,7 @@
   "found": "2026-11-19",
   "students": 152,
   "approx": "ciudad",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "dosquebradas-jardin-infantil-suenos-de-colores",
@@ -1205689,7 +1205691,7 @@
    "1174275",
    "1172204"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "trujillo-iep-teresa-de-los-angeles",
@@ -1219230,7 +1219232,7 @@
    "1225101",
    "1225069"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "chimbote-iep-san-pablo",
@@ -1261265,7 +1261267,7 @@
    "0844977",
    "0893628"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "tacna-iep-pulgarcito",
@@ -1261450,7 +1261452,7 @@
    "3023918",
    "3023900"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "chimbote-iep-santa-ursula",
@@ -1269920,7 +1269922,7 @@
    "0324566",
    "1057298"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "nuevo-chimbote-iep-jesus-maestro",
@@ -1304305,7 +1304307,7 @@
    "1099092",
    "0466193"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-mater-admirabilis",
@@ -1304429,7 +1304431,7 @@
    "1082957",
    "1667310"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "tarapoto-iep-crecer",
@@ -1304512,7 +1304514,7 @@
    "1541903",
    "1541895"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-america-international-school",
@@ -1311484,7 +1311486,7 @@
    "1323856",
    "1062314"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "trujillo-iep-la-asuncion",
@@ -1311514,7 +1311516,7 @@
    "0396507",
    "1171727"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "trujillo-iep-marcelino-champagnat",
@@ -1311605,7 +1311607,7 @@
    "1423177",
    "1734490"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "nuevo-chimbote-iep-mi-mundo-feliz",
@@ -1326368,7 +1326370,7 @@
    "0883033",
    "0880492"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-bilingue-america-school",
@@ -1345205,7 +1345207,7 @@
   "src": "ESCALE MINEDU",
   "code": "1639699",
   "found": "2026-11-19",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "tumbes-iep-cristo-rey",
@@ -1345258,7 +1345260,7 @@
   "src": "ESCALE MINEDU",
   "code": "1661453",
   "found": "2026-11-19",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "tumbes-iep-jesus-es-mi-rey",
@@ -1345333,7 +1345335,7 @@
   "src": "ESCALE MINEDU",
   "code": "1057298",
   "found": "2026-11-19",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "ayacucho-iep-caritas-felices",
@@ -1409676,7 +1409678,7 @@
    "3026978",
    "3050374"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "caraz-iep-nuestra-senora-de-guadalupe",
@@ -1419786,7 +1419788,7 @@
    "1673169",
    "1673151"
   ],
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "huancayo-iep-union-internacional",
@@ -1443752,7 +1443754,7 @@
   "src": "ESCALE MINEDU",
   "code": "0550814",
   "found": "2026-11-19",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "santiago-iep-peruano-americano",
@@ -1443798,7 +1443800,7 @@
   "src": "ESCALE MINEDU",
   "code": "1465483",
   "found": "2026-11-19",
-  "imgTry": "2026-12-05"
+  "imgTry": "2026-12-19"
  },
  {
   "id": "desaguadero-iep-internacional-desaguadero",

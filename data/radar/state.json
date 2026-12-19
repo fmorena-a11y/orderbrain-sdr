@@ -7004,25 +7004,25 @@
   "VE|n1257873534": "2026-12-18T22:19:08.324Z",
   "ES|n240422997": "2026-12-18T22:19:52.003Z",
   "EC|n249597119": "2026-11-12T13:35:16.712Z",
-  "CO|n3797489181": "2026-11-12T13:35:57.601Z",
-  "CL|Puerto Montt": "2026-11-12T13:43:33.294Z",
-  "AR|Moreno": "2026-11-12T13:44:50.139Z",
-  "MX|Chetumal": "2026-11-12T13:52:15.290Z",
-  "CO|n703166719": "2026-11-12T15:20:30.298Z",
-  "AR|Berazategui": "2026-11-12T15:21:07.493Z",
-  "ES|n30044584": "2026-11-12T15:21:58.354Z",
-  "VE|n987588281": "2026-11-12T17:17:32.920Z",
-  "PR|n5020875807": "2026-11-12T17:18:21.304Z",
-  "VE|n4415299666": "2026-11-12T19:16:37.342Z",
-  "CL|Chillán": "2026-11-12T19:24:07.452Z",
-  "CO|n1729701611": "2026-11-12T19:24:44.863Z",
-  "VE|n427733472": "2026-11-12T19:26:30.856Z",
-  "MX|Miramar": "2026-11-12T19:32:27.282Z",
-  "MX|Salamanca": "2026-11-12T21:11:57.911Z",
-  "MX|Ciudad Acuña": "2026-11-12T21:20:18.620Z",
-  "CO|n311483479": "2026-11-13T01:33:37.543Z",
-  "MX|Manzanillo": "2026-11-13T01:39:42.074Z",
-  "BO|n319761585": "2026-11-13T01:40:26.212Z",
+  "CO|n3797489181": "2026-12-19T01:24:29.971Z",
+  "CL|Puerto Montt": "2026-12-19T01:25:10.823Z",
+  "AR|Moreno": "2026-12-19T01:25:50.745Z",
+  "MX|Chetumal": "2026-12-19T01:26:06.886Z",
+  "CO|n703166719": "2026-12-19T01:26:48.527Z",
+  "AR|Berazategui": "2026-12-19T01:27:25.600Z",
+  "ES|n30044584": "2026-12-19T01:27:58.212Z",
+  "VE|n987588281": "2026-12-19T01:28:35.057Z",
+  "PR|n5020875807": "2026-12-19T01:29:28.063Z",
+  "VE|n4415299666": "2026-12-19T01:30:06.844Z",
+  "CL|Chillán": "2026-12-19T01:30:47.922Z",
+  "CO|n1729701611": "2026-12-19T01:31:28.915Z",
+  "VE|n427733472": "2026-12-19T01:32:08.820Z",
+  "MX|Miramar": "2026-12-19T01:33:05.956Z",
+  "MX|Salamanca": "2026-12-19T01:33:43.465Z",
+  "MX|Ciudad Acuña": "2026-12-19T01:34:49.379Z",
+  "CO|n311483479": "2026-12-19T01:35:29.557Z",
+  "MX|Manzanillo": "2026-12-19T01:36:05.578Z",
+  "BO|n319761585": "2026-12-19T01:36:56.874Z",
   "PE|Nuevo Chimbote": "2026-11-13T01:45:17.318Z",
   "AR|Río Cuarto": "2026-11-13T03:08:03.784Z",
   "CL|Calama": "2026-11-13T03:10:32.446Z",
@@ -8034,6 +8034,153 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-19T01:23:43.121Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Ipiales",
+     "found": 0,
+     "updated": 0,
+     "osm": 114
+    },
+    {
+     "cc": "CL",
+     "city": "Puerto Montt",
+     "found": 0,
+     "updated": 1,
+     "osm": 142
+    },
+    {
+     "cc": "AR",
+     "city": "Moreno",
+     "found": 0,
+     "updated": 0,
+     "osm": 308
+    },
+    {
+     "cc": "MX",
+     "city": "Chetumal",
+     "found": 0,
+     "updated": 0,
+     "osm": 91
+    },
+    {
+     "cc": "CO",
+     "city": "Florencia",
+     "found": 0,
+     "updated": 0,
+     "osm": 99
+    },
+    {
+     "cc": "AR",
+     "city": "Berazategui",
+     "found": 0,
+     "updated": 0,
+     "osm": 171
+    },
+    {
+     "cc": "ES",
+     "city": "Albacete",
+     "found": 0,
+     "updated": 0,
+     "osm": 123
+    },
+    {
+     "cc": "VE",
+     "city": "Cabudare",
+     "found": 0,
+     "updated": 0,
+     "osm": 28
+    },
+    {
+     "cc": "PR",
+     "city": "Bayamón",
+     "found": 0,
+     "updated": 0,
+     "osm": 194
+    },
+    {
+     "cc": "VE",
+     "city": "San Fernando de Apure",
+     "found": 0,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "CL",
+     "city": "Chillán",
+     "found": 0,
+     "updated": 0,
+     "osm": 121
+    },
+    {
+     "cc": "CO",
+     "city": "Uribia",
+     "found": 0,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "VE",
+     "city": "Güigüe",
+     "found": 0,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "MX",
+     "city": "Miramar",
+     "found": 0,
+     "updated": 0,
+     "osm": 45
+    },
+    {
+     "cc": "MX",
+     "city": "Salamanca",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Acuña",
+     "found": 0,
+     "updated": 0,
+     "osm": 19
+    },
+    {
+     "cc": "CO",
+     "city": "Jamundí",
+     "found": 0,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "MX",
+     "city": "Manzanillo",
+     "found": 0,
+     "updated": 0,
+     "osm": 126
+    },
+    {
+     "cc": "BO",
+     "city": "Quillacollo",
+     "found": 0,
+     "updated": 0,
+     "osm": 78
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 13.8,
+   "total": 63265
+  },
   {
    "at": "2026-12-18T22:08:33.491Z",
    "cities": [
@@ -11345,29 +11492,6 @@
    "errors": [],
    "minutes": 17.6,
    "total": 62312
-  },
-  {
-   "at": "2026-11-29T03:05:43.580Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Longchamps",
-     "found": 0,
-     "updated": 0,
-     "osm": 69
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CO|n703168216: Overpass 504"
-   ],
-   "minutes": 16.1,
-   "total": 62278
   }
  ]
 }
