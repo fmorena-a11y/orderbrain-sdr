@@ -641088,7 +641088,8 @@
   "code": "463690800013",
   "found": "2026-11-19",
   "students": 54,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "san-juan-nepomuceno-colegio-el-porvenir",
@@ -641419,7 +641420,8 @@
   "code": "368307001974",
   "found": "2026-11-19",
   "students": 45,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "hatonuevo-centro-educativo-el-nuevo-carmelo",
@@ -641814,7 +641816,9 @@
   "code": "325473800061",
   "found": "2026-11-19",
   "students": 40,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "santa-rosa-del-sur-instituto-educativo-jahdai-rural",
@@ -641952,7 +641956,9 @@
   "code": "325175800146",
   "found": "2026-11-19",
   "students": 37,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "soledad-centro-educativo-el-gran-arcoiris",
@@ -642670,7 +642676,9 @@
   "code": "425430800185",
   "found": "2026-11-19",
   "students": 30,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "cogua-colegio-campestre-de-cogua",
@@ -643662,7 +643670,8 @@
   "code": "405390800011",
   "found": "2026-11-19",
   "students": 23,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "purisima-gimnasio-sinu-norte",
@@ -644142,7 +644151,8 @@
   "code": "366682800033",
   "found": "2026-11-19",
   "students": 20,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "el-paso-colegio-cristiano-huellas-de-sabiduria",
@@ -645607,7 +645617,8 @@
   "code": "468092000545",
   "found": "2026-11-19",
   "students": 13,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "soledad-centro-de-educacion-por-ciclos-simon-bolivar-cesbo",
@@ -645696,7 +645707,8 @@
   "code": "325286800048",
   "found": "2026-11-19",
   "students": 13,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "guacheta-gimnasio-campestre-santa-juanita",
@@ -648487,7 +648499,8 @@
   "code": "325175800154",
   "found": "2026-11-19",
   "students": 7,
-  "approx": "ciudad"
+  "approx": "ciudad",
+  "imgTry": "2026-12-19"
  },
  {
   "id": "istmina-centro-educativo-jardin-infantil-emanuel-dios-con-nosotros",
@@ -1142373,7 +1142386,9 @@
    "0310201",
    "0307710",
    "0226274"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-nuestro-salvador",
@@ -1142402,7 +1142417,9 @@
    "0582965",
    "0324251",
    "1032929"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-carmelitas-american-high-school",
@@ -1142492,7 +1142509,8 @@
    "1272905",
    "1476167",
    "1455203"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-internacional-elim",
@@ -1142551,7 +1142569,9 @@
    "0776823",
    "0776617",
    "0882548"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-nuestra-senora-del-carmen-de-palao",
@@ -1142580,7 +1142600,9 @@
    "0764993",
    "0543629",
    "0512111"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-cesar-vallejo-mendoza",
@@ -1142609,7 +1142631,8 @@
    "0732354",
    "0662551",
    "0661868"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-kennedy",
@@ -1142638,7 +1142661,8 @@
    "1482785",
    "0883330",
    "0880773"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-leonardo-de-pisa",
@@ -1142667,7 +1142691,8 @@
    "1482454",
    "1011394",
    "1011352"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-san-benito-de-palermo-ii",
@@ -1142697,7 +1142722,9 @@
    "1262872",
    "0887935",
    "0436030"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-nuestra-senora-de-la-consolacion",
@@ -1142726,7 +1142753,8 @@
    "0437467",
    "0432542",
    "0435891"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-cruz-saco-de-villasol",
@@ -1142755,7 +1142783,9 @@
    "0885368",
    "0884445",
    "1630961"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-maria-montessori-stoppani",
@@ -1142785,7 +1142815,8 @@
    "1723345",
    "0887570",
    "0649293"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-cruz-saco-del-alamo",
@@ -1142814,7 +1142845,9 @@
    "1311679",
    "1240613",
    "1247550"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-los-olivos-college",
@@ -1142843,7 +1142876,9 @@
    "1700756",
    "1389121",
    "1485341"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-santa-ursula",
@@ -1142873,7 +1142908,10 @@
    "1072560",
    "0828038",
    "0316810"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51973582980",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-leon-pinelo",
@@ -1142902,7 +1142940,9 @@
    "0343509",
    "0449504",
    "0316182"
-  ]
+  ],
+  "img": "https://lp.edu.pe/wp-content/uploads/2023/09/home-nuestro-colegio.jpg",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-berkeley-school",
@@ -1142931,7 +1142971,9 @@
    "0827113",
    "0607986",
    "1728351"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-asociacion-colegio-maria-alvarado",
@@ -1142961,7 +1143003,9 @@
    "0337030",
    "0331553",
    "1169929"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-jose-antonio-encinas",
@@ -1142990,7 +1143034,8 @@
    "0526111",
    "0528984",
    "1491075"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-de-la-cruz",
@@ -1143019,7 +1143064,9 @@
    "0336818",
    "0331132",
    "0335620"
-  ]
+  ],
+  "img": "https://delacruz.edu.pe/wp-content/uploads/images/logo/logo-header1.png",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-jorge-polar",
@@ -1143048,7 +1143095,8 @@
    "0336958",
    "0331397",
    "1099134"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-santa-ana",
@@ -1143078,7 +1143126,9 @@
    "0337220",
    "0332080",
    "1488915"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-santa-lucia",
@@ -1143108,7 +1143158,8 @@
    "0643031",
    "0584763",
    "0510123"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-clemente-althaus",
@@ -1143137,7 +1143188,9 @@
    "1234384",
    "0833392",
    "0834101"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-peruano-chino-diez-de-octubre",
@@ -1143166,7 +1143219,9 @@
    "0336792",
    "0331108",
    "0335638"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-la-salle",
@@ -1143196,7 +1143251,9 @@
    "0336982",
    "0331488",
    "1242189"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-alberto-benjamin-simpson",
@@ -1143225,7 +1143282,8 @@
    "0826982",
    "0639104",
    "0902411"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-cooperativo-san-felipe",
@@ -1143255,7 +1143313,9 @@
    "0314518",
    "0320705",
    "0316570"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-corazon-de-jesus",
@@ -1143285,7 +1143345,9 @@
    "1490739",
    "1072123",
    "0689463"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-regina-decor-carmeli",
@@ -1143314,7 +1143376,8 @@
    "1264753",
    "0864488",
    "0864660"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-buonarroti",
@@ -1143343,7 +1143406,9 @@
    "1008994",
    "0864108",
    "1490556"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-san-antonio-abad",
@@ -1143373,7 +1143438,10 @@
    "1235829",
    "1235787",
    "1489616"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51977300134",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-santo-domingo-el-apostol",
@@ -1143403,7 +1143471,10 @@
    "1199009",
    "1198969",
    "1198928"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51990337760",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-dante-alighieri",
@@ -1143432,7 +1143503,8 @@
    "1441005",
    "1490846",
    "1490168"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-carl-friedrich-gauss",
@@ -1143461,7 +1143533,10 @@
    "0649202",
    "0834341",
    "1033901"
-  ]
+  ],
+  "img": "https://gauss.edu.pe/wp-content/uploads/2026/10/fachada-colegio-gauss-tungasuca-carabayllo.webp",
+  "whatsapp": "+51953503850",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-juan-pablo-ii",
@@ -1143490,7 +1143565,9 @@
    "0663021",
    "0763383",
    "1033869"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-federico-villarreal-bilingue",
@@ -1143550,7 +1143627,8 @@
    "1497551",
    "1495720",
    "1495712"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-reina-del-mundo",
@@ -1143579,7 +1143657,10 @@
    "0314385",
    "0320424",
    "0540708"
-  ]
+  ],
+  "img": "https://www.rdm.edu.pe/wp-content/uploads/2025/09/OG-Image.png",
+  "whatsapp": "+51981036144",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-santa-fortunata",
@@ -1143609,7 +1143690,8 @@
    "1509934",
    "1253152",
    "1075506"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-newton-college",
@@ -1143638,7 +1143720,9 @@
    "0649855",
    "0543025",
    "0539635"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-altair",
@@ -1143667,7 +1143751,9 @@
    "1277037",
    "1076090",
    "1076058"
-  ]
+  ],
+  "img": "https://www.altair.edu.pe/sites/school53/files/logo.png",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-franklin-delano-roosevelt",
@@ -1143696,7 +1143782,8 @@
    "0340596",
    "0319640",
    "1312677"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-alfonso-ugarte",
@@ -1143725,7 +1143812,8 @@
    "0535625",
    "0543108",
    "0562207"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-cesar-vallejo",
@@ -1143754,7 +1143842,8 @@
    "1066356",
    "1066638",
    "1063700"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-trilce-de-salamanca",
@@ -1143783,7 +1143872,8 @@
    "1508019",
    "1508969",
    "1413913"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-domingo-savio",
@@ -1143813,7 +1143903,8 @@
    "1056480",
    "1083104",
    "1082734"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-nuestra-senora-del-carmen",
@@ -1143842,7 +1143933,8 @@
    "1056829",
    "0324269",
    "0323162"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-trener-de-monterrico",
@@ -1143871,7 +1143963,10 @@
    "1056803",
    "1056407",
    "1056167"
-  ]
+  ],
+  "img": "https://www.trener.edu.pe/web/uploads/posts/1/open-graph/open-graph-landscape.png",
+  "whatsapp": "+51981373717",
+  "webAt": "2026-12-19"
  },
  {
   "id": "lima-iep-santa-margarita",
@@ -1143901,7 +1143996,8 @@
    "0481945",
    "0324624",
    "0469130"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-cambridge-college-lima",
@@ -1143960,7 +1144056,8 @@
    "1307586",
    "1307420",
    "1307354"
-  ]
+  ],
+  "imgTry": "2026-12-19"
  },
  {
   "id": "lima-iep-innova-schools-los-olivos-villa-sol",
@@ -1485180,6 +1485277,24 @@
   "private": "probable",
   "src": "osm",
   "osm": "w329571301",
+  "found": "2026-12-19"
+ },
+ {
+  "id": "masaya-colegio-rugama",
+  "name": "Colegio Rugama",
+  "city": "Masaya",
+  "country": "Nicaragua",
+  "lat": 11.975667,
+  "lng": -86.088191,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5864683029",
   "found": "2026-12-19"
  }
 ]

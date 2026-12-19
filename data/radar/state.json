@@ -7072,14 +7072,14 @@
   "MX|Cuauhtémoc": "2026-11-13T19:21:52.855Z",
   "CO|n299739428": "2026-11-13T19:22:26.637Z",
   "CO|n703168436": "2026-11-13T19:22:58.120Z",
-  "BO|n794507239": "2026-11-13T19:23:33.286Z",
+  "BO|n794507239": "2026-12-19T23:13:30.953Z",
   "AR|Merlo": "2026-11-13T19:24:04.159Z",
-  "AR|San Nicolás de los Arroyos": "2026-11-13T19:24:45.992Z",
+  "AR|San Nicolás de los Arroyos": "2026-12-19T23:16:04.120Z",
   "CO|n309872332": "2026-11-13T19:25:16.969Z",
   "MX|Iguala": "2026-11-13T19:25:55.198Z",
   "MX|San Pedro Garza García": "2026-11-13T21:15:35.575Z",
   "PE|Huacho": "2026-11-13T21:16:20.204Z",
-  "NI|n784918974": "2026-11-13T21:16:57.373Z",
+  "NI|n784918974": "2026-12-19T23:21:32.367Z",
   "CO|n703168565": "2026-11-13T21:17:31.942Z",
   "CL|San Pedro de la Paz": "2026-11-13T21:25:27.735Z",
   "ES|n65523130": "2026-11-13T22:59:40.260Z",
@@ -8041,9 +8041,99 @@
    "n": 1,
    "at": "2026-12-19T20:01:38.823Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Cuauhtémoc": {
+   "n": 1,
+   "at": "2026-12-19T23:10:36.479Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n299739428": {
+   "n": 1,
+   "at": "2026-12-19T23:11:42.823Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n703168436": {
+   "n": 1,
+   "at": "2026-12-19T23:12:49.129Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Merlo": {
+   "n": 1,
+   "at": "2026-12-19T23:15:14.299Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n309872332": {
+   "n": 1,
+   "at": "2026-12-19T23:17:10.192Z",
+   "error": "fetch failed"
+  },
+  "MX|Iguala": {
+   "n": 1,
+   "at": "2026-12-19T23:18:58.189Z",
+   "error": "fetch failed"
+  },
+  "MX|San Pedro Garza García": {
+   "n": 1,
+   "at": "2026-12-19T23:20:04.476Z",
+   "error": "fetch failed"
+  },
+  "PE|Huacho": {
+   "n": 1,
+   "at": "2026-12-19T23:21:10.730Z",
+   "error": "fetch failed"
+  },
+  "CO|n703168565": {
+   "n": 1,
+   "at": "2026-12-19T23:22:38.461Z",
+   "error": "fetch failed"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-19T23:09:31.450Z",
+   "cities": [
+    {
+     "cc": "BO",
+     "city": "La Guardia",
+     "found": 0,
+     "updated": 0,
+     "osm": 4
+    },
+    {
+     "cc": "AR",
+     "city": "San Nicolás de los Arroyos",
+     "found": 0,
+     "updated": 0,
+     "osm": 60
+    },
+    {
+     "cc": "NI",
+     "city": "Masaya",
+     "found": 1,
+     "updated": 0,
+     "osm": 31
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 6,
+   "contacts": 6,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Cuauhtémoc: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n299739428: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n703168436: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Merlo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n309872332: fetch failed",
+    "MX|Iguala: fetch failed",
+    "MX|San Pedro Garza García: fetch failed",
+    "PE|Huacho: fetch failed",
+    "CO|n703168565: fetch failed"
+   ],
+   "minutes": 13.7,
+   "total": 63270
+  },
   {
    "at": "2026-12-19T19:52:41.038Z",
    "cities": [
@@ -11686,36 +11776,6 @@
    "errors": [],
    "minutes": 15.7,
    "total": 62380
-  },
-  {
-   "at": "2026-11-30T15:39:20.328Z",
-   "cities": [
-    {
-     "cc": "CL",
-     "city": "Penco",
-     "found": 9,
-     "updated": 0,
-     "osm": 31
-    },
-    {
-     "cc": "ES",
-     "city": "Sant Feliu de Llobregat",
-     "found": 0,
-     "updated": 0,
-     "osm": 156
-    }
-   ],
-   "added": 9,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "DO|n252995713: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.3,
-   "total": 62350
   }
  ]
 }
