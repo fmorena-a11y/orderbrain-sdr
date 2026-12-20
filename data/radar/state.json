@@ -7098,18 +7098,18 @@
   "CO|n310197569": "2026-12-20T05:27:36.105Z",
   "CL|Curicó": "2026-12-20T05:28:12.110Z",
   "ES|n267816660": "2026-11-14T05:11:38.936Z",
-  "CL|Villa Alemana": "2026-11-14T05:12:26.005Z",
-  "CO|n277838403": "2026-11-14T05:12:55.517Z",
-  "BO|n494856597": "2026-11-14T05:13:28.085Z",
-  "ES|n240423001": "2026-11-14T05:13:53.103Z",
+  "CL|Villa Alemana": "2026-12-20T12:36:04.294Z",
+  "CO|n277838403": "2026-12-20T12:37:20.664Z",
+  "BO|n494856597": "2026-12-20T12:38:07.269Z",
+  "ES|n240423001": "2026-12-20T12:38:58.149Z",
   "CO|n703170222": "2026-11-14T05:14:15.327Z",
-  "AR|Santa María": "2026-11-14T05:14:44.793Z",
-  "CL|Punta Arenas": "2026-11-14T05:15:05.878Z",
-  "AR|Morón": "2026-11-14T05:15:39.194Z",
-  "HN|n275951189": "2026-11-14T05:16:22.767Z",
+  "AR|Santa María": "2026-12-20T12:41:09.169Z",
+  "CL|Punta Arenas": "2026-12-20T12:42:11.978Z",
+  "AR|Morón": "2026-12-20T12:42:57.025Z",
+  "HN|n275951189": "2026-12-20T12:43:49.512Z",
   "MX|Navojoa": "2026-11-14T05:17:05.719Z",
-  "VE|n332978047": "2026-11-14T05:17:43.291Z",
-  "AR|Florencio Varela": "2026-11-14T05:18:18.812Z",
+  "VE|n332978047": "2026-12-20T12:45:51.222Z",
+  "AR|Florencio Varela": "2026-12-20T12:46:48.627Z",
   "PY|n313903710": "2026-11-14T05:19:01.315Z",
   "PY|n2129274144": "2026-11-14T05:19:27.038Z",
   "MX|Orizaba": "2026-11-14T05:19:58.216Z",
@@ -8091,9 +8091,112 @@
    "n": 1,
    "at": "2026-12-20T05:20:57.604Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n267816660": {
+   "n": 1,
+   "at": "2026-12-20T12:35:02.844Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n703170222": {
+   "n": 1,
+   "at": "2026-12-20T12:40:15.672Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Navojoa": {
+   "n": 1,
+   "at": "2026-12-20T12:45:07.033Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-20T12:33:46.386Z",
+   "cities": [
+    {
+     "cc": "CL",
+     "city": "Villa Alemana",
+     "found": 0,
+     "updated": 0,
+     "osm": 118
+    },
+    {
+     "cc": "CO",
+     "city": "Facatativá",
+     "found": 0,
+     "updated": 0,
+     "osm": 23
+    },
+    {
+     "cc": "BO",
+     "city": "Warnes",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "ES",
+     "city": "Badajoz",
+     "found": 0,
+     "updated": 0,
+     "osm": 61
+    },
+    {
+     "cc": "AR",
+     "city": "Santa María",
+     "found": 0,
+     "updated": 0,
+     "osm": 138
+    },
+    {
+     "cc": "CL",
+     "city": "Punta Arenas",
+     "found": 0,
+     "updated": 0,
+     "osm": 76
+    },
+    {
+     "cc": "AR",
+     "city": "Morón",
+     "found": 0,
+     "updated": 0,
+     "osm": 101
+    },
+    {
+     "cc": "HN",
+     "city": "Puerto Cortés",
+     "found": 0,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "VE",
+     "city": "Mariara",
+     "found": 0,
+     "updated": 0,
+     "osm": 37
+    },
+    {
+     "cc": "AR",
+     "city": "Florencio Varela",
+     "found": 0,
+     "updated": 0,
+     "osm": 124
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n267816660: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n703170222: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Navojoa: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 13.5,
+   "total": 63271
+  },
   {
    "at": "2026-12-20T05:14:44.007Z",
    "cities": [
@@ -11844,22 +11947,6 @@
    "errors": [],
    "minutes": 15.3,
    "total": 62382
-  },
-  {
-   "at": "2026-12-02T05:53:30.316Z",
-   "cities": [],
-   "added": 0,
-   "enriched": 0,
-   "photos": 2,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Jerez: Overpass 502",
-    "CO|n703169650: sin tiempo en esta corrida"
-   ],
-   "minutes": 19.3,
-   "total": 62380
   }
  ]
 }
