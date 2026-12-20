@@ -1014588,7 +1014588,8 @@
    "14PES0977D",
    "14PPR1516H",
    "14PJN0781I"
-  ]
+  ],
+  "osm": "n3802520634"
  },
  {
   "id": "san-agustin-subire",
@@ -1040839,7 +1040840,8 @@
   "codes": [
    "14PES0119V",
    "14PPR0581A"
-  ]
+  ],
+  "osm": "n3802525387"
  },
  {
   "id": "san-juan-de-ocotan-albert-camus",
@@ -1076090,7 +1076092,8 @@
   "private": "seguro",
   "src": "SEP CCT",
   "code": "14PBH0461E",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "osm": "n3802577597"
  },
  {
   "id": "san-julian-instituto-francisco-orozco-y-jimenez",
@@ -1076403,7 +1076406,8 @@
   "private": "seguro",
   "src": "SEP CCT",
   "code": "14PBH3442K",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "osm": "n3802584522"
  },
  {
   "id": "lagos-de-moreno-bachillerato-instituto-laguense",
@@ -1076425,7 +1076429,8 @@
   "private": "seguro",
   "src": "SEP CCT",
   "code": "14PBH3505F",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "osm": "n3802565985"
  },
  {
   "id": "san-juan-de-los-lagos-bachillerato-juan-pablo-ii",
@@ -1158002,7 +1158007,8 @@
    "0677716",
    "0432716",
    "0880450"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-san-antonio",
@@ -1158032,7 +1158038,8 @@
    "0434993",
    "0540930",
    "0541672"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-bh-school",
@@ -1158061,7 +1158068,8 @@
    "0598763",
    "0526251",
    "0512913"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-santa-maria-de-la-providencia",
@@ -1158091,7 +1158099,8 @@
    "1185362",
    "0884429",
    "0744714"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-ymca-colegios",
@@ -1158120,7 +1158129,8 @@
    "1321496",
    "1247311",
    "1247279"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-el-aposento-alto",
@@ -1158149,7 +1158159,8 @@
    "1248277",
    "1248236",
    "1248194"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-las-praderas-international-school",
@@ -1158208,7 +1158219,8 @@
    "1756717",
    "1483023",
    "1483015"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-cruz-saco-de-universitaria",
@@ -1158237,7 +1158249,9 @@
    "1487818",
    "1487800",
    "1322569"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-santa-rosa",
@@ -1158249,7 +1158263,7 @@
   "addr": "Avenida Prolong Arenales 420, San Isidro",
   "phone": "+51 1 4406323",
   "web": "https://www.colegiosantarosa.edu.pe",
-  "email": "",
+  "email": "matricula@starosalima.onmicrosoft.com",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1158267,7 +1158281,10 @@
    "0449454",
    "0340265",
    "0316802"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51946511717",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-san-agustin-2",
@@ -1158297,7 +1158314,10 @@
    "0314476",
    "0320663",
    "0827709"
-  ]
+  ],
+  "img": "https://sanagustin.edu.pe/wp-content/uploads/2026/09/DSC00019-scaled.jpg",
+  "whatsapp": "+51949148417",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-santisima-trinidad",
@@ -1158309,7 +1158329,7 @@
   "addr": "Jiron Holanda 2456",
   "phone": "+51 1 4256649",
   "web": "https://www.trinitarios.edu.pe",
-  "email": "",
+  "email": "colegiotrinidad@trinitarios.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1158326,7 +1158346,10 @@
    "0511295",
    "0332205",
    "1049030"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51944066294",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-senor-de-luren",
@@ -1158355,7 +1158378,8 @@
    "0644914",
    "0526491",
    "0496323"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-de-jesus-2",
@@ -1158384,7 +1158408,9 @@
    "0336800",
    "0331124",
    "1243351"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-el-carmelo",
@@ -1158413,7 +1158439,9 @@
    "0336834",
    "0331215",
    "1490911"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-peruano-chino-juan-xxiii",
@@ -1158425,7 +1158453,7 @@
   "addr": "Jiron Castilla 842, San Miguel",
   "phone": "+51 1 6142323",
   "web": "https://www.juan23.edu.pe",
-  "email": "",
+  "email": "webjuan23@juan23.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1158442,7 +1158470,9 @@
    "0336966",
    "0331413",
    "0335760"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-san-judas-tadeo-corazonistas",
@@ -1158472,7 +1158502,9 @@
    "0764613",
    "0703025",
    "0833095"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-santa-maria-de-brena",
@@ -1158502,7 +1158534,9 @@
    "0497198",
    "0497172",
    "1234582"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-santa-rosa-de-lima-2",
@@ -1158532,7 +1158566,8 @@
    "0449462",
    "0340273",
    "1490192"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-santa-maria-de-fatima-srlda",
@@ -1158544,7 +1158579,7 @@
   "addr": "Jiron Jose Maria Plaza 176, Jesús María",
   "phone": "+51 1 4238369",
   "web": "https://www.samafa.edu.pe",
-  "email": "",
+  "email": "informes@samafa.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1158562,7 +1158597,10 @@
    "0500900",
    "0246280",
    "0826669"
-  ]
+  ],
+  "img": "https://samafa.edu.pe/wp-content/uploads/2022/08/grupo-de-ninos-inicial-e1661791274975.jpeg",
+  "whatsapp": "+51986609004",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-san-norberto",
@@ -1158592,7 +1158630,9 @@
    "0314468",
    "0320648",
    "1319797"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-la-fe-de-maria",
@@ -1158622,7 +1158662,8 @@
    "0833947",
    "0662486",
    "0651612"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-nuestra-senora-de-monserrat",
@@ -1158652,7 +1158693,8 @@
    "0662502",
    "1033828",
    "1778323"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-humanismo-y-tecnologia-humtec",
@@ -1158681,7 +1158723,9 @@
    "0833707",
    "1194166",
    "1497544"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-los-cervantinos",
@@ -1158710,7 +1158754,8 @@
    "1257773",
    "1195205",
    "1246446"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-san-jose-de-nazareth",
@@ -1158740,7 +1158785,8 @@
    "1247667",
    "1195643",
    "1497163"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-cambridge",
@@ -1158890,7 +1158936,8 @@
    "1075902",
    "0778845",
    "0778548"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-santiago-apostol-2",
@@ -1158919,7 +1158966,8 @@
    "1047034",
    "0765172",
    "0777755"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-beata-imelda",
@@ -1158931,7 +1158979,7 @@
   "addr": "Carretera Central Km. 29, Lurigancho",
   "phone": "+51 1 3603119",
   "web": "https://www.cbi.edu.pe",
-  "email": "",
+  "email": "secretaria@cbi.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1158948,7 +1158996,9 @@
    "0340521",
    "0319434",
    "0315804"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-san-vicente-de-paul",
@@ -1158978,7 +1159028,9 @@
    "1507292",
    "1041292",
    "0692384"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-nuestra-senora-de-la-merced",
@@ -1159007,7 +1159059,8 @@
    "0343517",
    "0483016",
    "1187822"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-leonardo-de-vinci",
@@ -1159036,7 +1159089,8 @@
    "1243906",
    "1243864",
    "1243823"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-los-portales-del-saber",
@@ -1159065,7 +1159119,8 @@
    "1508118",
    "1242585",
    "1242544"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-peruano-americano",
@@ -1159228,7 +1159283,7 @@
   "addr": "Avenida San Francisco 245, Santiago de Surco",
   "phone": "+51 1 2754937",
   "web": "https://www.andremalraux.edu.pe",
-  "email": "",
+  "email": "secretaria@andremalraux.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1159245,7 +1159300,9 @@
    "0779017",
    "0778951",
    "0772988"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-san-silvestre-school-asociacion-civil",
@@ -1159275,7 +1159332,8 @@
    "0329235",
    "0324517",
    "0322438"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-regina-pacis",
@@ -1159304,7 +1159362,10 @@
    "1068733",
    "0324368",
    "1068121"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51973331133",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-maria-molinari",
@@ -1159334,7 +1159395,8 @@
    "0779793",
    "0541292",
    "0494591"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-san-francisco-de-borja",
@@ -1159364,7 +1159426,8 @@
    "1056175",
    "0702860",
    "1087683"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-salcantay",
@@ -1159393,7 +1159456,8 @@
    "1086164",
    "1086123",
    "1086081"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-cepeban",
@@ -1159422,7 +1159486,8 @@
    "1511518",
    "1513142",
    "1659762"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "piura-iep-la-sendita-de-santa-teresita-del-nino-jesus",
@@ -1159450,7 +1159515,8 @@
   "codes": [
    "1553338",
    "1553320"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-consorcio-educativo-fk",
@@ -1159479,7 +1159545,8 @@
    "1330224",
    "1238989",
    "1221514"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-american-school-2",
@@ -1159628,7 +1159695,8 @@
    "1701895",
    "1577394",
    "1577386"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "lima-iep-innova-schools-smp-peru",
@@ -1159657,7 +1159725,10 @@
    "1577428",
    "1577410",
    "1577402"
-  ]
+  ],
+  "img": "https://www.innovaschools.edu.pe/sites/default/files/2026-06/OpenGraph-Innova-Schools.webp",
+  "whatsapp": "+51908882503",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-iep-innova-schools-comas-condorcanqui",
@@ -1159686,7 +1159757,10 @@
    "1671262",
    "1671254",
    "1671247"
-  ]
+  ],
+  "img": "https://www.innovaschools.edu.pe/sites/default/files/2026-06/OpenGraph-Innova-Schools.webp",
+  "whatsapp": "+51908882503",
+  "webAt": "2026-12-20"
  },
  {
   "id": "lima-nordic-international-school",
@@ -1159745,7 +1159819,10 @@
    "1783109",
    "1767631",
    "1762806"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51977838728",
+  "webAt": "2026-12-20"
  },
  {
   "id": "chiclayo-iep-adventista-chiclayo",
@@ -1159773,7 +1159850,10 @@
   "codes": [
    "0451765",
    "1197573"
-  ]
+  ],
+  "img": "https://ieac.educacionadventista.com/assets/images/fachada-padrao.jpg",
+  "whatsapp": "+943776895",
+  "webAt": "2026-12-20"
  },
  {
   "id": "chiclayo-iep-san-martin-de-porres",
@@ -1159801,7 +1159881,9 @@
   "codes": [
    "0836759",
    "1158724"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "chiclayo-iep-bruning",
@@ -1159828,7 +1159910,8 @@
   "codes": [
    "1461326",
    "0217026"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "chiclayo-iep-peruano-espanol-inter-mundo",
@@ -1159855,7 +1159938,8 @@
   "codes": [
    "1461425",
    "1461417"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "chiclayo-british-high-school-el-britanico",
@@ -1159910,7 +1159994,9 @@
   "codes": [
    "1463199",
    "1463181"
-  ]
+  ],
+  "img": "https://www.trilce.edu.pe/static/images/colegios-academias-trilce.png",
+  "webAt": "2026-12-20"
  },
  {
   "id": "chiclayo-american-college",
@@ -1159965,7 +1160051,9 @@
   "codes": [
    "1522259",
    "1738673"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "ayacucho-iep-nuestra-senora-de-guadalupe",
@@ -1167733,7 +1167821,8 @@
   "codes": [
    "0928085",
    "0817940"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "cuzco-iep-maria-auxiliadora",
@@ -1167761,7 +1167850,8 @@
   "codes": [
    "0236737",
    "0234971"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "cuzco-iep-el-carmelo",
@@ -1167788,7 +1167878,9 @@
   "codes": [
    "0236745",
    "0234989"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "trujillo-iep-san-jose-obrero",
@@ -1167818,7 +1167910,8 @@
    "0394304",
    "0631127",
    "1710300"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "trujillo-colegio-de-ciencias-lord-kelvin",
@@ -1167847,7 +1167940,9 @@
    "1174267",
    "1173442",
    "1172253"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-20"
  },
  {
   "id": "trujillo-iep-talentos",
@@ -1167859,7 +1167954,7 @@
   "addr": "Calle Paisajista S/N",
   "phone": "+51 44 407776",
   "web": "https://www.talentos.edu.pe",
-  "email": "",
+  "email": "contacto@talentos.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1167876,7 +1167971,9 @@
    "1445980",
    "1174606",
    "1170547"
-  ]
+  ],
+  "img": "https://static.wixstatic.com/media/bf390e_32c346a98b824af7a2ff5f92cbac548c.png/v1/fit/w_2500,h_1330,al_c/bf390e_32c346a98b824af7a2ff5f92cbac548c.png",
+  "webAt": "2026-12-20"
  },
  {
   "id": "trujillo-iep-peruano-americano-abraham-lincoln",
@@ -1167938,7 +1168035,10 @@
    "1758895",
    "1733443",
    "1758887"
-  ]
+  ],
+  "img": "https://www.innovaschools.edu.pe/sites/default/files/2026-06/OpenGraph-Innova-Schools.webp",
+  "whatsapp": "+51908882503",
+  "webAt": "2026-12-20"
  },
  {
   "id": "tacna-iep-federico-villarreal",
@@ -1168233,7 +1168333,8 @@
    "1571959",
    "1303098",
    "1310952"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "nuevo-chimbote-iep-frances",
@@ -1168261,7 +1168362,8 @@
   "codes": [
    "1006436",
    "1317734"
-  ]
+  ],
+  "imgTry": "2026-12-20"
  },
  {
   "id": "tumbes-iep-virgen-del-perpetuo-socorro",
@@ -1485410,6 +1485512,71 @@
   "private": "probable",
   "src": "osm",
   "osm": "n14360987577",
+  "found": "2026-12-20"
+ },
+ {
+  "id": "lagos-de-moreno-escuela-preparatoria-regional-de-lagos-de-moreno",
+  "name": "Escuela Preparatoria Regional De Lagos De Moreno",
+  "city": "Lagos de Moreno",
+  "country": "México",
+  "lat": 21.356936,
+  "lng": -101.952652,
+  "addr": "Carlos Ramirez Ladewing 1",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Prepa"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3802572811",
+  "found": "2026-12-20"
+ },
+ {
+  "id": "lagos-de-moreno-universidad-del-valle-de-atemajac-lagos",
+  "name": "Universidad Del Valle De Atemajac Lagos",
+  "city": "Lagos de Moreno",
+  "country": "México",
+  "lat": 21.355726,
+  "lng": -101.930345,
+  "addr": "Avenida Licenciado Santiago Mendez Bravo 616",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n3802588086",
+  "found": "2026-12-20"
+ },
+ {
+  "id": "lagos-de-moreno-univa-lagos-de-moreno",
+  "name": "UNIVA Lagos de Moreno",
+  "city": "Lagos de Moreno",
+  "country": "México",
+  "lat": 21.327789,
+  "lng": -101.918591,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n13439955819",
   "found": "2026-12-20"
  }
 ]

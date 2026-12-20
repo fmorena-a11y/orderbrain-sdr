@@ -7124,26 +7124,26 @@
   "CR|Heredia": "2026-12-20T18:44:07.130Z",
   "AR|Tandil": "2026-12-20T18:44:44.825Z",
   "SV|n13234159495": "2026-11-14T07:28:14.968Z",
-  "CO|n443814800": "2026-11-14T07:28:45.174Z",
-  "AR|Santa Rosa": "2026-11-14T07:29:22.013Z",
-  "CO|n1885014452": "2026-11-14T07:29:48.448Z",
-  "AR|Río Gallegos": "2026-11-14T07:30:23.344Z",
-  "MX|El Pueblito": "2026-11-14T07:36:21.060Z",
-  "VE|n3623878359": "2026-11-14T07:43:46.090Z",
-  "UY|Salto": "2026-11-14T09:05:47.640Z",
-  "MX|Ramos Arizpe": "2026-11-14T09:06:19.958Z",
-  "CO|n310195666": "2026-11-14T09:06:52.380Z",
-  "MX|Hidalgo del Parral": "2026-11-14T09:07:23.008Z",
-  "MX|Comitán": "2026-11-14T09:07:59.276Z",
-  "CO|n338607680": "2026-11-14T09:08:25.654Z",
-  "UY|Ciudad de la Costa": "2026-11-14T09:09:04.760Z",
-  "HN|n307972722": "2026-11-14T09:21:19.889Z",
-  "NI|n302364713": "2026-11-14T10:59:00.693Z",
-  "CO|n2978290242": "2026-11-14T10:59:38.111Z",
-  "VE|n3630168530": "2026-11-14T11:00:06.518Z",
-  "CL|Coronel": "2026-11-14T11:07:51.789Z",
-  "MX|Ciudad Guzmán": "2026-11-14T13:21:49.692Z",
-  "MX|Lagos de Moreno": "2026-11-14T13:31:36.576Z",
+  "CO|n443814800": "2026-12-20T23:40:00.505Z",
+  "AR|Santa Rosa": "2026-12-20T23:41:18.190Z",
+  "CO|n1885014452": "2026-12-20T23:42:37.883Z",
+  "AR|Río Gallegos": "2026-12-20T23:42:55.230Z",
+  "MX|El Pueblito": "2026-12-20T23:43:41.790Z",
+  "VE|n3623878359": "2026-12-20T23:44:20.918Z",
+  "UY|Salto": "2026-12-20T23:45:20.934Z",
+  "MX|Ramos Arizpe": "2026-12-20T23:45:23.509Z",
+  "CO|n310195666": "2026-12-20T23:45:26.095Z",
+  "MX|Hidalgo del Parral": "2026-12-20T23:46:37.666Z",
+  "MX|Comitán": "2026-12-20T23:47:18.862Z",
+  "CO|n338607680": "2026-12-20T23:47:59.170Z",
+  "UY|Ciudad de la Costa": "2026-12-20T23:48:07.247Z",
+  "HN|n307972722": "2026-12-20T23:48:52.169Z",
+  "NI|n302364713": "2026-12-20T23:49:35.780Z",
+  "CO|n2978290242": "2026-12-20T23:50:29.815Z",
+  "VE|n3630168530": "2026-12-20T23:51:16.294Z",
+  "CL|Coronel": "2026-12-20T23:51:53.123Z",
+  "MX|Ciudad Guzmán": "2026-12-20T23:52:33.320Z",
+  "MX|Lagos de Moreno": "2026-12-20T23:53:24.160Z",
   "AR|Villa Mercedes": "2026-11-14T15:04:49.685Z",
   "MX|Río Bravo": "2026-11-14T15:05:13.971Z",
   "AR|Temperley": "2026-11-14T15:10:50.886Z",
@@ -8114,6 +8114,160 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-20T23:39:46.250Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Quibdó",
+     "found": 0,
+     "updated": 0,
+     "osm": 80
+    },
+    {
+     "cc": "AR",
+     "city": "Santa Rosa",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "CO",
+     "city": "Piedecuesta",
+     "found": 0,
+     "updated": 0,
+     "osm": 78
+    },
+    {
+     "cc": "AR",
+     "city": "Río Gallegos",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "MX",
+     "city": "El Pueblito",
+     "found": 0,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "VE",
+     "city": "Ejido",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "UY",
+     "city": "Salto",
+     "found": 0,
+     "updated": 0,
+     "osm": 53
+    },
+    {
+     "cc": "MX",
+     "city": "Ramos Arizpe",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "CO",
+     "city": "Lorica",
+     "found": 0,
+     "updated": 0,
+     "osm": 40
+    },
+    {
+     "cc": "MX",
+     "city": "Hidalgo del Parral",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "MX",
+     "city": "Comitán",
+     "found": 0,
+     "updated": 0,
+     "osm": 6
+    },
+    {
+     "cc": "CO",
+     "city": "Villa del Rosario",
+     "found": 0,
+     "updated": 0,
+     "osm": 96
+    },
+    {
+     "cc": "UY",
+     "city": "Ciudad de la Costa",
+     "found": 0,
+     "updated": 0,
+     "osm": 33
+    },
+    {
+     "cc": "HN",
+     "city": "Catacamas",
+     "found": 0,
+     "updated": 0,
+     "osm": 18
+    },
+    {
+     "cc": "NI",
+     "city": "Chinandega",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "CO",
+     "city": "Girardot",
+     "found": 0,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "VE",
+     "city": "San Felipe",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "CL",
+     "city": "Coronel",
+     "found": 0,
+     "updated": 0,
+     "osm": 59
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Guzmán",
+     "found": 0,
+     "updated": 0,
+     "osm": 101
+    },
+    {
+     "cc": "MX",
+     "city": "Lagos de Moreno",
+     "found": 3,
+     "updated": 5,
+     "osm": 115
+    }
+   ],
+   "added": 3,
+   "enriched": 0,
+   "photos": 8,
+   "contacts": 14,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 14.9,
+   "total": 63274
+  },
   {
    "at": "2026-12-20T18:33:43.203Z",
    "cities": [
@@ -11888,142 +12042,6 @@
    ],
    "minutes": 14,
    "total": 62462
-  },
-  {
-   "at": "2026-12-04T06:51:56.221Z",
-   "cities": [
-    {
-     "cc": "ES",
-     "city": "El Ejido",
-     "found": 14,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "AR",
-     "city": "Chajarí",
-     "found": 12,
-     "updated": 0,
-     "osm": 37
-    },
-    {
-     "cc": "DO",
-     "city": "Las Matas de Santa Cruz",
-     "found": 1,
-     "updated": 0,
-     "osm": 4
-    },
-    {
-     "cc": "AR",
-     "city": "La Calera",
-     "found": 0,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "DO",
-     "city": "Castañuelas",
-     "found": 1,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "DO",
-     "city": "Friusa",
-     "found": 0,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "AR",
-     "city": "Esperanza",
-     "found": 0,
-     "updated": 0,
-     "osm": 15
-    },
-    {
-     "cc": "MX",
-     "city": "Autlán de Navarro",
-     "found": 3,
-     "updated": 0,
-     "osm": 55
-    },
-    {
-     "cc": "ES",
-     "city": "Puertollano",
-     "found": 17,
-     "updated": 0,
-     "osm": 27
-    },
-    {
-     "cc": "CL",
-     "city": "Vallenar",
-     "found": 7,
-     "updated": 2,
-     "osm": 40
-    },
-    {
-     "cc": "MX",
-     "city": "Montemorelos",
-     "found": 2,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "AR",
-     "city": "Villa Rosa",
-     "found": 3,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "CR",
-     "city": "Siquirres",
-     "found": 1,
-     "updated": 0,
-     "osm": 22
-    },
-    {
-     "cc": "PE",
-     "city": "Sicuani",
-     "found": 1,
-     "updated": 0,
-     "osm": 41
-    },
-    {
-     "cc": "PE",
-     "city": "El Pedregal",
-     "found": 0,
-     "updated": 4,
-     "osm": 125
-    },
-    {
-     "cc": "DO",
-     "city": "Tamboril",
-     "found": 0,
-     "updated": 0,
-     "osm": 8
-    },
-    {
-     "cc": "MX",
-     "city": "Tlajomulco",
-     "found": 2,
-     "updated": 1,
-     "osm": 60
-    }
-   ],
-   "added": 64,
-   "enriched": 0,
-   "photos": 4,
-   "contacts": 8,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "ES|n3553769308: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "BO|n415166392: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.7,
-   "total": 62446
   }
  ]
 }
