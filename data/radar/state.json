@@ -7081,22 +7081,22 @@
   "PE|Huacho": "2026-11-13T21:16:20.204Z",
   "NI|n784918974": "2026-12-19T23:21:32.367Z",
   "CO|n703168565": "2026-11-13T21:17:31.942Z",
-  "CL|San Pedro de la Paz": "2026-11-13T21:25:27.735Z",
-  "ES|n65523130": "2026-11-13T22:59:40.260Z",
-  "CO|n703177370": "2026-11-13T23:00:20.041Z",
-  "VE|n828966047": "2026-11-13T23:06:24.751Z",
-  "PE|Puno": "2026-11-13T23:13:43.640Z",
-  "MX|Delicias": "2026-11-14T01:25:27.771Z",
+  "CL|San Pedro de la Paz": "2026-12-20T05:15:24.554Z",
+  "ES|n65523130": "2026-12-20T05:16:23.834Z",
+  "CO|n703177370": "2026-12-20T05:17:03.087Z",
+  "VE|n828966047": "2026-12-20T05:17:56.662Z",
+  "PE|Puno": "2026-12-20T05:18:40.919Z",
+  "MX|Delicias": "2026-12-20T05:19:40.463Z",
   "VE|n2187682263": "2026-11-14T01:26:00.832Z",
-  "VE|n881714453": "2026-11-14T01:26:38.895Z",
-  "DO|n250651411": "2026-11-14T01:29:59.624Z",
-  "CO|n2674622291": "2026-11-14T01:40:43.448Z",
-  "AR|Maipú": "2026-11-14T03:13:33.681Z",
-  "PY|n243191014": "2026-11-14T03:14:13.537Z",
-  "ES|n26562214": "2026-11-14T03:14:46.397Z",
-  "CO|n587791721": "2026-11-14T03:15:11.762Z",
-  "CO|n310197569": "2026-11-14T05:10:45.416Z",
-  "CL|Curicó": "2026-11-14T05:11:10.801Z",
+  "VE|n881714453": "2026-12-20T05:21:43.463Z",
+  "DO|n250651411": "2026-12-20T05:22:31.497Z",
+  "CO|n2674622291": "2026-12-20T05:23:31.294Z",
+  "AR|Maipú": "2026-12-20T05:24:04.692Z",
+  "PY|n243191014": "2026-12-20T05:24:51.910Z",
+  "ES|n26562214": "2026-12-20T05:25:45.614Z",
+  "CO|n587791721": "2026-12-20T05:25:58.751Z",
+  "CO|n310197569": "2026-12-20T05:27:36.105Z",
+  "CL|Curicó": "2026-12-20T05:28:12.110Z",
   "ES|n267816660": "2026-11-14T05:11:38.936Z",
   "CL|Villa Alemana": "2026-11-14T05:12:26.005Z",
   "CO|n277838403": "2026-11-14T05:12:55.517Z",
@@ -8086,9 +8086,135 @@
    "n": 1,
    "at": "2026-12-19T23:22:38.461Z",
    "error": "fetch failed"
+  },
+  "VE|n2187682263": {
+   "n": 1,
+   "at": "2026-12-20T05:20:57.604Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-20T05:14:44.007Z",
+   "cities": [
+    {
+     "cc": "CL",
+     "city": "San Pedro de la Paz",
+     "found": 0,
+     "updated": 0,
+     "osm": 106
+    },
+    {
+     "cc": "ES",
+     "city": "Mataró",
+     "found": 0,
+     "updated": 0,
+     "osm": 55
+    },
+    {
+     "cc": "CO",
+     "city": "Rionegro",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "VE",
+     "city": "Zaraza",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "PE",
+     "city": "Puno",
+     "found": 0,
+     "updated": 0,
+     "osm": 110
+    },
+    {
+     "cc": "MX",
+     "city": "Delicias",
+     "found": 0,
+     "updated": 0,
+     "osm": 50
+    },
+    {
+     "cc": "VE",
+     "city": "Táriba",
+     "found": 0,
+     "updated": 0,
+     "osm": 44
+    },
+    {
+     "cc": "DO",
+     "city": "Azua",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "CO",
+     "city": "Malambo",
+     "found": 0,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "AR",
+     "city": "Maipú",
+     "found": 0,
+     "updated": 0,
+     "osm": 34
+    },
+    {
+     "cc": "PY",
+     "city": "Encarnación",
+     "found": 1,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "ES",
+     "city": "Santander",
+     "found": 0,
+     "updated": 0,
+     "osm": 115
+    },
+    {
+     "cc": "CO",
+     "city": "Duitama",
+     "found": 0,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "CO",
+     "city": "Turbo",
+     "found": 0,
+     "updated": 0,
+     "osm": 40
+    },
+    {
+     "cc": "CL",
+     "city": "Curicó",
+     "found": 0,
+     "updated": 0,
+     "osm": 83
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "VE|n2187682263: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14,
+   "total": 63271
+  },
   {
    "at": "2026-12-19T23:09:31.450Z",
    "cities": [
@@ -11733,48 +11859,6 @@
     "CO|n703169650: sin tiempo en esta corrida"
    ],
    "minutes": 19.3,
-   "total": 62380
-  },
-  {
-   "at": "2026-12-01T06:58:56.970Z",
-   "cities": [
-    {
-     "cc": "DO",
-     "city": "Villa Vásquez",
-     "found": 4,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "NI",
-     "city": "Ocotal",
-     "found": 2,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "HN",
-     "city": "La Paz",
-     "found": 5,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "ES",
-     "city": "Santurce",
-     "found": 19,
-     "updated": 0,
-     "osm": 118
-    }
-   ],
-   "added": 30,
-   "enriched": 0,
-   "photos": 3,
-   "contacts": 8,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 15.7,
    "total": 62380
   }
  ]
