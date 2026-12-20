@@ -7110,19 +7110,19 @@
   "MX|Navojoa": "2026-11-14T05:17:05.719Z",
   "VE|n332978047": "2026-12-20T12:45:51.222Z",
   "AR|Florencio Varela": "2026-12-20T12:46:48.627Z",
-  "PY|n313903710": "2026-11-14T05:19:01.315Z",
-  "PY|n2129274144": "2026-11-14T05:19:27.038Z",
-  "MX|Orizaba": "2026-11-14T05:19:58.216Z",
-  "AR|San Rafael": "2026-11-14T05:20:32.419Z",
-  "PE|Huaraz": "2026-11-14T05:21:11.902Z",
-  "CO|n352662331": "2026-11-14T05:21:44.446Z",
-  "VE|n3291240462": "2026-11-14T05:22:13.237Z",
-  "ES|n31432063": "2026-11-14T05:26:06.696Z",
-  "VE|n321732473": "2026-11-14T07:25:38.190Z",
-  "VE|n829010839": "2026-11-14T07:26:03.287Z",
-  "MX|Guaymas": "2026-11-14T07:26:40.215Z",
-  "CR|Heredia": "2026-11-14T07:27:12.895Z",
-  "AR|Tandil": "2026-11-14T07:27:37.997Z",
+  "PY|n313903710": "2026-12-20T18:34:41.778Z",
+  "PY|n2129274144": "2026-12-20T18:35:47.300Z",
+  "MX|Orizaba": "2026-12-20T18:36:27.925Z",
+  "AR|San Rafael": "2026-12-20T18:37:30.941Z",
+  "PE|Huaraz": "2026-12-20T18:38:17.474Z",
+  "CO|n352662331": "2026-12-20T18:39:11.384Z",
+  "VE|n3291240462": "2026-12-20T18:39:57.150Z",
+  "ES|n31432063": "2026-12-20T18:40:51.879Z",
+  "VE|n321732473": "2026-12-20T18:41:46.661Z",
+  "VE|n829010839": "2026-12-20T18:42:33.530Z",
+  "MX|Guaymas": "2026-12-20T18:43:07.753Z",
+  "CR|Heredia": "2026-12-20T18:44:07.130Z",
+  "AR|Tandil": "2026-12-20T18:44:44.825Z",
   "SV|n13234159495": "2026-11-14T07:28:14.968Z",
   "CO|n443814800": "2026-11-14T07:28:45.174Z",
   "AR|Santa Rosa": "2026-11-14T07:29:22.013Z",
@@ -8106,9 +8106,121 @@
    "n": 1,
    "at": "2026-12-20T12:45:07.033Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "SV|n13234159495": {
+   "n": 1,
+   "at": "2026-12-20T18:46:41.560Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-20T18:33:43.203Z",
+   "cities": [
+    {
+     "cc": "PY",
+     "city": "Coronel Oviedo",
+     "found": 0,
+     "updated": 0,
+     "osm": 56
+    },
+    {
+     "cc": "PY",
+     "city": "Pedro Juan Caballero",
+     "found": 0,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "MX",
+     "city": "Orizaba",
+     "found": 0,
+     "updated": 0,
+     "osm": 169
+    },
+    {
+     "cc": "AR",
+     "city": "San Rafael",
+     "found": 0,
+     "updated": 0,
+     "osm": 32
+    },
+    {
+     "cc": "PE",
+     "city": "Huaraz",
+     "found": 0,
+     "updated": 0,
+     "osm": 124
+    },
+    {
+     "cc": "CO",
+     "city": "Ciénaga",
+     "found": 0,
+     "updated": 0,
+     "osm": 86
+    },
+    {
+     "cc": "VE",
+     "city": "La Concepción",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "ES",
+     "city": "León",
+     "found": 0,
+     "updated": 0,
+     "osm": 90
+    },
+    {
+     "cc": "VE",
+     "city": "Upata",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "VE",
+     "city": "Caicara del Orinoco",
+     "found": 0,
+     "updated": 0,
+     "osm": 24
+    },
+    {
+     "cc": "MX",
+     "city": "Guaymas",
+     "found": 0,
+     "updated": 0,
+     "osm": 26
+    },
+    {
+     "cc": "CR",
+     "city": "Heredia",
+     "found": 0,
+     "updated": 0,
+     "osm": 140
+    },
+    {
+     "cc": "AR",
+     "city": "Tandil",
+     "found": 0,
+     "updated": 0,
+     "osm": 45
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 13,
+   "contacts": 7,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "SV|n13234159495: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.3,
+   "total": 63271
+  },
   {
    "at": "2026-12-20T12:33:46.386Z",
    "cities": [
@@ -11912,41 +12024,6 @@
    ],
    "minutes": 14.7,
    "total": 62446
-  },
-  {
-   "at": "2026-12-03T07:43:34.508Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "María la Baja",
-     "found": 0,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "GT",
-     "city": "Sumpango",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "CR",
-     "city": "Liberia",
-     "found": 2,
-     "updated": 0,
-     "osm": 37
-    }
-   ],
-   "added": 2,
-   "enriched": 0,
-   "photos": 4,
-   "contacts": 5,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 15.3,
-   "total": 62382
   }
  ]
 }
