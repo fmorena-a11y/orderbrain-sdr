@@ -7171,16 +7171,16 @@
   "MX|Tulancingo": "2026-12-21T15:54:21.946Z",
   "CO|n703167829": "2026-12-21T15:55:14.450Z",
   "CO|n703169409": "2026-11-14T22:57:54.535Z",
-  "CO|n703169669": "2026-11-14T22:58:26.261Z",
-  "MX|Temoaya": "2026-11-14T22:58:53.521Z",
+  "CO|n703169669": "2026-12-21T23:07:22.179Z",
+  "MX|Temoaya": "2026-12-21T23:08:16.418Z",
   "AR|Cipolletti": "2026-11-14T22:59:30.608Z",
   "MX|Texcoco de Mora": "2026-11-14T23:00:11.580Z",
-  "CL|Alto Hospicio": "2026-11-14T23:00:50.370Z",
+  "CL|Alto Hospicio": "2026-12-21T23:11:46.534Z",
   "VE|n3630168531": "2026-11-14T23:01:29.831Z",
-  "MX|Temixco": "2026-11-14T23:08:59.477Z",
-  "ES|n30894545": "2026-11-15T01:29:45.107Z",
-  "AR|Pergamino": "2026-11-15T01:30:14.720Z",
-  "AR|Ituzaingó": "2026-11-15T01:33:39.746Z",
+  "MX|Temixco": "2026-12-21T23:14:18.678Z",
+  "ES|n30894545": "2026-12-21T23:15:38.314Z",
+  "AR|Pergamino": "2026-12-21T23:16:46.739Z",
+  "AR|Ituzaingó": "2026-12-21T23:17:29.641Z",
   "DO|n250651186": "2026-11-15T01:36:22.491Z",
   "MX|Tuxtepec": "2026-11-15T01:37:03.467Z",
   "CO|n703168803": "2026-11-15T01:37:46.550Z",
@@ -8146,9 +8146,103 @@
    "n": 1,
    "at": "2026-12-21T15:52:56.174Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n703169409": {
+   "n": 1,
+   "at": "2026-12-21T23:06:10.402Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Cipolletti": {
+   "n": 1,
+   "at": "2026-12-21T23:09:32.643Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Texcoco de Mora": {
+   "n": 1,
+   "at": "2026-12-21T23:10:49.075Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n3630168531": {
+   "n": 1,
+   "at": "2026-12-21T23:13:02.798Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "DO|n250651186": {
+   "n": 1,
+   "at": "2026-12-21T23:18:45.981Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-21T23:04:54.129Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Turbaco",
+     "found": 0,
+     "updated": 0,
+     "osm": 45
+    },
+    {
+     "cc": "MX",
+     "city": "Temoaya",
+     "found": 0,
+     "updated": 0,
+     "osm": 32
+    },
+    {
+     "cc": "CL",
+     "city": "Alto Hospicio",
+     "found": 0,
+     "updated": 0,
+     "osm": 90
+    },
+    {
+     "cc": "MX",
+     "city": "Temixco",
+     "found": 0,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "ES",
+     "city": "Gerona",
+     "found": 0,
+     "updated": 0,
+     "osm": 85
+    },
+    {
+     "cc": "AR",
+     "city": "Pergamino",
+     "found": 0,
+     "updated": 1,
+     "osm": 41
+    },
+    {
+     "cc": "AR",
+     "city": "Ituzaingó",
+     "found": 0,
+     "updated": 0,
+     "osm": 155
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 8,
+   "contacts": 6,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CO|n703169409: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Cipolletti: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Texcoco de Mora: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "VE|n3630168531: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "DO|n250651186: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.9,
+   "total": 63275
+  },
   {
    "at": "2026-12-21T15:41:53.650Z",
    "cities": [
@@ -11885,134 +11979,6 @@
    ],
    "minutes": 14.5,
    "total": 62588
-  },
-  {
-   "at": "2026-12-05T10:52:33.049Z",
-   "cities": [
-    {
-     "cc": "NI",
-     "city": "San Rafael del Sur",
-     "found": 1,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "NI",
-     "city": "Rivas",
-     "found": 3,
-     "updated": 0,
-     "osm": 12
-    },
-    {
-     "cc": "ES",
-     "city": "Vélez-Málaga",
-     "found": 7,
-     "updated": 0,
-     "osm": 17
-    },
-    {
-     "cc": "CL",
-     "city": "Tomé",
-     "found": 7,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "CL",
-     "city": "Alerce",
-     "found": 8,
-     "updated": 0,
-     "osm": 24
-    },
-    {
-     "cc": "MX",
-     "city": "Juventino Rosas",
-     "found": 0,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "ES",
-     "city": "Vilafranca del Penedès",
-     "found": 1,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "MX",
-     "city": "Nuevo México",
-     "found": 0,
-     "updated": 0,
-     "osm": 146
-    },
-    {
-     "cc": "DO",
-     "city": "La Guáyiga",
-     "found": 0,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "ES",
-     "city": "Blanes",
-     "found": 0,
-     "updated": 0,
-     "osm": 18
-    },
-    {
-     "cc": "ES",
-     "city": "El Puerto de Santa María",
-     "found": 15,
-     "updated": 0,
-     "osm": 35
-    },
-    {
-     "cc": "MX",
-     "city": "Santo Domingo Tehuantepec",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "CO",
-     "city": "Cajibío",
-     "found": 4,
-     "updated": 1,
-     "osm": 26
-    },
-    {
-     "cc": "CR",
-     "city": "Quesada",
-     "found": 2,
-     "updated": 0,
-     "osm": 39
-    },
-    {
-     "cc": "VE",
-     "city": "Santa Elena de Uairén",
-     "found": 0,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "MX",
-     "city": "Progreso",
-     "found": 1,
-     "updated": 0,
-     "osm": 6
-    }
-   ],
-   "added": 49,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Camargo: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.3,
-   "total": 62552
   }
  ]
 }

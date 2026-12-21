@@ -445955,7 +445955,9 @@
   "phone": "",
   "web": "",
   "email": "",
-  "levels": [],
+  "levels": [
+   "Primaria"
+  ],
   "opp": [],
   "private": "probable",
   "src": "osm",
@@ -1169490,7 +1169492,8 @@
    "1693910",
    "1693902",
    "1763523"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "pucallpa-iep-ricardo-palma",
@@ -1169590,7 +1169593,7 @@
   "addr": "Calle Dean Valdivia 506",
   "phone": "+51 997 915 151",
   "web": "https://www.colegiodelrosario.edu.pe",
-  "email": "",
+  "email": "cnsrosario@colegiodelrosario.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1169607,7 +1169610,9 @@
    "0310052",
    "0307454",
    "0564179"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "arequipa-francisco-rojas-school",
@@ -1169636,7 +1169641,8 @@
    "0898858",
    "0845172",
    "1262245"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "arequipa-iep-british-columbia",
@@ -1169695,7 +1169701,8 @@
    "0309211",
    "0287565",
    "1118181"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "arequipa-iep-galileano-peruano-italiano",
@@ -1169754,7 +1169761,8 @@
    "1333681",
    "1333673",
    "1335330"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "arequipa-iep-adonai-internacional",
@@ -1169841,7 +1169849,8 @@
   "codes": [
    "1203850",
    "1099878"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "huacho-iep-divino-corazon-de-jesus",
@@ -1169874,7 +1169883,9 @@
    "1050467",
    "1055425",
    "1519370"
-  ]
+  ],
+  "img": "https://dcj.edu.pe/wp-content/uploads/2021/02/insignia_mesa-de-trabajo-1-1.png",
+  "webAt": "2026-12-21"
  },
  {
   "id": "huacho-iep-san-ignacio-de-loyola",
@@ -1169904,7 +1169915,8 @@
    "1519222",
    "1519206",
    "1076934"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "piura-iep-santa-maria",
@@ -1169934,7 +1169946,8 @@
    "0356428",
    "0355214",
    "0217919"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "piura-iep-pamer-piura-santa-ana",
@@ -1169946,7 +1169959,7 @@
   "addr": "Avenida Esquina Loreto y Jr Lambayeque 301 - 645",
   "phone": "+51 73 302697",
   "web": "https://www.colegiosantaana.edu.pe",
-  "email": "",
+  "email": "colegiosantaanadejardines@gmail.com",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1169964,7 +1169977,9 @@
    "1185891",
    "0355206",
    "0217927"
-  ]
+  ],
+  "img": "https://colegiosantaana.edu.pe/wp-content/uploads/2025/07/logo_blanco.png",
+  "webAt": "2026-12-21"
  },
  {
   "id": "chimbote-iep-san-jose-obrero",
@@ -1170109,7 +1170124,8 @@
   "codes": [
    "1111053",
    "0637827"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cajamarca-iep-ciencia-y-tecnologia",
@@ -1170136,7 +1170152,8 @@
   "codes": [
    "1356427",
    "1356419"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cajamarca-iep-crayolitas",
@@ -1170163,7 +1170180,8 @@
   "codes": [
    "1343524",
    "1303791"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "chimbote-iep-los-angeles-de-chimbote",
@@ -1195450,7 +1195468,9 @@
    "0500561",
    "0765495"
   ],
-  "osm": "w487777024"
+  "osm": "w487777024",
+  "img": "https://limavillacollege.edu.pe/wp-content/uploads/2026/04/Final-01-300x135.png",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-san-jose-de-cluny-barranco",
@@ -1203824,7 +1203844,8 @@
    "1138627",
    "1346048",
    "1345693"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cuzco-gal-school",
@@ -1203853,7 +1203874,8 @@
    "1765650",
    "1529627",
    "1061514"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cuzco-international-college",
@@ -1203910,7 +1203932,8 @@
   "codes": [
    "0592717",
    "1025261"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "juliaca-iep-real-convictorio",
@@ -1203937,7 +1203960,8 @@
   "codes": [
    "1155100",
    "1026798"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "arequipa-iep-juan-de-la-cruz-calienes-2",
@@ -1203959,7 +1203983,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0226258",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-21"
  },
  {
   "id": "arequipa-iep-essalud",
@@ -1203981,7 +1204006,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0897538",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-21"
  },
  {
   "id": "nuevo-chimbote-iep-senor-de-la-vida",
@@ -1204096,7 +1204122,9 @@
    "1423466",
    "0869123",
    "1423458"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-santa-clara-de-asis",
@@ -1204124,7 +1204152,8 @@
   "codes": [
    "0884403",
    "0882209"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-baden-powell",
@@ -1204151,7 +1204180,8 @@
   "codes": [
    "0764969",
    "0776559"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-enrique-napoleon-espinosa",
@@ -1204178,7 +1204208,8 @@
   "codes": [
    "0763599",
    "0435156"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-cruz-saco-de-panamericana-norte-i",
@@ -1204205,7 +1204236,9 @@
   "codes": [
    "0887521",
    "1328566"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-santo-tomas-de-aquino-3",
@@ -1204233,7 +1204266,8 @@
   "codes": [
    "0337287",
    "0332288"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-colegio-peruano-japones-la-union",
@@ -1204260,7 +1204294,9 @@
   "codes": [
    "0336727",
    "0333658"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-patrocinio-de-san-jose",
@@ -1204288,7 +1204324,9 @@
   "codes": [
    "0337162",
    "0331819"
-  ]
+  ],
+  "img": "https://img1.wsimg.com/isteam/ip/8218f25e-c679-4b3f-a541-b7fd5c74f9bc/Misiones%20Josefinas%202026%20en%20comunidad.png",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-san-francisco-de-sales",
@@ -1204316,7 +1204354,8 @@
   "codes": [
    "0337311",
    "0332346"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-maria-auxiliadora-6",
@@ -1204344,7 +1204383,8 @@
   "codes": [
    "0337105",
    "0331611"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-pamer-patriotas",
@@ -1204371,7 +1204411,8 @@
   "codes": [
    "0833905",
    "0833756"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-assiri",
@@ -1204398,7 +1204439,9 @@
   "codes": [
    "1490069",
    "1009232"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-lima-american-school",
@@ -1204453,7 +1204496,9 @@
   "codes": [
    "1490432",
    "1490424"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-trilce-salaverry",
@@ -1204480,7 +1204525,9 @@
   "codes": [
    "1492149",
    "1492131"
-  ]
+  ],
+  "img": "https://www.trilce.edu.pe/static/images/colegios-academias-trilce.png",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-el-americano-de-mariscal",
@@ -1204564,7 +1204611,8 @@
   "codes": [
    "0526269",
    "0509968"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-nuestra-senora-de-guia",
@@ -1204591,7 +1204639,8 @@
   "codes": [
    "1039502",
    "0778878"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-lima-international-school-of-tomorrow",
@@ -1204646,7 +1204695,8 @@
   "codes": [
    "1244227",
    "1264977"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-estrellitas",
@@ -1204673,7 +1204723,8 @@
   "codes": [
    "0903740",
    "0903757"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-trilce-de-santa-anita",
@@ -1204701,7 +1204752,9 @@
   "codes": [
    "1507524",
    "1507516"
-  ]
+  ],
+  "img": "https://www.trilce.edu.pe/static/images/colegios-academias-trilce.png",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-forever-kids",
@@ -1204728,7 +1204781,9 @@
   "codes": [
    "1766914",
    "1507466"
-  ]
+  ],
+  "img": "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/5c47325f-1f5b-480e-bd13-11144128246b?Expires=1775129870&GoogleAccessId=go-api-on-aws%40gpt-engineer-390607.iam.gserviceaccount.com&Signature=ZuZgndEYgxB0LMF18KN8gNmaQyWgSYMNcd8rNvGqibDimXEepcbJeLOJ0bL14X3rHjytFgXAUSvpdPzr9gEzb2I%2FtACohFsxFUbsGNAhb%2FMw6%2Fs2RkGTUj3EB1qJT1QxHHBBPSWBl78cnvTkilTD2odGU5y%2BB7cvGf66nRn4mVyvdxLTlgyHZ5XJRyLV506drY2t33NwNA3W5npyojQx5z6pinLqrwR0RyjOsPx7L89Mimol4o0k0ikcTOfNTYKDca2%2BHv3IumB4i2vHbEV5I%2Bxm4ucg5LsAcly1mCMJ316tY%2BNeYoLE8jZIq%2Fb%2FGnYVSPTrgeX3WHk82YFbbUHOPQ%3D%3D",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-cristiano-pionero",
@@ -1204755,7 +1204810,8 @@
   "codes": [
    "1056845",
    "0834879"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-san-roque-2",
@@ -1204783,7 +1204839,8 @@
   "codes": [
    "0329557",
    "0324657"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-santa-rita-de-casia",
@@ -1204811,7 +1204868,10 @@
   "codes": [
    "0322792",
    "0324525"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51946001240",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-american-school-white-house",
@@ -1204866,7 +1204926,8 @@
   "codes": [
    "1383074",
    "1607720"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-unimaster-2",
@@ -1204878,7 +1204939,7 @@
   "addr": "Avenida Revolucion 2818, Comas",
   "phone": "+51 1 5202725",
   "web": "https://www.uni-master.net",
-  "email": "",
+  "email": "informes@uni-master.net",
   "levels": [
    "Preescolar",
    "Secundaria"
@@ -1204893,7 +1204954,9 @@
   "codes": [
    "1312107",
    "1791045"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-iep-the-kids-of-la-casita-del-ingles",
@@ -1204948,7 +1205011,8 @@
   "codes": [
    "1322627",
    "1322643"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-cruz-saco-de-santa-luzmila",
@@ -1204976,7 +1205040,9 @@
   "codes": [
    "1362318",
    "1362300"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "lima-baden-powell-infant-school",
@@ -1205003,7 +1205069,8 @@
   "codes": [
    "1795269",
    "1367408"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-internacional-elim-cenepa",
@@ -1205058,7 +1205125,8 @@
   "codes": [
    "1431667",
    "1431659"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-american-school-3",
@@ -1205142,7 +1205210,8 @@
   "codes": [
    "1671510",
    "1671502"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-hispano-americano-trini",
@@ -1205243,7 +1205312,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1131499",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-21"
  },
  {
   "id": "chiclayo-iep-excelencia",
@@ -1205265,7 +1205335,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1273408",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "chiclayo-kinder-smile",
@@ -1205287,7 +1205359,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1460849",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-21"
  },
  {
   "id": "chiclayo-kinder-pestalozzi",
@@ -1205309,7 +1205382,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1462571",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-21"
  },
  {
   "id": "chiclayo-iep-cima",
@@ -1205331,7 +1205405,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1460740",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-21"
  },
  {
   "id": "ayacucho-iep-san-agustin",
@@ -1207378,7 +1207454,8 @@
    "0877183",
    "0877191",
    "1215789"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "tacna-paradise-international-college",
@@ -1207466,7 +1207543,8 @@
   "codes": [
    "1004365",
    "1004324"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-iep-calito",
@@ -1212796,7 +1212874,8 @@
    "1790542",
    "1786938",
    "1773688"
-  ]
+  ],
+  "imgTry": "2026-12-21"
  },
  {
   "id": "lima-genios-en-accion-school",
@@ -1213189,7 +1213268,7 @@
   "addr": "Jiron Haendell 118",
   "phone": "+51 44 250924",
   "web": "https://www.ps.edu.pe",
-  "email": "",
+  "email": "informes@ps.edu.pe",
   "levels": [
    "Primaria",
    "Secundaria"
@@ -1213204,7 +1213283,10 @@
   "codes": [
    "0690404",
    "0396176"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51949147194",
+  "webAt": "2026-12-21"
  },
  {
   "id": "trujillo-iep-peruano-britanico-del-norte",
@@ -1213261,7 +1213343,10 @@
    "1774231",
    "1774223",
    "1774215"
-  ]
+  ],
+  "img": "https://www.innovaschools.edu.pe/sites/default/files/2026-06/OpenGraph-Innova-Schools.webp",
+  "whatsapp": "+51908882503",
+  "webAt": "2026-12-21"
  },
  {
   "id": "ica-iep-de-la-cruz",
