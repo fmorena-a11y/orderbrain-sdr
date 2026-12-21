@@ -7144,17 +7144,17 @@
   "CL|Coronel": "2026-12-20T23:51:53.123Z",
   "MX|Ciudad Guzmán": "2026-12-20T23:52:33.320Z",
   "MX|Lagos de Moreno": "2026-12-20T23:53:24.160Z",
-  "AR|Villa Mercedes": "2026-11-14T15:04:49.685Z",
-  "MX|Río Bravo": "2026-11-14T15:05:13.971Z",
+  "AR|Villa Mercedes": "2026-12-21T05:52:23.594Z",
+  "MX|Río Bravo": "2026-12-21T05:53:10.254Z",
   "AR|Temperley": "2026-11-14T15:10:50.886Z",
-  "VE|n859598672": "2026-11-14T16:56:53.842Z",
-  "SV|n322789099": "2026-11-14T16:57:20.048Z",
-  "CO|n703168214": "2026-11-14T16:57:52.233Z",
-  "VE|n3575004823": "2026-11-14T16:58:32.474Z",
+  "VE|n859598672": "2026-12-21T05:55:40.893Z",
+  "SV|n322789099": "2026-12-21T05:56:42.443Z",
+  "CO|n703168214": "2026-12-21T05:57:23.686Z",
+  "VE|n3575004823": "2026-12-21T05:58:00.546Z",
   "ES|n240422994": "2026-11-14T16:58:58.699Z",
-  "CO|n2820423900": "2026-11-14T19:05:29.178Z",
-  "EC|n662694079": "2026-11-14T21:02:56.301Z",
-  "DO|n250651126": "2026-11-14T21:03:33.547Z",
+  "CO|n2820423900": "2026-12-21T06:00:16.990Z",
+  "EC|n662694079": "2026-12-21T06:01:46.064Z",
+  "DO|n250651126": "2026-12-21T06:02:52.992Z",
   "NI|n302261828": "2026-11-14T21:04:13.830Z",
   "NI|n4663401394": "2026-11-14T21:04:45.996Z",
   "AR|Trujui": "2026-11-14T21:05:23.824Z",
@@ -8111,9 +8111,105 @@
    "n": 1,
    "at": "2026-12-20T18:46:41.560Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Temperley": {
+   "n": 1,
+   "at": "2026-12-21T05:54:26.729Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n240422994": {
+   "n": 1,
+   "at": "2026-12-21T05:59:17.091Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "NI|n302261828": {
+   "n": 1,
+   "at": "2026-12-21T06:04:09.462Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-21T05:51:10.169Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Villa Mercedes",
+     "found": 0,
+     "updated": 0,
+     "osm": 36
+    },
+    {
+     "cc": "MX",
+     "city": "Río Bravo",
+     "found": 0,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "VE",
+     "city": "Tovar",
+     "found": 0,
+     "updated": 0,
+     "osm": 4
+    },
+    {
+     "cc": "SV",
+     "city": "Sonsonate",
+     "found": 0,
+     "updated": 0,
+     "osm": 51
+    },
+    {
+     "cc": "CO",
+     "city": "Santander de Quilichao",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "VE",
+     "city": "Quíbor",
+     "found": 0,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "CO",
+     "city": "Aguachica",
+     "found": 0,
+     "updated": 0,
+     "osm": 6
+    },
+    {
+     "cc": "EC",
+     "city": "Ibarra",
+     "found": 0,
+     "updated": 0,
+     "osm": 90
+    },
+    {
+     "cc": "DO",
+     "city": "Samaná",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Temperley: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "ES|n240422994: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "NI|n302261828: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 13.3,
+   "total": 63274
+  },
   {
    "at": "2026-12-20T23:39:46.250Z",
    "cities": [
@@ -11941,107 +12037,6 @@
    "errors": [],
    "minutes": 14.2,
    "total": 62503
-  },
-  {
-   "at": "2026-12-04T17:05:42.908Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Granadero Baigorria",
-     "found": 0,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "AR",
-     "city": "Caucete",
-     "found": 1,
-     "updated": 0,
-     "osm": 29
-    },
-    {
-     "cc": "MX",
-     "city": "Santa Isabel",
-     "found": 0,
-     "updated": 0,
-     "osm": 49
-    },
-    {
-     "cc": "DO",
-     "city": "Comendador",
-     "found": 1,
-     "updated": 0,
-     "osm": 4
-    },
-    {
-     "cc": "MX",
-     "city": "Ciudad Constitución",
-     "found": 0,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "VE",
-     "city": "Las Tejerías",
-     "found": 0,
-     "updated": 0,
-     "osm": 1
-    },
-    {
-     "cc": "AR",
-     "city": "Hudson",
-     "found": 0,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "UY",
-     "city": "Mercedes",
-     "found": 0,
-     "updated": 0,
-     "osm": 29
-    },
-    {
-     "cc": "HN",
-     "city": "Teupasenti",
-     "found": 1,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "AR",
-     "city": "El Talar",
-     "found": 4,
-     "updated": 0,
-     "osm": 50
-    },
-    {
-     "cc": "CL",
-     "city": "Lota",
-     "found": 8,
-     "updated": 0,
-     "osm": 26
-    },
-    {
-     "cc": "CO",
-     "city": "Andes",
-     "found": 1,
-     "updated": 0,
-     "osm": 32
-    }
-   ],
-   "added": 16,
-   "enriched": 0,
-   "photos": 9,
-   "contacts": 12,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "UY|Artigas: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "PR|n3277859961: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14,
-   "total": 62462
   }
  ]
 }

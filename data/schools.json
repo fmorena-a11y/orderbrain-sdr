@@ -263188,7 +263188,7 @@
   "code": "368001005615",
   "padron": "MEN datos.gov.co",
   "students": 3,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bucaramanga-colegio-nuestra-senora-del-milagro",
@@ -263340,7 +263340,7 @@
   "code": "368001000770",
   "padron": "MEN datos.gov.co",
   "students": 591,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bucaramanga-colegio-san-pedro-claver",
@@ -270284,7 +270284,7 @@
   "code": "350001001141",
   "padron": "MEN datos.gov.co",
   "students": 288,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "villavicencio-gimnasio-integral-nuevas-aventuras",
@@ -278487,7 +278487,7 @@
   "code": "373001000391",
   "padron": "MEN datos.gov.co",
   "students": 410,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "ibague-colegio-nuevo-liceo",
@@ -282493,7 +282493,7 @@
    "1309145",
    "1309137"
   ],
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "chiclayo-c-e-p-santa-maria-reina",
@@ -282526,7 +282526,7 @@
    "0451674",
    "0476978"
   ],
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "chiclayo-centro-pre-universidad-senor-de-sipan",
@@ -282685,7 +282685,7 @@
    "0451625",
    "1159557"
   ],
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "chiclayo-colegio-rosa-maria-checa",
@@ -287131,7 +287131,7 @@
   "code": "347001051571",
   "padron": "MEN datos.gov.co",
   "students": 184,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "santa-marta-institucion-jose-gregorio-hernandez",
@@ -287960,7 +287960,7 @@
   "code": "347001005570",
   "padron": "MEN datos.gov.co",
   "students": 215,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "santa-marta-institucion-educativa-dist-el-pantano",
@@ -288177,7 +288177,7 @@
   "code": "347001004522",
   "padron": "MEN datos.gov.co",
   "students": 173,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "santa-marta-colegio-nueva-york",
@@ -288550,7 +288550,9 @@
   "code": "347001000721",
   "padron": "MEN datos.gov.co",
   "students": 455,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-07",
+  "img": "https://www.colegiodivinonino.edu.co/wp-content/themes/divino-nino/assets/img/hero-fachada.jpg",
+  "webAt": "2026-12-21"
  },
  {
   "id": "santa-marta-colegio-eucaristico",
@@ -295507,7 +295509,7 @@
   "code": "366170002134",
   "padron": "MEN datos.gov.co",
   "students": 302,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "pereira-universidad-del-quindio-sede-pereira",
@@ -298474,7 +298476,7 @@
   "code": "323001800080",
   "padron": "MEN datos.gov.co",
   "students": 45,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "monteria-centro-educativo-villa-nueva",
@@ -307932,7 +307934,7 @@
   "code": "352001800098",
   "padron": "MEN datos.gov.co",
   "students": 368,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "pasto-institucion-politecnico-sur-andino",
@@ -308379,7 +308381,7 @@
   "code": "352001000903",
   "padron": "MEN datos.gov.co",
   "students": 1300,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "pasto-universidad-mariana",
@@ -311986,7 +311988,7 @@
   "code": "341001004265",
   "padron": "MEN datos.gov.co",
   "students": 128,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "neiva-colegio-san-miguel-arcangel",
@@ -312060,7 +312062,7 @@
   "code": "341001005431",
   "padron": "MEN datos.gov.co",
   "students": 811,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "neiva-aspaen-gimnasio-yumana",
@@ -315482,7 +315484,7 @@
   "code": "376520002456",
   "padron": "MEN datos.gov.co",
   "students": 284,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "palmira-colegio-rosa-virginia",
@@ -326721,7 +326723,7 @@
   "code": "319001004715",
   "padron": "MEN datos.gov.co",
   "students": 511,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "popayan-institucion-educ-jardin-inf-castillo-del-saber",
@@ -340166,7 +340168,7 @@
   "code": "344001800141",
   "padron": "MEN datos.gov.co",
   "students": 160,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "riohacha-colegio-cristiano-psicopedagogico",
@@ -353485,7 +353487,7 @@
   "code": "468547800020",
   "padron": "MEN datos.gov.co",
   "students": 175,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "floridablanca-colegio-liceo-bilingue-rodolfo-llinas",
@@ -353510,7 +353512,7 @@
   "code": "468547800011",
   "padron": "MEN datos.gov.co",
   "students": 69,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "floridablanca-aspaen-gimnasio-cantillana",
@@ -353602,7 +353604,7 @@
   "code": "368547002170",
   "padron": "MEN datos.gov.co",
   "students": 51,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "floridablanca-colegio-ciudad-inf-quinta-granada",
@@ -388375,7 +388377,7 @@
   "code": "315001001923",
   "padron": "MEN datos.gov.co",
   "students": 347,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "tunja-universidad-de-boyaca",
@@ -423976,7 +423978,7 @@
   "code": "441551002728",
   "padron": "MEN datos.gov.co",
   "students": 365,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "pitalito-colegio-gimnasio-colina-campestre",
@@ -424175,7 +424177,7 @@
   "code": "341551002260",
   "padron": "MEN datos.gov.co",
   "students": 212,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "pitalito-colegio-hogar-infantil",
@@ -426595,7 +426597,7 @@
   "code": "305615000294",
   "padron": "MEN datos.gov.co",
   "students": 656,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "rionegro-colegio-holss-sas",
@@ -426683,7 +426685,7 @@
   "code": "305615800045",
   "padron": "MEN datos.gov.co",
   "students": 15,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "rionegro-centro-educativo-casita-alegre-sede-alterna",
@@ -426729,7 +426731,7 @@
   "code": "305615001690",
   "padron": "MEN datos.gov.co",
   "students": 76,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "rionegro-centro-educativo-maria-montessori",
@@ -429472,7 +429474,7 @@
   "code": "305837006849",
   "padron": "MEN datos.gov.co",
   "students": 215,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "turbo-colegio-diocesano-nuestra-senora-del-carmen",
@@ -429500,7 +429502,7 @@
   "code": "305837005871",
   "padron": "MEN datos.gov.co",
   "students": 536,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "turbo-escuela-san-francisco-de-asis",
@@ -429572,7 +429574,7 @@
   "code": "305837002201",
   "padron": "MEN datos.gov.co",
   "students": 396,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "turbo-universidad-de-antioquia",
@@ -429620,7 +429622,7 @@
   "code": "305837004565",
   "padron": "MEN datos.gov.co",
   "students": 154,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "turbo-colegio-sagrado-corazon",
@@ -438097,7 +438099,7 @@
   "code": "368547000568",
   "padron": "MEN datos.gov.co",
   "students": 1487,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "piedecuesta-colegio-balbino-garcia",
@@ -454965,7 +454967,7 @@
   "code": "305154002036",
   "padron": "MEN datos.gov.co",
   "students": 725,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "andahuaylas-colegio-militar-el-anccohuayllo",
@@ -471504,7 +471506,7 @@
    "0307314",
    "0226365"
   ],
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "moquegua-colegio-fernando-belaunde-terry",
@@ -483122,7 +483124,7 @@
   "code": "370708000801",
   "padron": "MEN datos.gov.co",
   "students": 417,
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "san-marcos-colegio-maria-auxiliadora",
@@ -485555,7 +485557,7 @@
   "found": "2026-11-19",
   "students": 939,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cali-colegio-bilingue-diana-oese",
@@ -485759,7 +485761,7 @@
   "found": "2026-11-19",
   "students": 649,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-colegio-san-mateo-apostol-bilingue-internacional",
@@ -485788,7 +485790,7 @@
   "found": "2026-11-19",
   "students": 629,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-colegio-bilingue-san-juan-de-avila",
@@ -485904,7 +485906,7 @@
   "found": "2026-11-19",
   "students": 478,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-colegio-bilingue-reino-unido",
@@ -485932,7 +485934,7 @@
   "found": "2026-11-19",
   "students": 458,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "sincelejo-institucion-educativa-colegio-altair-bilingue",
@@ -485960,7 +485962,7 @@
   "found": "2026-11-19",
   "students": 589,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-colegio-bilingue-integral",
@@ -486160,7 +486162,7 @@
   "found": "2026-11-19",
   "students": 318,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-liceo-de-colombia-bilingue",
@@ -486272,7 +486274,7 @@
   "found": "2026-11-19",
   "students": 1619,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "medellin-colegio-san-jose-de-las-vegas-3",
@@ -486300,7 +486302,7 @@
   "found": "2026-11-19",
   "students": 1577,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cali-colegio-ciudad-cordoba",
@@ -486469,7 +486471,7 @@
   "found": "2026-11-19",
   "students": 2153,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "medellin-instituto-salesiano-pedro-justo-berrio",
@@ -486496,7 +486498,7 @@
   "found": "2026-11-19",
   "students": 1277,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "barranquilla-colegio-boston-internacional-ltda",
@@ -486607,7 +486609,7 @@
   "found": "2026-11-19",
   "students": 1251,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "pereira-colegio-fundacion-lic-ingles",
@@ -486693,7 +486695,7 @@
   "found": "2026-11-19",
   "students": 274,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cali-colegio-san-antonio-maria-claret",
@@ -486750,7 +486752,7 @@
   "found": "2026-11-19",
   "students": 272,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-colegio-colsubsidio-norte-2",
@@ -486777,7 +486779,7 @@
   "found": "2026-11-19",
   "students": 1121,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-centro-educativo-sagrada-familia-de-nazareth",
@@ -486804,7 +486806,7 @@
   "found": "2026-11-19",
   "students": 1089,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "barranquilla-colegio-aleman-de-barranquilla",
@@ -486917,7 +486919,7 @@
   "found": "2026-11-19",
   "students": 1029,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-externado-porfirio-barba-jacob",
@@ -486944,7 +486946,7 @@
   "found": "2026-11-19",
   "students": 1012,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-liceo-de-cervantes-2",
@@ -487086,7 +487088,7 @@
   "found": "2026-11-19",
   "students": 1013,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bucaramanga-instituto-caldas-2",
@@ -487141,7 +487143,7 @@
   "found": "2026-11-19",
   "students": 954,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-colegio-elisa-borrero-de-pastrana",
@@ -487226,7 +487228,7 @@
   "found": "2026-11-19",
   "students": 948,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "medellin-colegio-marymount",
@@ -487310,7 +487312,7 @@
   "found": "2026-11-19",
   "students": 896,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "cartagena-de-indias-institucion-educativa-promesa-de-dios",
@@ -487337,7 +487339,7 @@
   "found": "2026-11-19",
   "students": 896,
   "approx": "1km",
-  "imgTry": "2026-12-07"
+  "imgTry": "2026-12-21"
  },
  {
   "id": "bogota-liceo-nuestra-senora-de-torcoroma",
