@@ -7156,20 +7156,20 @@
   "EC|n662694079": "2026-12-21T06:01:46.064Z",
   "DO|n250651126": "2026-12-21T06:02:52.992Z",
   "NI|n302261828": "2026-11-14T21:04:13.830Z",
-  "NI|n4663401394": "2026-11-14T21:04:45.996Z",
+  "NI|n4663401394": "2026-12-21T15:42:46.777Z",
   "AR|Trujui": "2026-11-14T21:05:23.824Z",
   "PR|n3278462403": "2026-11-14T21:06:06.546Z",
-  "CO|n703169439": "2026-11-14T21:06:47.976Z",
-  "DO|n10174842515": "2026-11-14T21:07:26.877Z",
-  "ES|n64835706": "2026-11-14T21:07:57.792Z",
+  "CO|n703169439": "2026-12-21T15:45:33.654Z",
+  "DO|n10174842515": "2026-12-21T15:47:13.996Z",
+  "ES|n64835706": "2026-12-21T15:48:14.587Z",
   "ES|n152377926": "2026-11-14T21:08:34.659Z",
-  "DO|n252995539": "2026-11-14T22:53:41.079Z",
-  "MX|La Piedad de Cabadas": "2026-11-14T22:54:20.060Z",
-  "AR|La Banda": "2026-11-14T22:55:03.025Z",
+  "DO|n252995539": "2026-12-21T15:50:16.015Z",
+  "MX|La Piedad de Cabadas": "2026-12-21T15:50:57.049Z",
+  "AR|La Banda": "2026-12-21T15:51:39.474Z",
   "AR|Trelew": "2026-11-14T22:55:37.389Z",
-  "VE|n333688135": "2026-11-14T22:56:13.421Z",
-  "MX|Tulancingo": "2026-11-14T22:56:56.940Z",
-  "CO|n703167829": "2026-11-14T22:57:26.046Z",
+  "VE|n333688135": "2026-12-21T15:53:39.967Z",
+  "MX|Tulancingo": "2026-12-21T15:54:21.946Z",
+  "CO|n703167829": "2026-12-21T15:55:14.450Z",
   "CO|n703169409": "2026-11-14T22:57:54.535Z",
   "CO|n703169669": "2026-11-14T22:58:26.261Z",
   "MX|Temoaya": "2026-11-14T22:58:53.521Z",
@@ -8126,9 +8126,118 @@
    "n": 1,
    "at": "2026-12-21T06:04:09.462Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Trujui": {
+   "n": 1,
+   "at": "2026-12-21T15:44:03.879Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PR|n3278462403": {
+   "n": 1,
+   "at": "2026-12-21T15:45:20.841Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n152377926": {
+   "n": 1,
+   "at": "2026-12-21T15:49:31.344Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Trelew": {
+   "n": 1,
+   "at": "2026-12-21T15:52:56.174Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-21T15:41:53.650Z",
+   "cities": [
+    {
+     "cc": "NI",
+     "city": "Matagalpa",
+     "found": 0,
+     "updated": 0,
+     "osm": 24
+    },
+    {
+     "cc": "CO",
+     "city": "Sahagún",
+     "found": 0,
+     "updated": 0,
+     "osm": 31
+    },
+    {
+     "cc": "DO",
+     "city": "Pedernales",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "ES",
+     "city": "Jaén",
+     "found": 0,
+     "updated": 0,
+     "osm": 48
+    },
+    {
+     "cc": "DO",
+     "city": "Santa Cruz de Mao",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "MX",
+     "city": "La Piedad de Cabadas",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "AR",
+     "city": "La Banda",
+     "found": 0,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "VE",
+     "city": "Puerto Ayacucho",
+     "found": 1,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "MX",
+     "city": "Tulancingo",
+     "found": 0,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "CO",
+     "city": "Tumaco",
+     "found": 0,
+     "updated": 0,
+     "osm": 50
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Trujui: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PR|n3278462403: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "ES|n152377926: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Trelew: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 13.9,
+   "total": 63275
+  },
   {
    "at": "2026-12-21T05:51:10.169Z",
    "cities": [
@@ -11904,139 +12013,6 @@
    ],
    "minutes": 14.3,
    "total": 62552
-  },
-  {
-   "at": "2026-12-05T01:03:26.469Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Paso de los Libres",
-     "found": 5,
-     "updated": 0,
-     "osm": 28
-    },
-    {
-     "cc": "MX",
-     "city": "Tizayuca",
-     "found": 1,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "ES",
-     "city": "Alcantarilla",
-     "found": 0,
-     "updated": 0,
-     "osm": 39
-    },
-    {
-     "cc": "MX",
-     "city": "Comalcalco",
-     "found": 0,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "AR",
-     "city": "Gualeguay",
-     "found": 3,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "MX",
-     "city": "Izúcar",
-     "found": 0,
-     "updated": 0,
-     "osm": 12
-    },
-    {
-     "cc": "PE",
-     "city": "Chulucanas",
-     "found": 2,
-     "updated": 0,
-     "osm": 64
-    },
-    {
-     "cc": "MX",
-     "city": "Palenque",
-     "found": 0,
-     "updated": 0,
-     "osm": 1
-    },
-    {
-     "cc": "DO",
-     "city": "Constanza",
-     "found": 3,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "AR",
-     "city": "Puerto Iguazú",
-     "found": 12,
-     "updated": 0,
-     "osm": 51
-    },
-    {
-     "cc": "CO",
-     "city": "Fonseca",
-     "found": 10,
-     "updated": 1,
-     "osm": 46
-    },
-    {
-     "cc": "MX",
-     "city": "Yautepec",
-     "found": 0,
-     "updated": 0,
-     "osm": 19
-    },
-    {
-     "cc": "MX",
-     "city": "Las Choapas",
-     "found": 0,
-     "updated": 0,
-     "osm": 8
-    },
-    {
-     "cc": "CO",
-     "city": "Puerto Colombia",
-     "found": 0,
-     "updated": 0,
-     "osm": 8
-    },
-    {
-     "cc": "CO",
-     "city": "Barbosa",
-     "found": 3,
-     "updated": 0,
-     "osm": 19
-    },
-    {
-     "cc": "MX",
-     "city": "Cintalapa",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "ES",
-     "city": "Igualada",
-     "found": 2,
-     "updated": 0,
-     "osm": 32
-    }
-   ],
-   "added": 41,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 14.2,
-   "total": 62503
   }
  ]
 }
