@@ -7209,29 +7209,29 @@
   "AR|Burzaco": "2026-12-22T16:06:58.149Z",
   "MX|Tepatitlán": "2026-11-15T05:16:08.108Z",
   "AR|Zárate": "2026-12-22T16:09:24.666Z",
-  "DO|n252996038": "2026-11-15T05:22:50.000Z",
-  "AR|Río Grande": "2026-11-15T05:23:23.216Z",
-  "CO|n11177573513": "2026-11-15T05:28:06.125Z",
-  "DO|n250447813": "2026-11-15T07:27:56.476Z",
-  "PE|Tumbes": "2026-11-15T07:28:42.974Z",
-  "MX|Ciudad Lerdo": "2026-11-15T07:29:26.157Z",
-  "VE|n2078247041": "2026-11-15T07:30:02.549Z",
+  "DO|n252996038": "2026-12-22T21:32:20.568Z",
+  "AR|Río Grande": "2026-12-22T21:32:22.346Z",
+  "CO|n11177573513": "2026-12-22T21:32:23.995Z",
+  "DO|n250447813": "2026-12-22T21:32:25.635Z",
+  "PE|Tumbes": "2026-12-22T21:32:27.519Z",
+  "MX|Ciudad Lerdo": "2026-12-22T21:32:29.166Z",
+  "VE|n2078247041": "2026-12-22T21:32:30.797Z",
   "ES|n240357542": "2026-11-15T07:37:24.666Z",
-  "EC|n249423578": "2026-11-15T07:37:51.652Z",
-  "AR|Grand Bourg": "2026-11-15T07:38:29.108Z",
-  "MX|Ocotlán": "2026-11-15T07:39:05.856Z",
-  "HN|n303536229": "2026-11-15T07:39:48.364Z",
-  "ES|n2678375443": "2026-11-15T07:40:21.136Z",
-  "CO|n703208231": "2026-11-15T07:41:04.762Z",
-  "ES|n181290810": "2026-11-15T09:11:39.564Z",
-  "CO|n600829273": "2026-11-15T09:12:07.905Z",
-  "CO|n323307684": "2026-11-15T09:12:45.104Z",
-  "MX|Tesistán": "2026-11-15T09:13:31.097Z",
+  "EC|n249423578": "2026-12-22T21:33:50.266Z",
+  "AR|Grand Bourg": "2026-12-22T21:33:52.031Z",
+  "MX|Ocotlán": "2026-12-22T21:33:53.789Z",
+  "HN|n303536229": "2026-12-22T21:33:55.486Z",
+  "ES|n2678375443": "2026-12-22T21:33:57.247Z",
+  "CO|n703208231": "2026-12-22T21:33:58.878Z",
+  "ES|n181290810": "2026-12-22T21:34:08.267Z",
+  "CO|n600829273": "2026-12-22T21:34:51.533Z",
+  "CO|n323307684": "2026-12-22T21:35:11.499Z",
+  "MX|Tesistán": "2026-12-22T21:36:15.519Z",
   "PE|Talara": "2026-11-15T11:00:03.853Z",
-  "MX|Agua Prieta": "2026-11-15T11:06:04.266Z",
+  "MX|Agua Prieta": "2026-12-22T21:37:42.077Z",
   "CL|Hualpén": "2026-11-15T11:06:36.954Z",
   "VE|n2610096215": "2026-11-15T11:07:05.619Z",
-  "ES|n259219046": "2026-11-15T11:07:39.661Z",
+  "ES|n259219046": "2026-12-22T21:42:22.861Z",
   "CO|n703169290": "2026-11-15T11:13:48.203Z",
   "ES|n1470839505": "2026-11-15T13:15:08.837Z",
   "MX|Tuxpan": "2026-11-15T13:15:40.598Z",
@@ -8206,9 +8206,193 @@
    "n": 1,
    "at": "2026-12-22T16:08:14.841Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n240357542": {
+   "n": 1,
+   "at": "2026-12-22T21:33:48.215Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PE|Talara": {
+   "n": 1,
+   "at": "2026-12-22T21:37:32.400Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CL|Hualpén": {
+   "n": 1,
+   "at": "2026-12-22T21:39:07.028Z",
+   "error": "Overpass 502"
+  },
+  "VE|n2610096215": {
+   "n": 1,
+   "at": "2026-12-22T21:40:31.959Z",
+   "error": "Overpass 502"
+  },
+  "CO|n703169290": {
+   "n": 1,
+   "at": "2026-12-22T21:44:35.470Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n1470839505": {
+   "n": 1,
+   "at": "2026-12-22T21:45:52.438Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-22T21:32:19.836Z",
+   "cities": [
+    {
+     "cc": "DO",
+     "city": "San Ignacio de Sabaneta",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "AR",
+     "city": "Río Grande",
+     "found": 0,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "CO",
+     "city": "Chía",
+     "found": 0,
+     "updated": 0,
+     "osm": 34
+    },
+    {
+     "cc": "DO",
+     "city": "Moca",
+     "found": 0,
+     "updated": 0,
+     "osm": 38
+    },
+    {
+     "cc": "PE",
+     "city": "Tumbes",
+     "found": 0,
+     "updated": 0,
+     "osm": 96
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Lerdo",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "VE",
+     "city": "Valle de La Pascua",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "EC",
+     "city": "Esmeraldas",
+     "found": 0,
+     "updated": 0,
+     "osm": 53
+    },
+    {
+     "cc": "AR",
+     "city": "Grand Bourg",
+     "found": 0,
+     "updated": 0,
+     "osm": 68
+    },
+    {
+     "cc": "MX",
+     "city": "Ocotlán",
+     "found": 0,
+     "updated": 0,
+     "osm": 76
+    },
+    {
+     "cc": "HN",
+     "city": "Danlí",
+     "found": 0,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "ES",
+     "city": "San Fernando",
+     "found": 0,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "CO",
+     "city": "Sabanalarga",
+     "found": 0,
+     "updated": 0,
+     "osm": 7
+    },
+    {
+     "cc": "ES",
+     "city": "Lugo",
+     "found": 0,
+     "updated": 0,
+     "osm": 47
+    },
+    {
+     "cc": "CO",
+     "city": "Tierralta",
+     "found": 0,
+     "updated": 0,
+     "osm": 37
+    },
+    {
+     "cc": "CO",
+     "city": "Candelaria",
+     "found": 0,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "MX",
+     "city": "Tesistán",
+     "found": 0,
+     "updated": 0,
+     "osm": 62
+    },
+    {
+     "cc": "MX",
+     "city": "Agua Prieta",
+     "found": 0,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "ES",
+     "city": "Guadalajara",
+     "found": 0,
+     "updated": 0,
+     "osm": 47
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 2,
+   "contacts": 6,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n240357542: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "PE|Talara: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CL|Hualpén: Overpass 502",
+    "VE|n2610096215: Overpass 502",
+    "CO|n703169290: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "ES|n1470839505: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.8,
+   "total": 63275
+  },
   {
    "at": "2026-12-22T15:56:24.135Z",
    "cities": [
@@ -11872,115 +12056,6 @@
    ],
    "minutes": 13.9,
    "total": 62894
-  },
-  {
-   "at": "2026-12-06T13:38:48.390Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Bosconia",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "MX",
-     "city": "Huejutla de Reyes",
-     "found": 2,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "MX",
-     "city": "San Juan de Ocotán",
-     "found": 0,
-     "updated": 1,
-     "osm": 140
-    },
-    {
-     "cc": "AR",
-     "city": "City Bell",
-     "found": 1,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "CR",
-     "city": "Guápiles",
-     "found": 3,
-     "updated": 0,
-     "osm": 31
-    },
-    {
-     "cc": "PY",
-     "city": "San Juan Nepomuceno",
-     "found": 0,
-     "updated": 0,
-     "osm": 1
-    },
-    {
-     "cc": "PY",
-     "city": "San Lorenzo",
-     "found": 14,
-     "updated": 0,
-     "osm": 691
-    },
-    {
-     "cc": "CO",
-     "city": "Pereira",
-     "found": 0,
-     "updated": 0,
-     "osm": 113
-    },
-    {
-     "cc": "PE",
-     "city": "Huancayo",
-     "found": 30,
-     "updated": 0,
-     "osm": 569
-    },
-    {
-     "cc": "CO",
-     "city": "Pasto",
-     "found": 0,
-     "updated": 0,
-     "osm": 239
-    },
-    {
-     "cc": "MX",
-     "city": "Villahermosa",
-     "found": 13,
-     "updated": 1,
-     "osm": 66
-    },
-    {
-     "cc": "MX",
-     "city": "Ciudad Victoria",
-     "found": 8,
-     "updated": 1,
-     "osm": 41
-    },
-    {
-     "cc": "MX",
-     "city": "San Luis Río Colorado",
-     "found": 2,
-     "updated": 0,
-     "osm": 23
-    }
-   ],
-   "added": 73,
-   "enriched": 0,
-   "photos": 6,
-   "contacts": 6,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Pénjamo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "AR|Formosa: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "DO|n250651467: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.1,
-   "total": 62694
   }
  ]
 }

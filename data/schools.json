@@ -1219798,7 +1219798,9 @@
    "0230052",
    "0227397",
    "0230045"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-santisimo-sacramento",
@@ -1219991,7 +1219993,8 @@
   "codes": [
    "1434489",
    "1223569"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "chiclayo-iep-geu-internacional-2",
@@ -1221940,7 +1221943,10 @@
    "1006154",
    "0819078",
    "1000710"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51914783159",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-san-lucas-2",
@@ -1256420,7 +1256426,8 @@
   "codes": [
    "0536516",
    "0557033"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "cuzco-montessori-del-cusco",
@@ -1256432,7 +1256439,7 @@
   "addr": "Ccolparo, San Jeronimo",
   "phone": "+51 84 249101",
   "web": "https://www.colegiomontessori.edu.pe",
-  "email": "",
+  "email": "secretaria@colegiomontessori.edu.pe",
   "levels": [
    "Primaria",
    "Secundaria"
@@ -1256447,7 +1256454,10 @@
   "codes": [
    "1536259",
    "1387224"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+5184623228",
+  "webAt": "2026-12-22"
  },
  {
   "id": "cuzco-iep-el-nino-investigador-k-uskiq-erqe",
@@ -1256474,7 +1256484,9 @@
   "codes": [
    "1768076",
    "1378652"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "trujillo-el-cultural-american-school",
@@ -1256562,7 +1256574,8 @@
    "0304428",
    "0301325",
    "1146893"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "juliaca-iep-luz-andina-reyna-de-las-americas",
@@ -1256584,7 +1256597,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0645655",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "tacna-iep-santa-ana",
@@ -1257384,7 +1257398,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0910778",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-michael-faraday",
@@ -1257406,7 +1257422,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0883157",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-crayolas",
@@ -1257428,7 +1257445,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0826842",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-learning-kids",
@@ -1257450,7 +1257468,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1241348",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-honores-de-brena",
@@ -1257472,7 +1257491,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1243476",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-piccolos-baby-center",
@@ -1257494,7 +1257514,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1241504",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-mi-mundo-feliz-de-maranga",
@@ -1257516,7 +1257537,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1489434",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-smart-kids",
@@ -1257538,7 +1257560,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1490887",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-valle-encantado",
@@ -1257560,7 +1257583,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1507953",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-wonder-kids",
@@ -1257582,7 +1257606,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1510320",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-santa-rita-de-casia-2",
@@ -1257609,7 +1257634,10 @@
   "codes": [
    "0322354",
    "1513092"
-  ]
+  ],
+  "img": "",
+  "whatsapp": "+51946001240",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-american-children",
@@ -1257654,7 +1257682,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1311299",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-anglo-americano-2",
@@ -1257699,7 +1257729,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1351428",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "https://www.trilce.edu.pe/static/images/colegios-academias-trilce.png",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-pasitos-seguros",
@@ -1257721,7 +1257753,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1362649",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-panda-play-learn",
@@ -1257743,7 +1257776,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1371962",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "nuevo-chimbote-iep-fatima-de-falconieri",
@@ -1257792,7 +1257826,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1480573",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-catolica-high-school",
@@ -1257814,7 +1257849,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1535103",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-iep-la-nina-maria",
@@ -1257837,7 +1257873,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1573880",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "nuevo-chimbote-iep-san-nicolas",
@@ -1257887,7 +1257924,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1659770",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "tumbes-iep-isaac-newton-tumbes",
@@ -1258007,7 +1258045,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1763978",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "ayacucho-newton-college",
@@ -1260864,7 +1260903,8 @@
    "1123652",
    "0841627",
    "1588789"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "pisco-iep-san-antonio-de-padua",
@@ -1261660,7 +1261700,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1173830",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "pucallpa-christian-college-manantial",
@@ -1261833,7 +1261874,9 @@
   "codes": [
    "0275834",
    "0292623"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "arequipa-iep-latinoamericano",
@@ -1261941,7 +1261984,7 @@
   "addr": "Jiron Simon Bolivar 985",
   "phone": "+51 1 2322112",
   "web": "https://www.sanjosemaristashuacho.edu.pe",
-  "email": "",
+  "email": "oficialprotecciondatos@maristas.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1261959,7 +1262002,9 @@
    "0284554",
    "0282574",
    "1519248"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "huacho-iep-nuestra-senora-de-guadalupe",
@@ -1261989,7 +1262034,8 @@
    "1519750",
    "1019736",
    "1019637"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "huacho-iep-columbia",
@@ -1262018,7 +1262064,8 @@
    "1519404",
    "1519446",
    "1757681"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "piura-iep-river",
@@ -1270870,7 +1270917,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1259555",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "ayacucho-iep-teresa-de-jesus",
@@ -1273044,7 +1273093,9 @@
    "1547355",
    "1547330",
    "1547348"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-mis-primeros-pasos-2",
@@ -1300450,7 +1300501,7 @@
   "addr": "Avenida Los Incas 1135, Wanchaq",
   "phone": "+51 84 249109",
   "web": "https://www.colegiomontessori.edu.pe",
-  "email": "",
+  "email": "secretaria@colegiomontessori.edu.pe",
   "levels": [
    "Preescolar"
   ],
@@ -1300460,7 +1300511,10 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1386374",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "whatsapp": "+5184623228",
+  "webAt": "2026-12-22"
  },
  {
   "id": "cuzco-iep-travesuras",
@@ -1300482,7 +1300536,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1330356",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "iquitos-corpus-christi-english-school",
@@ -1303958,7 +1304013,8 @@
   "codes": [
    "1772060",
    "1793876"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "piura-lucila-pasapera-school",
@@ -1304758,7 +1304814,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1422229",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "ica-iep-cristo-moreno-kids",
@@ -1304781,7 +1304838,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1627181",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-cambridge-college-2",
@@ -1305080,7 +1305138,10 @@
    "1431691",
    "1431683"
   ],
-  "osm": "w570066785"
+  "osm": "w570066785",
+  "img": "https://icslima.org/wp-content/uploads/2026/10/Harvest-Festival-1024x1024.jpeg",
+  "whatsapp": "+5117014898",
+  "webAt": "2026-12-22"
  },
  {
   "id": "lima-iep-innova-schools-chorrillos-faisanes",
@@ -1311270,7 +1311331,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0359505",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "chiclayo-iep-maria-de-los-santos",
@@ -1316448,7 +1316510,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0301424",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "iquitos-iep-corpus-christi-english-scholl",
@@ -1327129,7 +1327193,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1694843",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-22"
  },
  {
   "id": "lima-america-del-valle-international-school",
@@ -1376444,7 +1376509,8 @@
    "0577288",
    "0359166",
    "1001676"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "torata-iep-juan-velez-de-cordova",
@@ -1376473,7 +1376539,9 @@
    "0550418",
    "0527945",
    "0633248"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "huacho-iep-internacional-elim",
@@ -1376530,7 +1376598,8 @@
    "0245183",
    "0820472",
    "0255042"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "huancayo-iep-san-juan-bosco",
@@ -1376560,7 +1376629,9 @@
    "1100940",
    "0696708",
    "1035955"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "huancayo-chipana-school",
@@ -1376589,7 +1376660,8 @@
    "1429133",
    "1613082",
    "1613074"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "chaupimarca-iep-alfonso-ugarte",
@@ -1376618,7 +1376690,8 @@
    "1161793",
    "0856054",
    "1161637"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "monsefu-iep-carlos-weiss",
@@ -1376647,7 +1376720,8 @@
    "1158450",
    "0446476",
    "1634674"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "chongoyape-iep-internacional-emanuel",
@@ -1393855,7 +1393929,8 @@
   "codes": [
    "0550616",
    "0527846"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "coracora-iep-santa-maria",
@@ -1393883,7 +1393958,8 @@
   "codes": [
    "1352699",
    "1352681"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "imperial-iep-san-jose",
@@ -1393911,7 +1393987,8 @@
   "codes": [
    "0484576",
    "0247957"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "mala-iep-jose-carlos-mariategui",
@@ -1393938,7 +1394015,8 @@
   "codes": [
    "1517655",
    "1227479"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "nuevo-imperial-iep-nuestra-senora-del-valle",
@@ -1393965,7 +1394043,8 @@
   "codes": [
    "0245118",
    "1251966"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "san-vicente-de-canete-iep-evariste-galois",
@@ -1393992,7 +1394071,8 @@
   "codes": [
    "1517580",
    "1532415"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "chimbote-iep-jesus-de-belen",
@@ -1398191,7 +1398271,8 @@
    "0891879",
    "0678847",
    "0627604"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "sicuani-iep-ensil-las-americas",
@@ -1398220,7 +1398301,8 @@
    "0930917",
    "0932079",
    "1200617"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "pichanaqui-iep-daniel-alcides-carrion",
