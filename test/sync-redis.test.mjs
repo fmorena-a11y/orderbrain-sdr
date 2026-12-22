@@ -46,11 +46,13 @@ test("sync: la primera vez lee todo de a tandas; después solo los ids cambiados
 test("la masiva no pisa lo que otra instancia guardó mientras cruzaba (lo lee justo antes de escribir cada tanda)", async () => {
   const victim = [...store.schools].sort((a, b) => (a.id < b.id ? -1 : 1))[50].id;
   let done = false;
-  // justo cuando la masiva relee la tanda, «otra instancia» elige a mano una organización para ese colegio
+  // cuando la masiva mira qué cambió en Redis (match:at) antes de escribir, «otra instancia» elige a mano una organización
+  // para ese colegio, como lo hace setMatch: el cruce y su marca en match:at
   R.hooks.push((c, { run }) => {
-    if (done || c[0] !== "HMGET" || c[1] !== K("match") || !c.includes(victim)) return;
+    if (done || c[0] !== "ZRANGEBYSCORE" || c[1] !== K("match:at")) return;
     done = true;
     run(["HSET", K("match"), victim, JSON.stringify({ status: "org", orgId: 424242, orgName: "Elegida a mano", confirmed: true, auto: false, v: 4, checkedAt: new Date().toISOString(), candidates: [] })]);
+    run(["ZADD", K("match:at"), String(Date.now()), victim]);
   });
   let r = await sync.step({ budgetMs: 60e3 });
   for (let i = 0; r.running && i < 50; i++) r = await sync.step({ budgetMs: 60e3 });
