@@ -7182,20 +7182,20 @@
   "AR|Pergamino": "2026-12-21T23:16:46.739Z",
   "AR|Ituzaingó": "2026-12-21T23:17:29.641Z",
   "DO|n250651186": "2026-11-15T01:36:22.491Z",
-  "MX|Tuxtepec": "2026-11-15T01:37:03.467Z",
-  "CO|n703168803": "2026-11-15T01:37:46.550Z",
-  "VE|n264393689": "2026-11-15T01:38:21.563Z",
-  "AR|Olavarría": "2026-11-15T01:39:02.279Z",
-  "NI|n175683474": "2026-11-15T01:39:41.942Z",
-  "MX|Tepexpan": "2026-11-15T01:40:30.900Z",
-  "MX|Apatzingán": "2026-11-15T01:41:08.532Z",
-  "MX|Cholula": "2026-11-15T01:41:49.385Z",
-  "AR|Puerto Madryn": "2026-11-15T01:42:45.161Z",
-  "DO|n3707235550": "2026-11-15T03:06:18.179Z",
-  "UY|Maldonado": "2026-11-15T03:06:58.572Z",
-  "BO|n415165872": "2026-11-15T03:07:32.785Z",
-  "AR|Junín": "2026-11-15T03:08:21.383Z",
-  "AR|Rafaela": "2026-11-15T03:09:01.867Z",
+  "MX|Tuxtepec": "2026-12-22T06:50:34.181Z",
+  "CO|n703168803": "2026-12-22T06:51:38.879Z",
+  "VE|n264393689": "2026-12-22T06:52:30.854Z",
+  "AR|Olavarría": "2026-12-22T06:53:15.503Z",
+  "NI|n175683474": "2026-12-22T06:53:56.017Z",
+  "MX|Tepexpan": "2026-12-22T06:54:45.059Z",
+  "MX|Apatzingán": "2026-12-22T06:55:42.731Z",
+  "MX|Cholula": "2026-12-22T06:56:32.636Z",
+  "AR|Puerto Madryn": "2026-12-22T06:57:16.877Z",
+  "DO|n3707235550": "2026-12-22T06:57:59.000Z",
+  "UY|Maldonado": "2026-12-22T06:58:40.184Z",
+  "BO|n415165872": "2026-12-22T06:59:39.422Z",
+  "AR|Junín": "2026-12-22T07:00:39.074Z",
+  "AR|Rafaela": "2026-12-22T07:01:42.831Z",
   "MX|Minatitlán": "2026-11-15T03:09:38.696Z",
   "AR|Berisso": "2026-11-15T03:16:15.183Z",
   "AR|Presidencia Roque Sáenz Peña": "2026-11-15T03:16:41.997Z",
@@ -8171,9 +8171,128 @@
    "n": 1,
    "at": "2026-12-21T23:18:45.981Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Minatitlán": {
+   "n": 1,
+   "at": "2026-12-22T07:03:07.119Z",
+   "error": "Overpass 502"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-22T06:49:52.504Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Tuxtepec",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "CO",
+     "city": "Zipaquirá",
+     "found": 0,
+     "updated": 0,
+     "osm": 34
+    },
+    {
+     "cc": "VE",
+     "city": "Porlamar",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "AR",
+     "city": "Olavarría",
+     "found": 0,
+     "updated": 0,
+     "osm": 62
+    },
+    {
+     "cc": "NI",
+     "city": "Granada",
+     "found": 0,
+     "updated": 0,
+     "osm": 43
+    },
+    {
+     "cc": "MX",
+     "city": "Tepexpan",
+     "found": 0,
+     "updated": 0,
+     "osm": 28
+    },
+    {
+     "cc": "MX",
+     "city": "Apatzingán",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "MX",
+     "city": "Cholula",
+     "found": 0,
+     "updated": 0,
+     "osm": 53
+    },
+    {
+     "cc": "AR",
+     "city": "Puerto Madryn",
+     "found": 0,
+     "updated": 0,
+     "osm": 37
+    },
+    {
+     "cc": "DO",
+     "city": "Villa Hermosa",
+     "found": 0,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "UY",
+     "city": "Maldonado",
+     "found": 0,
+     "updated": 0,
+     "osm": 59
+    },
+    {
+     "cc": "BO",
+     "city": "Trinidad",
+     "found": 0,
+     "updated": 0,
+     "osm": 34
+    },
+    {
+     "cc": "AR",
+     "city": "Junín",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "AR",
+     "city": "Rafaela",
+     "found": 0,
+     "updated": 0,
+     "osm": 42
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Minatitlán: Overpass 502"
+   ],
+   "minutes": 14.7,
+   "total": 63275
+  },
   {
    "at": "2026-12-21T23:04:54.129Z",
    "cities": [
@@ -11858,127 +11977,6 @@
    ],
    "minutes": 14,
    "total": 62621
-  },
-  {
-   "at": "2026-12-05T20:39:30.909Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Tristán Suárez",
-     "found": 5,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "CO",
-     "city": "Puerto Libertador",
-     "found": 1,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "AR",
-     "city": "Cañuelas",
-     "found": 4,
-     "updated": 0,
-     "osm": 24
-    },
-    {
-     "cc": "CO",
-     "city": "Puerto Tejada",
-     "found": 7,
-     "updated": 3,
-     "osm": 41
-    },
-    {
-     "cc": "CO",
-     "city": "Yarumal",
-     "found": 3,
-     "updated": 1,
-     "osm": 23
-    },
-    {
-     "cc": "CO",
-     "city": "Puerto Gaitán",
-     "found": 6,
-     "updated": 6,
-     "osm": 19
-    },
-    {
-     "cc": "BO",
-     "city": "Villazón",
-     "found": 3,
-     "updated": 0,
-     "osm": 31
-    },
-    {
-     "cc": "CO",
-     "city": "Lebrija",
-     "found": 0,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "MX",
-     "city": "Xicotepec de Juárez",
-     "found": 1,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "AR",
-     "city": "Villa Ángela",
-     "found": 5,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "AR",
-     "city": "Tortuguitas",
-     "found": 0,
-     "updated": 0,
-     "osm": 58
-    },
-    {
-     "cc": "AR",
-     "city": "Yerba Buena",
-     "found": 1,
-     "updated": 0,
-     "osm": 80
-    },
-    {
-     "cc": "AR",
-     "city": "Maquinista Savio",
-     "found": 0,
-     "updated": 0,
-     "osm": 46
-    },
-    {
-     "cc": "MX",
-     "city": "San Miguel Topilejo",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "PA",
-     "city": "Arraiján",
-     "found": 0,
-     "updated": 0,
-     "osm": 20
-    }
-   ],
-   "added": 36,
-   "enriched": 0,
-   "photos": 16,
-   "contacts": 16,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CO|n356654422: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.5,
-   "total": 62588
   }
  ]
 }
