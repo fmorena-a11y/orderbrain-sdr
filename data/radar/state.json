@@ -7198,17 +7198,17 @@
   "AR|Rafaela": "2026-12-22T07:01:42.831Z",
   "MX|Minatitlán": "2026-11-15T03:09:38.696Z",
   "AR|Berisso": "2026-11-15T03:16:15.183Z",
-  "AR|Presidencia Roque Sáenz Peña": "2026-11-15T03:16:41.997Z",
-  "ES|n248815337": "2026-11-15T03:17:28.047Z",
+  "AR|Presidencia Roque Sáenz Peña": "2026-12-22T15:58:29.437Z",
+  "ES|n248815337": "2026-12-22T15:58:40.972Z",
   "MX|Rosarito": "2026-11-15T03:18:11.478Z",
-  "AR|Libertad": "2026-11-15T03:18:47.714Z",
+  "AR|Libertad": "2026-12-22T16:00:29.759Z",
   "VE|n428184717": "2026-11-15T05:13:10.727Z",
-  "PY|n1763575232": "2026-11-15T05:13:45.221Z",
+  "PY|n1763575232": "2026-12-22T16:03:14.526Z",
   "CO|n703169538": "2026-11-15T05:14:12.181Z",
   "ES|n30843230": "2026-11-15T05:14:39.628Z",
-  "AR|Burzaco": "2026-11-15T05:15:17.061Z",
+  "AR|Burzaco": "2026-12-22T16:06:58.149Z",
   "MX|Tepatitlán": "2026-11-15T05:16:08.108Z",
-  "AR|Zárate": "2026-11-15T05:16:44.326Z",
+  "AR|Zárate": "2026-12-22T16:09:24.666Z",
   "DO|n252996038": "2026-11-15T05:22:50.000Z",
   "AR|Río Grande": "2026-11-15T05:23:23.216Z",
   "CO|n11177573513": "2026-11-15T05:28:06.125Z",
@@ -8176,9 +8176,102 @@
    "n": 1,
    "at": "2026-12-22T07:03:07.119Z",
    "error": "Overpass 502"
+  },
+  "AR|Berisso": {
+   "n": 1,
+   "at": "2026-12-22T15:57:41.116Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Rosarito": {
+   "n": 1,
+   "at": "2026-12-22T16:00:01.680Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n428184717": {
+   "n": 1,
+   "at": "2026-12-22T16:01:50.514Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n703169538": {
+   "n": 1,
+   "at": "2026-12-22T16:04:31.283Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "ES|n30843230": {
+   "n": 1,
+   "at": "2026-12-22T16:05:48.183Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Tepatitlán": {
+   "n": 1,
+   "at": "2026-12-22T16:08:14.841Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-22T15:56:24.135Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Presidencia Roque Sáenz Peña",
+     "found": 0,
+     "updated": 0,
+     "osm": 64
+    },
+    {
+     "cc": "ES",
+     "city": "Dos Hermanas",
+     "found": 0,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "AR",
+     "city": "Libertad",
+     "found": 0,
+     "updated": 0,
+     "osm": 188
+    },
+    {
+     "cc": "PY",
+     "city": "Itauguá",
+     "found": 0,
+     "updated": 0,
+     "osm": 4
+    },
+    {
+     "cc": "AR",
+     "city": "Burzaco",
+     "found": 0,
+     "updated": 0,
+     "osm": 101
+    },
+    {
+     "cc": "AR",
+     "city": "Zárate",
+     "found": 0,
+     "updated": 0,
+     "osm": 40
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Berisso: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Rosarito: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "VE|n428184717: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n703169538: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "ES|n30843230: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Tepatitlán: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14,
+   "total": 63275
+  },
   {
    "at": "2026-12-22T06:49:52.504Z",
    "cities": [
@@ -11888,95 +11981,6 @@
    ],
    "minutes": 14.1,
    "total": 62694
-  },
-  {
-   "at": "2026-12-06T03:18:44.340Z",
-   "cities": [
-    {
-     "cc": "PY",
-     "city": "Santa Rosa del Aguaray",
-     "found": 1,
-     "updated": 0,
-     "osm": 13
-    },
-    {
-     "cc": "ES",
-     "city": "Soria",
-     "found": 9,
-     "updated": 0,
-     "osm": 27
-    },
-    {
-     "cc": "MX",
-     "city": "Río Blanco",
-     "found": 2,
-     "updated": 1,
-     "osm": 146
-    },
-    {
-     "cc": "CO",
-     "city": "Túquerres",
-     "found": 9,
-     "updated": 1,
-     "osm": 46
-    },
-    {
-     "cc": "DO",
-     "city": "Salcedo",
-     "found": 1,
-     "updated": 0,
-     "osm": 3
-    },
-    {
-     "cc": "PE",
-     "city": "Tarma",
-     "found": 5,
-     "updated": 0,
-     "osm": 56
-    },
-    {
-     "cc": "AR",
-     "city": "Cutral Có",
-     "found": 2,
-     "updated": 0,
-     "osm": 41
-    },
-    {
-     "cc": "UY",
-     "city": "Durazno",
-     "found": 2,
-     "updated": 0,
-     "osm": 25
-    },
-    {
-     "cc": "AR",
-     "city": "Llavallol",
-     "found": 0,
-     "updated": 0,
-     "osm": 158
-    },
-    {
-     "cc": "PY",
-     "city": "Villeta",
-     "found": 2,
-     "updated": 0,
-     "osm": 3
-    }
-   ],
-   "added": 33,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "SV|n2512895232: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Pánuco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "AR|San Antonio de Padua: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "AR|Zapala: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14,
-   "total": 62621
   }
  ]
 }

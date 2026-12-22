@@ -47882,7 +47882,7 @@
   "src": "osm",
   "osm": "w829206461",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "santiago-colegio-santa-lucia-de-lo-canas",
@@ -47959,7 +47959,7 @@
   "src": "osm",
   "osm": "w839521079",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "santiago-colegio-alberto-hurtado-cruchaga",
@@ -48681,7 +48681,7 @@
   "src": "osm",
   "osm": "w1099771891",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "santiago-aiep-san-joaquin",
@@ -50154,7 +50154,7 @@
   "src": "osm",
   "osm": "w1196645748",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "santiago-hospital-clinico-veterinario-de-la-universidad-andres-bello",
@@ -51505,7 +51505,7 @@
   "src": "osm",
   "osm": "w1246126673",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "santiago-instituto-de-la-sordera",
@@ -52102,7 +52102,7 @@
   "src": "osm",
   "osm": "w1310928129",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "santiago-colegio-san-diego",
@@ -54195,7 +54195,7 @@
   "src": "osm",
   "osm": "n2482541019",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-instituto-superior-de-ensenanza-radiofonica-iser",
@@ -56248,7 +56248,7 @@
   "src": "osm",
   "osm": "n4384957802",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-derose-method-san-isidro",
@@ -56614,7 +56614,7 @@
   "src": "osm",
   "osm": "n4702138274",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-universidad-de-palermo",
@@ -66861,7 +66861,7 @@
   "src": "osm",
   "osm": "n5990570803",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-complejo-educativo-machado",
@@ -70819,7 +70819,7 @@
   "src": "osm",
   "osm": "w272343401",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-colegio-del-centenario",
@@ -70920,7 +70920,7 @@
   "src": "osm",
   "osm": "w291372204",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-colegio-santisimo-redentor",
@@ -71638,7 +71638,7 @@
   "src": "osm",
   "osm": "w402516058",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-sworn-junior-college",
@@ -73248,7 +73248,7 @@
   "src": "osm",
   "osm": "w480374067",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-universidad-de-hurlingham",
@@ -73397,7 +73397,7 @@
   "src": "osm",
   "osm": "w504595317",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-colegio-la-salle",
@@ -73436,7 +73436,7 @@
   "src": "osm",
   "osm": "w504900502",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-instituto-maria-santisima-de-la-luz",
@@ -77362,7 +77362,7 @@
   "src": "osm",
   "osm": "w1462674731",
   "found": "2026-11-09",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "buenos-aires-instituto-san-bartolome",
@@ -80671,7 +80671,9 @@
   "imgTry": "2026-12-08",
   "code": "325740000477",
   "padron": "MEN datos.gov.co",
-  "students": 103
+  "students": 103,
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "bogota-colegio-parroquial-la-asuncion",
@@ -80695,7 +80697,7 @@
   "src": "osm",
   "osm": "n10245457750",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08",
+  "imgTry": "2026-12-22",
   "code": "325740000027",
   "padron": "MEN datos.gov.co",
   "students": 400
@@ -81645,7 +81647,7 @@
   "src": "osm",
   "osm": "w42643872",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-colegio-claustro-moderno",
@@ -83883,7 +83885,7 @@
   "src": "osm",
   "osm": "w185139034",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-gimnasio-campestre",
@@ -85981,7 +85983,7 @@
   "src": "osm",
   "osm": "w403723253",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-universidad-santo-tomas-campus-el-aquinate",
@@ -87519,7 +87521,7 @@
   "src": "osm",
   "osm": "w531972449",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-colegio-bogota-andino",
@@ -91002,7 +91004,7 @@
   "src": "osm",
   "osm": "w963240696",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-colegio-celestin-freinet-sede-soacha",
@@ -91392,7 +91394,7 @@
   "src": "osm",
   "osm": "w1090311151",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-colegio-soledad-acosta-de-samper",
@@ -91996,7 +91998,7 @@
   "src": "osm",
   "osm": "w1296481915",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-arcos",
@@ -92091,7 +92093,7 @@
   "src": "osm",
   "osm": "w1312343755",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-facultad-de-arte-y-diseno-universidad-jorge-tadeo-lozano",
@@ -92114,7 +92116,7 @@
   "src": "osm",
   "osm": "w1312351302",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-innova-school-cota",
@@ -95537,7 +95539,7 @@
   "src": "osm",
   "osm": "w35415390",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "guayaquil-colegio-balandra",
@@ -95666,7 +95668,7 @@
   "addr": "Celeste Blasio De Rendon 320",
   "phone": "",
   "web": "https://uees.edu.ec/index2.php",
-  "email": "",
+  "email": "admisiones@uees.edu.ec",
   "levels": [
    "Universidad"
   ],
@@ -95678,7 +95680,9 @@
   "src": "osm",
   "osm": "w35668431",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-08",
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "guayaquil-unidad-educativa-mixta-bilingue-san-judas-tadeo",
@@ -97051,7 +97055,7 @@
   "src": "osm",
   "osm": "w434450139",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "guayaquil-unidad-educativa-dr-modesto-chavez-franco",
@@ -97694,7 +97698,7 @@
   "src": "osm",
   "osm": "w1235082482",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "guayaquil-escuela-particular-gran-bretana",
@@ -101571,7 +101575,7 @@
   "src": "osm",
   "osm": "n5290245922",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "quito-comunidad-educativa-el-trebol-montessori",
@@ -101987,7 +101991,7 @@
   "src": "osm",
   "osm": "n5993887707",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "quito-ism-school",
@@ -103544,7 +103548,7 @@
   "src": "osm",
   "osm": "w268717776",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "quito-unidad-educativa-san-vicente-de-paul",
@@ -103586,7 +103590,7 @@
   "src": "osm",
   "osm": "w270766476",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08",
+  "imgTry": "2026-12-22",
   "img": ""
  },
  {
@@ -105702,7 +105706,7 @@
   "src": "osm",
   "osm": "w874919788",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08",
+  "imgTry": "2026-12-22",
   "img": ""
  },
  {
@@ -110739,7 +110743,7 @@
   "src": "osm",
   "osm": "w699797442",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "ciudad-de-guatemala-colegio-las-americas",
@@ -124647,7 +124651,7 @@
   "src": "osm",
   "osm": "w766566606",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08",
+  "imgTry": "2026-12-22",
   "img": "",
   "code": "305001000115",
   "padron": "MEN datos.gov.co",
@@ -125221,7 +125225,7 @@
   "src": "osm",
   "osm": "w1256762490",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08",
+  "imgTry": "2026-12-22",
   "img": ""
  },
  {
@@ -125381,7 +125385,7 @@
   "src": "osm",
   "osm": "w1474490176",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "medellin-colegio-sanjose-de-las-vegas",
@@ -128134,7 +128138,7 @@
   "src": "osm",
   "osm": "w227870782",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "caracas-liceo-jose-avalos",
@@ -128440,7 +128444,7 @@
   "src": "osm",
   "osm": "w233773728",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "caracas-international-christian-school",
@@ -130409,7 +130413,7 @@
   "src": "osm",
   "osm": "w583979441",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "caracas-colegio-luz-de-caracas",
@@ -130913,7 +130917,7 @@
   "src": "osm",
   "osm": "w1003479481",
   "found": "2026-11-10",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "caracas-instituto-cecilio-acosta",
@@ -518053,7 +518057,7 @@
   "found": "2026-11-19",
   "students": 57,
   "approx": "1km",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-liceo-psicopedagogico-ellen-key",
@@ -518079,7 +518083,7 @@
   "found": "2026-11-19",
   "students": 57,
   "approx": "1km",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "cali-colegio-san-agustin",
@@ -518415,7 +518419,7 @@
   "found": "2026-11-19",
   "students": 56,
   "approx": "1km",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-liceo-conquistadores-de-las-americas",
@@ -518985,7 +518989,7 @@
   "found": "2026-11-19",
   "students": 51,
   "approx": "1km",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "tunja-colegio-colombo-britanico",
@@ -519064,7 +519068,7 @@
   "found": "2026-11-19",
   "students": 50,
   "approx": "1km",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "bogota-colegio-santo-stefano",
@@ -519141,7 +519145,7 @@
   "found": "2026-11-19",
   "students": 49,
   "approx": "1km",
-  "imgTry": "2026-12-08"
+  "imgTry": "2026-12-22"
  },
  {
   "id": "santa-marta-redcol-colegio-bureche",
@@ -1213375,7 +1213379,8 @@
    "1253657",
    "0886721",
    "0784355"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "ica-iep-peruano-canadiense",
@@ -1213404,7 +1213409,9 @@
    "0275859",
    "0284919",
    "1544113"
-  ]
+  ],
+  "img": "https://peruanocanadiense.edu.pe/wp-content/uploads/2020/12/og_image_default.jpg",
+  "webAt": "2026-12-22"
  },
  {
   "id": "ica-iep-data-system-s-ingenieros",
@@ -1213433,7 +1213440,8 @@
    "1267111",
    "1421973",
    "1421965"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "ica-iep-senor-de-luren",
@@ -1213462,7 +1213470,8 @@
    "1421403",
    "1421395",
    "1422294"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "ica-iep-internacional-elim",
@@ -1213861,7 +1213870,8 @@
    "1110824",
    "1111186",
    "1136019"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "moquegua-iep-union",
@@ -1218827,7 +1218837,8 @@
    "1004613",
    "1004571",
    "1005750"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "cajamarca-iep-jesus-cautivo",
@@ -1219525,7 +1219536,8 @@
    "0633941",
    "0228023",
    "1154665"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "juliaca-iep-buen-pastor",
@@ -1219537,7 +1219549,7 @@
   "addr": "Jiron San Martin 421",
   "phone": "+51 51 326251",
   "web": "https://www.buenpastor.edu.pe",
-  "email": "",
+  "email": "secretaria@buenpastor.edu.pe",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1219554,7 +1219566,9 @@
    "1581404",
    "1581396",
    "1581388"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-22"
  },
  {
   "id": "huanuco-iep-internacional-elim",
@@ -1219614,7 +1219628,8 @@
    "3002847",
    "3001666",
    "3001658"
-  ]
+  ],
+  "imgTry": "2026-12-22"
  },
  {
   "id": "arequipa-iep-anglo-frances-kinderland",
