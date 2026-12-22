@@ -2,17 +2,26 @@
 import { $, S, api, esc, fold, icon, loadPref, patchSchool, save, toast } from "../core.js";
 import { D, drafts, drawerOpen, newForm } from "./state.js";
 import { keepScroll, loadBaseInfo, loadPhotos, loadStudy } from "./media.js";
-import { loadEnrich, loadHistory, loadSedes } from "./sections.js";
+import { ENR, loadEnrich, loadHistory, loadSedes } from "./sections.js";
 import { dealsSession, firstPending, flushPos, markSkip, myDeal, pendingOf, prefetch, savePos, sessionGo, skipReason, useSession } from "./session.js";
 import { draw } from "./render.js";
 import { liveBase } from "./register.js";
 import { loadMyDeals, loadTimeline } from "./history.js";
+import { ensureSchools } from "../schoolbase.js";
 
 // ---------- abrir / cerrar
 // Abre la ficha de un prospecto (lead) o de una organización de Pipedrive que no está en la base ("lead:…" / "org:…").
 // La dirección para mostrar y copiar (pedido del líder: «un título que diga Dirección y que se pueda copiar con un clic»):
 // la de la base, si no la que encontró el estudio, y si no la ciudad y el país.
-export const phoneOnly = v => (String(v || "").match(/\+?\d[\d\s().\/-]{5,}\d/) || [""])[0].trim();
+// el número con su paréntesis de apertura («(341) 388-0558»: antes quedaba «341) 388-0558»)
+export const phoneOnly = v => { const m = (String(v || "").match(/\+?\(?\d[\d\s().\/-]{5,}\d/) || [""])[0].trim(); return m.includes(")") && !m.includes("(") ? m.replace(/^(\d+)\)/, "($1)") : m; };
+// la web del colegio: la de la base, la del estudio o la que encontró Enriquecer (pedido del líder: «tiene que aparecer el link»)
+export function webOf(s) {
+  const raw = s.web || (D.id === s.id ? D.study?.contacto?.web : "") || (ENR.get(s.id)?.items || []).find(x => x.kind === "web")?.value || "";
+  if (!raw) return "";
+  return /^https?:\/\//i.test(raw) ? raw : "https://" + raw;
+}
+const webLabel = u => u.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "");
 export function fullAddr(street, s) {
   const out = [];
   for (const p of [street, s.city, s.country].map(x => String(x || "").trim()).filter(Boolean)) if (!out.some(o => fold(o).includes(fold(p)))) out.push(p);
@@ -25,7 +34,8 @@ export function addrRow(s) {
   const street = (A?.src === "manual" && A.addr) || s.addr || (A?.src === "mapa" && A.addr) || (D.id === s.id ? D.study?.contacto?.direccion : "") || "";
   const line = fullAddr(street, s);
   const tag = A?.src === "manual" ? ` <span class="faint" title="${esc([A.by && `Cargada a mano por ${A.by}`, A.at && new Date(A.at).toLocaleDateString()].filter(Boolean).join(" · "))}">(a mano)</span>` : A?.src === "mapa" && !s.addr ? ` <span class="faint" title="Sale del punto del colegio en el mapa (OpenStreetMap): revisala">(del mapa)</span>` : !street ? " (solo ciudad)" : "";
-  return `<div class="sub d-addr"><span class="k">Dirección${tag}</span> <span class="v">${esc(line || "sin dirección")}</span>${line ? `<button class="icon-btn sm" data-copy="${esc(line)}" aria-label="Copiar la dirección" title="Copiar la dirección">${icon("copy", "sm")}</button>` : ""}<button class="icon-btn sm" id="addrEd" aria-label="Escribir la dirección a mano" title="Escribir la dirección a mano">${icon("edit", "sm")}</button></div>`;
+  const web = webOf(s);
+  return (web ? `<div class="sub d-addr d-web"><span class="k">Web</span> <a class="v" href="${esc(web)}" target="_blank" rel="noopener">${esc(webLabel(web))}</a><button class="icon-btn sm" data-copy="${esc(web)}" aria-label="Copiar la web" title="Copiar la web">${icon("copy", "sm")}</button></div>` : "") + `<div class="sub d-addr"><span class="k">Dirección${tag}</span> <span class="v">${esc(line || "sin dirección")}</span>${line ? `<button class="icon-btn sm" data-copy="${esc(line)}" aria-label="Copiar la dirección" title="Copiar la dirección">${icon("copy", "sm")}</button>` : ""}<button class="icon-btn sm" id="addrEd" aria-label="Escribir la dirección a mano" title="Escribir la dirección a mano">${icon("edit", "sm")}</button></div>`;
 }
 async function loadAddr(id) {
   try { const r = await api(`/api/schools/${encodeURIComponent(id)}/address`); if (D.id !== id) return; D.addr = r; keepScroll(draw); } catch { /* sin dirección del servidor: queda la de la base */ }
@@ -51,7 +61,7 @@ export function bindAddr(s) {
 export async function openRecord(ref, opts = {}) {
   const [kind, rid] = String(ref).split(/:(.*)/s), ss = S.session;
   try {
-    const r = await api(`/api/records/${kind}/${encodeURIComponent(rid)}`); patchSchool(r);
+    const r = (await takeRecord(ref)) || await api(`/api/records/${kind}/${encodeURIComponent(rid)}`); patchSchool(r);
     if (opts.keepSession && (S.session !== ss || ss?.ids[ss.i] !== ref)) return; // la sesión siguió mientras cargaba
     return openSchool(r.id, opts);
   } catch (e) {
@@ -65,28 +75,76 @@ const isRef = id => /^(lead|org|bx):/.test(id);
 // Un colegio que ya no está en la base (un extra que se sacó, un id viejo) se saltea anotado, como la tarea que no se pudo abrir;
 // si la base todavía no cargó (Retomar apenas entrás), se espera.
 // stay: se eligió a mano un colegio salteado (desde «Ver detalle»): se abre en la sesión y no se vuelve a saltear solo.
+// Datos de la ficha pedidos por adelantado (pedido del líder: «más rápido entre elección y selección»): la ficha espera a
+// /api/schools/:id, que revisa Pipedrive y tarda; se pide apenas el mouse se queda sobre un colegio (200 ms), al apretar
+// (antes de soltar) y, en una sesión, el siguiente. Vale 45 s, una vez, y cualquier escritura (ob:wrote) lo descarta.
+const PF = new Map(), PF_MS = 45000;
+// (un colegio de un país que no está cargado también: el servidor lo conoce; los «lead:…», «org:…» y «bx:…» van por su lado)
+export function prefetchSchool(id) {
+  if (!id || String(id).includes(":") || D.id === id) return;
+  const hit = PF.get(id); if (hit && Date.now() - hit.at < PF_MS) return;
+  PF.set(id, { at: Date.now(), p: api(`/api/schools/${encodeURIComponent(id)}`).catch(() => null) });
+  if (PF.size > 12) PF.delete(PF.keys().next().value);
+}
+// un prospecto u organización de Pipedrive (lead:… / org:…, filas de Hoy y Agenda): primero su ficha y, encadenado, sus datos
+const PFR = new Map();
+export function prefetchRecord(ref) {
+  if (!/^(lead|org):./.test(ref || "")) return;
+  const hit = PFR.get(ref); if (hit && Date.now() - hit.at < PF_MS) return;
+  const [kind, rid] = String(ref).split(/:(.*)/s);
+  const p = api(`/api/records/${kind}/${encodeURIComponent(rid)}`).then(r => { if (r?.id) { patchSchool(r); prefetchSchool(r.id); } return r; }).catch(() => null);
+  PFR.set(ref, { at: Date.now(), p }); if (PFR.size > 12) PFR.delete(PFR.keys().next().value);
+}
+function takeRecord(ref) { const hit = PFR.get(ref); PFR.delete(ref); return hit && Date.now() - hit.at < PF_MS ? hit.p : null; }
+// las primeras filas de una lista (Hoy): se adelantan solas, de a una, sin apurar al servidor
+export function prefetchFirst(root, n = 3) {
+  const els = [...(root?.querySelectorAll?.("[data-school], [data-record]") || [])].slice(0, n);
+  els.forEach((el, i) => setTimeout(() => { if (el.isConnected) el.dataset.school ? prefetchSchool(el.dataset.school) : prefetchRecord(el.dataset.record); }, 600 + i * 700));
+}
+function takePrefetch(id) { const hit = PF.get(id); PF.delete(id); return hit && Date.now() - hit.at < PF_MS ? hit.p : null; }
+addEventListener("ob:wrote", () => { PF.clear(); PFR.clear(); });
+const pfId = el => { const r = el?.closest?.("[data-school], [data-id], [data-record]"); if (!r) return null; if (r.dataset.record) return r.dataset.record; const id = r.dataset.school || r.dataset.id; return id && (S.byId.has(id) || r.dataset.school) ? id : null; };
+const pfGo = id => id && (/^(lead|org):/.test(id) ? prefetchRecord(id) : prefetchSchool(id));
+let pfT = 0;
+document.addEventListener("pointerover", e => { const id = pfId(e.target); clearTimeout(pfT); if (id) pfT = setTimeout(() => pfGo(id), 200); }, { passive: true });
+document.addEventListener("pointerdown", e => pfGo(pfId(e.target)), { passive: true, capture: true });
+document.addEventListener("focusin", e => pfGo(pfId(e.target)));
+const TRIED = new WeakMap(); // sesión → colegios sueltos ya pedidos al servidor (si no vinieron, se saltean)
 export function openAt(ss, i, { stay = false } = {}) {
   ss.i = i; savePos(ss); const r = ss.ids[i];
+  // el que sigue en la sesión ya se va pidiendo mientras trabajás este
+  for (let j = i + 1; j < ss.ids.length; j++) { const it = ss.items[j]; if (it && it.state !== "pending") continue; prefetchSchool(ss.ids[j]); break; }
   // sesión «Tus tratos»: un trato sin organización (ni su persona tiene) no tiene ficha: se saltea con el motivo
   if (/^deal:\d+$/.test(r)) { toast(`${ss.items[i]?.name || "Un trato"} no tiene organización en Pipedrive, lo salteé`, { type: "info", href: `${S.pdWeb}/deal/${r.slice(5)}`, action: "Abrir en Pipedrive" }); markSkip(ss, r, "missing", "el trato no tiene organización en Pipedrive"); return sessionGo(1); }
   if (isRef(r) || S.byId.has(r)) return (isRef(r) ? openRecord : openSchool)(r, { keepSession: true, sref: r, activityId: ss.acts[r] || null, tab: "prep", noSkip: stay });
-  if (!S.schools.length && !S.baseError && S.baseP) {
+  if (!S.baseReady && !S.baseError && S.baseP) {
     toast("Cargando colegios…", { type: "info" });
     return S.baseP.then(() => { if (S.session === ss && ss.i === i) openAt(ss, i, { stay }); });
   }
-  if (!S.schools.length) { if (!drawerOpen()) S.session = null; return toast(`No pude cargar los colegios${S.baseError ? `: ${S.baseError}` : ""}. Probá de nuevo en un rato.`, { type: "err" }); }
+  if (!S.baseReady && S.baseError) { if (!drawerOpen()) S.session = null; return toast(`No pude cargar los colegios: ${S.baseError}. Probá de nuevo en un rato.`, { type: "err" }); }
+  // un colegio de un país que no está cargado: se trae solo ese (la base por país, schoolbase.js); si el servidor no lo
+  // conoce, ya no está en la base
+  const tried = TRIED.get(ss) || TRIED.set(ss, new Set()).get(ss);
+  if (!tried.has(r)) {
+    tried.add(r);
+    return ensureSchools([r]).catch(() => {}).then(() => { if (S.session === ss && ss.i === i) openAt(ss, i, { stay }); });
+  }
   toast(`${ss.items[i]?.name || "Un colegio de la sesión"} ya no está en la base, lo salteé`, { type: "info" });
   markSkip(ss, r, "missing", "ya no está en la base");
   return sessionGo(1);
 }
 // cbOpen: «Ver historial» de Tus inbound: abre en Historial con el resumen compacto y lleva la vista a la línea de tiempo.
-export async function openSchool(id, { activityId = null, tab = null, keepSession = false, sref = null, cbOpen = false, noSkip = false, deals = false } = {}) {
-  if (!S.byId.has(id)) return toast("Colegio inexistente", { type: "err" });
+export async function openSchool(id, opts = {}) {
+  // de un país que no está cargado: se trae ese colegio y se abre (el país no se baja entero)
+  if (!S.byId.has(id)) { await ensureSchools([id]).catch(() => {}); if (!S.byId.has(id)) return toast("Colegio inexistente", { type: "err" }); }
+  return openLoaded(id, opts);
+}
+function openLoaded(id, { activityId = null, tab = null, keepSession = false, sref = null, cbOpen = false, noSkip = false, deals = false } = {}) {
   if (!keepSession) S.session = null;
   if ($("drawer").hidden) { D.opener = document.activeElement; history.pushState({ ...(history.state || {}), drawer: id }, ""); }
   import("../app.js").then(m => m.rememberSchool(id));
   const draft = drafts.get(id); drafts.delete(id);
-  Object.assign(D, { sref: keepSession ? sref || id : null, inCall: false, call: null, id, data: null, form: draft?.form || newForm(), activityId: activityId ?? draft?.activityId ?? null, saving: false, result: null, brief: null, briefLoading: false, err: null, photos: null, study: undefined, studyWorking: false, studyErr: null, tl: null, addr: null, addrEdit: false, toTl: !!cbOpen && !draft, noSkip: !!noSkip, cbLogOpen: false, tab: draft ? "log" : tab || (activityId ? "log" : "prep"),
+  Object.assign(D, { sref: keepSession ? sref || id : null, inCall: false, call: null, id, data: null, form: draft?.form || newForm(), activityId: activityId ?? draft?.activityId ?? null, saving: false, result: null, brief: null, briefLoading: false, err: null, photos: null, study: undefined, studyOn: false, studyWorking: false, studyErr: null, tl: null, addr: null, addrEdit: false, toTl: !!cbOpen && !draft, noSkip: !!noSkip, cbLogOpen: false, tab: draft ? "log" : tab || (activityId ? "log" : "prep"),
     // tu trato arriba de la ficha: en una sesión «Tus tratos» o si se abrió desde el Hoy del account (deals)
     dealsOn: !!deals || (keepSession && dealsSession(S.session)), myDeals: null });
   if (draft) toast("Recuperé lo que estabas cargando", { type: "info" });
@@ -190,7 +248,7 @@ export async function load(opts = {}) {
   try {
     let d;
     if (opts.match !== undefined) d = await api(`/api/schools/${id}/match`, { body: opts.match });
-    else d = await api(`/api/schools/${id}${opts.refresh ? "?refresh=1" : ""}`);
+    else d = (!opts.refresh && await takePrefetch(id)) || await api(`/api/schools/${id}${opts.refresh ? "?refresh=1" : ""}`);
     if (D.id !== id) return;
     D.data = d; D.err = null; patchSchool(d.school);
     // en la sesión no se trabaja un cliente, un trato abierto ajeno ni algo de otra persona: se saltea aunque ya figure

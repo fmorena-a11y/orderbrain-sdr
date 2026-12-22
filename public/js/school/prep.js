@@ -1,8 +1,8 @@
 // Ficha del colegio: Preparar, «Ya hay algo parecido en Pipedrive» y «Es esta» → vincular → fusionar.
 import { $, S, addDays, ago, api, cap, copy, esc, icon, loadPref, modal, nextBusinessDay, patchSchool, save, telLink, toast, today } from "../core.js";
 import { D, laEsp } from "./state.js";
-import { fullAddr, load, openSchool, phoneOnly, plural } from "./open.js";
-import { BASEINFO, baseSec, bindGallery, gallery, keepScroll, loadStudy } from "./media.js";
+import { fullAddr, load, openSchool, phoneOnly, plural, webOf } from "./open.js";
+import { BASEINFO, STUDY_COST, baseSec, bindGallery, gallery, keepScroll, loadStudy } from "./media.js";
 import { HIST, SEDES, enrichSec, historySec, loadHistory, loadSedes, sedesSec, writesList } from "./sections.js";
 import { clientWarn, createProspect, draw, ownDeal } from "./render.js";
 import { bindTimeline, briefCard, loadTimeline } from "./history.js";
@@ -15,7 +15,8 @@ function studyCard(s) {
   if (D.studyWorking) return `<section class="sec study working" aria-live="polite"><h3><span class="l">${icon("sparkles")} Estudio del colegio</span></h3>
     <div class="study-progress"><span class="spin"></span><div><b>Investigando el colegio en la web…</b><p class="muted">Leo su sitio, redes y noticias para armar el perfil y los decisores. Tarda 1 o 2 minutos; podés ir llamando mientras.</p></div></div></section>`;
   if (D.studyErr) return `<div class="callout warn">${icon("alert")}<span>No se pudo hacer el estudio: ${esc(D.studyErr)}</span><button class="btn sm" id="stRetry">Reintentar</button></div>`;
-  const st = D.study; if (!st) return "";
+  const st = D.study;
+  if (!st) return D.studyOn && D.study === null ? `<div class="callout">${icon("sparkles")}<span>Estudio del colegio con IA: perfil, decisores y ángulo de venta. Cuesta ${STUDY_COST} y tarda 1 o 2 minutos.</span><button class="btn sm" id="stMake">Hacer estudio</button></div>` : "";
   const pf = st.perfil || {};
   const caf = [st.cafeteria?.modelo !== "desconocido" && st.cafeteria?.modelo, st.cafeteria?.detalle].filter(Boolean).join(" · ");
   const facts = [["Niveles", (pf.niveles || []).join(", ")], ["Alumnos", pf.alumnos], ["Cuota", pf.cuota], ["Segmento", pf.segmento], ["Cafetería", caf], ["Red o congregación", pf.red], ["Idiomas", pf.idiomas], ["Sedes", pf.sedes], ["Antigüedad", pf.antiguedad]].filter(([, v]) => known(v));
@@ -27,12 +28,13 @@ function studyCard(s) {
     <p class="lead">${esc(st.resumen)}</p>
     ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
     ${st.decisores?.length ? `<div class="sub-h">Decisores</div>${st.decisores.map(x => `<div class="person"><div class="t"><b>${esc(x.nombre)}</b><small>${esc(x.cargo)}${x.fuente ? ` · ${/^https?:/.test(x.fuente) ? `<a href="${esc(x.fuente)}" target="_blank" rel="noopener">fuente</a>` : esc(x.fuente)}` : ""}</small></div></div>`).join("")}` : ""}
-    ${(c.telefonos?.length || c.emails?.length || c.redes?.length || c.whatsapp || c.direccion) ? `<div class="sub-h">Contacto</div>
+    ${(c.telefonos?.length || c.emails?.length || c.redes?.length || c.whatsapp || c.direccion || c.web) ? `<div class="sub-h">Contacto</div>
       ${c.direccion ? `<div class="copy-row"><span class="k">Dirección</span><span class="v">${esc(c.direccion)}</span><button class="btn sm" data-copy="${esc(fullAddr(c.direccion, s))}" aria-label="Copiar la dirección">${icon("copy", "sm")} Copiar</button></div>` : ""}
       <div class="chips">
+      ${(w => w ? `<a class="chip" href="${esc(w)}" target="_blank" rel="noopener" title="${esc(w)}">${icon("globe", "sm")} <span>${esc(w.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, ""))}</span></a>` : "")(c.web ? (/^https?:\/\//i.test(c.web) ? c.web : "https://" + c.web) : webOf(s))}
       ${(c.telefonos || []).map(t => { const n = phoneOnly(t), note = n ? String(t).replace(n, "").replace(/^[\s,;·-]*\(?|\)?\s*$/g, "").trim() : ""; return `<a class="chip${note ? " has-note" : ""}" href="${esc(telLink(n || t))}" title="${esc(t)}">${icon("phone", "sm")} <span>${esc(n || t)}${note ? `<small>${esc(note)}</small>` : ""}</span></a>`; }).join("")}
       ${[c.whatsapp, ...(c.telefonos || [])].filter(Boolean).slice(0, 1).map(t => `<button class="chip" data-stwa="${esc(t)}">${icon("whatsapp", "sm")} WhatsApp</button>`).join("")}
-      ${(c.emails || []).map(m => `<button class="chip" data-stmail="${esc(m)}">${icon("mail", "sm")} ${esc(m)}</button>`).join("")}
+      ${(c.emails || []).map(m => { const e = (String(m).match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/) || [""])[0], note = e ? String(m).replace(e, "").replace(/^[\s,;·-]*\(?|\)?\s*$/g, "").trim() : ""; return `<button class="chip${note ? " has-note" : ""}" data-stmail="${esc(e || m)}" title="${esc(m)}">${icon("mail", "sm")} <span>${esc(e || m)}${note ? `<small>${esc(note)}</small>` : ""}</span></button>`; }).join("")}
       ${(c.redes || []).filter(u => /^https?:\/\//.test(u)).map(u => `<a class="chip" href="${esc(u)}" target="_blank" rel="noopener">${icon("external", "sm")} ${esc(u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0])}</a>`).join("")}</div>` : ""}
     ${(st.senales?.length || st.riesgos?.length) ? `<div class="two-col">
       ${st.senales?.length ? `<div><div class="sub-h">Señales de oportunidad</div><ul class="ticks ok">${st.senales.map(x => `<li>${icon("check", "sm")}<span>${esc(x)}</span></li>`).join("")}</ul></div>` : ""}
@@ -97,8 +99,11 @@ export function bindPrep(s, d) {
   bindTimeline(s);
   el.querySelectorAll("details[data-fold]").forEach(x => x.addEventListener("toggle", () => { const v = loadPref(FOLD_KEY, {}) || {}; if (!!v[x.dataset.fold] !== x.open) save(FOLD_KEY, { ...v, [x.dataset.fold]: x.open }); }));
   el.querySelector("[data-enr-prospect]")?.addEventListener("click", () => createProspect(s));
-  el.querySelector("#stRefresh")?.addEventListener("click", () => loadStudy(s.id, { refresh: true }));
-  el.querySelector("#stRetry")?.addEventListener("click", () => loadStudy(s.id));
+  // el estudio usa IA paga: siempre se confirma el costo antes
+  const makeStudy = async refresh => { if (await confirmCost(refresh)) loadStudy(s.id, { refresh, make: true }); };
+  el.querySelector("#stMake")?.addEventListener("click", () => makeStudy(false));
+  el.querySelector("#stRefresh")?.addEventListener("click", () => makeStudy(true));
+  el.querySelector("#stRetry")?.addEventListener("click", () => makeStudy(false));
   el.querySelector("#stNote")?.addEventListener("click", async e => {
     const b = e.currentTarget; b.disabled = true;
     try { const r = await apiEx(s, `/api/schools/${s.id}/study/note`, { body: {} }); toast("Estudio guardado como nota en Pipedrive", { href: r.orgUrl, action: "Abrir" }); }
@@ -137,6 +142,17 @@ function exRow(c) {
 }
 const theirsLead = c => c.kind === "lead" && c.ownerId && c.ownerId !== S.me.pdUserId;
 const firstName = n => String(n || "esa persona").replace(/\s*\(.*\)$/, "").split(" ")[0] || "esa persona";
+// Antes de gastar IA: confirma el costo
+function confirmCost(again) {
+  return new Promise(resolve => {
+    let ok = false;
+    const m = modal(`<h3>${again ? "¿Volver a investigar?" : "¿Hacer el estudio?"}</h3>
+      <p style="margin:0">Usa IA paga: cuesta ${STUDY_COST} por colegio. Hay un tope de gasto por día para todo el equipo.</p>
+      <div class="row"><button class="btn ghost" id="ccNo">Cancelar</button><button class="btn primary" id="ccGo">Sí, hacerlo</button></div>`, { onClose: () => resolve(ok) });
+    m.querySelector("#ccNo").onclick = () => m.close();
+    m.querySelector("#ccGo").onclick = () => { ok = true; m.close(); };
+  });
+}
 // «Ya hablé con X: pasámelo»: confirma y pasa el prospecto de otra persona a tu nombre (con una nota en Pipedrive)
 function confirmTake(owner, msg = "") {
   return new Promise(resolve => {
@@ -235,7 +251,9 @@ function candRow(c, x) {
   const mine = x?.ownerId && x.ownerId === S.me.pdUserId;
   const sub = x ? [x.place || "sin ciudad en Pipedrive", mine ? "tuya" : x.ownerId ? `de ${x.owner || "otra persona"}` : "libre", `id ${c.id}`].join(" · ") : `id ${c.id}`;
   const flag = x?.linked ? `Ya está vinculada a ${x.linked}` : x?.other ? "Es de otra ciudad" : "";
-  return `<div class="cand"><span class="cand-b"><span>${esc(c.name)}</span><small>${esc(sub)}</small>${flag ? `<small class="cand-flag">${icon("alert", "sm")}<span>${esc(flag)}</span></small>` : ""}</span><button class="btn sm" data-org="${c.id}" data-name="${esc(c.name)}">Es esta</button></div>`;
+  const url = x?.url || `${S.pdWeb}/organization/${c.id}`;
+  const leads = x?.leads?.length ? `<small>Prospecto${x.leads.length === 1 ? "" : "s"}: ${x.leads.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join(" · ")}</small>` : "";
+  return `<div class="cand"><span class="cand-b"><span>${esc(c.name)}</span><small>${esc(sub)}</small>${leads}${flag ? `<small class="cand-flag">${icon("alert", "sm")}<span>${esc(flag)}</span></small>` : ""}</span><span class="cand-a"><a class="icon-btn" href="${esc(url)}" target="_blank" rel="noopener" title="Ver en Pipedrive" aria-label="Ver «${esc(c.name)}» en Pipedrive">${icon("external")}</a><button class="btn sm" data-org="${c.id}" data-name="${esc(c.name)}">Es esta</button></span></div>`;
 }
 // los tratos, prospectos y actividades de una organización, uno por línea
 const dealLine = x => [x.title, x.pipeline, x.stage, DEAL_ST[x.status] || x.status, x.owner && `de ${x.owner}`].filter(Boolean).join(" · ");
