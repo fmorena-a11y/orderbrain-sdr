@@ -7258,32 +7258,32 @@
   "ES|n308218525": "2026-12-23T02:44:34.404Z",
   "PY|n6489770653": "2026-12-23T02:45:25.291Z",
   "CL|Chiguayante": "2026-12-23T02:46:16.006Z",
-  "ES|n1470838825": "2026-11-15T22:55:46.977Z",
-  "VE|n416824261": "2026-11-15T22:56:38.013Z",
-  "HN|n571412882": "2026-11-15T22:57:05.682Z",
-  "AR|Reconquista": "2026-11-15T22:57:45.402Z",
-  "MX|San Miguel de Cozumel": "2026-11-15T22:58:16.927Z",
-  "ES|n1470838287": "2026-11-15T22:58:50.878Z",
-  "UY|Rivera": "2026-11-15T22:59:20.863Z",
+  "ES|n1470838825": "2026-12-23T11:36:17.350Z",
+  "VE|n416824261": "2026-12-23T11:36:18.967Z",
+  "HN|n571412882": "2026-12-23T11:36:20.625Z",
+  "AR|Reconquista": "2026-12-23T11:36:22.355Z",
+  "MX|San Miguel de Cozumel": "2026-12-23T11:36:23.971Z",
+  "ES|n1470838287": "2026-12-23T11:36:25.612Z",
+  "UY|Rivera": "2026-12-23T11:36:27.389Z",
   "MX|Linares": "2026-11-15T23:00:04.733Z",
-  "DO|n3501325647": "2026-11-15T23:01:37.113Z",
-  "VE|n5366584591": "2026-11-15T23:06:36.582Z",
-  "MX|Los Reyes Acaquilpan": "2026-11-15T23:10:33.268Z",
-  "ES|n998649870": "2026-11-16T01:51:28.781Z",
-  "EC|n249420949": "2026-11-16T01:51:53.968Z",
-  "MX|Lázaro Cárdenas": "2026-11-16T01:52:31.202Z",
-  "PE|Puerto Maldonado": "2026-11-16T01:52:57.404Z",
-  "CO|n313909383": "2026-11-16T01:53:31.438Z",
-  "CL|Peñaflor": "2026-11-16T01:54:15.341Z",
-  "EC|n249599402": "2026-11-16T01:54:45.499Z",
-  "DO|n3692720782": "2026-11-16T01:55:21.955Z",
-  "AR|Concepción del Uruguay": "2026-11-16T01:55:54.672Z",
+  "DO|n3501325647": "2026-12-23T11:37:58.828Z",
+  "VE|n5366584591": "2026-12-23T11:38:03.832Z",
+  "MX|Los Reyes Acaquilpan": "2026-12-23T11:38:05.565Z",
+  "ES|n998649870": "2026-12-23T11:38:07.410Z",
+  "EC|n249420949": "2026-12-23T11:38:09.134Z",
+  "MX|Lázaro Cárdenas": "2026-12-23T11:38:10.774Z",
+  "PE|Puerto Maldonado": "2026-12-23T11:38:12.502Z",
+  "CO|n313909383": "2026-12-23T11:38:14.121Z",
+  "CL|Peñaflor": "2026-12-23T11:38:28.613Z",
+  "EC|n249599402": "2026-12-23T11:39:29.734Z",
+  "DO|n3692720782": "2026-12-23T11:40:41.399Z",
+  "AR|Concepción del Uruguay": "2026-12-23T11:41:53.626Z",
   "AR|Luján de Cuyo": "2026-11-16T01:56:30.106Z",
   "AR|San Ramón de la Nueva Orán": "2026-11-16T01:56:58.265Z",
   "CO|n703177110": "2026-11-16T01:57:32.245Z",
-  "CO|n13283974021": "2026-11-16T01:58:01.162Z",
-  "AR|Venado Tuerto": "2026-11-16T01:58:22.874Z",
-  "CO|n703169253": "2026-11-16T03:22:31.089Z",
+  "CO|n13283974021": "2026-12-23T11:47:47.188Z",
+  "AR|Venado Tuerto": "2026-12-23T11:48:34.814Z",
+  "CO|n703169253": "2026-12-23T11:49:25.134Z",
   "DO|n250651597": "2026-11-16T03:23:06.028Z",
   "UY|Paysandú": "2026-11-16T03:23:35.305Z",
   "PE|Paita": "2026-11-16T03:24:09.073Z",
@@ -8256,9 +8256,202 @@
    "n": 1,
    "at": "2026-12-23T02:43:49.655Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Linares": {
+   "n": 1,
+   "at": "2026-12-23T11:37:44.563Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|Luján de Cuyo": {
+   "n": 1,
+   "at": "2026-12-23T11:44:14.256Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "AR|San Ramón de la Nueva Orán": {
+   "n": 1,
+   "at": "2026-12-23T11:45:30.780Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n703177110": {
+   "n": 1,
+   "at": "2026-12-23T11:46:47.582Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-23T11:36:16.438Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "Sant Boi de Llobregat",
+     "found": 0,
+     "updated": 0,
+     "osm": 145
+    },
+    {
+     "cc": "VE",
+     "city": "San José de Guanipa",
+     "found": 0,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "HN",
+     "city": "Yojoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "AR",
+     "city": "Reconquista",
+     "found": 0,
+     "updated": 0,
+     "osm": 47
+    },
+    {
+     "cc": "MX",
+     "city": "San Miguel de Cozumel",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "ES",
+     "city": "Fuengirola",
+     "found": 1,
+     "updated": 0,
+     "osm": 36
+    },
+    {
+     "cc": "UY",
+     "city": "Rivera",
+     "found": 0,
+     "updated": 0,
+     "osm": 59
+    },
+    {
+     "cc": "DO",
+     "city": "La Caleta",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "VE",
+     "city": "Chivacoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 7
+    },
+    {
+     "cc": "MX",
+     "city": "Los Reyes Acaquilpan",
+     "found": 0,
+     "updated": 0,
+     "osm": 70
+    },
+    {
+     "cc": "ES",
+     "city": "Santiago de Compostela",
+     "found": 0,
+     "updated": 1,
+     "osm": 108
+    },
+    {
+     "cc": "EC",
+     "city": "Babahoyo",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "MX",
+     "city": "Lázaro Cárdenas",
+     "found": 0,
+     "updated": 0,
+     "osm": 61
+    },
+    {
+     "cc": "PE",
+     "city": "Puerto Maldonado",
+     "found": 0,
+     "updated": 0,
+     "osm": 37
+    },
+    {
+     "cc": "CO",
+     "city": "Manaure",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "CL",
+     "city": "Peñaflor",
+     "found": 0,
+     "updated": 0,
+     "osm": 67
+    },
+    {
+     "cc": "EC",
+     "city": "Tulcán",
+     "found": 0,
+     "updated": 0,
+     "osm": 31
+    },
+    {
+     "cc": "DO",
+     "city": "Boca Chica",
+     "found": 0,
+     "updated": 0,
+     "osm": 6
+    },
+    {
+     "cc": "AR",
+     "city": "Concepción del Uruguay",
+     "found": 0,
+     "updated": 0,
+     "osm": 60
+    },
+    {
+     "cc": "CO",
+     "city": "Cajicá",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "AR",
+     "city": "Venado Tuerto",
+     "found": 0,
+     "updated": 0,
+     "osm": 55
+    },
+    {
+     "cc": "CO",
+     "city": "Montelíbano",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "MX|Linares: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|Luján de Cuyo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "AR|San Ramón de la Nueva Orán: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n703177110: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 14.8,
+   "total": 63276
+  },
   {
    "at": "2026-12-23T02:33:04.083Z",
    "cities": [
@@ -12058,69 +12251,6 @@
    ],
    "minutes": 14.5,
    "total": 62926
-  },
-  {
-   "at": "2026-12-07T03:34:23.996Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Heroica Caborca",
-     "found": 1,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "HN",
-     "city": "La Lima",
-     "found": 4,
-     "updated": 0,
-     "osm": 28
-    },
-    {
-     "cc": "PE",
-     "city": "Huamachuco",
-     "found": 0,
-     "updated": 0,
-     "osm": 29
-    },
-    {
-     "cc": "AR",
-     "city": "Centenario",
-     "found": 1,
-     "updated": 0,
-     "osm": 35
-    },
-    {
-     "cc": "CO",
-     "city": "Dagua",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "ES",
-     "city": "Mairena del Aljarafe",
-     "found": 0,
-     "updated": 0,
-     "osm": 60
-    }
-   ],
-   "added": 6,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 3,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "HN|n321606235: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Chiapa de Corzo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "PY|n333676385: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Papantla de Olarte: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Zumpango: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Tierra Blanca: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.5,
-   "total": 62900
   }
  ]
 }
