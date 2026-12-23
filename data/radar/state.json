@@ -7234,30 +7234,30 @@
   "ES|n259219046": "2026-12-22T21:42:22.861Z",
   "CO|n703169290": "2026-11-15T11:13:48.203Z",
   "ES|n1470839505": "2026-11-15T13:15:08.837Z",
-  "MX|Tuxpan": "2026-11-15T13:15:40.598Z",
-  "VE|n345808670": "2026-11-15T13:17:12.693Z",
-  "PA|n247027425": "2026-11-15T13:23:34.349Z",
-  "CL|Colina": "2026-11-15T13:24:05.137Z",
+  "MX|Tuxpan": "2026-12-23T02:33:58.252Z",
+  "VE|n345808670": "2026-12-23T02:34:47.425Z",
+  "PA|n247027425": "2026-12-23T02:35:25.462Z",
+  "CL|Colina": "2026-12-23T02:36:16.519Z",
   "VE|n373789724": "2026-11-15T13:24:34.414Z",
   "MX|Tecomán": "2026-11-15T14:58:38.063Z",
   "CO|n703194925": "2026-11-15T15:06:08.655Z",
-  "PE|Andahuaylas": "2026-11-15T16:57:41.844Z",
-  "PA|n331148078": "2026-11-15T17:06:45.437Z",
-  "CO|n703168370": "2026-11-15T17:13:01.019Z",
-  "AR|General Rodríguez": "2026-11-15T19:05:44.569Z",
-  "VE|n2554544643": "2026-11-15T19:06:23.966Z",
-  "ES|n289031151": "2026-11-15T19:12:37.525Z",
-  "MX|Zitácuaro": "2026-11-15T19:14:39.210Z",
-  "AR|Campana": "2026-11-15T19:16:03.629Z",
-  "MX|Atlixco": "2026-11-15T19:22:07.640Z",
-  "MX|Matehuala": "2026-11-15T20:56:36.728Z",
-  "AR|Luján": "2026-11-15T20:57:09.626Z",
-  "CL|San Antonio": "2026-11-15T20:57:38.174Z",
-  "HN|n13234275683": "2026-11-15T20:58:14.904Z",
+  "PE|Andahuaylas": "2026-12-23T02:41:18.493Z",
+  "PA|n331148078": "2026-12-23T02:41:23.710Z",
+  "CO|n703168370": "2026-12-23T02:41:25.541Z",
+  "AR|General Rodríguez": "2026-12-23T02:41:27.353Z",
+  "VE|n2554544643": "2026-12-23T02:41:29.018Z",
+  "ES|n289031151": "2026-12-23T02:41:30.692Z",
+  "MX|Zitácuaro": "2026-12-23T02:41:32.358Z",
+  "AR|Campana": "2026-12-23T02:41:34.019Z",
+  "MX|Atlixco": "2026-12-23T02:41:49.109Z",
+  "MX|Matehuala": "2026-12-23T02:42:26.845Z",
+  "AR|Luján": "2026-12-23T02:42:28.665Z",
+  "CL|San Antonio": "2026-12-23T02:42:30.484Z",
+  "HN|n13234275683": "2026-12-23T02:42:32.190Z",
   "DO|n871357842": "2026-11-15T21:06:16.523Z",
-  "ES|n308218525": "2026-11-15T21:07:00.567Z",
-  "PY|n6489770653": "2026-11-15T21:07:29.690Z",
-  "CL|Chiguayante": "2026-11-15T22:55:08.213Z",
+  "ES|n308218525": "2026-12-23T02:44:34.404Z",
+  "PY|n6489770653": "2026-12-23T02:45:25.291Z",
+  "CL|Chiguayante": "2026-12-23T02:46:16.006Z",
   "ES|n1470838825": "2026-11-15T22:55:46.977Z",
   "VE|n416824261": "2026-11-15T22:56:38.013Z",
   "HN|n571412882": "2026-11-15T22:57:05.682Z",
@@ -8236,9 +8236,188 @@
    "n": 1,
    "at": "2026-12-22T21:45:52.438Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "VE|n373789724": {
+   "n": 1,
+   "at": "2026-12-23T02:38:27.586Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "MX|Tecomán": {
+   "n": 1,
+   "at": "2026-12-23T02:39:45.237Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "CO|n703194925": {
+   "n": 1,
+   "at": "2026-12-23T02:41:02.925Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "DO|n871357842": {
+   "n": 1,
+   "at": "2026-12-23T02:43:49.655Z",
+   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-23T02:33:04.083Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Tuxpan",
+     "found": 0,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "VE",
+     "city": "Cantaura",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "PA",
+     "city": "Santiago",
+     "found": 0,
+     "updated": 0,
+     "osm": 40
+    },
+    {
+     "cc": "CL",
+     "city": "Colina",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    },
+    {
+     "cc": "PE",
+     "city": "Andahuaylas",
+     "found": 0,
+     "updated": 0,
+     "osm": 69
+    },
+    {
+     "cc": "PA",
+     "city": "Penonomé",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "CO",
+     "city": "Acacías",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    },
+    {
+     "cc": "AR",
+     "city": "General Rodríguez",
+     "found": 0,
+     "updated": 0,
+     "osm": 38
+    },
+    {
+     "cc": "VE",
+     "city": "Rubio",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "ES",
+     "city": "Melilla",
+     "found": 0,
+     "updated": 0,
+     "osm": 33
+    },
+    {
+     "cc": "MX",
+     "city": "Zitácuaro",
+     "found": 0,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "AR",
+     "city": "Campana",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "MX",
+     "city": "Atlixco",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "MX",
+     "city": "Matehuala",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "AR",
+     "city": "Luján",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    },
+    {
+     "cc": "CL",
+     "city": "San Antonio",
+     "found": 0,
+     "updated": 0,
+     "osm": 77
+    },
+    {
+     "cc": "HN",
+     "city": "Choluteca",
+     "found": 0,
+     "updated": 0,
+     "osm": 42
+    },
+    {
+     "cc": "ES",
+     "city": "Valdemoro",
+     "found": 0,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "PY",
+     "city": "Concepción",
+     "found": 0,
+     "updated": 0,
+     "osm": 50
+    },
+    {
+     "cc": "CL",
+     "city": "Chiguayante",
+     "found": 0,
+     "updated": 0,
+     "osm": 35
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "VE|n373789724: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "MX|Tecomán: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "CO|n703194925: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "DO|n871357842: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   ],
+   "minutes": 15,
+   "total": 63275
+  },
   {
    "at": "2026-12-22T21:32:19.836Z",
    "cities": [
@@ -11942,120 +12121,6 @@
    ],
    "minutes": 14.5,
    "total": 62900
-  },
-  {
-   "at": "2026-12-06T21:55:58.150Z",
-   "cities": [
-    {
-     "cc": "SV",
-     "city": "Santa Ana",
-     "found": 25,
-     "updated": 0,
-     "osm": 67
-    },
-    {
-     "cc": "EC",
-     "city": "Ambato",
-     "found": 59,
-     "updated": 1,
-     "osm": 114
-    },
-    {
-     "cc": "AR",
-     "city": "San Fernando del Valle de Catamarca",
-     "found": 21,
-     "updated": 0,
-     "osm": 107
-    },
-    {
-     "cc": "CL",
-     "city": "Osorno",
-     "found": 66,
-     "updated": 1,
-     "osm": 123
-    },
-    {
-     "cc": "MX",
-     "city": "Fresnillo",
-     "found": 2,
-     "updated": 0,
-     "osm": 33
-    },
-    {
-     "cc": "BO",
-     "city": "Montero",
-     "found": 9,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "CR",
-     "city": "Cartago",
-     "found": 7,
-     "updated": 0,
-     "osm": 79
-    },
-    {
-     "cc": "AR",
-     "city": "General Roca",
-     "found": 5,
-     "updated": 0,
-     "osm": 42
-    },
-    {
-     "cc": "MX",
-     "city": "Juchitán",
-     "found": 0,
-     "updated": 0,
-     "osm": 13
-    },
-    {
-     "cc": "CO",
-     "city": "Copacabana",
-     "found": 0,
-     "updated": 0,
-     "osm": 75
-    },
-    {
-     "cc": "AR",
-     "city": "San Pedro de Jujuy",
-     "found": 3,
-     "updated": 0,
-     "osm": 34
-    },
-    {
-     "cc": "CO",
-     "city": "Granada",
-     "found": 3,
-     "updated": 5,
-     "osm": 41
-    },
-    {
-     "cc": "PY",
-     "city": "Presidente Franco",
-     "found": 0,
-     "updated": 0,
-     "osm": 87
-    },
-    {
-     "cc": "ES",
-     "city": "Viladecans",
-     "found": 0,
-     "updated": 0,
-     "osm": 71
-    }
-   ],
-   "added": 200,
-   "enriched": 0,
-   "photos": 5,
-   "contacts": 6,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|Guernica: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 13.9,
-   "total": 62894
   }
  ]
 }
