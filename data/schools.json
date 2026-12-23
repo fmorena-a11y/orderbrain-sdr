@@ -1398606,7 +1398606,8 @@
    "1531268",
    "1721067",
    "1721059"
-  ]
+  ],
+  "imgTry": "2026-12-23"
  },
  {
   "id": "tarapoto-iep-alexander-graham-bell",
@@ -1398658,7 +1398659,8 @@
    "1766435",
    "1766427",
    "1766294"
-  ]
+  ],
+  "imgTry": "2026-12-23"
  },
  {
   "id": "tarapoto-iep-yo-soy-luz-y-amor",
@@ -1400439,7 +1400441,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1585918",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "monsefu-iep-walter-penaloza",
@@ -1400461,7 +1400465,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "0855437",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "monsefu-colegio-norte",
@@ -1400483,7 +1400488,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1158443",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "yurimaguas-iep-arco-iris",
@@ -1409538,7 +1409544,8 @@
   "codes": [
    "1752351",
    "0479303"
-  ]
+  ],
+  "imgTry": "2026-12-23"
  },
  {
   "id": "huancayo-iep-trilenium-internacional",
@@ -1409593,7 +1409600,8 @@
   "codes": [
    "0820100",
    "0877589"
-  ]
+  ],
+  "imgTry": "2026-12-23"
  },
  {
   "id": "cajabamba-iep-internacional-elim",
@@ -1409648,7 +1409656,9 @@
   "codes": [
    "1679885",
    "1642032"
-  ]
+  ],
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "mollendo-iep-san-vicente-de-paul",
@@ -1416379,7 +1416389,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1465533",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "https://www.aful.edu.pe/imagenes/MH_1200x630.png",
+  "webAt": "2026-12-23"
  },
  {
   "id": "juli-iep-alejandro-bullon",
@@ -1416401,7 +1416413,9 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1577238",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "huancayo-montessori-school",
@@ -1416423,7 +1416437,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1349158",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "pampas-iep-los-anos-maravillosos",
@@ -1416445,7 +1416460,8 @@
   "private": "seguro",
   "src": "ESCALE MINEDU",
   "code": "1532647",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "santiago-iep-peruano-americano-kids",
@@ -1457057,7 +1457073,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n12480804665",
-  "found": "2026-11-19"
+  "found": "2026-11-19",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "san-gil-colegio-pedagogico-castillo-encantado",
@@ -1457415,7 +1457432,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n14175990672",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "azul-instituto-superior-de-formacion-docente-157-bernardino-rivadavia",
@@ -1457433,7 +1457452,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n14176020929",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "azul-colegio-san-cayetano",
@@ -1458319,7 +1458340,7 @@
   "addr": "",
   "phone": "+34 918 91 19 17",
   "web": "https://colegiosanpascual.es/",
-  "email": "",
+  "email": "sanpascual@colegiosanpascual.com",
   "levels": [
    "Primaria"
   ],
@@ -1458329,7 +1458350,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w235634997",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "https://colegiosanpascual.es/wp-content/uploads/2024/01/LOGO-MUY-BUENO.png",
+  "webAt": "2026-12-23"
  },
  {
   "id": "aranjuez-centro-privado-de-educacion-infantil-primaria-y-secundaria-loyola",
@@ -1458352,7 +1458375,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w331950008",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "aranjuez-centro-privado-de-educacion-infantil-primaria-y-secundaria-apostol-san",
@@ -1458375,7 +1458399,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w387917830",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "aranjuez-centro-privado-de-educacion-infantil-primaria-y-secundaria-colegio-lit",
@@ -1458398,7 +1458423,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w397698555",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "https://colegiolitterator.com/wp-content/uploads/2023/09/Litterator-SEO.jpg",
+  "webAt": "2026-12-23"
  },
  {
   "id": "aranjuez-centro-privado-de-educacion-infantil-primaria-y-secundaria-sagrada-fam",
@@ -1458421,7 +1458448,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w400516773",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "aranjuez-colegio-de-educacion-infantil-y-primaria-virgen-del-rosario",
@@ -1458989,7 +1459018,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w246831987",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "https://huesca.salesianos.edu/casa/wp-content/uploads/sites/4/2017/04/donboscoes.png",
+  "webAt": "2026-12-23"
  },
  {
   "id": "huesca-colegio-de-educacion-infantil-y-primaria-pirineos-pyrenees",
@@ -1459029,7 +1459060,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w356088612",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "huesca-academia-lyceo",
@@ -1459302,7 +1459334,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w168913503",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "https://static.wixstatic.com/media/48a3b4_07e730708b60403fb3f1e53427366887~mv2.png/v1/fill/w_2500,h_1167,al_c/48a3b4_07e730708b60403fb3f1e53427366887~mv2.png",
+  "webAt": "2026-12-23"
  },
  {
   "id": "elda-colegio-sagrada-familia",
@@ -1459327,7 +1459361,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w171549349",
-  "found": "2026-11-21"
+  "found": "2026-11-21",
+  "img": "https://sagradafamiliaelda.com/wp-content/uploads/2021/10/erasmus-juntos-dos-logos-300x51.jpg",
+  "webAt": "2026-12-23"
  },
  {
   "id": "elda-colegio-padre-manjon",
@@ -1459983,7 +1460019,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "n6680372915",
-  "found": "2026-11-22"
+  "found": "2026-11-22",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "rio-tercero-instituto-provincial-de-educacion-media-394-juan-manso",
@@ -1461706,7 +1461743,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w472406387",
-  "found": "2026-11-23"
+  "found": "2026-11-23",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "arrecife-colegio-de-educacion-infantil-y-primaria-la-destila",
@@ -1461726,7 +1461764,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1103158087",
-  "found": "2026-11-23"
+  "found": "2026-11-23",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "roquetas-de-mar-colegio-de-educacion-infantil-y-primaria-las-marinas",
@@ -1461766,7 +1461806,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n11261781333",
-  "found": "2026-11-23"
+  "found": "2026-11-23",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "roquetas-de-mar-colegio-de-educacion-infantil-y-primaria-las-salinas",
@@ -1463620,7 +1463662,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n7848661281",
-  "found": "2026-11-25"
+  "found": "2026-11-25",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "chichigalpa-instituto-victor-manuel-soto-gutierrez",
@@ -1463777,7 +1463821,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n2315905291",
-  "found": "2026-11-25"
+  "found": "2026-11-25",
+  "img": "",
+  "whatsapp": "+56983298702",
+  "webAt": "2026-12-23"
  },
  {
   "id": "coyhaique-colegio-union-fraterna",
@@ -1464125,7 +1464172,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1233882233",
-  "found": "2026-11-25"
+  "found": "2026-11-25",
+  "img": "https://uaysen.cl/wp-content/uploads/2024/12/cropped-favicon-uaysen.png",
+  "whatsapp": "+56939332051",
+  "webAt": "2026-12-23"
  },
  {
   "id": "coyhaique-colegio-diego-portlaes",
@@ -1464145,7 +1464195,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1432607298",
-  "found": "2026-11-25"
+  "found": "2026-11-25",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "segovia-real-academia-de-historia-y-arte-de-san-quirce",
@@ -1464362,7 +1464414,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w787580578",
-  "found": "2026-11-25"
+  "found": "2026-11-25",
+  "img": "https://www.umaza.edu.ar/archivos/images/",
+  "whatsapp": "+5492615128802",
+  "webAt": "2026-12-23"
  },
  {
   "id": "san-agustin-colegio-jean-de-lafontaine",
@@ -1464480,7 +1464535,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w1080508705",
-  "found": "2026-11-26"
+  "found": "2026-11-26",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "motril-colegio-santo-rosario",
@@ -1464500,7 +1464557,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1230102218",
-  "found": "2026-11-26"
+  "found": "2026-11-26",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "motril-centro-docente-privado-nuestra-senora-del-pilar",
@@ -1464520,7 +1464578,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w1393761080",
-  "found": "2026-11-26"
+  "found": "2026-11-26",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "perico-colegio-secundario-41",
@@ -1464670,7 +1464729,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w276747557",
-  "found": "2026-11-26"
+  "found": "2026-11-26",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "figueres-escolapies-figueres",
@@ -1464693,7 +1464754,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w276747558",
-  "found": "2026-11-26"
+  "found": "2026-11-26",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "machali-colegio-san-jose",
@@ -1466907,7 +1466969,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n10930809830",
-  "found": "2026-11-30"
+  "found": "2026-11-30",
+  "img": "",
+  "whatsapp": "+5493513972573",
+  "webAt": "2026-12-23"
  },
  {
   "id": "garupa-instituto-superior-yaboti",
@@ -1467069,7 +1467134,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w116548024",
-  "found": "2026-11-30"
+  "found": "2026-11-30",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "penco-colegio-el-refugio",
@@ -1467087,7 +1467153,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w116548041",
-  "found": "2026-11-30"
+  "found": "2026-11-30",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "penco-colegio-italia",
@@ -1467124,7 +1467192,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w119522707",
-  "found": "2026-11-30"
+  "found": "2026-11-30",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "penco-colegio-isla-de-pascua",
@@ -1467470,7 +1467539,7 @@
   "addr": "",
   "phone": "+34 944 633 000",
   "web": "https://www.gaztelueta.com/es",
-  "email": "",
+  "email": "secretaria@gaztelueta.com",
   "levels": [],
   "opp": [
    "Confesional (puede ser parte de una red)",
@@ -1467479,7 +1467548,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w59337511",
-  "found": "2026-12-01"
+  "found": "2026-12-01",
+  "img": "https://www.gaztelueta.com/wp-content/uploads/2025/06/2526-5-1024x724.jpg",
+  "webAt": "2026-12-23"
  },
  {
   "id": "santurce-colegio-de-educacion-infantil-y-primaria-itsasoko-ama-haur-eta-lehen-h",
@@ -1467557,7 +1467628,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w129994764",
-  "found": "2026-12-01"
+  "found": "2026-12-01",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "santurce-colegio-san-bartolome",
@@ -1467682,7 +1467754,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w187057961",
-  "found": "2026-12-01"
+  "found": "2026-12-01",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "santurce-american-school-of-bilbao",
@@ -1468630,7 +1468703,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w779377911",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "puertollano-colegio-de-educacion-infantil-y-primaria-vicente-aleixandre",
@@ -1469061,7 +1469136,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "r4462337",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "https://www.stmary.edu.ar/images/favicons/mstile-150x150.png",
+  "webAt": "2026-12-23"
  },
  {
   "id": "siquirres-atlantic-college",
@@ -1469252,7 +1469329,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w262431861",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "https://michaelham.org.ar/wp-content/uploads/2024/02/cropped-Escudo-MH-Azul.png",
+  "webAt": "2026-12-23"
  },
  {
   "id": "el-talar-sworn-junior-college",
@@ -1469270,7 +1469349,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w264378087",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "",
+  "whatsapp": "+5491128639966",
+  "webAt": "2026-12-23"
  },
  {
   "id": "lota-liceo-comercial-presidente-frei-montalva",
@@ -1469300,7 +1469382,7 @@
   "addr": "Thompson Matthews 511, Lota Alto",
   "phone": "+56 44 307 8003",
   "web": "https://liceosantadoris.cl/",
-  "email": "",
+  "email": "contacto@liceosantadoris.cl",
   "levels": [],
   "opp": [
    "Confesional (puede ser parte de una red)"
@@ -1469308,7 +1469390,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w621218404",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "lota-colegio-adventista-de-lota",
@@ -1469328,7 +1469412,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w621218408",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "https://cal.educacionadventista.com/assets/images/fachada-padrao.jpg",
+  "webAt": "2026-12-23"
  },
  {
   "id": "lota-thompson-school-matthews",
@@ -1469384,7 +1469470,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1182777183",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "lota-colegio-nino-jesus",
@@ -1469402,7 +1469490,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1361819771",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "lota-colegio-padre-manuel-d-alzon",
@@ -1469420,7 +1469510,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1472131120",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "andes-universidad-de-antioquia-seccional-suroeste",
@@ -1469442,7 +1469534,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "r20137577",
-  "found": "2026-12-04"
+  "found": "2026-12-04",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "paso-de-los-libres-instituto-nino-jesus",
@@ -1469667,7 +1469760,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n11697425315",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "whatsapp": "+994619831",
+  "webAt": "2026-12-23"
  },
  {
   "id": "chulucanas-colegio-agropecuario-33-amauta",
@@ -1469761,7 +1469857,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n5078009194",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "puerto-iguazu-colegio-angloamericano-argentino",
@@ -1469849,7 +1469947,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n5509637023",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "puerto-iguazu-instituto-mariano-w-pachecoy",
@@ -1469871,7 +1469971,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n5509637024",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "imgTry": "2026-12-23"
  },
  {
   "id": "puerto-iguazu-instituto-esperanza",
@@ -1469914,7 +1470015,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n6879906596",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-23"
  },
  {
   "id": "puerto-iguazu-instrituto-primario-901-nuestra-senora-del-carmen-parroquial",

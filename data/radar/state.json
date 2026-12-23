@@ -7284,27 +7284,27 @@
   "CO|n13283974021": "2026-12-23T11:47:47.188Z",
   "AR|Venado Tuerto": "2026-12-23T11:48:34.814Z",
   "CO|n703169253": "2026-12-23T11:49:25.134Z",
-  "DO|n250651597": "2026-11-16T03:23:06.028Z",
-  "UY|Paysandú": "2026-11-16T03:23:35.305Z",
-  "PE|Paita": "2026-11-16T03:24:09.073Z",
-  "AR|Pilar": "2026-11-16T03:24:50.325Z",
-  "PY|n2211962256": "2026-11-16T03:25:30.865Z",
-  "MX|Tecate": "2026-11-16T03:26:13.939Z",
-  "PE|Huaral": "2026-11-16T03:26:56.321Z",
+  "DO|n250651597": "2026-12-23T19:05:44.032Z",
+  "UY|Paysandú": "2026-12-23T19:05:45.795Z",
+  "PE|Paita": "2026-12-23T19:05:47.512Z",
+  "AR|Pilar": "2026-12-23T19:05:49.234Z",
+  "PY|n2211962256": "2026-12-23T19:05:50.916Z",
+  "MX|Tecate": "2026-12-23T19:05:52.730Z",
+  "PE|Huaral": "2026-12-23T19:05:54.448Z",
   "PE|Jaén": "2026-11-16T03:27:44.492Z",
-  "MX|Cárdenas": "2026-11-16T03:35:14.698Z",
-  "AR|Villa María": "2026-11-16T05:44:24.856Z",
-  "AR|Glew": "2026-11-16T05:45:04.560Z",
-  "AR|Tartagal": "2026-11-16T06:01:24.280Z",
-  "MX|Altamira": "2026-11-16T11:40:19.804Z",
-  "MX|San Francisco del Rincón": "2026-11-16T11:46:38.365Z",
-  "PY|n648476706": "2026-11-16T11:48:34.586Z",
+  "MX|Cárdenas": "2026-12-23T19:08:17.314Z",
+  "AR|Villa María": "2026-12-23T19:08:19.041Z",
+  "AR|Glew": "2026-12-23T19:08:20.755Z",
+  "AR|Tartagal": "2026-12-23T19:08:22.364Z",
+  "MX|Altamira": "2026-12-23T19:08:23.976Z",
+  "MX|San Francisco del Rincón": "2026-12-23T19:08:25.597Z",
+  "PY|n648476706": "2026-12-23T19:08:27.287Z",
   "AR|Ushuaia": "2026-11-16T11:55:59.793Z",
-  "MX|Ciudad Mante": "2026-11-16T17:31:02.759Z",
-  "DO|n250651124": "2026-11-16T17:38:52.183Z",
-  "DO|n2614072580": "2026-11-16T17:39:39.282Z",
-  "ES|n496524427": "2026-11-16T17:47:23.845Z",
-  "CO|n703169565": "2026-11-16T18:33:40.067Z",
+  "MX|Ciudad Mante": "2026-12-23T19:12:58.875Z",
+  "DO|n250651124": "2026-12-23T19:13:47.904Z",
+  "DO|n2614072580": "2026-12-23T19:15:43.959Z",
+  "ES|n496524427": "2026-12-23T19:17:25.657Z",
+  "CO|n703169565": "2026-12-23T19:18:32.460Z",
   "NI|n291471414": "2026-11-16T18:34:15.713Z",
   "BO|n413185906": "2026-11-16T18:35:42.439Z",
   "ES|n1081751552": "2026-11-16T18:50:31.897Z",
@@ -8276,9 +8276,175 @@
    "n": 1,
    "at": "2026-12-23T11:46:47.582Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+  },
+  "PE|Jaén": {
+   "n": 1,
+   "at": "2026-12-23T19:08:15.489Z",
+   "error": "Overpass 504"
+  },
+  "AR|Ushuaia": {
+   "n": 1,
+   "at": "2026-12-23T19:11:27.673Z",
+   "error": "Overpass 504"
+  },
+  "NI|n291471414": {
+   "n": 1,
+   "at": "2026-12-23T19:21:02.114Z",
+   "error": "Overpass 504"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-23T19:05:43.421Z",
+   "cities": [
+    {
+     "cc": "DO",
+     "city": "Bonao",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "UY",
+     "city": "Paysandú",
+     "found": 0,
+     "updated": 0,
+     "osm": 47
+    },
+    {
+     "cc": "PE",
+     "city": "Paita",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "AR",
+     "city": "Pilar",
+     "found": 0,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "PY",
+     "city": "Itá",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "MX",
+     "city": "Tecate",
+     "found": 0,
+     "updated": 0,
+     "osm": 94
+    },
+    {
+     "cc": "PE",
+     "city": "Huaral",
+     "found": 0,
+     "updated": 0,
+     "osm": 81
+    },
+    {
+     "cc": "MX",
+     "city": "Cárdenas",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "AR",
+     "city": "Villa María",
+     "found": 0,
+     "updated": 0,
+     "osm": 72
+    },
+    {
+     "cc": "AR",
+     "city": "Glew",
+     "found": 0,
+     "updated": 0,
+     "osm": 59
+    },
+    {
+     "cc": "AR",
+     "city": "Tartagal",
+     "found": 0,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "MX",
+     "city": "Altamira",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "MX",
+     "city": "San Francisco del Rincón",
+     "found": 0,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "PY",
+     "city": "Hernandarias",
+     "found": 0,
+     "updated": 0,
+     "osm": 61
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad Mante",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "DO",
+     "city": "Nagua",
+     "found": 0,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "DO",
+     "city": "Bávaro",
+     "found": 0,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "ES",
+     "city": "Talavera de la Reina",
+     "found": 0,
+     "updated": 0,
+     "osm": 46
+    },
+    {
+     "cc": "CO",
+     "city": "El Carmen de Bolívar",
+     "found": 0,
+     "updated": 0,
+     "osm": 34
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 12,
+   "contacts": 9,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "PE|Jaén: Overpass 504",
+    "AR|Ushuaia: Overpass 504",
+    "NI|n291471414: Overpass 504"
+   ],
+   "minutes": 17.3,
+   "total": 63276
+  },
   {
    "at": "2026-12-23T11:36:16.438Z",
    "cities": [
@@ -12200,57 +12366,6 @@
    ],
    "minutes": 15.5,
    "total": 62966
-  },
-  {
-   "at": "2026-12-07T15:37:53.199Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Pradera",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "BO",
-     "city": "Cobija",
-     "found": 24,
-     "updated": 0,
-     "osm": 27
-    },
-    {
-     "cc": "CO",
-     "city": "Zarzal",
-     "found": 2,
-     "updated": 0,
-     "osm": 6
-    },
-    {
-     "cc": "AR",
-     "city": "San Antonio de Padua",
-     "found": 0,
-     "updated": 0,
-     "osm": 216
-    }
-   ],
-   "added": 26,
-   "enriched": 0,
-   "photos": 3,
-   "contacts": 4,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Jerez: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "ES|n3553769308: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "UY|Artigas: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "PR|n3277859961: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Camargo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "SV|n2512895232: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Pánuco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "AR|Zapala: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.5,
-   "total": 62926
   }
  ]
 }
