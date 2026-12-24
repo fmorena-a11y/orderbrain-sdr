@@ -7325,21 +7325,21 @@
   "ES|n240423012": "2026-12-24T09:08:18.885Z",
   "AR|Santo Tomé": "2026-12-24T09:08:58.786Z",
   "AR|Villa Ciudad Jardín El Libertador": "2026-11-17T03:07:15.005Z",
-  "VE|n2302015395": "2026-11-17T03:07:47.633Z",
-  "ES|n154892855": "2026-11-17T03:08:29.950Z",
-  "ES|n3248338760": "2026-11-17T03:09:09.982Z",
-  "PE|Pisco": "2026-11-17T03:15:23.064Z",
-  "CL|Linares": "2026-11-17T03:16:08.706Z",
-  "AR|Boulogne Sur Mer": "2026-11-17T03:18:33.715Z",
-  "ES|n31335145": "2026-11-17T05:23:10.445Z",
-  "PY|n313912581": "2026-11-17T05:23:38.199Z",
-  "CL|Quillota": "2026-11-17T05:24:15.014Z",
-  "SV|n461959353": "2026-11-17T05:24:55.476Z",
+  "VE|n2302015395": "2026-12-24T17:19:43.989Z",
+  "ES|n154892855": "2026-12-24T17:19:45.704Z",
+  "ES|n3248338760": "2026-12-24T17:19:47.432Z",
+  "PE|Pisco": "2026-12-24T17:19:49.146Z",
+  "CL|Linares": "2026-12-24T17:19:50.869Z",
+  "AR|Boulogne Sur Mer": "2026-12-24T17:19:52.725Z",
+  "ES|n31335145": "2026-12-24T17:19:54.349Z",
+  "PY|n313912581": "2026-12-24T17:20:28.305Z",
+  "CL|Quillota": "2026-12-24T17:20:30.026Z",
+  "SV|n461959353": "2026-12-24T17:20:31.656Z",
   "CO|n703168998": "2026-11-17T05:25:31.412Z",
-  "MX|Valle de Santiago": "2026-11-17T05:26:09.784Z",
+  "MX|Valle de Santiago": "2026-12-24T17:24:07.267Z",
   "VE|n5372786651": "2026-11-17T05:26:47.327Z",
   "MX|San Miguel de Allende": "2026-11-17T05:27:28.823Z",
-  "CO|n703168192": "2026-11-17T05:28:01.224Z",
+  "CO|n703168192": "2026-12-24T17:29:36.051Z",
   "PE|Abancay": "2026-11-17T05:28:38.308Z",
   "BO|n5059605309": "2026-11-17T05:29:25.332Z",
   "CL|Melipilla": "2026-11-17T05:29:52.443Z",
@@ -8331,9 +8331,138 @@
    "n": 1,
    "at": "2026-12-24T09:12:28.476Z",
    "error": "Overpass 504"
+  },
+  "CO|n703168998": {
+   "n": 1,
+   "at": "2026-12-24T17:22:52.358Z",
+   "error": "Overpass 504"
+  },
+  "VE|n5372786651": {
+   "n": 1,
+   "at": "2026-12-24T17:25:55.700Z",
+   "error": "Overpass 504"
+  },
+  "MX|San Miguel de Allende": {
+   "n": 1,
+   "at": "2026-12-24T17:28:58.776Z",
+   "error": "Overpass 504"
+  },
+  "PE|Abancay": {
+   "n": 1,
+   "at": "2026-12-24T17:32:38.370Z",
+   "error": "Overpass 504"
+  },
+  "BO|n5059605309": {
+   "n": 1,
+   "at": "2026-12-24T17:34:27.316Z",
+   "error": "Overpass 504"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-24T17:19:43.075Z",
+   "cities": [
+    {
+     "cc": "VE",
+     "city": "Guanta",
+     "found": 0,
+     "updated": 0,
+     "osm": 50
+    },
+    {
+     "cc": "ES",
+     "city": "Ciudad Real",
+     "found": 0,
+     "updated": 0,
+     "osm": 53
+    },
+    {
+     "cc": "ES",
+     "city": "Rubí",
+     "found": 0,
+     "updated": 0,
+     "osm": 56
+    },
+    {
+     "cc": "PE",
+     "city": "Pisco",
+     "found": 0,
+     "updated": 0,
+     "osm": 66
+    },
+    {
+     "cc": "CL",
+     "city": "Linares",
+     "found": 0,
+     "updated": 0,
+     "osm": 65
+    },
+    {
+     "cc": "AR",
+     "city": "Boulogne Sur Mer",
+     "found": 0,
+     "updated": 0,
+     "osm": 173
+    },
+    {
+     "cc": "ES",
+     "city": "Torrevieja",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "PY",
+     "city": "Villarrica",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    },
+    {
+     "cc": "CL",
+     "city": "Quillota",
+     "found": 0,
+     "updated": 0,
+     "osm": 64
+    },
+    {
+     "cc": "SV",
+     "city": "Usulután",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "MX",
+     "city": "Valle de Santiago",
+     "found": 0,
+     "updated": 0,
+     "osm": 7
+    },
+    {
+     "cc": "CO",
+     "city": "Garzón",
+     "found": 0,
+     "updated": 0,
+     "osm": 25
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CO|n703168998: Overpass 504",
+    "VE|n5372786651: Overpass 504",
+    "MX|San Miguel de Allende: Overpass 504",
+    "PE|Abancay: Overpass 504",
+    "BO|n5059605309: Overpass 504"
+   ],
+   "minutes": 14.8,
+   "total": 63276
+  },
   {
    "at": "2026-12-24T08:58:08.874Z",
    "cities": [
@@ -12382,19 +12511,6 @@
    ],
    "minutes": 7,
    "total": 62989
-  },
-  {
-   "at": "2026-12-09T04:51:59.017Z",
-   "cities": [],
-   "added": 0,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 1.4,
-   "total": 62981
   }
  ]
 }
