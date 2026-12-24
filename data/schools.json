@@ -293689,7 +293689,7 @@
   "src": "osm",
   "osm": "w352006811",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "murcia-colegio-de-educacion-infantil-y-primaria-luis-costa",
@@ -297512,7 +297512,7 @@
   "src": "osm",
   "osm": "w1123138618",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "monteria-colegio-cecilia-de-llleras-primaria",
@@ -298924,7 +298924,7 @@
   "src": "osm",
   "osm": "w547141859",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "monteria-gimnasio-el-recreo",
@@ -300329,7 +300329,7 @@
   "src": "osm",
   "osm": "w761516913",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "30PBH0025V",
   "padron": "SEP CCT",
   "codes": [
@@ -300357,7 +300357,7 @@
   "src": "osm",
   "osm": "w761516914",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "xalapa-enriquez-colegio-comenius",
@@ -301144,7 +301144,7 @@
   "src": "osm",
   "osm": "w530703426",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "puerto-ordaz-u-e-colegio-monte-carmelo",
@@ -301209,7 +301209,7 @@
   "src": "osm",
   "osm": "w530820019",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "puerto-ordaz-u-e-colegio-violeta-parra",
@@ -309057,7 +309057,9 @@
   "src": "osm",
   "osm": "n10312997042",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "resistencia-instituto-superior-dardo-rocha",
@@ -309121,7 +309123,9 @@
   "src": "osm",
   "osm": "n10315955573",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "resistencia-unidad-educativa-de-gestion-privada-132-instituto-superior-de-diseno",
@@ -309266,7 +309270,7 @@
   "src": "osm",
   "osm": "n10554845016",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "resistencia-instituto-superior-de-neuropsicologia",
@@ -311733,7 +311737,7 @@
   "src": "osm",
   "osm": "n8060585129",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "buenaventura-colegio-naval-jose-prudencio-padilla",
@@ -312015,7 +312019,7 @@
   "src": "osm",
   "osm": "w338901371",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "neiva-colegio-cooperativo-utrahuilca",
@@ -314034,7 +314038,7 @@
   "src": "osm",
   "osm": "w41733143",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "bilbao-centro-privado-de-ensenanza-infantil-primaria-y-secundaria-san-vicente",
@@ -314331,7 +314335,9 @@
   "src": "osm",
   "osm": "w174482524",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "bilbao-colegio-el-carmen-indautxu",
@@ -316002,7 +316008,7 @@
   "src": "osm",
   "osm": "w145478722",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-colegio-ingles-san-jose",
@@ -316045,7 +316051,7 @@
   "src": "osm",
   "osm": "w145482270",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-the-antofagasta-baptist-college",
@@ -316199,7 +316205,7 @@
   "src": "osm",
   "osm": "w186985268",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-eagle-school",
@@ -316278,7 +316284,7 @@
   "src": "osm",
   "osm": "w192544104",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-colegio-universitario-antonio-rendic",
@@ -316340,7 +316346,7 @@
   "src": "osm",
   "osm": "w199258417",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-instituto-profesional-aiep",
@@ -316384,7 +316390,7 @@
   "src": "osm",
   "osm": "w298410216",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-universidad-del-alba-campus-ossa",
@@ -316429,7 +316435,7 @@
   "src": "osm",
   "osm": "w305207847",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-instituto-santa-maria-antofagasta",
@@ -316491,7 +316497,7 @@
   "src": "osm",
   "osm": "w305808992",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-colegio-misionero-jose-lancaster",
@@ -316624,7 +316630,7 @@
   "src": "osm",
   "osm": "w1086337393",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "antofagasta-universidad-de-catolica-del-norte",
@@ -316689,7 +316695,7 @@
   "src": "osm",
   "osm": "w61358956",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "san-jose-universidad-latinoamericana-de-ciencia-y-tecnologia-ulacit",
@@ -316713,7 +316719,7 @@
   "src": "osm",
   "osm": "w64765759",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "san-jose-lincoln-school",
@@ -316839,7 +316845,7 @@
   "src": "osm",
   "osm": "w321523735",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "san-jose-colegio-bilingue-la-sabana",
@@ -317205,7 +317211,7 @@
   "src": "osm",
   "osm": "w1164194413",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "san-jose-hometwo-montessori",
@@ -317380,7 +317386,7 @@
   "src": "osm",
   "osm": "n3129672602",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "cuernavaca-colegio-williams",
@@ -317421,7 +317427,7 @@
   "src": "osm",
   "osm": "n8978824152",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "17PES0287O",
   "padron": "SEP CCT",
   "codes": [
@@ -318599,7 +318605,7 @@
   "src": "osm",
   "osm": "n10047620259",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "vina-del-mar-colegio-espanol",
@@ -320059,7 +320065,9 @@
   "src": "osm",
   "osm": "w313491847",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "vina-del-mar-universidad-adolfo-ibanez-campus-vina-del-mar",
@@ -321044,7 +321052,7 @@
   "src": "osm",
   "osm": "w675898110",
   "found": "2026-11-10",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "vina-del-mar-colegio-roberto-bravo",
@@ -322544,7 +322552,7 @@
   "src": "osm",
   "osm": "w91877805",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "palma-colegio-de-san-cayetano",
@@ -325327,7 +325335,7 @@
   "src": "osm",
   "osm": "n5902350185",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "popayan-colegio",
@@ -328625,7 +328633,7 @@
   "src": "osm",
   "osm": "w107867325",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "popayan-laboratorio-y-oficinas-de-la-universidad-del-cauca",
@@ -331723,7 +331731,7 @@
   "src": "osm",
   "osm": "w834350122",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "las-palmas-de-gran-canaria-colegio-de-educacion-infantil-y-primaria-valencia",
@@ -332752,7 +332760,7 @@
   "src": "osm",
   "osm": "w626261719",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "25PST0001V",
   "padron": "SEP CCT",
   "codes": [
@@ -333637,7 +333645,7 @@
   "src": "osm",
   "osm": "w1416995124",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "pachuca-colegio-real-de-minas-2",
@@ -333930,7 +333938,7 @@
   "src": "osm",
   "osm": "n5176145442",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "valladolid-universidad-isabel-i",
@@ -337343,7 +337351,7 @@
   "src": "osm",
   "osm": "w1085883775",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "cordoba-colegio-cordoba",
@@ -337633,7 +337641,9 @@
   "src": "osm",
   "osm": "n10897819254",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "neuquen-instituto-isiv",
@@ -337654,7 +337664,7 @@
   "src": "osm",
   "osm": "n10897819255",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "neuquen-instituto-terciario-de-la-patagonia",
@@ -337792,7 +337802,7 @@
   "src": "osm",
   "osm": "n13699108049",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "neuquen-instituto-jean-piaget",
@@ -337816,7 +337826,7 @@
   "src": "osm",
   "osm": "w176493973",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "neuquen-colegio-confluencia",
@@ -338138,7 +338148,7 @@
   "src": "osm",
   "osm": "w1061509564",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "neuquen-colegio-santa-teresa-de-jesus",
@@ -338689,7 +338699,7 @@
   "src": "osm",
   "osm": "w1210046774",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "neuquen-escuela-argentina-de-estudios-superiores",
@@ -342455,7 +342465,7 @@
   "src": "osm",
   "osm": "w441537970",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "ica-colegio-maria-faustina-kowalska",
@@ -346388,7 +346398,7 @@
   "src": "osm",
   "osm": "n13821345020",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "posadas-instituto-superior-bora-brasil-misiones",
@@ -347702,7 +347712,7 @@
   "src": "osm",
   "osm": "w404175495",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "santo-domingo-de-los-tsachilas-unidad-educativa-fernando-horacio-chavez-reyes",
@@ -349369,7 +349379,7 @@
   "src": "osm",
   "osm": "n3641698495",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "20PES0131A",
   "padron": "SEP CCT"
  },
@@ -349739,7 +349749,7 @@
   "src": "osm",
   "osm": "n12417942380",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "20PES0112M",
   "padron": "SEP CCT",
   "codes": [
@@ -350291,7 +350301,7 @@
   "src": "osm",
   "osm": "n12439030454",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "oaxaca-de-juarez-colegio-leonardo-fibonacci",
@@ -350372,7 +350382,7 @@
   "src": "osm",
   "osm": "n12441735343",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "oaxaca-de-juarez-instituto-tecnologico-y-de-estudios-de-monterrey-campus-oaxaca",
@@ -350646,7 +350656,7 @@
   "src": "osm",
   "osm": "n12445983107",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "20PBH3009R",
   "padron": "SEP CCT",
   "codes": [
@@ -350717,7 +350727,7 @@
   "src": "osm",
   "osm": "n12446100075",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "oaxaca-de-juarez-colegio-mundo-edukrte-primaria",
@@ -350909,7 +350919,7 @@
   "src": "osm",
   "osm": "n12451340672",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "20PES0166Q",
   "padron": "SEP CCT",
   "codes": [
@@ -350979,7 +350989,7 @@
   "src": "osm",
   "osm": "n12452402970",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10",
+  "imgTry": "2026-12-24",
   "code": "20PES0016J",
   "padron": "SEP CCT",
   "codes": [
@@ -351484,7 +351494,7 @@
   "src": "osm",
   "osm": "n12462448469",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "oaxaca-de-juarez-escuela-preparatoria-general-lazaro-cardenas-del-rio",
@@ -351958,7 +351968,7 @@
   "src": "osm",
   "osm": "n12465998289",
   "found": "2026-11-11",
-  "imgTry": "2026-12-10"
+  "imgTry": "2026-12-24"
  },
  {
   "id": "oaxaca-de-juarez-colegio-mundo-feliz",
@@ -1470684,7 +1470694,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w586089592",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "tome-liceo-vicente-alberto-palacios-valdes",

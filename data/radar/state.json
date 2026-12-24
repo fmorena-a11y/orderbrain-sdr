@@ -7306,11 +7306,11 @@
   "ES|n496524427": "2026-12-23T19:17:25.657Z",
   "CO|n703169565": "2026-12-23T19:18:32.460Z",
   "NI|n291471414": "2026-11-16T18:34:15.713Z",
-  "BO|n413185906": "2026-11-16T18:35:42.439Z",
+  "BO|n413185906": "2026-12-24T00:30:07.322Z",
   "ES|n1081751552": "2026-11-16T18:50:31.897Z",
   "ES|n1470838508": "2026-11-16T19:18:40.297Z",
-  "NI|n306243099": "2026-11-16T21:12:03.389Z",
-  "CO|n703168608": "2026-11-16T21:16:42.687Z",
+  "NI|n306243099": "2026-12-24T00:34:42.886Z",
+  "CO|n703168608": "2026-12-24T00:34:57.921Z",
   "VE|n4433004302": "2026-11-16T21:18:00.739Z",
   "AR|Goya": "2026-11-16T23:02:50.744Z",
   "MX|Amozoc de Mota": "2026-11-16T23:03:30.330Z",
@@ -8291,9 +8291,81 @@
    "n": 1,
    "at": "2026-12-23T19:21:02.114Z",
    "error": "Overpass 504"
+  },
+  "ES|n1081751552": {
+   "n": 1,
+   "at": "2026-12-24T00:32:35.732Z",
+   "error": "fetch failed"
+  },
+  "ES|n1470838508": {
+   "n": 1,
+   "at": "2026-12-24T00:34:07.127Z",
+   "error": "fetch failed"
+  },
+  "VE|n4433004302": {
+   "n": 1,
+   "at": "2026-12-24T00:36:28.923Z",
+   "error": "fetch failed"
+  },
+  "AR|Goya": {
+   "n": 1,
+   "at": "2026-12-24T00:39:40.303Z",
+   "error": "fetch failed"
+  },
+  "MX|Amozoc de Mota": {
+   "n": 1,
+   "at": "2026-12-24T00:41:11.674Z",
+   "error": "fetch failed"
+  },
+  "MX|Salina Cruz": {
+   "n": 1,
+   "at": "2026-12-24T00:44:25.659Z",
+   "error": "fetch failed"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-24T00:29:01.867Z",
+   "cities": [
+    {
+     "cc": "BO",
+     "city": "Riberalta",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "NI",
+     "city": "Bilwi",
+     "found": 0,
+     "updated": 0,
+     "osm": 26
+    },
+    {
+     "cc": "CO",
+     "city": "Madrid",
+     "found": 0,
+     "updated": 0,
+     "osm": 23
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n1081751552: fetch failed",
+    "ES|n1470838508: fetch failed",
+    "VE|n4433004302: fetch failed",
+    "AR|Goya: fetch failed",
+    "MX|Amozoc de Mota: fetch failed",
+    "MX|Salina Cruz: fetch failed"
+   ],
+   "minutes": 17,
+   "total": 63276
+  },
   {
    "at": "2026-12-23T19:05:43.421Z",
    "cities": [
@@ -12291,81 +12363,6 @@
    ],
    "minutes": 5.9,
    "total": 62981
-  },
-  {
-   "at": "2026-12-08T05:07:41.096Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Pénjamo",
-     "found": 0,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "AR",
-     "city": "Formosa",
-     "found": 21,
-     "updated": 0,
-     "osm": 146
-    },
-    {
-     "cc": "DO",
-     "city": "San Cristóbal",
-     "found": 7,
-     "updated": 0,
-     "osm": 57
-    },
-    {
-     "cc": "MX",
-     "city": "Chiapa de Corzo",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "PY",
-     "city": "Horqueta",
-     "found": 0,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "MX",
-     "city": "Papantla de Olarte",
-     "found": 5,
-     "updated": 1,
-     "osm": 85
-    },
-    {
-     "cc": "MX",
-     "city": "Zumpango",
-     "found": 4,
-     "updated": 0,
-     "osm": 22
-    },
-    {
-     "cc": "MX",
-     "city": "Jerez",
-     "found": 3,
-     "updated": 0,
-     "osm": 12
-    }
-   ],
-   "added": 40,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|Guernica: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "HN|n321606235: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Tierra Blanca: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "ES|n3553769308: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 15.5,
-   "total": 62966
   }
  ]
 }
