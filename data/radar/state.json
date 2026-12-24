@@ -7315,15 +7315,15 @@
   "AR|Goya": "2026-11-16T23:02:50.744Z",
   "MX|Amozoc de Mota": "2026-11-16T23:03:30.330Z",
   "MX|Salina Cruz": "2026-11-16T23:10:00.048Z",
-  "CO|n263295783": "2026-11-16T23:16:33.834Z",
-  "VE|n377690696": "2026-11-17T01:34:37.067Z",
-  "CL|Ovalle": "2026-11-17T01:35:12.292Z",
-  "PY|n313911833": "2026-11-17T01:35:52.601Z",
-  "MX|Cadereyta Jiménez": "2026-11-17T01:36:49.095Z",
-  "MX|Texmelucan": "2026-11-17T01:38:28.175Z",
+  "CO|n263295783": "2026-12-24T08:58:52.672Z",
+  "VE|n377690696": "2026-12-24T08:59:46.741Z",
+  "CL|Ovalle": "2026-12-24T09:00:27.622Z",
+  "PY|n313911833": "2026-12-24T09:01:13.662Z",
+  "MX|Cadereyta Jiménez": "2026-12-24T09:01:54.897Z",
+  "MX|Texmelucan": "2026-12-24T09:03:48.683Z",
   "ES|n1470838099": "2026-11-17T01:44:13.781Z",
-  "ES|n240423012": "2026-11-17T01:52:00.963Z",
-  "AR|Santo Tomé": "2026-11-17T03:06:38.134Z",
+  "ES|n240423012": "2026-12-24T09:08:18.885Z",
+  "AR|Santo Tomé": "2026-12-24T09:08:58.786Z",
   "AR|Villa Ciudad Jardín El Libertador": "2026-11-17T03:07:15.005Z",
   "VE|n2302015395": "2026-11-17T03:07:47.633Z",
   "ES|n154892855": "2026-11-17T03:08:29.950Z",
@@ -8321,9 +8321,92 @@
    "n": 1,
    "at": "2026-12-24T00:44:25.659Z",
    "error": "fetch failed"
+  },
+  "ES|n1470838099": {
+   "n": 1,
+   "at": "2026-12-24T09:06:35.444Z",
+   "error": "Overpass 504"
+  },
+  "AR|Villa Ciudad Jardín El Libertador": {
+   "n": 1,
+   "at": "2026-12-24T09:12:28.476Z",
+   "error": "Overpass 504"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-24T08:58:08.874Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "La Dorada",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "VE",
+     "city": "Santa Rita",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "CL",
+     "city": "Ovalle",
+     "found": 0,
+     "updated": 0,
+     "osm": 51
+    },
+    {
+     "cc": "PY",
+     "city": "Areguá",
+     "found": 0,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "MX",
+     "city": "Cadereyta Jiménez",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "MX",
+     "city": "Texmelucan",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "ES",
+     "city": "Palencia",
+     "found": 0,
+     "updated": 0,
+     "osm": 55
+    },
+    {
+     "cc": "AR",
+     "city": "Santo Tomé",
+     "found": 0,
+     "updated": 0,
+     "osm": 61
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 5,
+   "contacts": 5,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n1470838099: Overpass 504",
+    "AR|Villa Ciudad Jardín El Libertador: Overpass 504"
+   ],
+   "minutes": 15.4,
+   "total": 63276
+  },
   {
    "at": "2026-12-24T00:29:01.867Z",
    "cities": [
@@ -12311,57 +12394,6 @@
    "studies": 0,
    "errors": [],
    "minutes": 1.4,
-   "total": 62981
-  },
-  {
-   "at": "2026-12-08T18:42:35.384Z",
-   "cities": [
-    {
-     "cc": "UY",
-     "city": "Artigas",
-     "found": 3,
-     "updated": 0,
-     "osm": 32
-    },
-    {
-     "cc": "PR",
-     "city": "Trujillo Alto",
-     "found": 9,
-     "updated": 1,
-     "osm": 52
-    },
-    {
-     "cc": "MX",
-     "city": "Camargo",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "SV",
-     "city": "Sensuntepeque",
-     "found": 2,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "MX",
-     "city": "Pánuco",
-     "found": 1,
-     "updated": 0,
-     "osm": 16
-    }
-   ],
-   "added": 15,
-   "enriched": 0,
-   "photos": 4,
-   "contacts": 2,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|Zapala: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 5.9,
    "total": 62981
   }
  ]

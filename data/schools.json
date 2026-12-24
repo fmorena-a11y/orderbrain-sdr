@@ -1470713,7 +1470713,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w586089596",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "tome-colegio-guillermo-velasco-barros",
@@ -1470768,7 +1470770,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w626985464",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "alerce-colegio-particular-antares-de-alerce",
@@ -1470824,7 +1470828,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w314564489",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "alerce-colegio-los-alerces",
@@ -1471192,7 +1471198,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1063389910",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "el-puerto-de-santa-maria-colegio-guadalete",
@@ -1471370,7 +1471378,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w491476892",
-  "found": "2026-12-05"
+  "found": "2026-12-05",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "tristan-suarez-colegio-latinoamericano-runachay",
@@ -1472284,7 +1472293,7 @@
   "addr": "Calle las Casas",
   "phone": "+34 975 22 37 22",
   "web": "http://ceipfuentedelrey.centros.educa.jcyl.es/sitio/",
-  "email": "",
+  "email": "42003414@educa.jcyl.es",
   "levels": [
    "Primaria"
   ],
@@ -1472292,7 +1472301,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1329517168",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "rio-blanco-instituto-tecnologico-superior-de-zongolica-sede-nogales",
@@ -1472719,7 +1472730,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w909486063",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "",
+  "whatsapp": "+59892342583",
+  "webAt": "2026-12-24"
  },
  {
   "id": "villeta-colegio-carlos-a-lopez",
@@ -1473256,7 +1473270,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w430254269",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "huancayo-universidad-continental",
@@ -1473278,7 +1473293,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w430254276",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "https://ucontinental.edu.pe/site/wp-content/themes/salient-child/img/og-image-continental.jpg",
+  "whatsapp": "+51971115546",
+  "webAt": "2026-12-24"
  },
  {
   "id": "huancayo-colegio-san-carlos",
@@ -1473772,7 +1473790,10 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n313597171",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "",
+  "whatsapp": "+529933166998",
+  "webAt": "2026-12-24"
  },
  {
   "id": "villahermosa-universidad-del-valle",
@@ -1474460,7 +1474481,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n5360171622",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "https://theme.webme.com/designs/semantic/screen.jpg",
+  "webAt": "2026-12-24"
  },
  {
   "id": "santa-ana-liceo-guadalupano",
@@ -1474958,7 +1474981,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n4150085015",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "https://www.puce.edu.ec/wp-content/uploads/2022/08/logo-puce-nuevo.png",
+  "webAt": "2026-12-24"
  },
  {
   "id": "ambato-universidad-tecnica-de-ambato",
@@ -1474980,7 +1475005,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n4150086508",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "ambato-universidad-tecnica-de-ambato-2",
@@ -1475002,7 +1475029,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n4150086511",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "ambato-universidad-tecnologica-indoamerica",
@@ -1475024,7 +1475053,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "n4150086538",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "ambato-colegio-menor-indoamerica",
@@ -1475870,7 +1475900,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n1334620780",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "san-fernando-del-valle-de-catamarca-instituto-superior-fray-mamerto-esquiu",
@@ -1477513,7 +1477545,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1065054929",
-  "found": "2026-12-06"
+  "found": "2026-12-06",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "osorno-instituto-profesional-aiep-osorno",
@@ -1478866,7 +1478900,7 @@
   "addr": "Ayacucho Este 64",
   "phone": "+54 370 4424529",
   "web": "https://www.alas.edu.ar/",
-  "email": "",
+  "email": "colegioprivadoalasfsa@gmail.com",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -1478878,7 +1478912,10 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n7103231607",
-  "found": "2026-12-08"
+  "found": "2026-12-08",
+  "img": "",
+  "whatsapp": "+5493716507126",
+  "webAt": "2026-12-24"
  },
  {
   "id": "formosa-escuela-privada-nivel-medio-don-bosco",
@@ -1479809,7 +1479846,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1181003024",
-  "found": "2026-12-08"
+  "found": "2026-12-08",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "sensuntepeque-colegio-santa-teresita",
@@ -1480281,7 +1480320,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w371382143",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "lima-colegio-san-german",
@@ -1480400,7 +1480441,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w458012542",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "lima-colegio-nuestra-senora-de-la-alegria",
@@ -1480441,7 +1480484,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w701396579",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "lima-universidad-privada-telesup-4",
@@ -1480484,7 +1480529,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w1033798632",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "lima-colegio-san-felipe",
@@ -1480541,7 +1480587,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "r7140905",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "santiago-escuela-particular-hansel-y-gretel",
@@ -1481296,7 +1481344,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w249571938",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "santiago-colegio-de-nuestra-senora-del-carmen-de-maipu",
@@ -1481745,7 +1481795,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w555764106",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "santiago-colegio-maria-imaculada",
@@ -1482056,7 +1482107,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w860858417",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "santiago-colegio-alcantara-la-florida",
@@ -1483938,7 +1483990,8 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w95596692",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "buenos-aires-instituto-paula-montal",
@@ -1484031,7 +1484084,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w202751032",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "buenos-aires-instituto-superior-de-formacion-docente-11",
@@ -1484067,7 +1484121,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w289828658",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "buenos-aires-instituto-san-rafael",
@@ -1484306,7 +1484362,8 @@
   "private": "probable",
   "src": "osm",
   "osm": "w477569999",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "imgTry": "2026-12-24"
  },
  {
   "id": "buenos-aires-instituto-casa-de-jesus",
@@ -1484468,7 +1484525,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w867882457",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "buenos-aires-instituto-nuestra-senora-de-la-paz-2",
@@ -1484739,7 +1484798,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w1058832019",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "buenos-aires-instituto-sudamericano-modelo",
@@ -1484784,7 +1484845,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1212662815",
-  "found": "2026-12-10"
+  "found": "2026-12-10",
+  "img": "https://lasgracias.wordpress.com/wp-content/uploads/2019/12/logo-las-gracias-4.jpg",
+  "webAt": "2026-12-24"
  },
  {
   "id": "buenos-aires-instituto-cristo-obrero",
@@ -1485037,7 +1485100,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "w317845949",
-  "found": "2026-12-11"
+  "found": "2026-12-11",
+  "img": "https://isad.edu.mx/_images/f1-sec-aboutus.jpg",
+  "webAt": "2026-12-24"
  },
  {
   "id": "san-luis-potosi-estancia-infantil-jardin-de-ninos-y-primaria-c-e-i-centro-educativo-in",
@@ -1485160,7 +1485225,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w300799593",
-  "found": "2026-12-12"
+  "found": "2026-12-12",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "madrid-cunef-universidad",
@@ -1485206,7 +1485273,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w992662021",
-  "found": "2026-12-12"
+  "found": "2026-12-12",
+  "img": "",
+  "webAt": "2026-12-24"
  },
  {
   "id": "madrid-universidad-internacional-menendez-pelayo",
