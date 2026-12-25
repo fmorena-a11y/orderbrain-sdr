@@ -1486079,5 +1486079,121 @@
   "img": "https://udhi.edu.mx/og/campus-dolores-hidalgo.jpg",
   "whatsapp": "+5214181046129",
   "webAt": "2026-12-25"
+ },
+ {
+  "id": "palpala-colegio-secundario-54-orientacion-en-educacion-fisica",
+  "name": "Colegio Secundario 54 Orientación en Educación Física",
+  "city": "Palpalá",
+  "country": "Argentina",
+  "lat": -24.260818,
+  "lng": -65.234323,
+  "addr": "Calle 522 s/n",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w522777529",
+  "found": "2026-12-25"
+ },
+ {
+  "id": "san-vicente-instituto-ceferino-namuncura",
+  "name": "Instituto Ceferino Namuncurá",
+  "city": "San Vicente",
+  "country": "Argentina",
+  "lat": -26.991012,
+  "lng": -54.474075,
+  "addr": "Ramón Carillo 401",
+  "phone": "+54 3755 460097",
+  "web": "http://ceferinonamuncura0802.260mb.org/index.html",
+  "email": "institutoceferino@yahoo.com.ar",
+  "levels": [
+   "Preescolar",
+   "Primaria",
+   "Secundaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n4404895104",
+  "found": "2026-12-25",
+  "imgTry": "2026-12-25"
+ },
+ {
+  "id": "san-vicente-escuela-familia-agricola-san-vicente-de-paul",
+  "name": "Escuela Familia Agrícola San Vicente de Paul",
+  "city": "San Vicente",
+  "country": "Argentina",
+  "lat": -27.004212,
+  "lng": -54.500676,
+  "addr": "Ruta Nac. No. 14 - Km 974, San Vicente – Misiones",
+  "phone": "+54 3755 699025",
+  "web": "http://efasanvicente.com.ar",
+  "email": "info@efasanvicente.com.ar",
+  "levels": [
+   "Secundaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n6102928456",
+  "found": "2026-12-25",
+  "imgTry": "2026-12-25"
+ },
+ {
+  "id": "san-vicente-instituto-cristiano-el-sembrador",
+  "name": "Instituto Cristiano El Sembrador",
+  "city": "San Vicente",
+  "country": "Argentina",
+  "lat": -27.017608,
+  "lng": -54.459345,
+  "addr": "Colectora Ruta Provincial Nº 213, Km 48  Unido Frente al Cementerio de San Vicente",
+  "phone": "+54 3755 448386",
+  "web": "",
+  "email": "norlamat23@gmail.com",
+  "levels": [
+   "Preescolar",
+   "Primaria"
+  ],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n8568450521",
+  "found": "2026-12-25"
+ },
+ {
+  "id": "san-vicente-universidad-fasta-sede-san-vicente",
+  "name": "Universidad FASTA Sede San Vicente",
+  "city": "San Vicente",
+  "country": "Argentina",
+  "lat": -27.004415,
+  "lng": -54.478253,
+  "addr": "Belisario Roldán 1055",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "n14400366798",
+  "found": "2026-12-25"
  }
 ]
