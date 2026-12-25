@@ -7383,30 +7383,30 @@
   "CO|n339990106": "2026-12-25T06:33:40.681Z",
   "DO|n12372247529": "2026-12-25T06:34:23.801Z",
   "AR|General Pico": "2026-12-25T06:35:08.609Z",
-  "MX|Dolores Hidalgo": "2026-11-17T23:12:16.836Z",
-  "CO|n703470767": "2026-11-17T23:12:49.863Z",
-  "CO|n6456982022": "2026-11-17T23:20:27.416Z",
-  "AR|Oberá": "2026-11-17T23:20:58.574Z",
-  "CO|n7985775004": "2026-11-17T23:27:22.231Z",
-  "AR|Martínez": "2026-11-18T01:39:51.411Z",
-  "CO|n703169922": "2026-11-18T01:40:40.516Z",
-  "PE|Lambayeque": "2026-11-18T01:47:07.804Z",
-  "CL|Buin": "2026-11-18T01:47:40.282Z",
-  "ES|n1470838297": "2026-11-18T01:48:18.020Z",
-  "VE|n930218679": "2026-11-18T01:48:53.971Z",
-  "MX|Tultepec": "2026-11-18T01:49:31.168Z",
-  "AR|Garín": "2026-11-18T01:50:13.536Z",
-  "VE|n5258085065": "2026-11-18T01:50:52.801Z",
-  "ES|n1470838828": "2026-11-18T01:51:39.530Z",
-  "CO|n3308587742": "2026-11-18T01:52:17.280Z",
-  "AR|Don Torcuato": "2026-11-18T03:09:16.605Z",
-  "CO|n703167871": "2026-11-18T03:10:03.560Z",
-  "ES|n1470838306": "2026-11-18T03:16:05.478Z",
-  "MX|Sahuayo de Morelos": "2026-11-18T03:21:07.499Z",
-  "HN|n307406289": "2026-11-18T05:24:56.370Z",
-  "HN|n307976883": "2026-11-18T05:25:26.908Z",
-  "CO|n321633105": "2026-11-18T05:26:03.431Z",
-  "CO|n703169255": "2026-11-18T05:26:43.697Z",
+  "MX|Dolores Hidalgo": "2026-12-25T15:49:08.231Z",
+  "CO|n703470767": "2026-12-25T15:49:31.865Z",
+  "CO|n6456982022": "2026-12-25T15:51:09.291Z",
+  "AR|Oberá": "2026-12-25T15:51:51.968Z",
+  "CO|n7985775004": "2026-12-25T15:53:20.845Z",
+  "AR|Martínez": "2026-12-25T15:53:48.107Z",
+  "CO|n703169922": "2026-12-25T15:53:57.917Z",
+  "PE|Lambayeque": "2026-12-25T15:54:49.818Z",
+  "CL|Buin": "2026-12-25T15:55:09.541Z",
+  "ES|n1470838297": "2026-12-25T15:56:03.047Z",
+  "VE|n930218679": "2026-12-25T15:57:00.410Z",
+  "MX|Tultepec": "2026-12-25T15:57:44.986Z",
+  "AR|Garín": "2026-12-25T15:58:26.954Z",
+  "VE|n5258085065": "2026-12-25T15:59:32.949Z",
+  "ES|n1470838828": "2026-12-25T16:00:06.265Z",
+  "CO|n3308587742": "2026-12-25T16:00:07.930Z",
+  "AR|Don Torcuato": "2026-12-25T16:00:09.779Z",
+  "CO|n703167871": "2026-12-25T16:00:11.453Z",
+  "ES|n1470838306": "2026-12-25T16:00:13.280Z",
+  "MX|Sahuayo de Morelos": "2026-12-25T16:00:14.941Z",
+  "HN|n307406289": "2026-12-25T16:00:16.647Z",
+  "HN|n307976883": "2026-12-25T16:00:49.775Z",
+  "CO|n321633105": "2026-12-25T16:00:51.439Z",
+  "CO|n703169255": "2026-12-25T16:00:53.123Z",
   "CL|San Felipe": "2026-11-18T05:27:20.116Z",
   "ES|n764716504": "2026-11-18T05:27:59.633Z",
   "AR|Eldorado": "2026-11-18T05:28:45.633Z",
@@ -8376,9 +8376,198 @@
    "n": 1,
    "at": "2026-12-25T06:33:02.225Z",
    "error": "Overpass 504"
+  },
+  "CL|San Felipe": {
+   "n": 1,
+   "at": "2026-12-25T16:02:42.317Z",
+   "error": "Overpass 504"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-25T15:48:20.876Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Dolores Hidalgo",
+     "found": 2,
+     "updated": 0,
+     "osm": 6
+    },
+    {
+     "cc": "CO",
+     "city": "Fundación",
+     "found": 0,
+     "updated": 0,
+     "osm": 47
+    },
+    {
+     "cc": "CO",
+     "city": "Chiquinquirá",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "AR",
+     "city": "Oberá",
+     "found": 0,
+     "updated": 0,
+     "osm": 77
+    },
+    {
+     "cc": "CO",
+     "city": "Leticia",
+     "found": 0,
+     "updated": 0,
+     "osm": 32
+    },
+    {
+     "cc": "AR",
+     "city": "Martínez",
+     "found": 0,
+     "updated": 2,
+     "osm": 243
+    },
+    {
+     "cc": "CO",
+     "city": "Agustín Codazzi",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "PE",
+     "city": "Lambayeque",
+     "found": 0,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "CL",
+     "city": "Buin",
+     "found": 0,
+     "updated": 0,
+     "osm": 47
+    },
+    {
+     "cc": "ES",
+     "city": "Gandia",
+     "found": 0,
+     "updated": 0,
+     "osm": 40
+    },
+    {
+     "cc": "VE",
+     "city": "Caja Seca",
+     "found": 0,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "MX",
+     "city": "Tultepec",
+     "found": 0,
+     "updated": 0,
+     "osm": 76
+    },
+    {
+     "cc": "AR",
+     "city": "Garín",
+     "found": 0,
+     "updated": 0,
+     "osm": 71
+    },
+    {
+     "cc": "VE",
+     "city": "Achaguas",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "ES",
+     "city": "Sant Cugat del Vallès",
+     "found": 0,
+     "updated": 0,
+     "osm": 79
+    },
+    {
+     "cc": "CO",
+     "city": "Sevilla",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "AR",
+     "city": "Don Torcuato",
+     "found": 0,
+     "updated": 0,
+     "osm": 73
+    },
+    {
+     "cc": "CO",
+     "city": "Puerto Asís",
+     "found": 0,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "ES",
+     "city": "Granollers",
+     "found": 0,
+     "updated": 0,
+     "osm": 52
+    },
+    {
+     "cc": "MX",
+     "city": "Sahuayo de Morelos",
+     "found": 0,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "HN",
+     "city": "Yoro",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "HN",
+     "city": "Sonaguera",
+     "found": 0,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "CO",
+     "city": "Ciénaga de Oro",
+     "found": 0,
+     "updated": 0,
+     "osm": 13
+    },
+    {
+     "cc": "CO",
+     "city": "Planeta Rica",
+     "found": 0,
+     "updated": 0,
+     "osm": 23
+    }
+   ],
+   "added": 2,
+   "enriched": 0,
+   "photos": 4,
+   "contacts": 4,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "CL|San Felipe: Overpass 504"
+   ],
+   "minutes": 15.9,
+   "total": 63278
+  },
   {
    "at": "2026-12-25T06:21:32.096Z",
    "cities": [
@@ -12550,148 +12739,6 @@
    ],
    "minutes": 15.2,
    "total": 63233
-  },
-  {
-   "at": "2026-12-11T05:57:36.454Z",
-   "cities": [
-    {
-     "cc": "VE",
-     "city": "Maracaibo",
-     "found": 0,
-     "updated": 0,
-     "osm": 103
-    },
-    {
-     "cc": "MX",
-     "city": "Tijuana",
-     "found": 0,
-     "updated": 0,
-     "osm": 1154
-    },
-    {
-     "cc": "AR",
-     "city": "Córdoba",
-     "found": 0,
-     "updated": 1,
-     "osm": 449
-    },
-    {
-     "cc": "MX",
-     "city": "Ecatepec de Morelos",
-     "found": 0,
-     "updated": 0,
-     "osm": 1112
-    },
-    {
-     "cc": "MX",
-     "city": "León",
-     "found": 0,
-     "updated": 0,
-     "osm": 96
-    },
-    {
-     "cc": "MX",
-     "city": "Ciudad Juárez",
-     "found": 0,
-     "updated": 0,
-     "osm": 166
-    },
-    {
-     "cc": "VE",
-     "city": "Maracay",
-     "found": 1,
-     "updated": 0,
-     "osm": 122
-    },
-    {
-     "cc": "MX",
-     "city": "Guadalajara",
-     "found": 0,
-     "updated": 2,
-     "osm": 2920
-    },
-    {
-     "cc": "CO",
-     "city": "Barranquilla",
-     "found": 0,
-     "updated": 0,
-     "osm": 416
-    },
-    {
-     "cc": "UY",
-     "city": "Montevideo",
-     "found": 0,
-     "updated": 0,
-     "osm": 608
-    },
-    {
-     "cc": "AR",
-     "city": "Rosario",
-     "found": 0,
-     "updated": 0,
-     "osm": 449
-    },
-    {
-     "cc": "CO",
-     "city": "Cartagena de Indias",
-     "found": 0,
-     "updated": 0,
-     "osm": 408
-    },
-    {
-     "cc": "PE",
-     "city": "Arequipa",
-     "found": 0,
-     "updated": 0,
-     "osm": 1008
-    },
-    {
-     "cc": "PA",
-     "city": "Panamá",
-     "found": 2,
-     "updated": 1,
-     "osm": 294
-    },
-    {
-     "cc": "DO",
-     "city": "Santo Domingo",
-     "found": 1,
-     "updated": 0,
-     "osm": 492
-    },
-    {
-     "cc": "AR",
-     "city": "Mendoza",
-     "found": 0,
-     "updated": 0,
-     "osm": 436
-    },
-    {
-     "cc": "MX",
-     "city": "Chihuahua",
-     "found": 1,
-     "updated": 0,
-     "osm": 201
-    },
-    {
-     "cc": "MX",
-     "city": "Mérida",
-     "found": 0,
-     "updated": 0,
-     "osm": 207
-    }
-   ],
-   "added": 5,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Puebla de Zaragoza: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.6,
-   "total": 63231
   }
  ]
 }

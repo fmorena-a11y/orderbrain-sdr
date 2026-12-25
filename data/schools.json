@@ -1392,7 +1392,9 @@
   "pitch": "Perfil bilingüe.",
   "zone": "Centro-oeste",
   "id": "piura-colegio-peruano-canadiense",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-11",
+  "img": "",
+  "webAt": "2026-12-25"
  },
  {
   "name": "Colegio Salesiano Don Bosco",
@@ -1509,7 +1511,7 @@
   "pitch": "Colegio de mujeres, hermano de Turicará.",
   "zone": "Norte",
   "id": "piura-colegio-vallesol",
-  "imgTry": "2026-12-11",
+  "imgTry": "2026-12-25",
   "levels": [
    "Preescolar",
    "Primaria",
@@ -3952,7 +3954,7 @@
   "osm": "n4331307092",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-universidad-sergio-bernales",
@@ -4175,7 +4177,7 @@
   "osm": "n4423757189",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11",
+  "imgTry": "2026-12-25",
   "code": "0449553",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -4980,7 +4982,7 @@
   "osm": "n5567128884",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11",
+  "imgTry": "2026-12-25",
   "code": "1243955",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -5199,7 +5201,7 @@
   "osm": "n5594896485",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-colegio-san-luis",
@@ -5458,7 +5460,7 @@
   "osm": "n5631686922",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-colegio-el-buen-maestro",
@@ -5631,7 +5633,7 @@
   "osm": "n5923245389",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-iep-san-judas-tadeo",
@@ -5741,7 +5743,7 @@
   "osm": "n7561201969",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-instituto-santa-rosa-2",
@@ -6081,7 +6083,7 @@
   "osm": "w52967820",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-universidad-peruana-cayetano-heredia-campo-central",
@@ -6508,7 +6510,7 @@
   "osm": "w160698066",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-instituto-san-ignacio-de-loyola",
@@ -6787,7 +6789,7 @@
   "osm": "w257348902",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11",
+  "imgTry": "2026-12-25",
   "code": "0322818",
   "padron": "ESCALE MINEDU"
  },
@@ -6913,7 +6915,7 @@
   "osm": "w285827604",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-universidad-tecnologica-del-peru",
@@ -7071,7 +7073,7 @@
   "osm": "w310523619",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-centro-de-idiomas-britanico",
@@ -7186,7 +7188,7 @@
   "osm": "w360056176",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-fetzer-academy",
@@ -7343,7 +7345,7 @@
   "osm": "w370732346",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11",
+  "imgTry": "2026-12-25",
   "code": "0874313",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -7881,7 +7883,7 @@
   "osm": "w403719147",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-11",
+  "imgTry": "2026-12-25",
   "code": "1513571",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -71935,16 +71937,19 @@
   "country": "Argentina",
   "lat": -34.468764,
   "lng": -58.508021,
-  "addr": "",
-  "phone": "",
-  "web": "",
-  "email": "",
+  "addr": "Belgrano 685",
+  "phone": "+54 11 4743 2318",
+  "web": "https://www.launidad.edu.ar/",
+  "email": "primaria@launidad.edu.ar",
   "levels": [],
   "opp": [],
   "private": "probable",
   "src": "osm",
   "osm": "w436179591",
-  "found": "2026-11-09"
+  "found": "2026-11-09",
+  "img": "https://www.launidad.edu.ar/imagenes/logo_ppal.png",
+  "whatsapp": "+541133952244",
+  "webAt": "2026-12-25"
  },
  {
   "id": "buenos-aires-st-john-s-school",
@@ -406043,7 +406048,7 @@
   "src": "osm",
   "osm": "w1003309057",
   "found": "2026-11-12",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "albacete-colegio-de-educacion-infantil-y-primaria-pedro-simon-abril",
@@ -407326,7 +407331,7 @@
   "src": "osm",
   "osm": "w406840666",
   "found": "2026-11-12",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "bayamon-colegio-marista",
@@ -407895,7 +407900,7 @@
   "src": "osm",
   "osm": "n12217024295",
   "found": "2026-11-12",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "chillan-instituto-profesional-valle-central-chillan",
@@ -409109,7 +409114,7 @@
   "src": "osm",
   "osm": "n4459477189",
   "found": "2026-11-12",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "ciudad-acuna-universidad-vizcaya-de-las-americas",
@@ -415353,7 +415358,7 @@
   "src": "osm",
   "osm": "w1222775010",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "logrono-colegio-alcaste",
@@ -415568,7 +415573,7 @@
   "src": "osm",
   "osm": "w127310360",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-e-e-nuestra-senora-del-carmen",
@@ -415625,7 +415630,7 @@
   "src": "osm",
   "osm": "w141901728",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-ofra-vistabella",
@@ -415644,7 +415649,7 @@
   "src": "osm",
   "osm": "w167536153",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-de-educacion-infantil-y-primaria-rafael-gavino-del-bosque",
@@ -415729,7 +415734,7 @@
   "src": "osm",
   "osm": "w190221566",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-cisneros",
@@ -415748,7 +415753,7 @@
   "src": "osm",
   "osm": "w190289841",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-hispano-ingles",
@@ -415831,7 +415836,7 @@
   "src": "osm",
   "osm": "w198529461",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-de-educacion-infantil-y-primaria-las-chumberas",
@@ -415968,7 +415973,7 @@
   "src": "osm",
   "osm": "r2570020",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santa-cruz-de-tenerife-colegio-rodriguez-alberto",
@@ -416855,7 +416860,7 @@
   "src": "osm",
   "osm": "w413120492",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "quilpue-colegio-nehuen-de-quilpue",
@@ -418719,7 +418724,7 @@
   "src": "osm",
   "osm": "w564437580",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "villa-de-alvarez-colegio-adonai",
@@ -418786,7 +418791,7 @@
   "src": "osm",
   "osm": "w784086812",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "villa-de-alvarez-colegio-ingles-de-colima",
@@ -419177,7 +419182,7 @@
   "src": "osm",
   "osm": "n677091429",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "salamanca-colegio-amor-de-dios",
@@ -419685,7 +419690,7 @@
   "src": "osm",
   "osm": "r929539",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "salamanca-colegio-salesiano-san-jose",
@@ -421788,7 +421793,7 @@
   "src": "osm",
   "osm": "n13602903701",
   "found": "2026-11-13",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "la-romana-colegio-saint-matthew",
@@ -475471,14 +475476,17 @@
   "lng": -58.508115,
   "addr": "Belgrano 685",
   "phone": "+54 11 4743 2318",
-  "web": "",
+  "web": "https://www.launidad.edu.ar/",
   "email": "unidad@launidad.edu.ar",
   "levels": [],
   "opp": [],
   "private": "probable",
   "src": "osm",
   "osm": "n10285504317",
-  "found": "2026-11-18"
+  "found": "2026-11-18",
+  "img": "https://www.launidad.edu.ar/imagenes/logo_ppal.png",
+  "whatsapp": "+541133952244",
+  "webAt": "2026-12-25"
  },
  {
   "id": "martinez-instituto-20-de-junio",
@@ -1462986,7 +1462994,7 @@
   "src": "osm",
   "osm": "w1070057707",
   "found": "2026-11-25",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "estepona-colegio-de-educacion-infantil-y-primaria-maria-espinosa",
@@ -1464292,7 +1464300,7 @@
   "src": "osm",
   "osm": "w187034127",
   "found": "2026-11-25",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "segovia-colegio-claret",
@@ -1479996,7 +1480004,7 @@
   "src": "osm",
   "osm": "n10691941575",
   "found": "2026-12-09",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "zapala-centro-de-aprendizaje-universitario-siglo-21-zapala",
@@ -1480020,7 +1480028,7 @@
   "src": "osm",
   "osm": "n10708263974",
   "found": "2026-12-09",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "zapala-colegio-nuestra-senora-del-rosario-de-san-nicolas",
@@ -1480552,7 +1480560,7 @@
   "src": "osm",
   "osm": "w1037111780",
   "found": "2026-12-10",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "lima-colegio-hermanas-misioneras-del-perpetuo-socorro",
@@ -1480727,7 +1480735,7 @@
   "src": "osm",
   "osm": "n906435094",
   "found": "2026-12-10",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santiago-colegio-quimay",
@@ -1480982,7 +1480990,7 @@
   "src": "osm",
   "osm": "n11959135849",
   "found": "2026-12-10",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santiago-colegio-especial-hospitalario-con-todo-el-corazon",
@@ -1481624,7 +1481632,7 @@
   "src": "osm",
   "osm": "w449934073",
   "found": "2026-12-10",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santiago-colegio-terra-nova",
@@ -1482208,7 +1482216,7 @@
   "src": "osm",
   "osm": "w1065968371",
   "found": "2026-12-10",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "santiago-colegio-araucarias-cordillera",
@@ -1485013,7 +1485021,9 @@
   "src": "osm",
   "osm": "w1587499747",
   "found": "2026-12-11",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-11",
+  "img": "",
+  "webAt": "2026-12-25"
  },
  {
   "id": "panama-instituto-sun-yat-sen",
@@ -1485079,7 +1485089,7 @@
   "src": "osm",
   "osm": "w1579837943",
   "found": "2026-12-11",
-  "imgTry": "2026-12-11"
+  "imgTry": "2026-12-25"
  },
  {
   "id": "chihuahua-instituto-superior-de-arquitectura-y-diseno",
@@ -1486019,5 +1486029,55 @@
   "src": "osm",
   "osm": "w1137210550",
   "found": "2026-12-23"
+ },
+ {
+  "id": "dolores-hidalgo-universidad-dolores-hidalgo-campus-uno",
+  "name": "Universidad Dolores Hidalgo, Campus Uno",
+  "city": "Dolores Hidalgo",
+  "country": "México",
+  "lat": 21.15726,
+  "lng": -100.955467,
+  "addr": "Carretera Dolores Hidalgo-Guanajuato 72 Bis",
+  "phone": "+52 418 104 6129",
+  "web": "https://udhi.edu.mx/campus/dolores-hidalgo/",
+  "email": "informacion@udhi.edu.mx",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14455631775",
+  "found": "2026-12-25",
+  "img": "https://udhi.edu.mx/og/campus-dolores-hidalgo.jpg",
+  "whatsapp": "+5214181046129",
+  "webAt": "2026-12-25"
+ },
+ {
+  "id": "dolores-hidalgo-universidad-dolores-hidalgo-campus-central",
+  "name": "Universidad Dolores Hidalgo, Campus Central",
+  "city": "Dolores Hidalgo",
+  "country": "México",
+  "lat": 21.157421,
+  "lng": -100.917188,
+  "addr": "Calzada de los Héroes, San Cristóbal",
+  "phone": "+52 418 104 6129",
+  "web": "https://udhi.edu.mx/campus/dolores-hidalgo/",
+  "email": "informacion@udhi.edu.mx",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14455631776",
+  "found": "2026-12-25",
+  "img": "https://udhi.edu.mx/og/campus-dolores-hidalgo.jpg",
+  "whatsapp": "+5214181046129",
+  "webAt": "2026-12-25"
  }
 ]
