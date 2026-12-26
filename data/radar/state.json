@@ -7550,35 +7550,35 @@
   "DO|n252989429": "2026-11-23T18:28:42.410Z",
   "AR|Bosques": "2026-12-26T17:56:06.108Z",
   "CO|n703179520": "2026-12-26T17:57:16.662Z",
-  "MX|Acayucan": "2026-11-23T19:16:23.848Z",
-  "AR|San Lorenzo": "2026-11-24T03:09:31.958Z",
-  "CO|n404732744": "2026-11-24T14:58:08.702Z",
-  "PY|n849644090": "2026-11-24T15:04:45.875Z",
-  "DO|n252996542": "2026-11-24T15:05:29.308Z",
-  "AR|Marcos Paz": "2026-11-24T15:06:08.854Z",
-  "CO|n703219870": "2026-11-24T15:11:39.725Z",
-  "HN|n13235480977": "2026-11-25T00:53:18.538Z",
-  "ES|n1470838281": "2026-11-25T00:55:05.366Z",
-  "CO|n703170145": "2026-11-25T00:58:21.286Z",
-  "CR|San Isidro de El General": "2026-11-25T01:03:03.404Z",
-  "CR|Alajuela": "2026-11-25T01:03:44.693Z",
-  "VE|n3260410243": "2026-11-25T01:06:24.721Z",
-  "MX|Los Reyes de Salgado": "2026-11-25T11:32:03.251Z",
-  "CO|n352934496": "2026-11-25T21:48:53.403Z",
+  "MX|Acayucan": "2026-12-26T21:59:39.321Z",
+  "AR|San Lorenzo": "2026-12-26T21:59:40.976Z",
+  "CO|n404732744": "2026-12-26T21:59:42.627Z",
+  "PY|n849644090": "2026-12-26T21:59:44.358Z",
+  "DO|n252996542": "2026-12-26T21:59:46.031Z",
+  "AR|Marcos Paz": "2026-12-26T21:59:47.676Z",
+  "CO|n703219870": "2026-12-26T21:59:49.326Z",
+  "HN|n13235480977": "2026-12-26T21:59:58.609Z",
+  "ES|n1470838281": "2026-12-26T22:00:16.551Z",
+  "CO|n703170145": "2026-12-26T22:00:18.224Z",
+  "CR|San Isidro de El General": "2026-12-26T22:00:19.908Z",
+  "CR|Alajuela": "2026-12-26T22:00:21.598Z",
+  "VE|n3260410243": "2026-12-26T22:00:23.262Z",
+  "MX|Los Reyes de Salgado": "2026-12-26T22:00:24.934Z",
+  "CO|n352934496": "2026-12-26T22:00:26.606Z",
   "ES|n1470839536": "2026-11-25T21:49:28.498Z",
-  "NI|n302364870": "2026-11-25T21:50:18.350Z",
-  "AR|Concepción": "2026-11-25T21:51:00.934Z",
-  "CL|Coyhaique": "2026-11-25T21:51:39.095Z",
-  "CO|n281868041": "2026-11-25T21:52:14.401Z",
-  "ES|n29215168": "2026-11-25T21:52:58.440Z",
+  "NI|n302364870": "2026-12-26T22:02:16.265Z",
+  "AR|Concepción": "2026-12-26T22:02:45.087Z",
+  "CL|Coyhaique": "2026-12-26T22:02:49.770Z",
+  "CO|n281868041": "2026-12-26T22:02:58.757Z",
+  "ES|n29215168": "2026-12-26T22:03:30.463Z",
   "MX|Apizaco": "2026-11-25T21:57:04.296Z",
   "AR|San Martín": "2026-11-25T22:01:12.169Z",
-  "MX|San Agustín": "2026-11-26T04:12:59.884Z",
-  "DO|n252989422": "2026-11-26T04:13:26.179Z",
-  "ES|n1470838567": "2026-11-26T04:14:04.274Z",
-  "AR|Gobernador Julio A. Costa": "2026-11-26T04:14:36.494Z",
+  "MX|San Agustín": "2026-12-26T22:07:48.144Z",
+  "DO|n252989422": "2026-12-26T22:07:59.375Z",
+  "ES|n1470838567": "2026-12-26T22:09:40.660Z",
+  "AR|Gobernador Julio A. Costa": "2026-12-26T22:10:12.389Z",
   "AR|Perico": "2026-11-26T04:15:16.026Z",
-  "AR|Villaguay": "2026-11-26T04:16:00.017Z",
+  "AR|Villaguay": "2026-12-26T22:12:15.600Z",
   "ES|n1470838284": "2026-11-26T04:18:05.328Z",
   "MX|San Pedro de las Colonias": "2026-11-26T04:25:47.237Z",
   "CL|Machalí": "2026-11-26T14:15:54.773Z",
@@ -8461,9 +8461,229 @@
    "n": 1,
    "at": "2026-12-26T17:55:49.642Z",
    "error": "Overpass 504"
+  },
+  "ES|n1470839536": {
+   "n": 1,
+   "at": "2026-12-26T22:02:07.651Z",
+   "error": "Overpass 504"
+  },
+  "MX|Apizaco": {
+   "n": 1,
+   "at": "2026-12-26T22:05:05.481Z",
+   "error": "Overpass 504"
+  },
+  "AR|San Martín": {
+   "n": 1,
+   "at": "2026-12-26T22:06:40.768Z",
+   "error": "Overpass 504"
+  },
+  "AR|Perico": {
+   "n": 1,
+   "at": "2026-12-26T22:11:43.345Z",
+   "error": "fetch failed"
+  },
+  "ES|n1470838284": {
+   "n": 1,
+   "at": "2026-12-26T22:13:46.560Z",
+   "error": "fetch failed"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-26T21:59:38.348Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "Acayucan",
+     "found": 0,
+     "updated": 0,
+     "osm": 14
+    },
+    {
+     "cc": "AR",
+     "city": "San Lorenzo",
+     "found": 0,
+     "updated": 0,
+     "osm": 39
+    },
+    {
+     "cc": "CO",
+     "city": "San Vicente del Caguán",
+     "found": 0,
+     "updated": 0,
+     "osm": 29
+    },
+    {
+     "cc": "PY",
+     "city": "San Ignacio Guazú",
+     "found": 0,
+     "updated": 0,
+     "osm": 19
+    },
+    {
+     "cc": "DO",
+     "city": "Sabana Grande de Boyá",
+     "found": 0,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "AR",
+     "city": "Marcos Paz",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "CO",
+     "city": "Chaparral",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "HN",
+     "city": "Gracias",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "ES",
+     "city": "Estepona",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "CO",
+     "city": "Pamplona",
+     "found": 0,
+     "updated": 2,
+     "osm": 51
+    },
+    {
+     "cc": "CR",
+     "city": "San Isidro de El General",
+     "found": 0,
+     "updated": 1,
+     "osm": 47
+    },
+    {
+     "cc": "CR",
+     "city": "Alajuela",
+     "found": 0,
+     "updated": 0,
+     "osm": 95
+    },
+    {
+     "cc": "VE",
+     "city": "Bejuma",
+     "found": 0,
+     "updated": 0,
+     "osm": 6
+    },
+    {
+     "cc": "MX",
+     "city": "Los Reyes de Salgado",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "CO",
+     "city": "Arauquita",
+     "found": 0,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "NI",
+     "city": "Chichigalpa",
+     "found": 0,
+     "updated": 0,
+     "osm": 8
+    },
+    {
+     "cc": "AR",
+     "city": "Concepción",
+     "found": 0,
+     "updated": 0,
+     "osm": 36
+    },
+    {
+     "cc": "CL",
+     "city": "Coyhaique",
+     "found": 0,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "CO",
+     "city": "San Onofre",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "ES",
+     "city": "Segovia",
+     "found": 0,
+     "updated": 0,
+     "osm": 41
+    },
+    {
+     "cc": "MX",
+     "city": "San Agustín",
+     "found": 0,
+     "updated": 0,
+     "osm": 80
+    },
+    {
+     "cc": "DO",
+     "city": "Bisonó",
+     "found": 0,
+     "updated": 0,
+     "osm": 4
+    },
+    {
+     "cc": "ES",
+     "city": "Motril",
+     "found": 0,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "AR",
+     "city": "Gobernador Julio A. Costa",
+     "found": 0,
+     "updated": 0,
+     "osm": 129
+    },
+    {
+     "cc": "AR",
+     "city": "Villaguay",
+     "found": 0,
+     "updated": 0,
+     "osm": 31
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "ES|n1470839536: Overpass 504",
+    "MX|Apizaco: Overpass 504",
+    "AR|San Martín: Overpass 504",
+    "AR|Perico: fetch failed",
+    "ES|n1470838284: fetch failed"
+   ],
+   "minutes": 14.2,
+   "total": 63290
+  },
   {
    "at": "2026-12-26T17:43:31.771Z",
    "cities": [
@@ -13208,102 +13428,6 @@
    ],
    "minutes": 14.6,
    "total": 63252
-  },
-  {
-   "at": "2026-12-14T14:25:55.195Z",
-   "cities": [
-    {
-     "cc": "VE",
-     "city": "Puerto Ordaz",
-     "found": 0,
-     "updated": 0,
-     "osm": 132
-    },
-    {
-     "cc": "AR",
-     "city": "Corrientes",
-     "found": 0,
-     "updated": 0,
-     "osm": 296
-    },
-    {
-     "cc": "MX",
-     "city": "Nuevo Laredo",
-     "found": 0,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "DO",
-     "city": "Santo Domingo Oeste",
-     "found": 0,
-     "updated": 0,
-     "osm": 338
-    },
-    {
-     "cc": "MX",
-     "city": "Veracruz",
-     "found": 0,
-     "updated": 0,
-     "osm": 476
-    },
-    {
-     "cc": "AR",
-     "city": "Resistencia",
-     "found": 0,
-     "updated": 0,
-     "osm": 262
-    },
-    {
-     "cc": "MX",
-     "city": "Celaya",
-     "found": 0,
-     "updated": 0,
-     "osm": 71
-    },
-    {
-     "cc": "VE",
-     "city": "Cumaná",
-     "found": 0,
-     "updated": 0,
-     "osm": 42
-    },
-    {
-     "cc": "MX",
-     "city": "Tepic",
-     "found": 2,
-     "updated": 0,
-     "osm": 350
-    },
-    {
-     "cc": "CO",
-     "city": "Buenaventura",
-     "found": 0,
-     "updated": 0,
-     "osm": 13
-    },
-    {
-     "cc": "CO",
-     "city": "Neiva",
-     "found": 0,
-     "updated": 0,
-     "osm": 58
-    }
-   ],
-   "added": 2,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "DO|n3710926351: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "PE|Cuzco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "AR|Santa Fe: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Uruapan: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 15.7,
-   "total": 63251
   }
  ]
 }

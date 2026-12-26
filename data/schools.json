@@ -601794,7 +601794,8 @@
   "code": "354518000761",
   "found": "2026-11-19",
   "students": 252,
-  "approx": "1km"
+  "approx": "1km",
+  "osm": "n12480805397"
  },
  {
   "id": "guaduas-liceo-academico-jean-piaget",
@@ -1463295,7 +1463296,7 @@
   "country": "Colombia",
   "lat": 7.385809,
   "lng": -72.649688,
-  "addr": "",
+  "addr": "Carrera 4",
   "phone": "",
   "web": "",
   "email": "",
@@ -1463377,7 +1463378,7 @@
   "country": "Costa Rica",
   "lat": 9.398891,
   "lng": -83.705035,
-  "addr": "",
+  "addr": "Calle Quebradas",
   "phone": "",
   "web": "",
   "email": "",
