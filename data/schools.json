@@ -1486218,5 +1486218,66 @@
   "src": "osm",
   "osm": "n5037438456",
   "found": "2026-12-26"
+ },
+ {
+  "id": "huajuapan-universidad-pedagogica-nacional-campus-huajuapan",
+  "name": "Universidad Pedagogica Nacional campus Huajuapan",
+  "city": "Huajuapan",
+  "country": "México",
+  "lat": 17.823626,
+  "lng": -97.80584,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1597111555",
+  "found": "2026-12-26"
+ },
+ {
+  "id": "cerdanyola-del-valles-la-salle-montcada",
+  "name": "La Salle Montcada",
+  "city": "Cerdanyola del Vallès",
+  "country": "España",
+  "lat": 41.48919,
+  "lng": 2.187878,
+  "addr": "P. Sant Joan Baptista de La Sallw 1",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w35966653",
+  "found": "2026-12-26"
+ },
+ {
+  "id": "elda-colegio-de-educacion-infantil-y-primaria-santo-negro",
+  "name": "Colegio de Educación Infantil y Primaria Santo Negro",
+  "city": "Elda",
+  "country": "España",
+  "lat": 38.491746,
+  "lng": -0.804112,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Primaria"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w172675997",
+  "found": "2026-12-26"
  }
 ]
