@@ -7445,37 +7445,37 @@
   "DO|n3631921604": "2026-12-25T21:34:30.516Z",
   "MX|Huauchinango": "2026-12-25T21:34:34.344Z",
   "ES|n252217933": "2026-11-19T05:37:13.971Z",
-  "AR|Béccar": "2026-11-19T07:42:14.791Z",
-  "ES|n626639326": "2026-11-19T07:42:55.202Z",
-  "MX|Teziutlán": "2026-11-19T07:43:31.653Z",
-  "HN|n308305741": "2026-11-19T07:44:01.971Z",
-  "AR|San Francisco": "2026-11-19T07:44:34.846Z",
-  "CL|San Fernando": "2026-11-19T07:45:06.887Z",
-  "AR|Punta Alta": "2026-11-19T07:47:13.258Z",
+  "AR|Béccar": "2026-12-26T02:24:22.314Z",
+  "ES|n626639326": "2026-12-26T02:24:24.011Z",
+  "MX|Teziutlán": "2026-12-26T02:24:25.715Z",
+  "HN|n308305741": "2026-12-26T02:24:27.480Z",
+  "AR|San Francisco": "2026-12-26T02:24:29.176Z",
+  "CL|San Fernando": "2026-12-26T02:24:31.062Z",
+  "AR|Punta Alta": "2026-12-26T02:24:32.756Z",
   "BO|n3139139192": "2026-11-19T07:54:39.526Z",
   "AR|Chivilcoy": "2026-11-19T07:55:15.132Z",
-  "ES|n91254710": "2026-11-19T09:27:07.953Z",
-  "CO|n703169425": "2026-11-19T09:27:49.062Z",
-  "PR|n1944587067": "2026-11-19T09:28:18.254Z",
-  "DO|n252997068": "2026-11-19T09:28:56.288Z",
-  "CO|n310198588": "2026-11-19T09:29:27.182Z",
-  "CO|n703168207": "2026-11-19T09:30:05.401Z",
+  "ES|n91254710": "2026-12-26T02:28:44.528Z",
+  "CO|n703169425": "2026-12-26T02:28:57.527Z",
+  "PR|n1944587067": "2026-12-26T02:29:01.220Z",
+  "DO|n252997068": "2026-12-26T02:29:04.471Z",
+  "CO|n310198588": "2026-12-26T02:29:34.914Z",
+  "CO|n703168207": "2026-12-26T02:30:43.057Z",
   "ES|n256291070": "2026-11-19T09:30:53.164Z",
-  "DO|n250651595": "2026-11-19T09:32:27.350Z",
+  "DO|n250651595": "2026-12-26T02:32:34.938Z",
   "ES|n1470838440": "2026-11-19T09:39:54.354Z",
-  "EC|n249429504": "2026-11-19T11:17:45.906Z",
-  "CO|n703208388": "2026-11-19T11:23:36.636Z",
-  "CL|Talagante": "2026-11-19T11:30:18.137Z",
-  "MX|Puerto Peñasco": "2026-11-19T13:38:08.275Z",
-  "MX|Acámbaro": "2026-11-19T13:45:44.497Z",
-  "ES|n306620052": "2026-11-19T13:48:10.037Z",
-  "MX|Valladolid": "2026-11-19T15:16:30.589Z",
-  "CO|n703168239": "2026-11-19T15:25:13.715Z",
-  "ES|n11092959754": "2026-11-19T15:32:48.168Z",
-  "AR|Rafael Calzada": "2026-11-19T17:30:02.340Z",
-  "MX|Umán": "2026-11-19T17:32:54.378Z",
-  "CO|n703166711": "2026-11-19T23:06:33.406Z",
-  "AR|Caleta Olivia": "2026-11-19T23:07:10.138Z",
+  "EC|n249429504": "2026-12-26T02:34:17.792Z",
+  "CO|n703208388": "2026-12-26T02:34:46.365Z",
+  "CL|Talagante": "2026-12-26T02:35:04.827Z",
+  "MX|Puerto Peñasco": "2026-12-26T02:35:11.463Z",
+  "MX|Acámbaro": "2026-12-26T02:35:22.280Z",
+  "ES|n306620052": "2026-12-26T02:35:38.631Z",
+  "MX|Valladolid": "2026-12-26T02:36:13.077Z",
+  "CO|n703168239": "2026-12-26T02:36:29.946Z",
+  "ES|n11092959754": "2026-12-26T02:36:50.270Z",
+  "AR|Rafael Calzada": "2026-12-26T02:37:08.635Z",
+  "MX|Umán": "2026-12-26T02:37:14.884Z",
+  "CO|n703166711": "2026-12-26T02:37:18.721Z",
+  "AR|Caleta Olivia": "2026-12-26T02:37:28.139Z",
   "MX|Huajuapan": "2026-11-19T23:07:45.020Z",
   "AR|Mercedes": "2026-11-19T23:17:38.520Z",
   "CO|n268142709": "2026-11-19T23:22:16.036Z",
@@ -8401,9 +8401,237 @@
    "n": 1,
    "at": "2026-12-25T21:36:04.953Z",
    "error": "fetch failed"
+  },
+  "BO|n3139139192": {
+   "n": 1,
+   "at": "2026-12-26T02:26:14.715Z",
+   "error": "Overpass 504"
+  },
+  "AR|Chivilcoy": {
+   "n": 1,
+   "at": "2026-12-26T02:27:54.257Z",
+   "error": "Overpass 504"
+  },
+  "ES|n256291070": {
+   "n": 1,
+   "at": "2026-12-26T02:32:14.146Z",
+   "error": "fetch failed"
+  },
+  "ES|n1470838440": {
+   "n": 1,
+   "at": "2026-12-26T02:34:10.073Z",
+   "error": "Overpass 504"
   }
  },
  "runs": [
+  {
+   "at": "2026-12-26T02:24:21.041Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "Béccar",
+     "found": 0,
+     "updated": 0,
+     "osm": 267
+    },
+    {
+     "cc": "ES",
+     "city": "Ávila",
+     "found": 0,
+     "updated": 0,
+     "osm": 28
+    },
+    {
+     "cc": "MX",
+     "city": "Teziutlán",
+     "found": 0,
+     "updated": 0,
+     "osm": 27
+    },
+    {
+     "cc": "HN",
+     "city": "Comayagua",
+     "found": 0,
+     "updated": 0,
+     "osm": 43
+    },
+    {
+     "cc": "AR",
+     "city": "San Francisco",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "CL",
+     "city": "San Fernando",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    },
+    {
+     "cc": "AR",
+     "city": "Punta Alta",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "ES",
+     "city": "Ferrol",
+     "found": 1,
+     "updated": 0,
+     "osm": 59
+    },
+    {
+     "cc": "CO",
+     "city": "San Marcos",
+     "found": 0,
+     "updated": 0,
+     "osm": 19
+    },
+    {
+     "cc": "PR",
+     "city": "Mayagüez",
+     "found": 0,
+     "updated": 0,
+     "osm": 22
+    },
+    {
+     "cc": "DO",
+     "city": "Cotuí",
+     "found": 0,
+     "updated": 0,
+     "osm": 6
+    },
+    {
+     "cc": "CO",
+     "city": "Chigorodó",
+     "found": 0,
+     "updated": 0,
+     "osm": 33
+    },
+    {
+     "cc": "CO",
+     "city": "Florida",
+     "found": 0,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "DO",
+     "city": "San José de Ocoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 2
+    },
+    {
+     "cc": "EC",
+     "city": "Latacunga",
+     "found": 0,
+     "updated": 0,
+     "osm": 58
+    },
+    {
+     "cc": "CO",
+     "city": "Baranoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "CL",
+     "city": "Talagante",
+     "found": 0,
+     "updated": 0,
+     "osm": 56
+    },
+    {
+     "cc": "MX",
+     "city": "Puerto Peñasco",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "MX",
+     "city": "Acámbaro",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "ES",
+     "city": "Pinto",
+     "found": 0,
+     "updated": 0,
+     "osm": 26
+    },
+    {
+     "cc": "MX",
+     "city": "Valladolid",
+     "found": 0,
+     "updated": 0,
+     "osm": 54
+    },
+    {
+     "cc": "CO",
+     "city": "El Cerrito",
+     "found": 0,
+     "updated": 0,
+     "osm": 10
+    },
+    {
+     "cc": "ES",
+     "city": "Arroyo de la Miel-Benalmádena Costa",
+     "found": 0,
+     "updated": 0,
+     "osm": 32
+    },
+    {
+     "cc": "AR",
+     "city": "Rafael Calzada",
+     "found": 0,
+     "updated": 0,
+     "osm": 118
+    },
+    {
+     "cc": "MX",
+     "city": "Umán",
+     "found": 0,
+     "updated": 0,
+     "osm": 3
+    },
+    {
+     "cc": "CO",
+     "city": "Mocoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 35
+    },
+    {
+     "cc": "AR",
+     "city": "Caleta Olivia",
+     "found": 0,
+     "updated": 0,
+     "osm": 41
+    }
+   ],
+   "added": 1,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "BO|n3139139192: Overpass 504",
+    "AR|Chivilcoy: Overpass 504",
+    "ES|n256291070: fetch failed",
+    "ES|n1470838440: Overpass 504"
+   ],
+   "minutes": 14,
+   "total": 63284
+  },
   {
    "at": "2026-12-25T21:21:48.429Z",
    "cities": [
@@ -12759,155 +12987,6 @@
    ],
    "minutes": 13.8,
    "total": 63247
-  },
-  {
-   "at": "2026-12-12T14:54:00.305Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Morelia",
-     "found": 0,
-     "updated": 0,
-     "osm": 179
-    },
-    {
-     "cc": "PY",
-     "city": "Asunción",
-     "found": 0,
-     "updated": 0,
-     "osm": 589
-    },
-    {
-     "cc": "HN",
-     "city": "San Pedro Sula",
-     "found": 0,
-     "updated": 0,
-     "osm": 154
-    },
-    {
-     "cc": "NI",
-     "city": "Managua",
-     "found": 3,
-     "updated": 3,
-     "osm": 328
-    },
-    {
-     "cc": "MX",
-     "city": "Reynosa",
-     "found": 0,
-     "updated": 0,
-     "osm": 35
-    },
-    {
-     "cc": "MX",
-     "city": "Torreón",
-     "found": 0,
-     "updated": 0,
-     "osm": 118
-    },
-    {
-     "cc": "ES",
-     "city": "Madrid",
-     "found": 5,
-     "updated": 1,
-     "osm": 2401
-    },
-    {
-     "cc": "ES",
-     "city": "Barcelona",
-     "found": 0,
-     "updated": 0,
-     "osm": 1302
-    },
-    {
-     "cc": "ES",
-     "city": "Valencia",
-     "found": 1,
-     "updated": 0,
-     "osm": 520
-    },
-    {
-     "cc": "ES",
-     "city": "Sevilla",
-     "found": 0,
-     "updated": 0,
-     "osm": 448
-    },
-    {
-     "cc": "ES",
-     "city": "Zaragoza",
-     "found": 0,
-     "updated": 0,
-     "osm": 311
-    },
-    {
-     "cc": "AR",
-     "city": "Mar del Plata",
-     "found": 0,
-     "updated": 0,
-     "osm": 111
-    },
-    {
-     "cc": "MX",
-     "city": "Acapulco",
-     "found": 0,
-     "updated": 0,
-     "osm": 555
-    },
-    {
-     "cc": "MX",
-     "city": "Guadalupe",
-     "found": 0,
-     "updated": 0,
-     "osm": 330
-    },
-    {
-     "cc": "MX",
-     "city": "Guadalupe",
-     "found": 3,
-     "updated": 1,
-     "osm": 31
-    },
-    {
-     "cc": "MX",
-     "city": "Monterrey",
-     "found": 0,
-     "updated": 0,
-     "osm": 347
-    },
-    {
-     "cc": "CO",
-     "city": "Bucaramanga",
-     "found": 1,
-     "updated": 0,
-     "osm": 589
-    },
-    {
-     "cc": "GT",
-     "city": "Villa Nueva",
-     "found": 0,
-     "updated": 0,
-     "osm": 248
-    },
-    {
-     "cc": "MX",
-     "city": "Durango",
-     "found": 0,
-     "updated": 0,
-     "osm": 105
-    }
-   ],
-   "added": 13,
-   "enriched": 0,
-   "photos": 4,
-   "contacts": 4,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "BO|n313811401: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.6,
-   "total": 63246
   }
  ]
 }

@@ -8135,7 +8135,7 @@
   "osm": "w410087498",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-colegio-jose-olaya-balandra",
@@ -8337,7 +8337,8 @@
    "1265495",
    "1188226",
    "1188184"
-  ]
+  ],
+  "webAt": "2026-12-26"
  },
  {
   "id": "lima-colegio-ilvem",
@@ -10245,7 +10246,8 @@
    "0601674",
    "0601732",
    "0601559"
-  ]
+  ],
+  "webAt": "2026-12-26"
  },
  {
   "id": "lima-universidad-privada-del-norte",
@@ -10549,7 +10551,7 @@
   "osm": "w437875682",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-colegio-particular-san-rafael",
@@ -11450,7 +11452,7 @@
   "osm": "w439956594",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "0340505",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -12317,7 +12319,8 @@
    "0693549",
    "0689885",
    "0693903"
-  ]
+  ],
+  "webAt": "2026-12-26"
  },
  {
   "id": "lima-colegio-fe-y-alegria-43",
@@ -12404,7 +12407,7 @@
   "osm": "w454578934",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-i-e-p-maria-reina-de-los-apostoles",
@@ -12525,7 +12528,7 @@
   "osm": "w454698511",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "1509181",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -12814,7 +12817,7 @@
   "osm": "w483689463",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-i-e-p-jose-maria-arguedas",
@@ -12952,7 +12955,7 @@
   "osm": "w495775879",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-instituto-cepea",
@@ -12972,7 +12975,7 @@
   "osm": "w495775909",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-i-e-p-pedro-ruiz-gallo",
@@ -12992,7 +12995,7 @@
   "osm": "w496777760",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-i-e-p-divino-maestro",
@@ -13175,7 +13178,7 @@
   "osm": "w517364788",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-colegio-san-antonio-de-lima-college",
@@ -13289,7 +13292,7 @@
   "osm": "w521108996",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "1316645",
   "padron": "ESCALE MINEDU"
  },
@@ -13391,7 +13394,7 @@
   "osm": "w529329063",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "1087360",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -13523,7 +13526,7 @@
   "osm": "w559577282",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-colegio-fernando-viese-eslava",
@@ -13545,7 +13548,8 @@
   "osm": "w564757980",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-12",
+  "webAt": "2026-12-26"
  },
  {
   "id": "lima-universidad-tecnologica-del-peru-4",
@@ -13777,7 +13781,7 @@
   "osm": "w635855450",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-colegio-parroquial-nino-jesus",
@@ -13959,7 +13963,7 @@
   "osm": "w740573889",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lima-colegio-villa-gratia-dei",
@@ -14183,7 +14187,8 @@
    "1242999",
    "1169192",
    "1169150"
-  ]
+  ],
+  "webAt": "2026-12-26"
  },
  {
   "id": "lima-hesen-school",
@@ -14628,7 +14633,7 @@
   "osm": "w1112542564",
   "found": "2026-11-09",
   "img": "",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "1483395",
   "padron": "ESCALE MINEDU",
   "codes": [
@@ -16594,7 +16599,7 @@
   "src": "osm",
   "osm": "n6143214185",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-universidad-insurgentes-plantel-xola",
@@ -18247,7 +18252,7 @@
   "src": "osm",
   "osm": "n12519614048",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "15PPR3469Z",
   "padron": "SEP CCT",
   "codes": [
@@ -18783,7 +18788,7 @@
   "src": "osm",
   "osm": "n12542893978",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-baur-internacional",
@@ -19327,7 +19332,7 @@
   "src": "osm",
   "osm": "n12547728445",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-aurus-academia",
@@ -19388,7 +19393,7 @@
   "src": "osm",
   "osm": "n12548451348",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "15PPR3658S",
   "padron": "SEP CCT",
   "codes": [
@@ -19537,7 +19542,7 @@
   "src": "osm",
   "osm": "n12554883484",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-instituto-las-americas",
@@ -20149,7 +20154,7 @@
   "src": "osm",
   "osm": "n12590511828",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12",
+  "imgTry": "2026-12-26",
   "code": "09PPR1587Q",
   "padron": "SEP CCT"
  },
@@ -20341,7 +20346,7 @@
   "src": "osm",
   "osm": "n12620551063",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-colegio-tecax-secundaria-09pes0587c",
@@ -20380,7 +20385,7 @@
   "src": "osm",
   "osm": "n12627322364",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-escuela-secundaria-particular-incorporada-lazaro-cardenas",
@@ -21585,7 +21590,7 @@
   "src": "osm",
   "osm": "w246076632",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-universidad-intercontinental-campus-sur",
@@ -22042,7 +22047,7 @@
   "src": "osm",
   "osm": "w344030464",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-instituto-asuncion-de-mexico",
@@ -22214,7 +22219,7 @@
   "src": "osm",
   "osm": "w404399542",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-colegio-avante",
@@ -22233,7 +22238,7 @@
   "src": "osm",
   "osm": "w405051032",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-colegio-simon-bolivar-secundaria",
@@ -22653,7 +22658,7 @@
   "src": "osm",
   "osm": "w471355319",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "ciudad-de-mexico-universidad-justo-sierra-plantel-acueducto",
@@ -32219,7 +32224,7 @@
   "src": "osm",
   "osm": "n906435291",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-colegio-altamira-adultos",
@@ -33139,7 +33144,7 @@
   "src": "osm",
   "osm": "n4640985592",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-escuela-de-ingles-john-o-shea",
@@ -33160,7 +33165,7 @@
   "src": "osm",
   "osm": "n4700450789",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-jardin-infantil-baby-school",
@@ -38232,7 +38237,7 @@
   "src": "osm",
   "osm": "w157450164",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-colegio-san-agustin",
@@ -38539,7 +38544,7 @@
   "src": "osm",
   "osm": "w170831419",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-liceo-polivalente-paul-harris",
@@ -39242,7 +39247,7 @@
   "src": "osm",
   "osm": "w188157644",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-colegio-semper-altius",
@@ -40279,7 +40284,7 @@
   "src": "osm",
   "osm": "w263521297",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-colegio-antilhue-de-pudahuel",
@@ -44870,7 +44875,7 @@
   "src": "osm",
   "osm": "w533698845",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-colegio-aleman-sankt-thomas-morus",
@@ -48176,7 +48181,7 @@
   "src": "osm",
   "osm": "w902338737",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-boston-academy-laguna-del-sol",
@@ -52423,7 +52428,7 @@
   "src": "osm",
   "osm": "w1380993726",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "santiago-colegio-santa-isabel-de-hungria",
@@ -53722,7 +53727,7 @@
   "src": "osm",
   "osm": "n1402291906",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "buenos-aires-escuela-tecnica-ort-01",
@@ -54500,7 +54505,7 @@
   "src": "osm",
   "osm": "n3028477933",
   "found": "2026-11-09",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "buenos-aires-colegio-nuevo-guido-spano",
@@ -427525,7 +427530,7 @@
   "src": "osm",
   "osm": "n4575069422",
   "found": "2026-11-14",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "encarnacion-universidad-catolica-nuestra-senora-de-la-asuncion",
@@ -432837,7 +432842,7 @@
   "src": "osm",
   "osm": "w134128115",
   "found": "2026-11-14",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "punta-arenas-colegio-miguel-de-cervantes",
@@ -436667,7 +436672,7 @@
   "src": "osm",
   "osm": "w550924192",
   "found": "2026-11-14",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "tandil-universidad-barrial-de-villa-aguirre",
@@ -436758,7 +436763,7 @@
   "src": "osm",
   "osm": "n6752595991",
   "found": "2026-11-14",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "tandil-colegio-santo-domingo-en-la-sierra",
@@ -438699,7 +438704,7 @@
   "src": "osm",
   "osm": "w153005213",
   "found": "2026-11-14",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "lorica-colegio-militar-almirante-colon",
@@ -1465445,7 +1465450,7 @@
   "src": "osm",
   "osm": "w1077584379",
   "found": "2026-11-28",
-  "imgTry": "2026-12-12"
+  "imgTry": "2026-12-26"
  },
  {
   "id": "carepa-colegio-monsenor-alfonso-uribe-jaramillocarepa",
@@ -1486195,5 +1486200,23 @@
   "src": "osm",
   "osm": "n14400366798",
   "found": "2026-12-25"
+ },
+ {
+  "id": "ferrol-academia-didactica",
+  "name": "Academia Didáctica",
+  "city": "Ferrol",
+  "country": "España",
+  "lat": 43.460346,
+  "lng": -8.254059,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n5037438456",
+  "found": "2026-12-26"
  }
 ]
