@@ -1462104,10 +1462104,10 @@
   "country": "México",
   "lat": 21.299481,
   "lng": -100.514696,
-  "addr": "",
-  "phone": "",
-  "web": "",
-  "email": "",
+  "addr": "Matamoros 113",
+  "phone": "+52 468 156 8954",
+  "web": "https://udhi.edu.mx/campus/san-luis/",
+  "email": "informacion@udhi.edu.mx",
   "levels": [
    "Universidad"
   ],
@@ -1462118,7 +1462118,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1556642801",
-  "found": "2026-11-23"
+  "found": "2026-11-23",
+  "img": "https://udhi.edu.mx/og/campus-san-luis.jpg",
+  "whatsapp": "+5214181046129",
+  "webAt": "2026-12-26"
  },
  {
   "id": "chinchina-colegio-san-miguel",
@@ -1462319,7 +1462322,7 @@
   "lng": -58.181238,
   "addr": "Calle 415 851",
   "phone": "",
-  "web": "",
+  "web": "https://www.institutoprivadogutierrez.com.ar/secundaria",
   "email": "",
   "levels": [
    "Secundaria"
@@ -1462330,7 +1462333,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n5864648252",
-  "found": "2026-11-23"
+  "found": "2026-11-23",
+  "img": "",
+  "webAt": "2026-12-26"
  },
  {
   "id": "bosques-escuela-primaria-roberto-j-payro",
@@ -1462341,7 +1462346,7 @@
   "lng": -58.181266,
   "addr": "Calle 458",
   "phone": "",
-  "web": "",
+  "web": "https://www.institutoprivadogutierrez.com.ar/primaria",
   "email": "",
   "levels": [
    "Primaria"
@@ -1462352,7 +1462357,9 @@
   "private": "seguro",
   "src": "osm",
   "osm": "n5864648940",
-  "found": "2026-11-23"
+  "found": "2026-11-23",
+  "img": "",
+  "webAt": "2026-12-26"
  },
  {
   "id": "girardota-colegio-cenforma",
@@ -1486279,5 +1486286,67 @@
   "src": "osm",
   "osm": "w172675997",
   "found": "2026-12-26"
+ },
+ {
+  "id": "chiclana-de-la-frontera-colegio-el-mayorazgo",
+  "name": "Colegio El Mayorazgo",
+  "city": "Chiclana de la Frontera",
+  "country": "España",
+  "lat": 36.411058,
+  "lng": -6.15244,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w143415250",
+  "found": "2026-12-26"
+ },
+ {
+  "id": "chiclana-de-la-frontera-colegio-serafina-andrade",
+  "name": "Colegio Serafina Andrade",
+  "city": "Chiclana de la Frontera",
+  "country": "España",
+  "lat": 36.412968,
+  "lng": -6.148366,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w155354021",
+  "found": "2026-12-26"
+ },
+ {
+  "id": "san-luis-de-la-paz-universidad-dolores-hidalgo-campus-san-luis-reforma",
+  "name": "Universidad Dolores Hidalgo, Campus San Luis (Reforma)",
+  "city": "San Luis de la Paz",
+  "country": "México",
+  "lat": 21.28695,
+  "lng": -100.509645,
+  "addr": "Carretera Estatal 46 San Luis de la Paz-San Jose Iturbide 0+160, Benito Juárez",
+  "phone": "+52 468 156 8954",
+  "web": "https://udhi.edu.mx/campus/san-luis/",
+  "email": "informacion@udhi.edu.mx",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1373868882",
+  "found": "2026-12-26",
+  "img": "https://udhi.edu.mx/og/campus-san-luis.jpg",
+  "whatsapp": "+5214181046129",
+  "webAt": "2026-12-26"
  }
 ]
