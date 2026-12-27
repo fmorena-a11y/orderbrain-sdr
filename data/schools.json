@@ -1487089,5 +1487089,223 @@
   "src": "osm",
   "osm": "n14458608269",
   "found": "2026-12-27"
+ },
+ {
+  "id": "xalisco-universidad-tecnologica-de-nayarit",
+  "name": "Universidad Tecnológica de Nayarit",
+  "city": "Xalisco",
+  "country": "México",
+  "lat": 21.424718,
+  "lng": -104.895644,
+  "addr": "Carretera Federal 200 Km. 9",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w313780137",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "xalisco-colegio-simon-bolivar-2",
+  "name": "Colegio Simón Bolívar",
+  "city": "Xalisco",
+  "country": "México",
+  "lat": 21.446884,
+  "lng": -104.850456,
+  "addr": "Valles de Compostela 32",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w392705511",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "alzira-col-legi-la-purissima-germanes-franciscanes",
+  "name": "Col·legi La Puríssima Germanes Franciscanes",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.153554,
+  "lng": -0.441583,
+  "addr": "Avinguda de Vicent Blasco Ibáñez 5",
+  "phone": "+34 962411239",
+  "web": "http://www.lapurisimaalzira.es/",
+  "email": "lapurisimaalzira@planalfa.es",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w182262371",
+  "found": "2026-12-27",
+  "img": "",
+  "webAt": "2026-12-27"
+ },
+ {
+  "id": "alzira-universidad-catolica-de-valencia",
+  "name": "Universidad Católica de Valencia",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.157322,
+  "lng": -0.436842,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [
+   "Universidad"
+  ],
+  "opp": [
+   "Universidad (OrderGO)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w193514762",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "alzira-colegio-maria-inmaculada",
+  "name": "Colegio María Inmaculada",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.121893,
+  "lng": -0.44801,
+  "addr": "",
+  "phone": "",
+  "web": "https://www.mariainmaculada.es/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w223081663",
+  "found": "2026-12-27",
+  "img": "https://www.mariainmaculada.es/wp-content/uploads/opengraph_maria_inmaculada_carcaixent.jpg",
+  "webAt": "2026-12-27"
+ },
+ {
+  "id": "alzira-colegio-santa-ana",
+  "name": "Colegio Santa Ana",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.194165,
+  "lng": -0.429052,
+  "addr": "",
+  "phone": "+34962482300",
+  "web": "https://www.santaanaalgemesi.com/",
+  "email": "direcciongeneral@santaanaalgemesi.com",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w481854712",
+  "found": "2026-12-27",
+  "img": "https://santaanaalgemesi.com/wp-content/uploads/2026/12/colegio-santa-ana-algemesi-compartir.jpg",
+  "webAt": "2026-12-27"
+ },
+ {
+  "id": "alzira-maristas",
+  "name": "Maristas",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.18296,
+  "lng": -0.437437,
+  "addr": "",
+  "phone": "",
+  "web": "https://www.maristasalgemesi.com/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w587832159",
+  "found": "2026-12-27",
+  "imgTry": "2026-12-27"
+ },
+ {
+  "id": "alzira-col-legi-maria-auxiliadora",
+  "name": "Col·legi Maria Auxiliadora",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.194145,
+  "lng": -0.438036,
+  "addr": "",
+  "phone": "",
+  "web": "https://maux.org/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w620129471",
+  "found": "2026-12-27",
+  "imgTry": "2026-12-27"
+ },
+ {
+  "id": "alzira-centre-educatiu-xuquer",
+  "name": "Centre Educatiu Xúquer",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.156631,
+  "lng": -0.438163,
+  "addr": "",
+  "phone": "",
+  "web": "https://www.axuquer.es/",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w628066208",
+  "found": "2026-12-27",
+  "img": "",
+  "webAt": "2026-12-27"
+ },
+ {
+  "id": "alzira-col-legi-sant-josep-de-calassanc",
+  "name": "Col·legi Sant Josep de Calassanç",
+  "city": "Alzira",
+  "country": "España",
+  "lat": 39.194929,
+  "lng": -0.431147,
+  "addr": "",
+  "phone": "962482264",
+  "web": "https://www.escolapiosalgemesi.es/",
+  "email": "colegio.algemesi@escolapiosbetania.es",
+  "levels": [],
+  "opp": [
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w1126602098",
+  "found": "2026-12-27",
+  "img": "",
+  "webAt": "2026-12-27"
  }
 ]
