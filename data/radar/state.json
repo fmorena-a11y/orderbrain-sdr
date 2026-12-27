@@ -6739,12 +6739,12 @@
  },
  "scanned": {
   "PE|Lima": "2026-12-10T10:30:12.792Z",
-  "MX|Ciudad de México": "2026-11-09T23:58:05.657Z",
+  "MX|Ciudad de México": "2026-12-27T01:39:27.684Z",
   "CL|Santiago": "2026-12-10T10:32:52.556Z",
   "AR|Buenos Aires": "2026-12-10T10:33:37.370Z",
-  "CO|n671806634": "2026-11-10T00:39:58.300Z",
+  "CO|n671806634": "2026-12-27T01:39:30.082Z",
   "EC|n249424015": "2026-12-10T10:35:20.679Z",
-  "EC|n58950371": "2026-11-10T00:41:11.884Z",
+  "EC|n58950371": "2026-12-27T01:39:32.401Z",
   "GT|Ciudad de Guatemala": "2026-12-10T10:37:33.226Z",
   "CO|n344799743": "2026-12-10T10:38:16.529Z",
   "VE|n914310439": "2026-12-10T10:38:51.354Z",
@@ -6756,7 +6756,7 @@
   "AR|Córdoba": "2026-12-11T05:59:04.473Z",
   "MX|Ecatepec de Morelos": "2026-12-11T05:59:39.764Z",
   "MX|León": "2026-12-11T06:00:14.239Z",
-  "MX|Puebla de Zaragoza": "2026-11-10T01:35:30.593Z",
+  "MX|Puebla de Zaragoza": "2026-12-27T01:39:53.746Z",
   "MX|Ciudad Juárez": "2026-12-11T06:02:15.038Z",
   "VE|n333000089": "2026-12-11T06:02:55.208Z",
   "MX|Guadalajara": "2026-12-11T06:03:32.583Z",
@@ -6771,16 +6771,16 @@
   "MX|Chihuahua": "2026-12-11T06:10:07.176Z",
   "MX|Mérida": "2026-12-11T06:11:06.629Z",
   "PE|Trujillo": "2026-12-11T23:42:31.049Z",
-  "MX|Cancún": "2026-11-10T02:44:40.449Z",
+  "MX|Cancún": "2026-12-27T01:40:00.896Z",
   "MX|Saltillo": "2026-12-11T23:45:13.629Z",
   "MX|Aguascalientes": "2026-12-11T23:46:17.636Z",
   "MX|Hermosillo": "2026-12-11T23:46:26.841Z",
-  "MX|Mexicali": "2026-11-10T02:47:18.210Z",
+  "MX|Mexicali": "2026-12-27T01:40:02.947Z",
   "BO|n568203308": "2026-12-11T23:48:48.013Z",
   "MX|San Luis Potosí": "2026-12-11T23:49:52.093Z",
   "VE|n313507201": "2026-12-11T23:50:36.883Z",
   "MX|Culiacán": "2026-12-11T23:51:16.313Z",
-  "AR|La Plata": "2026-11-10T02:50:32.286Z",
+  "AR|La Plata": "2026-12-27T01:40:04.805Z",
   "SV|n13230123412": "2026-12-11T23:53:12.465Z",
   "HN|n13230187123": "2026-12-11T23:53:49.471Z",
   "MX|Santiago de Querétaro": "2026-12-11T23:54:28.931Z",
@@ -6796,7 +6796,7 @@
   "ES|n34105607": "2026-12-12T14:59:17.126Z",
   "ES|n248820656": "2026-12-12T14:59:58.749Z",
   "ES|n266776249": "2026-12-12T15:00:30.346Z",
-  "BO|n313811401": "2026-11-10T07:31:55.530Z",
+  "BO|n313811401": "2026-12-27T01:40:06.704Z",
   "AR|Mar del Plata": "2026-12-12T15:02:28.434Z",
   "MX|Acapulco": "2026-12-12T15:03:06.360Z",
   "MX|Guadalupe": "2026-12-12T15:04:40.297Z",
@@ -6806,7 +6806,7 @@
   "MX|Durango": "2026-12-12T15:07:08.281Z",
   "MX|Chimalhuacán": "2026-12-13T06:30:06.988Z",
   "DO|n252996132": "2026-12-13T06:30:56.526Z",
-  "MX|Tuxtla Gutiérrez": "2026-11-10T07:37:56.905Z",
+  "MX|Tuxtla Gutiérrez": "2026-12-27T01:40:08.376Z",
   "VE|n313508522": "2026-12-13T06:33:09.495Z",
   "DO|n250447778": "2026-12-13T06:33:52.658Z",
   "VE|n333655403": "2026-12-13T06:34:35.841Z",
@@ -6823,7 +6823,7 @@
   "CO|n298024011": "2026-12-13T23:53:51.052Z",
   "EC|n9911249241": "2026-12-13T23:54:28.424Z",
   "CO|n312257491": "2026-12-13T23:55:20.701Z",
-  "MX|Ciudad López Mateos": "2026-11-10T09:12:10.517Z",
+  "MX|Ciudad López Mateos": "2026-12-27T01:40:10.266Z",
   "MX|Cuautitlán Izcalli": "2026-12-13T23:57:11.433Z",
   "ES|n260380069": "2026-12-13T23:57:55.413Z",
   "PE|Piura": "2026-12-13T23:58:31.686Z",
@@ -6832,67 +6832,67 @@
   "MX|General Escobedo": "2026-12-14T00:00:27.175Z",
   "CO|n676777722": "2026-12-14T00:01:30.670Z",
   "MX|Irapuato": "2026-12-14T00:02:17.288Z",
-  "MX|Xalapa-Enríquez": "2026-11-10T14:15:16.045Z",
-  "MX|Tonalá": "2026-11-10T14:15:50.869Z",
+  "MX|Xalapa-Enríquez": "2026-12-27T01:40:12.125Z",
+  "MX|Tonalá": "2026-12-27T01:40:34.286Z",
   "MX|Mazatlán": "2026-12-14T00:06:34.611Z",
   "VE|n313507005": "2026-12-14T14:26:57.536Z",
-  "DO|n3710926351": "2026-11-10T14:17:45.258Z",
+  "DO|n3710926351": "2026-12-27T01:40:57.988Z",
   "AR|Corrientes": "2026-12-14T14:28:59.748Z",
-  "PE|Cuzco": "2026-11-10T14:19:02.254Z",
+  "PE|Cuzco": "2026-12-27T01:41:09.715Z",
   "MX|Nuevo Laredo": "2026-12-14T14:31:20.355Z",
   "DO|n2322572886": "2026-12-14T14:32:03.098Z",
   "MX|Veracruz": "2026-12-14T14:33:06.227Z",
-  "AR|Santa Fe": "2026-11-10T15:17:07.080Z",
+  "AR|Santa Fe": "2026-12-27T01:41:17.022Z",
   "AR|Resistencia": "2026-12-14T14:35:05.536Z",
   "MX|Celaya": "2026-12-14T14:35:47.655Z",
   "VE|n333675723": "2026-12-14T14:36:27.072Z",
   "MX|Tepic": "2026-12-14T14:36:44.552Z",
   "CO|n703168221": "2026-12-14T14:37:21.871Z",
   "CO|n3377581135": "2026-12-14T14:38:22.996Z",
-  "MX|Uruapan": "2026-11-10T19:29:20.064Z",
+  "MX|Uruapan": "2026-12-27T01:41:18.690Z",
   "MX|Xico": "2026-12-15T12:47:39.053Z",
   "PE|Chimbote": "2026-12-15T12:48:14.863Z",
-  "ES|n21323935": "2026-11-10T21:02:51.894Z",
+  "ES|n21323935": "2026-12-27T01:41:20.532Z",
   "ES|n27000762": "2026-12-15T12:50:25.508Z",
   "CO|n4323485991": "2026-12-15T12:51:26.110Z",
   "CL|Antofagasta": "2026-12-15T12:52:19.719Z",
-  "CR|San José": "2026-11-10T21:05:28.131Z",
-  "MX|Cuernavaca": "2026-11-10T21:06:03.549Z",
+  "CR|San José": "2026-12-27T01:41:22.434Z",
+  "MX|Cuernavaca": "2026-12-27T01:41:24.120Z",
   "CL|Viña del Mar": "2026-12-15T12:55:35.331Z",
-  "MX|Ensenada": "2026-11-11T01:25:59.793Z",
+  "MX|Ensenada": "2026-12-27T01:41:34.361Z",
   "ES|n289643197": "2026-12-15T12:57:39.080Z",
   "MX|Ciudad Obregón": "2026-12-15T12:58:28.173Z",
-  "PE|Pucallpa": "2026-11-11T01:27:33.151Z",
+  "PE|Pucallpa": "2026-12-27T01:42:11.689Z",
   "PR|n53200527": "2026-12-16T07:02:15.339Z",
   "MX|Ixtapaluca": "2026-12-16T07:03:24.426Z",
   "PY|n319466986": "2026-12-16T07:04:36.163Z",
   "CO|n299736407": "2026-12-16T07:05:40.989Z",
   "CO|n293168610": "2026-12-16T07:06:25.417Z",
   "MX|Benito Juárez": "2026-12-16T07:07:13.624Z",
-  "MX|Playa del Carmen": "2026-11-11T01:37:04.374Z",
+  "MX|Playa del Carmen": "2026-12-27T01:43:05.361Z",
   "MX|Santa Catarina": "2026-12-16T07:09:14.539Z",
   "ES|n29333339": "2026-12-16T07:09:58.191Z",
   "MX|Gómez Palacio": "2026-12-16T07:10:47.663Z",
   "AR|Bahía Blanca": "2026-12-16T07:11:29.070Z",
-  "EC|n249597057": "2026-11-11T03:09:20.896Z",
-  "PY|n2647252986": "2026-11-11T03:15:42.201Z",
+  "EC|n249597057": "2026-12-27T01:43:12.614Z",
+  "PY|n2647252986": "2026-12-27T01:43:14.809Z",
   "VE|n333554748": "2026-12-16T07:14:22.315Z",
   "MX|Los Mochis": "2026-12-16T18:59:51.671Z",
-  "MX|Pachuca": "2026-11-11T03:17:42.212Z",
-  "MX|Tampico": "2026-11-11T03:18:33.153Z",
+  "MX|Pachuca": "2026-12-27T01:43:16.755Z",
+  "MX|Tampico": "2026-12-27T01:43:18.403Z",
   "ES|n29272534": "2026-12-16T19:03:22.827Z",
   "CO|n9632105989": "2026-12-16T19:04:02.526Z",
-  "MX|Tehuacán": "2026-11-11T03:20:36.543Z",
+  "MX|Tehuacán": "2026-12-27T01:43:20.056Z",
   "ES|n21750062": "2026-12-16T19:07:14.542Z",
   "AR|Neuquén": "2026-12-16T19:07:57.387Z",
   "CO|n1834139017": "2026-12-16T19:08:37.732Z",
   "PE|Tacna": "2026-12-16T19:09:20.582Z",
-  "VE|n373782315": "2026-11-11T05:25:59.297Z",
+  "VE|n373782315": "2026-12-27T01:43:21.859Z",
   "PE|Ica": "2026-12-16T19:11:15.585Z",
   "MX|Ciudad Nicolás Romero": "2026-12-16T19:12:07.235Z",
   "PA|n339209702": "2026-12-17T01:28:09.572Z",
   "CO|n285481028": "2026-12-17T01:29:35.216Z",
-  "AR|Posadas": "2026-11-11T05:28:55.565Z",
+  "AR|Posadas": "2026-12-27T01:43:23.955Z",
   "VE|n792183738": "2026-12-17T01:31:34.890Z",
   "VE|n110331573": "2026-12-17T01:31:50.618Z",
   "EC|n249599781": "2026-12-17T01:31:53.238Z",
@@ -6901,16 +6901,16 @@
   "VE|n1958966047": "2026-12-17T01:34:21.803Z",
   "MX|Heroica Nogales": "2026-12-17T01:36:19.698Z",
   "MX|Oaxaca de Juárez": "2026-12-17T01:37:24.721Z",
-  "PA|n3422725352": "2026-11-11T07:39:04.080Z",
+  "PA|n3422725352": "2026-12-27T01:43:45.238Z",
   "ES|n529391484": "2026-12-17T01:38:59.135Z",
   "ES|n27000791": "2026-12-17T01:39:45.284Z",
   "CO|n311485508": "2026-12-17T01:40:26.925Z",
   "AR|Santiago del Estero": "2026-11-11T07:47:18.059Z",
   "CL|Valparaíso": "2026-12-17T08:35:54.495Z",
   "DO|n250651421": "2026-12-17T08:36:34.707Z",
-  "VE|n268928372": "2026-11-11T07:48:49.631Z",
+  "VE|n268928372": "2026-12-27T01:45:21.675Z",
   "MX|La Paz": "2026-12-17T08:38:34.389Z",
-  "VE|n4655472352": "2026-11-11T09:14:11.707Z",
+  "VE|n4655472352": "2026-12-27T01:45:25.840Z",
   "MX|San Francisco de Campeche": "2026-12-17T08:40:04.252Z",
   "AR|Gregorio de Laferrere": "2026-12-17T08:40:52.252Z",
   "AR|Paraná": "2026-12-17T08:41:40.592Z",
@@ -6918,34 +6918,34 @@
   "VE|n3575721762": "2026-12-17T08:43:33.690Z",
   "PE|Chosica": "2026-12-17T08:44:22.438Z",
   "BO|n313764484": "2026-12-17T08:45:28.335Z",
-  "MX|Monclova": "2026-11-11T11:23:11.911Z",
+  "MX|Monclova": "2026-12-27T01:47:01.473Z",
   "VE|n416823077": "2026-12-17T08:47:21.701Z",
-  "CL|Temuco": "2026-11-11T11:24:34.333Z",
+  "CL|Temuco": "2026-12-27T01:47:53.868Z",
   "MX|García": "2026-12-17T16:43:54.555Z",
   "DO|n250651118": "2026-12-17T16:44:56.728Z",
   "DO|n250651548": "2026-11-11T15:23:44.760Z",
-  "AR|José C. Paz": "2026-11-11T17:16:58.925Z",
+  "AR|José C. Paz": "2026-12-27T01:50:08.699Z",
   "HN|n1055485024": "2026-12-17T16:49:01.878Z",
   "CL|Rancagua": "2026-12-17T16:49:58.839Z",
   "AR|San Salvador de Jujuy": "2026-12-17T16:50:53.819Z",
   "ES|n240423025": "2026-12-17T16:51:51.818Z",
   "ES|n288139569": "2026-12-17T16:52:52.862Z",
-  "MX|Chilpancingo de los Bravo": "2026-11-11T20:58:39.182Z",
+  "MX|Chilpancingo de los Bravo": "2026-12-27T01:51:21.036Z",
   "MX|Puerto Vallarta": "2026-12-17T22:13:49.808Z",
   "PY|n1438326327": "2026-12-17T22:14:36.619Z",
   "MX|Toluca": "2026-12-17T22:15:46.168Z",
   "MX|Silao": "2026-12-17T22:16:36.902Z",
   "DO|n250447847": "2026-12-17T22:17:10.583Z",
-  "VE|n1257860038": "2026-11-11T21:09:44.551Z",
+  "VE|n1257860038": "2026-12-27T01:51:27.703Z",
   "ES|n260379284": "2026-12-17T22:19:38.420Z",
   "EC|n2163462352": "2026-12-17T22:19:46.524Z",
   "MX|Tapachula": "2026-12-17T22:20:45.621Z",
   "CL|Concepción": "2026-12-17T22:21:53.273Z",
   "DO|n250651104": "2026-12-17T22:22:54.225Z",
-  "PE|Ayacucho": "2026-11-11T23:15:56.233Z",
+  "PE|Ayacucho": "2026-12-27T01:51:38.404Z",
   "BO|n4098894827": "2026-12-17T22:24:57.872Z",
   "ES|n1235110932": "2026-12-17T22:25:40.915Z",
-  "VE|n333674478": "2026-11-11T23:18:08.179Z",
+  "VE|n333674478": "2026-12-27T01:51:58.111Z",
   "MX|Coatzacoalcos": "2026-12-18T01:33:18.060Z",
   "VE|n4415327350": "2026-11-12T01:34:30.505Z",
   "ES|n28849760": "2026-12-18T01:35:21.215Z",
@@ -7580,10 +7580,10 @@
   "AR|Perico": "2026-11-26T04:15:16.026Z",
   "AR|Villaguay": "2026-12-26T22:12:15.600Z",
   "ES|n1470838284": "2026-11-26T04:18:05.328Z",
-  "MX|San Pedro de las Colonias": "2026-11-26T04:25:47.237Z",
-  "CL|Machalí": "2026-11-26T14:15:54.773Z",
-  "CO|n703169501": "2026-11-26T23:11:25.402Z",
-  "CL|Angol": "2026-11-26T23:19:22.103Z",
+  "MX|San Pedro de las Colonias": "2026-12-27T01:39:19.850Z",
+  "CL|Machalí": "2026-12-27T01:39:21.497Z",
+  "CO|n703169501": "2026-12-27T01:39:23.139Z",
+  "CL|Angol": "2026-12-27T01:39:24.788Z",
   "AR|Ezeiza": "2026-11-27T08:46:50.260Z",
   "PE|Catacaos": "2026-11-27T19:36:19.395Z",
   "MX|Valle Hermoso": "2026-11-27T19:37:55.140Z",
@@ -7767,220 +7767,25 @@
    "at": "2026-12-09T21:21:04.218Z",
    "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
   },
-  "MX|Ciudad de México": {
-   "n": 1,
-   "at": "2026-12-10T10:32:12.374Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "CO|n671806634": {
-   "n": 1,
-   "at": "2026-12-10T10:34:54.322Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "EC|n58950371": {
-   "n": 1,
-   "at": "2026-12-10T10:36:37.565Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Puebla de Zaragoza": {
-   "n": 1,
-   "at": "2026-12-11T06:01:32.221Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Cancún": {
-   "n": 1,
-   "at": "2026-12-11T23:44:39.153Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Mexicali": {
-   "n": 1,
-   "at": "2026-12-11T23:47:51.162Z",
-   "error": "Overpass 502"
-  },
-  "AR|La Plata": {
-   "n": 1,
-   "at": "2026-12-11T23:52:32.604Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "BO|n313811401": {
-   "n": 1,
-   "at": "2026-12-12T15:01:48.783Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Tuxtla Gutiérrez": {
-   "n": 1,
-   "at": "2026-12-13T06:32:14.655Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Ciudad López Mateos": {
-   "n": 1,
-   "at": "2026-12-13T23:56:37.005Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Xalapa-Enríquez": {
-   "n": 1,
-   "at": "2026-12-14T00:04:42.124Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Tonalá": {
-   "n": 1,
-   "at": "2026-12-14T00:05:58.638Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "DO|n3710926351": {
-   "n": 1,
-   "at": "2026-12-14T14:28:14.368Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "PE|Cuzco": {
-   "n": 1,
-   "at": "2026-12-14T14:30:16.462Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "AR|Santa Fe": {
-   "n": 1,
-   "at": "2026-12-14T14:34:23.009Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Uruapan": {
-   "n": 1,
-   "at": "2026-12-14T14:39:39.754Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "ES|n21323935": {
-   "n": 1,
-   "at": "2026-12-15T12:49:32.449Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "CR|San José": {
-   "n": 1,
-   "at": "2026-12-15T12:53:36.374Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Cuernavaca": {
-   "n": 1,
-   "at": "2026-12-15T12:54:53.395Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Ensenada": {
-   "n": 1,
-   "at": "2026-12-15T12:56:52.033Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "PE|Pucallpa": {
-   "n": 1,
-   "at": "2026-12-15T13:00:31.661Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Playa del Carmen": {
-   "n": 1,
-   "at": "2026-12-16T07:08:29.898Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "EC|n249597057": {
-   "n": 1,
-   "at": "2026-12-16T07:12:45.385Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "PY|n2647252986": {
-   "n": 1,
-   "at": "2026-12-16T07:14:01.944Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Pachuca": {
-   "n": 1,
-   "at": "2026-12-16T19:01:08.384Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Tampico": {
-   "n": 1,
-   "at": "2026-12-16T19:02:25.318Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Tehuacán": {
-   "n": 1,
-   "at": "2026-12-16T19:06:12.649Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "VE|n373782315": {
-   "n": 1,
-   "at": "2026-12-16T19:10:37.196Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "AR|Posadas": {
-   "n": 1,
-   "at": "2026-12-17T01:30:52.413Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "PA|n3422725352": {
-   "n": 1,
-   "at": "2026-12-17T01:38:41.955Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
   "AR|Santiago del Estero": {
-   "n": 1,
-   "at": "2026-12-17T08:35:05.917Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "VE|n268928372": {
-   "n": 1,
-   "at": "2026-12-17T08:37:51.352Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "VE|n4655472352": {
-   "n": 1,
-   "at": "2026-12-17T08:39:51.150Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   "n": 2,
+   "at": "2026-12-27T01:45:16.242Z",
+   "error": "fetch failed"
   },
   "DO|n1898769269": {
-   "n": 1,
-   "at": "2026-12-17T08:42:57.301Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Monclova": {
-   "n": 1,
-   "at": "2026-12-17T08:46:45.003Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "CL|Temuco": {
-   "n": 1,
-   "at": "2026-12-17T16:43:02.657Z",
-   "error": "Overpass 504"
+   "n": 2,
+   "at": "2026-12-27T01:46:56.824Z",
+   "error": "fetch failed"
   },
   "DO|n250651548": {
-   "n": 1,
-   "at": "2026-12-17T16:47:08.485Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "AR|José C. Paz": {
-   "n": 1,
-   "at": "2026-12-17T16:48:24.982Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "MX|Chilpancingo de los Bravo": {
-   "n": 1,
-   "at": "2026-12-17T16:54:13.169Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "VE|n1257860038": {
-   "n": 1,
-   "at": "2026-12-17T22:18:27.528Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "PE|Ayacucho": {
-   "n": 1,
-   "at": "2026-12-17T22:24:15.252Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-  },
-  "VE|n333674478": {
-   "n": 1,
-   "at": "2026-12-17T22:26:57.786Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   "n": 2,
+   "at": "2026-12-27T01:49:28.854Z",
+   "error": "Overpass 504"
   },
   "VE|n4415327350": {
-   "n": 1,
-   "at": "2026-12-18T01:34:35.863Z",
-   "error": "Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+   "n": 2,
+   "at": "2026-12-27T01:53:29.145Z",
+   "error": "fetch failed"
   },
   "PE|Huánuco": {
    "n": 1,
@@ -8489,6 +8294,326 @@
   }
  },
  "runs": [
+  {
+   "at": "2026-12-27T01:39:18.685Z",
+   "cities": [
+    {
+     "cc": "MX",
+     "city": "San Pedro de las Colonias",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "CL",
+     "city": "Machalí",
+     "found": 0,
+     "updated": 0,
+     "osm": 23
+    },
+    {
+     "cc": "CO",
+     "city": "San Andrés de Sotavento",
+     "found": 0,
+     "updated": 0,
+     "osm": 12
+    },
+    {
+     "cc": "CL",
+     "city": "Angol",
+     "found": 0,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad de México",
+     "found": 14,
+     "updated": 6,
+     "osm": 3351
+    },
+    {
+     "cc": "CO",
+     "city": "Bogotá",
+     "found": 1,
+     "updated": 1,
+     "osm": 1705
+    },
+    {
+     "cc": "EC",
+     "city": "Quito",
+     "found": 0,
+     "updated": 0,
+     "osm": 911
+    },
+    {
+     "cc": "MX",
+     "city": "Puebla de Zaragoza",
+     "found": 0,
+     "updated": 0,
+     "osm": 478
+    },
+    {
+     "cc": "MX",
+     "city": "Cancún",
+     "found": 0,
+     "updated": 0,
+     "osm": 87
+    },
+    {
+     "cc": "MX",
+     "city": "Mexicali",
+     "found": 1,
+     "updated": 0,
+     "osm": 610
+    },
+    {
+     "cc": "AR",
+     "city": "La Plata",
+     "found": 0,
+     "updated": 2,
+     "osm": 227
+    },
+    {
+     "cc": "BO",
+     "city": "Cochabamba",
+     "found": 3,
+     "updated": 0,
+     "osm": 464
+    },
+    {
+     "cc": "MX",
+     "city": "Tuxtla Gutiérrez",
+     "found": 0,
+     "updated": 0,
+     "osm": 74
+    },
+    {
+     "cc": "MX",
+     "city": "Ciudad López Mateos",
+     "found": 0,
+     "updated": 0,
+     "osm": 507
+    },
+    {
+     "cc": "MX",
+     "city": "Xalapa-Enríquez",
+     "found": 0,
+     "updated": 0,
+     "osm": 454
+    },
+    {
+     "cc": "MX",
+     "city": "Tonalá",
+     "found": 0,
+     "updated": 0,
+     "osm": 1106
+    },
+    {
+     "cc": "DO",
+     "city": "Sabana Grande de Palenque",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "PE",
+     "city": "Cuzco",
+     "found": 0,
+     "updated": 0,
+     "osm": 331
+    },
+    {
+     "cc": "AR",
+     "city": "Santa Fe",
+     "found": 0,
+     "updated": 0,
+     "osm": 190
+    },
+    {
+     "cc": "MX",
+     "city": "Uruapan",
+     "found": 0,
+     "updated": 0,
+     "osm": 36
+    },
+    {
+     "cc": "ES",
+     "city": "Alicante",
+     "found": 0,
+     "updated": 1,
+     "osm": 202
+    },
+    {
+     "cc": "CR",
+     "city": "San José",
+     "found": 0,
+     "updated": 0,
+     "osm": 421
+    },
+    {
+     "cc": "MX",
+     "city": "Cuernavaca",
+     "found": 1,
+     "updated": 2,
+     "osm": 105
+    },
+    {
+     "cc": "MX",
+     "city": "Ensenada",
+     "found": 0,
+     "updated": 0,
+     "osm": 271
+    },
+    {
+     "cc": "PE",
+     "city": "Pucallpa",
+     "found": 0,
+     "updated": 0,
+     "osm": 181
+    },
+    {
+     "cc": "MX",
+     "city": "Playa del Carmen",
+     "found": 3,
+     "updated": 4,
+     "osm": 113
+    },
+    {
+     "cc": "EC",
+     "city": "Quevedo",
+     "found": 0,
+     "updated": 0,
+     "osm": 72
+    },
+    {
+     "cc": "PY",
+     "city": "Lambaré",
+     "found": 0,
+     "updated": 0,
+     "osm": 477
+    },
+    {
+     "cc": "MX",
+     "city": "Pachuca",
+     "found": 1,
+     "updated": 0,
+     "osm": 170
+    },
+    {
+     "cc": "MX",
+     "city": "Tampico",
+     "found": 0,
+     "updated": 0,
+     "osm": 43
+    },
+    {
+     "cc": "MX",
+     "city": "Tehuacán",
+     "found": 0,
+     "updated": 0,
+     "osm": 53
+    },
+    {
+     "cc": "VE",
+     "city": "San Cristóbal",
+     "found": 0,
+     "updated": 0,
+     "osm": 83
+    },
+    {
+     "cc": "AR",
+     "city": "Posadas",
+     "found": 0,
+     "updated": 0,
+     "osm": 261
+    },
+    {
+     "cc": "PA",
+     "city": "La Chorrera",
+     "found": 2,
+     "updated": 0,
+     "osm": 40
+    },
+    {
+     "cc": "VE",
+     "city": "Mérida",
+     "found": 0,
+     "updated": 0,
+     "osm": 85
+    },
+    {
+     "cc": "VE",
+     "city": "Valera",
+     "found": 0,
+     "updated": 0,
+     "osm": 50
+    },
+    {
+     "cc": "MX",
+     "city": "Monclova",
+     "found": 0,
+     "updated": 0,
+     "osm": 63
+    },
+    {
+     "cc": "CL",
+     "city": "Temuco",
+     "found": 0,
+     "updated": 0,
+     "osm": 200
+    },
+    {
+     "cc": "AR",
+     "city": "José C. Paz",
+     "found": 0,
+     "updated": 0,
+     "osm": 214
+    },
+    {
+     "cc": "MX",
+     "city": "Chilpancingo de los Bravo",
+     "found": 0,
+     "updated": 0,
+     "osm": 36
+    },
+    {
+     "cc": "VE",
+     "city": "Guanare",
+     "found": 0,
+     "updated": 0,
+     "osm": 19
+    },
+    {
+     "cc": "PE",
+     "city": "Ayacucho",
+     "found": 0,
+     "updated": 0,
+     "osm": 263
+    },
+    {
+     "cc": "VE",
+     "city": "Turmero",
+     "found": 0,
+     "updated": 0,
+     "osm": 26
+    }
+   ],
+   "added": 26,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 2,
+   "ai": 0,
+   "studies": 0,
+   "errors": [
+    "AR|Santiago del Estero: fetch failed",
+    "DO|n1898769269: fetch failed",
+    "DO|n250651548: Overpass 504",
+    "VE|n4415327350: fetch failed"
+   ],
+   "minutes": 15.8,
+   "total": 63316
+  },
   {
    "at": "2026-12-26T21:59:38.348Z",
    "cities": [
@@ -13351,82 +13476,6 @@
     "PY|n2647252986: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
    ],
    "minutes": 15.2,
-   "total": 63252
-  },
-  {
-   "at": "2026-12-15T12:46:57.478Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Xico",
-     "found": 1,
-     "updated": 0,
-     "osm": 78
-    },
-    {
-     "cc": "PE",
-     "city": "Chimbote",
-     "found": 0,
-     "updated": 0,
-     "osm": 185
-    },
-    {
-     "cc": "ES",
-     "city": "Bilbao",
-     "found": 0,
-     "updated": 0,
-     "osm": 219
-    },
-    {
-     "cc": "CO",
-     "city": "Palmira",
-     "found": 0,
-     "updated": 0,
-     "osm": 45
-    },
-    {
-     "cc": "CL",
-     "city": "Antofagasta",
-     "found": 0,
-     "updated": 0,
-     "osm": 129
-    },
-    {
-     "cc": "CL",
-     "city": "Viña del Mar",
-     "found": 0,
-     "updated": 1,
-     "osm": 389
-    },
-    {
-     "cc": "ES",
-     "city": "Palma",
-     "found": 0,
-     "updated": 0,
-     "osm": 155
-    },
-    {
-     "cc": "MX",
-     "city": "Ciudad Obregón",
-     "found": 0,
-     "updated": 0,
-     "osm": 40
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "ES|n21323935: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "CR|San José: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Cuernavaca: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Ensenada: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "PE|Pucallpa: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.6,
    "total": 63252
   }
  ]
