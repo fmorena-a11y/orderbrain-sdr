@@ -454880,9 +454880,9 @@
   "country": "Colombia",
   "lat": 7.991706,
   "lng": -75.201141,
-  "addr": "",
-  "phone": "",
-  "web": "",
+  "addr": "Calle 28 #201",
+  "phone": "(604)2198332",
+  "web": "https://www.udea.edu.co/wps/portal/udea/web/inicio",
   "email": "",
   "levels": [
    "Universidad"
@@ -454893,7 +454893,9 @@
   "private": "probable",
   "src": "osm",
   "osm": "n5518481856",
-  "found": "2026-11-15"
+  "found": "2026-11-15",
+  "img": "",
+  "webAt": "2026-12-27"
  },
  {
   "id": "caucasia-jardin-infantil-mundo-feliz-caucasia",
@@ -665236,7 +665238,9 @@
    "17PPR0104X",
    "17PJN0163W"
   ],
-  "osm": "w304618181"
+  "osm": "w304618181",
+  "img": "",
+  "webAt": "2026-12-27"
  },
  {
   "id": "cuernavaca-preparatoria-del-colegio-boston",
@@ -665790,7 +665794,9 @@
    "23PPR0135A",
    "23PJN0140W"
   ],
-  "osm": "w1589932049"
+  "osm": "w1589932049",
+  "img": "",
+  "webAt": "2026-12-27"
  },
  {
   "id": "playa-del-carmen-colegio-i-chantli",
@@ -694632,7 +694638,9 @@
    "23PPR0192S",
    "23PJN0212Z"
   ],
-  "osm": "w1587550711"
+  "osm": "w1587550711",
+  "img": "",
+  "webAt": "2026-12-27"
  },
  {
   "id": "playa-del-carmen-colegio-regional-de-mexico-unidad-playa-del-carmen",
@@ -1486625,7 +1486633,7 @@
   "addr": "Francisco J. Serrano 104",
   "phone": "+52 55 2729 6924",
   "web": "https://www.pinecrestmexico.com/",
-  "email": "",
+  "email": "informes@pinecrestmexico.com",
   "levels": [],
   "opp": [
    "Bilingüe o internacional"
@@ -1486633,7 +1486641,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1189067634",
-  "found": "2026-12-27"
+  "found": "2026-12-27",
+  "img": "https://pinecrestmexico.com/api/og/pinecrest-mexico",
+  "whatsapp": "+525527296924",
+  "webAt": "2026-12-27"
  },
  {
   "id": "ciudad-de-mexico-universidad-latino-americana",
@@ -1486855,7 +1486866,10 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w1591400389",
-  "found": "2026-12-27"
+  "found": "2026-12-27",
+  "img": "https://sistemavalladolid.com/unidades/assets/img/campus/playa/1.jpg",
+  "whatsapp": "+9844519065",
+  "webAt": "2026-12-27"
  },
  {
   "id": "playa-del-carmen-ak-lu-um",
@@ -1486878,7 +1486892,10 @@
   "private": "seguro",
   "src": "osm",
   "osm": "w1596503611",
-  "found": "2026-12-27"
+  "found": "2026-12-27",
+  "img": "",
+  "whatsapp": "+529841154367",
+  "webAt": "2026-12-27"
  },
  {
   "id": "pachuca-colegio-franco-canadiense-2",
