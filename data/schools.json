@@ -55131,7 +55131,9 @@
   "phone": "+54 11 4292-1107",
   "web": "http://barker.edu.ar",
   "email": "",
-  "levels": [],
+  "levels": [
+   "Secundaria"
+  ],
   "opp": [],
   "private": "probable",
   "src": "osm",
@@ -123690,7 +123692,7 @@
   "src": "osm",
   "osm": "w297431613",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "medellin-colegio-montessori-2",
@@ -124912,7 +124914,7 @@
   "src": "osm",
   "osm": "w795478951",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13",
+  "imgTry": "2026-12-27",
   "code": "305001007306",
   "padron": "MEN datos.gov.co",
   "students": 252
@@ -127258,7 +127260,7 @@
   "osm": "n7572501461",
   "found": "2026-11-10",
   "img": "https://static.cdninstagram.com/rsrc.php/v4/yD/r/R0fBIMurK8v.png",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-colegio-enrique-maria-dubuc",
@@ -127951,7 +127953,7 @@
   "src": "osm",
   "osm": "w217100977",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-colegio-cristo-rey",
@@ -128430,7 +128432,7 @@
   "src": "osm",
   "osm": "w233332271",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-u-e-colegio-teresiano-nuestra-senora-de-coromoto",
@@ -129996,7 +129998,7 @@
   "src": "osm",
   "osm": "w385163702",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-colegio-agustiniano-cristo-rey",
@@ -130488,7 +130490,7 @@
   "src": "osm",
   "osm": "w724246208",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-u-e-instituto-santa-fe",
@@ -130797,7 +130799,7 @@
   "src": "osm",
   "osm": "w928637702",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-colegio-nuestra-senora-de-pompei",
@@ -130824,7 +130826,7 @@
   "src": "osm",
   "osm": "w928645013",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-u-e-instituto-san-antonio",
@@ -131489,7 +131491,7 @@
   "src": "osm",
   "osm": "r6177228",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "caracas-colegio-humboldt-caracas",
@@ -133957,7 +133959,7 @@
   "src": "osm",
   "osm": "w203955778",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "valencia-u-e-liceo-carabobo",
@@ -134602,7 +134604,7 @@
   "src": "osm",
   "osm": "n1230848651",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "cali-instituto-camilo-terreros",
@@ -136050,7 +136052,7 @@
   "src": "osm",
   "osm": "w1090934540",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "cali-colegio-panamericano",
@@ -136404,7 +136406,7 @@
   "src": "osm",
   "osm": "r6151674",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13",
+  "imgTry": "2026-12-27",
   "code": "376001043285",
   "padron": "MEN datos.gov.co",
   "students": 640
@@ -136592,7 +136594,7 @@
   "src": "osm",
   "osm": "r6784925",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "cali-colegio-franciscano-pio-xii",
@@ -138317,7 +138319,7 @@
   "src": "osm",
   "osm": "w231064781",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "santa-cruz-de-la-sierra-unidad-educativa-la-colina",
@@ -140113,7 +140115,7 @@
   "src": "osm",
   "osm": "w446396818",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "maracaibo-colegio-san-vicente-de-paul",
@@ -147241,7 +147243,7 @@
   "src": "osm",
   "osm": "n5030927721",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "puebla-de-zaragoza-instituto-cultural-reforma",
@@ -147286,7 +147288,7 @@
   "src": "osm",
   "osm": "n5203520621",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "puebla-de-zaragoza-instituto-poblano-de-especialidades-en-psicologia",
@@ -147345,7 +147347,7 @@
   "src": "osm",
   "osm": "n5593396321",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "puebla-de-zaragoza-instituto-superior-angeles-a-c",
@@ -148610,7 +148612,7 @@
   "src": "osm",
   "osm": "w217997085",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "puebla-de-zaragoza-universidad-del-valle-de-mexico",
@@ -161087,7 +161089,7 @@
   "src": "osm",
   "osm": "n2940610681",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "montevideo-colegio-jean-piaget",
@@ -161488,7 +161490,7 @@
   "src": "osm",
   "osm": "n5462432173",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "montevideo-saint-brendan-s-school",
@@ -162148,7 +162150,7 @@
   "src": "osm",
   "osm": "w236766623",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "montevideo-colegio-santa-clara",
@@ -162797,7 +162799,7 @@
   "src": "osm",
   "osm": "w458161556",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "montevideo-lester-house",
@@ -164608,7 +164610,7 @@
   "src": "osm",
   "osm": "w580637941",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "rosario-escuela-1417-san-pablo",
@@ -165096,7 +165098,7 @@
   "src": "osm",
   "osm": "w1318998772",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "rosario-instituto-rivadavia",
@@ -170954,7 +170956,7 @@
   "src": "osm",
   "osm": "w557381629",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "arequipa-universidad-continental",
@@ -171215,7 +171217,7 @@
   "src": "osm",
   "osm": "n8653765365",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "panama-instituto-profesional-de-las-americas-rio-abajo",
@@ -172943,7 +172945,7 @@
   "src": "osm",
   "osm": "w1283019506",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "panama-centro-educativo-abc",
@@ -174107,7 +174109,7 @@
   "osm": "n4426370389",
   "found": "2026-11-10",
   "img": "",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "santo-domingo-colegio-victor-manuel",
@@ -174461,7 +174463,7 @@
   "src": "osm",
   "osm": "n6417809987",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "santo-domingo-universidad-experimental-feliz-adam",
@@ -176038,7 +176040,7 @@
   "src": "osm",
   "osm": "w406811925",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "santo-domingo-universidad-tecnologica-de-santiago-extension-san-carlos",
@@ -177574,7 +177576,7 @@
   "src": "osm",
   "osm": "w629607115",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "santo-domingo-centro-educativo-andamios",
@@ -177943,7 +177945,7 @@
   "src": "osm",
   "osm": "n2393875595",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "mendoza-instituto-arte-f-chopin",
@@ -178149,7 +178151,7 @@
   "src": "osm",
   "osm": "n2703956695",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "mendoza-instituto-oxford",
@@ -178243,7 +178245,7 @@
   "src": "osm",
   "osm": "n3128062978",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "mendoza-instituto-superior-del-profesorado-p014",
@@ -178430,7 +178432,7 @@
   "src": "osm",
   "osm": "n4087391103",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "mendoza-colegio-santa-maria-de-los-angeles",
@@ -178747,7 +178749,7 @@
   "src": "osm",
   "osm": "n5010254959",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "mendoza-universidad-de-mendoza-rectorado",
@@ -179161,7 +179163,7 @@
   "src": "osm",
   "osm": "w188204455",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "mendoza-colegio-domingo-savio",
@@ -179238,7 +179240,7 @@
   "src": "osm",
   "osm": "w205631449",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "mendoza-colegio-n-s139-lumen-de-san-jose-de-calasanz",
@@ -180695,7 +180697,7 @@
   "src": "osm",
   "osm": "w525435931",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "merida-instituto-mexico-2",
@@ -181458,7 +181460,7 @@
   "src": "osm",
   "osm": "w127681075",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "trujillo-colegio-fleming",
@@ -186006,7 +186008,7 @@
   "osm": "n12963095301",
   "found": "2026-11-10",
   "img": "https://www.institutosanford.edu.mx/wp-content/uploads/2022/02/Cover.png",
-  "imgTry": "2026-12-13",
+  "imgTry": "2026-12-27",
   "code": "01PES0078H",
   "padron": "SEP CCT",
   "codes": [
@@ -191112,7 +191114,7 @@
   "src": "osm",
   "osm": "w323913748",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "el-alto-ue-colegio-loretto",
@@ -191811,7 +191813,7 @@
   "src": "osm",
   "osm": "w546129920",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "el-alto-unidad-educativa-comandante-ernesto-che-guevarra",
@@ -192972,7 +192974,9 @@
   "src": "osm",
   "osm": "w1084609287",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-13",
+  "img": "https://unslp.edu.bo/wp-content/uploads/2026/12/amaranto-ingenieria-alimentos-1.jpg",
+  "webAt": "2026-12-27"
  },
  {
   "id": "el-alto-universidad-privada-domingo-savio",
@@ -194243,7 +194247,7 @@
   "src": "osm",
   "osm": "n6030214783",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "ciudad-guayana-instituto-categorico-san-marcos",
@@ -194989,7 +194993,7 @@
   "src": "osm",
   "osm": "w681001873",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "ciudad-guayana-universidad-de-oriente",
@@ -195012,7 +195016,7 @@
   "src": "osm",
   "osm": "w684685369",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "ciudad-guayana-ucab-guayana",
@@ -195036,7 +195040,7 @@
   "src": "osm",
   "osm": "w756054751",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "ciudad-guayana-u-e-colegio-loyola-gumilla",
@@ -195100,7 +195104,7 @@
   "src": "osm",
   "osm": "w881731443",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "ciudad-guayana-ugma-puerto-ordaz",
@@ -195146,7 +195150,7 @@
   "src": "osm",
   "osm": "w881956665",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "ciudad-guayana-u-e-colegio-cristobal-mendoza",
@@ -195167,7 +195171,7 @@
   "src": "osm",
   "osm": "w882334515",
   "found": "2026-11-10",
-  "imgTry": "2026-12-13"
+  "imgTry": "2026-12-27"
  },
  {
   "id": "ciudad-guayana-u-e-colegio-don-bosco",
@@ -196435,7 +196439,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n2990901978",
-  "found": "2026-11-10"
+  "found": "2026-11-10",
+  "img": "https://i0.wp.com/escuelaitaliana.com/wp-content/uploads/2022/03/Home-scaled-1.jpeg?fit=333%2C1200&#038;ssl=1",
+  "whatsapp": "+542212246709",
+  "webAt": "2026-12-27"
  },
  {
   "id": "la-plata-colegio-monsenor-federico-julio-rasore",
@@ -313019,7 +313026,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n12999448201",
-  "found": "2026-11-10"
+  "found": "2026-11-10",
+  "img": "https://le-cdn.website-editor.net/s/810e4b01319040eabb2b71e5616cfef5/dms3rep/multi/opt/NUEVO-2BLOGO-2Bv-2B3.0-1920w.png?Expires=1800926593&Signature=oi73zPzsOQO9vdtiBuwLU-iMcTXtOiJz7jtG2UCAzUeRu-Nt8kgtUYaqcOa0cCABh4c9z8gCa0OYTD9C0MyGfYvKtEIDJ6Y9eZdlTuOUdE1WIcv-jnBhlUYL7e8TMrEO1YsHNZ~ZZkwd6X-4RKxf6xLVwZgXxlq0ehxxER1ih6-D0Y2TP85b5PSaCZicsZWunsVNTgLST9CVjvfwHRAhmAZ~41hBrZ3ttuMieTor1kiAKLb6opm6GFlRbo~eyPyrsx74VI4ijzA6r0CLLu2vbXlYhjKInaL-rY1EU99JZvrXAwQ2YC~lFiUPvoZPGDJU5XLRowsGAL9ouXxmmJ5dzg__&Key-Pair-Id=K2NXBXLF010TJW",
+  "whatsapp": "+644920844",
+  "webAt": "2026-12-27"
  },
  {
   "id": "alicante-escuela-europea-de-alicante",
@@ -317349,7 +317359,7 @@
   "addr": "",
   "phone": "+52 777 323 5382",
   "web": "https://hellenkellerschool.edu.mx/",
-  "email": "",
+  "email": "admision.hk@gmail.com",
   "levels": [
    "Prepa"
   ],
@@ -317357,7 +317367,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "n1931119364",
-  "found": "2026-11-10"
+  "found": "2026-11-10",
+  "img": "https://hellenkellerschool.edu.mx/img/logo-hk.png",
+  "whatsapp": "+527773027536",
+  "webAt": "2026-12-27"
  },
  {
   "id": "cuernavaca-colegio-suizo-aleman",
@@ -330066,7 +330079,10 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1365083935",
-  "found": "2026-11-11"
+  "found": "2026-11-11",
+  "img": "https://www.universidadriviera.edu.mx/hubfs/Campus-8.jpg",
+  "whatsapp": "+529841295110",
+  "webAt": "2026-12-27"
  },
  {
   "id": "playa-del-carmen-kambes-colegio",
@@ -391089,14 +391105,16 @@
   "lng": -71.232348,
   "addr": "Vicente Zorilla 1850",
   "phone": "",
-  "web": "",
+  "web": "https://www.colegio.sjs.cl/",
   "email": "",
   "levels": [],
   "opp": [],
   "private": "probable",
   "src": "osm",
   "osm": "w326087719",
-  "found": "2026-11-12"
+  "found": "2026-11-12",
+  "img": "",
+  "webAt": "2026-12-27"
  },
  {
   "id": "la-serena-colegio-christ-school",
@@ -391291,7 +391309,7 @@
   "country": "Chile",
   "lat": -29.904097,
   "lng": -71.243684,
-  "addr": "",
+  "addr": "Las Casas 986",
   "phone": "",
   "web": "",
   "email": "",
@@ -500927,7 +500945,9 @@
   "found": "2026-11-19",
   "students": 351,
   "approx": "1km",
-  "osm": "n14398298021"
+  "osm": "n14398298021",
+  "img": "https://lmcf.edu.co/wp-content/uploads/2025/11/PORTADA.jpeg",
+  "webAt": "2026-12-27"
  },
  {
   "id": "barrancabermeja-colegio-luis-lopez-de-mesa",
@@ -1486916,6 +1486936,141 @@
   "private": "probable",
   "src": "osm",
   "osm": "w1582980579",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "jerez-de-la-frontera-la-salle-sagrado-corazon",
+  "name": "La Salle Sagrado Corazón",
+  "city": "Jerez de la Frontera",
+  "country": "España",
+  "lat": 36.676471,
+  "lng": -6.126785,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)",
+   "Privado confirmado en el mapa"
+  ],
+  "private": "seguro",
+  "src": "osm",
+  "osm": "w397253447",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "cadiz-colegio-amor-de-dios",
+  "name": "Colegio Amor de Dios",
+  "city": "Cádiz",
+  "country": "España",
+  "lat": 36.508457,
+  "lng": -6.275087,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1580506741",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "cadiz-colegio-salesianos-san-ignacio",
+  "name": "Colegio Salesianos San Ignacio",
+  "city": "Cádiz",
+  "country": "España",
+  "lat": 36.512541,
+  "lng": -6.278571,
+  "addr": "Avenida María Auxiliadora 7",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1582017204",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "cadiz-colegio-san-francisco-de-asis",
+  "name": "Colegio San Francisco de Asís",
+  "city": "Cádiz",
+  "country": "España",
+  "lat": 36.511522,
+  "lng": -6.277884,
+  "addr": "Calle Trille 13",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1582017205",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "cadiz-colegio-nuestra-senora-de-lourdes",
+  "name": "Colegio Nuestra Señora de Lourdes",
+  "city": "Cádiz",
+  "country": "España",
+  "lat": 36.506938,
+  "lng": -6.267629,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [
+   "Confesional (puede ser parte de una red)"
+  ],
+  "private": "probable",
+  "src": "osm",
+  "osm": "w1597815069",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "san-juan-de-los-morros-liceo-vicente-emilio-sojo",
+  "name": "Liceo Vicente Emilio Sojo",
+  "city": "San Juan de Los Morros",
+  "country": "Venezuela",
+  "lat": 9.9033,
+  "lng": -67.3513,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14458608267",
+  "found": "2026-12-27"
+ },
+ {
+  "id": "san-juan-de-los-morros-liceo-de-talento-deportivo-martin-ramon-blanco",
+  "name": "Liceo de Talento Deportivo Martín Ramón Blanco",
+  "city": "San Juan de Los Morros",
+  "country": "Venezuela",
+  "lat": 9.9252,
+  "lng": -67.3464,
+  "addr": "",
+  "phone": "",
+  "web": "",
+  "email": "",
+  "levels": [],
+  "opp": [],
+  "private": "probable",
+  "src": "osm",
+  "osm": "n14458608269",
   "found": "2026-12-27"
  }
 ]
