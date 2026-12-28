@@ -7591,7 +7591,7 @@
   "MX|Pesquería": "2026-12-27T22:25:32.257Z",
   "MX|Santa Ana Chiautempan": "2026-12-28T06:53:19.647Z",
   "CO|n362301531": "2026-12-28T06:53:21.278Z",
-  "CO|n3297689961": "2026-11-28T13:12:24.922Z",
+  "CO|n3297689961": "2026-12-28T19:12:02.113Z",
   "ES|n1470839522": "2026-11-28T21:53:07.993Z",
   "MX|Ocosingo": "2026-11-28T21:53:41.348Z",
   "ES|n299660257": "2026-11-28T21:55:38.940Z",
@@ -7764,6 +7764,27 @@
  },
  "failed": {},
  "runs": [
+  {
+   "at": "2026-12-28T19:12:01.304Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "Chinú",
+     "found": 0,
+     "updated": 0,
+     "osm": 24
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.1,
+   "total": 63333
+  },
   {
    "at": "2026-12-28T06:53:18.772Z",
    "cities": [
@@ -13357,74 +13378,6 @@
    ],
    "minutes": 15.2,
    "total": 63261
-  },
-  {
-   "at": "2026-12-17T16:41:01.262Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "García",
-     "found": 0,
-     "updated": 0,
-     "osm": 71
-    },
-    {
-     "cc": "DO",
-     "city": "Higüey",
-     "found": 0,
-     "updated": 0,
-     "osm": 15
-    },
-    {
-     "cc": "HN",
-     "city": "Choloma",
-     "found": 0,
-     "updated": 0,
-     "osm": 14
-    },
-    {
-     "cc": "CL",
-     "city": "Rancagua",
-     "found": 0,
-     "updated": 0,
-     "osm": 180
-    },
-    {
-     "cc": "AR",
-     "city": "San Salvador de Jujuy",
-     "found": 0,
-     "updated": 0,
-     "osm": 125
-    },
-    {
-     "cc": "ES",
-     "city": "Granada",
-     "found": 0,
-     "updated": 0,
-     "osm": 225
-    },
-    {
-     "cc": "ES",
-     "city": "Terrassa",
-     "found": 0,
-     "updated": 0,
-     "osm": 120
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 7,
-   "contacts": 7,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CL|Temuco: Overpass 504",
-    "DO|n250651548: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "AR|José C. Paz: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Chilpancingo de los Bravo: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.3,
-   "total": 63258
   }
  ]
 }
