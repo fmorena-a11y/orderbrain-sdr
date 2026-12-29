@@ -7596,12 +7596,12 @@
   "MX|Ocosingo": "2026-12-29T03:02:10.952Z",
   "ES|n299660257": "2026-12-29T03:02:12.645Z",
   "AR|Longchamps": "2026-12-29T12:44:00.589Z",
-  "AR|San Pedro": "2026-11-29T13:30:29.725Z",
-  "PY|n313910428": "2026-11-29T13:31:09.828Z",
-  "DO|n1940867864": "2026-11-29T13:36:26.001Z",
-  "DO|n13894252631": "2026-11-29T13:39:09.960Z",
-  "CL|La Calera": "2026-11-29T13:39:37.783Z",
-  "AR|Libertador General San Martín": "2026-11-29T13:45:22.676Z",
+  "AR|San Pedro": "2026-12-29T21:17:31.207Z",
+  "PY|n313910428": "2026-12-29T21:17:32.907Z",
+  "DO|n1940867864": "2026-12-29T21:17:34.574Z",
+  "DO|n13894252631": "2026-12-29T21:17:36.234Z",
+  "CL|La Calera": "2026-12-29T21:17:37.895Z",
+  "AR|Libertador General San Martín": "2026-12-29T21:17:39.546Z",
   "CO|n703177361": "2026-11-29T21:55:42.063Z",
   "MX|Tlapa de Comonfort": "2026-11-29T21:56:20.757Z",
   "CO|n703169252": "2026-11-29T22:04:03.897Z",
@@ -7764,6 +7764,62 @@
  },
  "failed": {},
  "runs": [
+  {
+   "at": "2026-12-29T21:17:30.390Z",
+   "cities": [
+    {
+     "cc": "AR",
+     "city": "San Pedro",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "PY",
+     "city": "Caacupé",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "DO",
+     "city": "Jarabacoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 11
+    },
+    {
+     "cc": "DO",
+     "city": "San Francisco de Jacagua",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "CL",
+     "city": "La Calera",
+     "found": 0,
+     "updated": 0,
+     "osm": 49
+    },
+    {
+     "cc": "AR",
+     "city": "Libertador General San Martín",
+     "found": 0,
+     "updated": 0,
+     "osm": 7
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.2,
+   "total": 63333
+  },
   {
    "at": "2026-12-29T12:43:59.531Z",
    "cities": [
@@ -13102,87 +13158,6 @@
    ],
    "minutes": 14.3,
    "total": 63264
-  },
-  {
-   "at": "2026-12-18T08:25:36.713Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Barrancabermeja",
-     "found": 0,
-     "updated": 0,
-     "osm": 184
-    },
-    {
-     "cc": "CO",
-     "city": "San Luis de Palenque",
-     "found": 0,
-     "updated": 0,
-     "osm": 10
-    },
-    {
-     "cc": "CO",
-     "city": "Tunja",
-     "found": 2,
-     "updated": 0,
-     "osm": 59
-    },
-    {
-     "cc": "CO",
-     "city": "Tuluá",
-     "found": 0,
-     "updated": 0,
-     "osm": 58
-    },
-    {
-     "cc": "BO",
-     "city": "Potosí",
-     "found": 0,
-     "updated": 0,
-     "osm": 73
-    },
-    {
-     "cc": "ES",
-     "city": "Elche",
-     "found": 0,
-     "updated": 0,
-     "osm": 72
-    },
-    {
-     "cc": "VE",
-     "city": "Tocuyito",
-     "found": 0,
-     "updated": 0,
-     "osm": 52
-    },
-    {
-     "cc": "HN",
-     "city": "La Ceiba",
-     "found": 0,
-     "updated": 0,
-     "osm": 49
-    },
-    {
-     "cc": "VE",
-     "city": "Guacara",
-     "found": 0,
-     "updated": 0,
-     "osm": 80
-    }
-   ],
-   "added": 2,
-   "enriched": 0,
-   "photos": 6,
-   "contacts": 1,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "PE|Huánuco: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "CL|La Serena: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "ES|n3763482580: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.1,
-   "total": 63263
   }
  ]
 }
