@@ -7605,11 +7605,11 @@
   "CO|n703177361": "2026-12-30T02:46:23.109Z",
   "MX|Tlapa de Comonfort": "2026-12-30T02:46:24.799Z",
   "CO|n703169252": "2026-12-30T02:46:26.493Z",
-  "ES|n1470839111": "2026-11-30T03:32:02.657Z",
-  "HN|n308300634": "2026-11-30T03:37:26.375Z",
-  "DO|n2006046531": "2026-11-30T03:38:02.463Z",
-  "AR|Tres Arroyos": "2026-11-30T03:40:01.134Z",
-  "AR|Garupá": "2026-11-30T03:44:54.049Z",
+  "ES|n1470839111": "2026-12-30T11:58:09.546Z",
+  "HN|n308300634": "2026-12-30T11:58:11.210Z",
+  "DO|n2006046531": "2026-12-30T11:58:12.844Z",
+  "AR|Tres Arroyos": "2026-12-30T11:58:14.453Z",
+  "AR|Garupá": "2026-12-30T11:58:16.066Z",
   "CL|Penco": "2026-11-30T15:39:57.438Z",
   "ES|n1389000150": "2026-11-30T15:47:22.468Z",
   "DO|n252995713": "2026-12-01T06:59:33.969Z",
@@ -7764,6 +7764,55 @@
  },
  "failed": {},
  "runs": [
+  {
+   "at": "2026-12-30T11:58:09.014Z",
+   "cities": [
+    {
+     "cc": "ES",
+     "city": "Sanlúcar de Barrameda",
+     "found": 0,
+     "updated": 2,
+     "osm": 16
+    },
+    {
+     "cc": "HN",
+     "city": "Tocoa",
+     "found": 0,
+     "updated": 0,
+     "osm": 1
+    },
+    {
+     "cc": "DO",
+     "city": "Nuevo Sabana Yegua",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "AR",
+     "city": "Tres Arroyos",
+     "found": 0,
+     "updated": 0,
+     "osm": 15
+    },
+    {
+     "cc": "AR",
+     "city": "Garupá",
+     "found": 0,
+     "updated": 0,
+     "osm": 28
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 1.4,
+   "total": 63333
+  },
   {
    "at": "2026-12-30T02:46:22.175Z",
    "cities": [
@@ -13022,75 +13071,6 @@
    "studies": 0,
    "errors": [],
    "minutes": 13.8,
-   "total": 63265
-  },
-  {
-   "at": "2026-12-18T22:08:33.491Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Poza Rica",
-     "found": 0,
-     "updated": 0,
-     "osm": 203
-    },
-    {
-     "cc": "MX",
-     "city": "San Juan del Río",
-     "found": 1,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "MX",
-     "city": "Chalco de Díaz Covarrubias",
-     "found": 0,
-     "updated": 0,
-     "osm": 65
-    },
-    {
-     "cc": "ES",
-     "city": "Burgos",
-     "found": 0,
-     "updated": 0,
-     "osm": 101
-    },
-    {
-     "cc": "NI",
-     "city": "León",
-     "found": 0,
-     "updated": 0,
-     "osm": 43
-    },
-    {
-     "cc": "VE",
-     "city": "La Victoria",
-     "found": 0,
-     "updated": 0,
-     "osm": 36
-    },
-    {
-     "cc": "ES",
-     "city": "Almería",
-     "found": 0,
-     "updated": 0,
-     "osm": 81
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 16,
-   "contacts": 11,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|La Rioja: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "PE|Tarapoto: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Jiutepec: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Piedras Negras: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "EC|n249597119: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.3,
    "total": 63265
   }
  ]
