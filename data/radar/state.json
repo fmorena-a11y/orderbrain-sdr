@@ -7602,9 +7602,9 @@
   "DO|n13894252631": "2026-12-29T21:17:36.234Z",
   "CL|La Calera": "2026-12-29T21:17:37.895Z",
   "AR|Libertador General San Martín": "2026-12-29T21:17:39.546Z",
-  "CO|n703177361": "2026-11-29T21:55:42.063Z",
-  "MX|Tlapa de Comonfort": "2026-11-29T21:56:20.757Z",
-  "CO|n703169252": "2026-11-29T22:04:03.897Z",
+  "CO|n703177361": "2026-12-30T02:46:23.109Z",
+  "MX|Tlapa de Comonfort": "2026-12-30T02:46:24.799Z",
+  "CO|n703169252": "2026-12-30T02:46:26.493Z",
   "ES|n1470839111": "2026-11-30T03:32:02.657Z",
   "HN|n308300634": "2026-11-30T03:37:26.375Z",
   "DO|n2006046531": "2026-11-30T03:38:02.463Z",
@@ -7764,6 +7764,41 @@
  },
  "failed": {},
  "runs": [
+  {
+   "at": "2026-12-30T02:46:22.175Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "El Carmen de Viboral",
+     "found": 0,
+     "updated": 0,
+     "osm": 30
+    },
+    {
+     "cc": "MX",
+     "city": "Tlapa de Comonfort",
+     "found": 0,
+     "updated": 0,
+     "osm": 17
+    },
+    {
+     "cc": "CO",
+     "city": "Ayapel",
+     "found": 0,
+     "updated": 0,
+     "osm": 16
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 2.5,
+   "total": 63333
+  },
   {
    "at": "2026-12-29T21:17:30.390Z",
    "cities": [
@@ -13057,107 +13092,6 @@
    ],
    "minutes": 14.3,
    "total": 63265
-  },
-  {
-   "at": "2026-12-18T16:21:21.325Z",
-   "cities": [
-    {
-     "cc": "MX",
-     "city": "Ciudad del Carmen",
-     "found": 0,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "AR",
-     "city": "González Catán",
-     "found": 0,
-     "updated": 0,
-     "osm": 219
-    },
-    {
-     "cc": "VE",
-     "city": "Carúpano",
-     "found": 0,
-     "updated": 0,
-     "osm": 29
-    },
-    {
-     "cc": "ES",
-     "city": "Oviedo",
-     "found": 0,
-     "updated": 0,
-     "osm": 104
-    },
-    {
-     "cc": "AR",
-     "city": "Isidro Casanova",
-     "found": 0,
-     "updated": 0,
-     "osm": 359
-    },
-    {
-     "cc": "ES",
-     "city": "San Sebastián",
-     "found": 0,
-     "updated": 0,
-     "osm": 154
-    },
-    {
-     "cc": "PE",
-     "city": "Sullana",
-     "found": 0,
-     "updated": 0,
-     "osm": 132
-    },
-    {
-     "cc": "MX",
-     "city": "San Cristóbal",
-     "found": 0,
-     "updated": 0,
-     "osm": 37
-    },
-    {
-     "cc": "PE",
-     "city": "Chincha Alta",
-     "found": 0,
-     "updated": 0,
-     "osm": 174
-    },
-    {
-     "cc": "EC",
-     "city": "Portoviejo",
-     "found": 0,
-     "updated": 0,
-     "osm": 106
-    },
-    {
-     "cc": "EC",
-     "city": "Loja",
-     "found": 1,
-     "updated": 0,
-     "osm": 119
-    },
-    {
-     "cc": "AR",
-     "city": "Virrey del Pino",
-     "found": 0,
-     "updated": 0,
-     "osm": 86
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 16,
-   "contacts": 8,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "BO|n415162589: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "CL|Iquique: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.3,
-   "total": 63264
   }
  ]
 }
