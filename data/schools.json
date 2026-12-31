@@ -536709,7 +536709,7 @@
   "found": "2026-11-19",
   "students": 51,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "santa-marta-instituto-pedagogico-nueva-jerusalem",
@@ -537238,7 +537238,7 @@
   "found": "2026-11-19",
   "students": 48,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "barrancabermeja-centro-educativo-gran-colombiano",
@@ -537364,7 +537364,7 @@
   "found": "2026-11-19",
   "students": 15,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "bogota-jardin-infantil-universo-magico",
@@ -537389,7 +537389,7 @@
   "found": "2026-11-19",
   "students": 47,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "barranquilla-centro-educativo-estrellas-del-futuro",
@@ -537670,7 +537670,7 @@
   "found": "2026-11-19",
   "students": 45,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "ocana-centro-educativo-comfaoriente-ocana",
@@ -537795,7 +537795,7 @@
   "found": "2026-11-19",
   "students": 44,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "bogota-liceo-santa-paula-del-sur",
@@ -538025,7 +538025,7 @@
   "found": "2026-11-19",
   "students": 127,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "barranquilla-colegio-del-sagrado-corazon-la-paz",
@@ -538258,7 +538258,7 @@
   "found": "2026-11-19",
   "students": 41,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "bogota-jardin-infantil-saint-gregory",
@@ -538283,7 +538283,7 @@
   "found": "2026-11-19",
   "students": 41,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "barranquilla-gimnasio-infantil-anos-bellos",
@@ -538789,7 +538789,10 @@
   "found": "2026-11-19",
   "students": 39,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-17",
+  "img": "",
+  "whatsapp": "+573145733272",
+  "webAt": "2026-12-31"
  },
  {
   "id": "ibague-liceo-maternal-gigio",
@@ -539069,7 +539072,7 @@
   "found": "2026-11-19",
   "students": 38,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "cali-colegio-helen-keller-sede-pance",
@@ -539629,7 +539632,7 @@
   "found": "2026-11-19",
   "students": 36,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "bogota-jardin-infantil-pompin-y-tatarin",
@@ -539654,7 +539657,7 @@
   "found": "2026-11-19",
   "students": 35,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "duitama-jardin-infantil-san-diego",
@@ -539756,7 +539759,7 @@
   "found": "2026-11-19",
   "students": 36,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "bogota-gimnasio-seres-y-saberes",
@@ -539806,7 +539809,7 @@
   "found": "2026-11-19",
   "students": 36,
   "approx": "1km",
-  "imgTry": "2026-12-17"
+  "imgTry": "2026-12-31"
  },
  {
   "id": "pereira-liceo-suenos-con-fe",

@@ -7765,6 +7765,19 @@
  "failed": {},
  "runs": [
   {
+   "at": "2026-12-31T23:41:53.690Z",
+   "cities": [],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.2,
+   "total": 63333
+  },
+  {
    "at": "2026-12-31T17:56:45.166Z",
    "cities": [],
    "added": 0,
@@ -12622,51 +12635,6 @@
    ],
    "minutes": 14,
    "total": 63271
-  },
-  {
-   "at": "2026-12-19T23:09:31.450Z",
-   "cities": [
-    {
-     "cc": "BO",
-     "city": "La Guardia",
-     "found": 0,
-     "updated": 0,
-     "osm": 4
-    },
-    {
-     "cc": "AR",
-     "city": "San Nicolás de los Arroyos",
-     "found": 0,
-     "updated": 0,
-     "osm": 60
-    },
-    {
-     "cc": "NI",
-     "city": "Masaya",
-     "found": 1,
-     "updated": 0,
-     "osm": 31
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 6,
-   "contacts": 6,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "MX|Cuauhtémoc: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "CO|n299739428: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "CO|n703168436: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "AR|Merlo: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "CO|n309872332: fetch failed",
-    "MX|Iguala: fetch failed",
-    "MX|San Pedro Garza García: fetch failed",
-    "PE|Huacho: fetch failed",
-    "CO|n703168565: fetch failed"
-   ],
-   "minutes": 13.7,
-   "total": 63270
   }
  ]
 }
