@@ -7612,10 +7612,10 @@
   "AR|Garupá": "2026-12-30T11:58:16.066Z",
   "CL|Penco": "2026-12-30T19:41:05.560Z",
   "ES|n1389000150": "2026-12-30T19:41:07.353Z",
-  "DO|n252995713": "2026-12-01T06:59:33.969Z",
-  "NI|n302260821": "2026-12-01T07:04:01.902Z",
-  "HN|n4451233286": "2026-12-01T07:04:45.440Z",
-  "ES|n301423852": "2026-12-01T07:13:23.669Z",
+  "DO|n252995713": "2026-12-31T09:33:32.878Z",
+  "NI|n302260821": "2026-12-31T09:33:34.569Z",
+  "HN|n4451233286": "2026-12-31T09:33:36.231Z",
+  "ES|n301423852": "2026-12-31T09:33:38.024Z",
   "CO|n703169650": "2026-12-03T07:45:32.365Z",
   "GT|Sumpango": "2026-12-03T07:50:31.281Z",
   "CR|Liberia": "2026-12-03T07:57:36.485Z",
@@ -7764,6 +7764,48 @@
  },
  "failed": {},
  "runs": [
+  {
+   "at": "2026-12-31T09:33:32.322Z",
+   "cities": [
+    {
+     "cc": "DO",
+     "city": "Villa Vásquez",
+     "found": 0,
+     "updated": 0,
+     "osm": 5
+    },
+    {
+     "cc": "NI",
+     "city": "Ocotal",
+     "found": 0,
+     "updated": 0,
+     "osm": 9
+    },
+    {
+     "cc": "HN",
+     "city": "La Paz",
+     "found": 0,
+     "updated": 0,
+     "osm": 21
+    },
+    {
+     "cc": "ES",
+     "city": "Santurce",
+     "found": 0,
+     "updated": 0,
+     "osm": 118
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 1.8,
+   "total": 63333
+  },
   {
    "at": "2026-12-31T01:07:15.057Z",
    "cities": [],
@@ -12733,120 +12775,6 @@
    ],
    "minutes": 14.1,
    "total": 63269
-  },
-  {
-   "at": "2026-12-19T14:17:52.754Z",
-   "cities": [
-    {
-     "cc": "ES",
-     "city": "Logroño",
-     "found": 0,
-     "updated": 0,
-     "osm": 65
-    },
-    {
-     "cc": "ES",
-     "city": "Santa Cruz de Tenerife",
-     "found": 0,
-     "updated": 0,
-     "osm": 90
-    },
-    {
-     "cc": "VE",
-     "city": "Tucupita",
-     "found": 0,
-     "updated": 0,
-     "osm": 16
-    },
-    {
-     "cc": "CL",
-     "city": "Quilpué",
-     "found": 0,
-     "updated": 0,
-     "osm": 132
-    },
-    {
-     "cc": "CL",
-     "city": "Talcahuano",
-     "found": 0,
-     "updated": 0,
-     "osm": 63
-    },
-    {
-     "cc": "MX",
-     "city": "Villa de Álvarez",
-     "found": 0,
-     "updated": 0,
-     "osm": 272
-    },
-    {
-     "cc": "DO",
-     "city": "Puerto Plata",
-     "found": 0,
-     "updated": 0,
-     "osm": 12
-    },
-    {
-     "cc": "PY",
-     "city": "Caaguazú",
-     "found": 0,
-     "updated": 0,
-     "osm": 65
-    },
-    {
-     "cc": "VE",
-     "city": "El Vigía",
-     "found": 0,
-     "updated": 0,
-     "osm": 16
-    },
-    {
-     "cc": "ES",
-     "city": "Salamanca",
-     "found": 0,
-     "updated": 0,
-     "osm": 128
-    },
-    {
-     "cc": "CO",
-     "city": "Apartadó",
-     "found": 0,
-     "updated": 0,
-     "osm": 54
-    },
-    {
-     "cc": "ES",
-     "city": "Huelva",
-     "found": 0,
-     "updated": 0,
-     "osm": 62
-    },
-    {
-     "cc": "ES",
-     "city": "Torrejón de Ardoz",
-     "found": 0,
-     "updated": 0,
-     "osm": 52
-    },
-    {
-     "cc": "ES",
-     "city": "Lérida",
-     "found": 0,
-     "updated": 0,
-     "osm": 75
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 6,
-   "contacts": 3,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "CL|Los Ángeles: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.9,
-   "total": 63268
   }
  ]
 }
