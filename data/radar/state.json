@@ -7765,6 +7765,19 @@
  "failed": {},
  "runs": [
   {
+   "at": "2027-01-01T16:46:59.719Z",
+   "cities": [],
+   "added": 0,
+   "enriched": 0,
+   "photos": 1,
+   "contacts": 1,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.4,
+   "total": 63333
+  },
+  {
    "at": "2027-01-01T07:09:59.691Z",
    "cities": [],
    "added": 0,
@@ -12438,94 +12451,6 @@
     "SV|n13234159495: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
    ],
    "minutes": 14.3,
-   "total": 63271
-  },
-  {
-   "at": "2026-12-20T12:33:46.386Z",
-   "cities": [
-    {
-     "cc": "CL",
-     "city": "Villa Alemana",
-     "found": 0,
-     "updated": 0,
-     "osm": 118
-    },
-    {
-     "cc": "CO",
-     "city": "Facatativá",
-     "found": 0,
-     "updated": 0,
-     "osm": 23
-    },
-    {
-     "cc": "BO",
-     "city": "Warnes",
-     "found": 0,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "ES",
-     "city": "Badajoz",
-     "found": 0,
-     "updated": 0,
-     "osm": 61
-    },
-    {
-     "cc": "AR",
-     "city": "Santa María",
-     "found": 0,
-     "updated": 0,
-     "osm": 138
-    },
-    {
-     "cc": "CL",
-     "city": "Punta Arenas",
-     "found": 0,
-     "updated": 0,
-     "osm": 76
-    },
-    {
-     "cc": "AR",
-     "city": "Morón",
-     "found": 0,
-     "updated": 0,
-     "osm": 101
-    },
-    {
-     "cc": "HN",
-     "city": "Puerto Cortés",
-     "found": 0,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "VE",
-     "city": "Mariara",
-     "found": 0,
-     "updated": 0,
-     "osm": 37
-    },
-    {
-     "cc": "AR",
-     "city": "Florencio Varela",
-     "found": 0,
-     "updated": 0,
-     "osm": 124
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "ES|n267816660: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "CO|n703170222: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "MX|Navojoa: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 13.5,
    "total": 63271
   }
  ]
