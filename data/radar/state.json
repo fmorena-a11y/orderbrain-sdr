@@ -7765,6 +7765,19 @@
  "failed": {},
  "runs": [
   {
+   "at": "2027-01-01T23:49:31.759Z",
+   "cities": [],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.2,
+   "total": 63333
+  },
+  {
    "at": "2027-01-01T16:46:59.719Z",
    "cities": [],
    "added": 0,
@@ -12345,113 +12358,6 @@
    "errors": [],
    "minutes": 14.9,
    "total": 63274
-  },
-  {
-   "at": "2026-12-20T18:33:43.203Z",
-   "cities": [
-    {
-     "cc": "PY",
-     "city": "Coronel Oviedo",
-     "found": 0,
-     "updated": 0,
-     "osm": 56
-    },
-    {
-     "cc": "PY",
-     "city": "Pedro Juan Caballero",
-     "found": 0,
-     "updated": 0,
-     "osm": 11
-    },
-    {
-     "cc": "MX",
-     "city": "Orizaba",
-     "found": 0,
-     "updated": 0,
-     "osm": 169
-    },
-    {
-     "cc": "AR",
-     "city": "San Rafael",
-     "found": 0,
-     "updated": 0,
-     "osm": 32
-    },
-    {
-     "cc": "PE",
-     "city": "Huaraz",
-     "found": 0,
-     "updated": 0,
-     "osm": 124
-    },
-    {
-     "cc": "CO",
-     "city": "Ciénaga",
-     "found": 0,
-     "updated": 0,
-     "osm": 86
-    },
-    {
-     "cc": "VE",
-     "city": "La Concepción",
-     "found": 0,
-     "updated": 0,
-     "osm": 5
-    },
-    {
-     "cc": "ES",
-     "city": "León",
-     "found": 0,
-     "updated": 0,
-     "osm": 90
-    },
-    {
-     "cc": "VE",
-     "city": "Upata",
-     "found": 0,
-     "updated": 0,
-     "osm": 20
-    },
-    {
-     "cc": "VE",
-     "city": "Caicara del Orinoco",
-     "found": 0,
-     "updated": 0,
-     "osm": 24
-    },
-    {
-     "cc": "MX",
-     "city": "Guaymas",
-     "found": 0,
-     "updated": 0,
-     "osm": 26
-    },
-    {
-     "cc": "CR",
-     "city": "Heredia",
-     "found": 0,
-     "updated": 0,
-     "osm": 140
-    },
-    {
-     "cc": "AR",
-     "city": "Tandil",
-     "found": 0,
-     "updated": 0,
-     "osm": 45
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 13,
-   "contacts": 7,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "SV|n13234159495: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14.3,
-   "total": 63271
   }
  ]
 }
