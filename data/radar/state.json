@@ -7765,6 +7765,19 @@
  "failed": {},
  "runs": [
   {
+   "at": "2027-01-01T07:09:59.691Z",
+   "cities": [],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.1,
+   "total": 63333
+  },
+  {
    "at": "2026-12-31T23:41:53.690Z",
    "cities": [],
    "added": 0,
@@ -12513,127 +12526,6 @@
     "MX|Navojoa: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
    ],
    "minutes": 13.5,
-   "total": 63271
-  },
-  {
-   "at": "2026-12-20T05:14:44.007Z",
-   "cities": [
-    {
-     "cc": "CL",
-     "city": "San Pedro de la Paz",
-     "found": 0,
-     "updated": 0,
-     "osm": 106
-    },
-    {
-     "cc": "ES",
-     "city": "Mataró",
-     "found": 0,
-     "updated": 0,
-     "osm": 55
-    },
-    {
-     "cc": "CO",
-     "city": "Rionegro",
-     "found": 0,
-     "updated": 0,
-     "osm": 71
-    },
-    {
-     "cc": "VE",
-     "city": "Zaraza",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "PE",
-     "city": "Puno",
-     "found": 0,
-     "updated": 0,
-     "osm": 110
-    },
-    {
-     "cc": "MX",
-     "city": "Delicias",
-     "found": 0,
-     "updated": 0,
-     "osm": 50
-    },
-    {
-     "cc": "VE",
-     "city": "Táriba",
-     "found": 0,
-     "updated": 0,
-     "osm": 44
-    },
-    {
-     "cc": "DO",
-     "city": "Azua",
-     "found": 0,
-     "updated": 0,
-     "osm": 8
-    },
-    {
-     "cc": "CO",
-     "city": "Malambo",
-     "found": 0,
-     "updated": 0,
-     "osm": 49
-    },
-    {
-     "cc": "AR",
-     "city": "Maipú",
-     "found": 0,
-     "updated": 0,
-     "osm": 34
-    },
-    {
-     "cc": "PY",
-     "city": "Encarnación",
-     "found": 1,
-     "updated": 0,
-     "osm": 39
-    },
-    {
-     "cc": "ES",
-     "city": "Santander",
-     "found": 0,
-     "updated": 0,
-     "osm": 115
-    },
-    {
-     "cc": "CO",
-     "city": "Duitama",
-     "found": 0,
-     "updated": 0,
-     "osm": 49
-    },
-    {
-     "cc": "CO",
-     "city": "Turbo",
-     "found": 0,
-     "updated": 0,
-     "osm": 40
-    },
-    {
-     "cc": "CL",
-     "city": "Curicó",
-     "found": 0,
-     "updated": 0,
-     "osm": 83
-    }
-   ],
-   "added": 1,
-   "enriched": 0,
-   "photos": 0,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "VE|n2187682263: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 14,
    "total": 63271
   }
  ]
