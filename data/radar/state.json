@@ -7616,9 +7616,9 @@
   "NI|n302260821": "2026-12-31T09:33:34.569Z",
   "HN|n4451233286": "2026-12-31T09:33:36.231Z",
   "ES|n301423852": "2026-12-31T09:33:38.024Z",
-  "CO|n703169650": "2026-12-03T07:45:32.365Z",
-  "GT|Sumpango": "2026-12-03T07:50:31.281Z",
-  "CR|Liberia": "2026-12-03T07:57:36.485Z",
+  "CO|n703169650": "2027-01-02T15:27:01.422Z",
+  "GT|Sumpango": "2027-01-02T15:27:03.112Z",
+  "CR|Liberia": "2027-01-02T15:27:04.806Z",
   "ES|n405787870": "2026-12-04T06:52:30.228Z",
   "AR|Chajarí": "2026-12-04T06:53:05.851Z",
   "DO|n348353743": "2026-12-04T06:53:44.510Z",
@@ -7764,6 +7764,41 @@
  },
  "failed": {},
  "runs": [
+  {
+   "at": "2027-01-02T15:27:00.700Z",
+   "cities": [
+    {
+     "cc": "CO",
+     "city": "María la Baja",
+     "found": 0,
+     "updated": 0,
+     "osm": 20
+    },
+    {
+     "cc": "GT",
+     "city": "Sumpango",
+     "found": 0,
+     "updated": 0,
+     "osm": 0
+    },
+    {
+     "cc": "CR",
+     "city": "Liberia",
+     "found": 0,
+     "updated": 0,
+     "osm": 37
+    }
+   ],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.5,
+   "total": 63333
+  },
   {
    "at": "2027-01-02T06:40:53.908Z",
    "cities": [],
@@ -12136,87 +12171,6 @@
    ],
    "minutes": 13.9,
    "total": 63275
-  },
-  {
-   "at": "2026-12-21T05:51:10.169Z",
-   "cities": [
-    {
-     "cc": "AR",
-     "city": "Villa Mercedes",
-     "found": 0,
-     "updated": 0,
-     "osm": 36
-    },
-    {
-     "cc": "MX",
-     "city": "Río Bravo",
-     "found": 0,
-     "updated": 0,
-     "osm": 14
-    },
-    {
-     "cc": "VE",
-     "city": "Tovar",
-     "found": 0,
-     "updated": 0,
-     "osm": 4
-    },
-    {
-     "cc": "SV",
-     "city": "Sonsonate",
-     "found": 0,
-     "updated": 0,
-     "osm": 51
-    },
-    {
-     "cc": "CO",
-     "city": "Santander de Quilichao",
-     "found": 0,
-     "updated": 0,
-     "osm": 71
-    },
-    {
-     "cc": "VE",
-     "city": "Quíbor",
-     "found": 0,
-     "updated": 0,
-     "osm": 2
-    },
-    {
-     "cc": "CO",
-     "city": "Aguachica",
-     "found": 0,
-     "updated": 0,
-     "osm": 6
-    },
-    {
-     "cc": "EC",
-     "city": "Ibarra",
-     "found": 0,
-     "updated": 0,
-     "osm": 90
-    },
-    {
-     "cc": "DO",
-     "city": "Samaná",
-     "found": 0,
-     "updated": 0,
-     "osm": 1
-    }
-   ],
-   "added": 0,
-   "enriched": 0,
-   "photos": 1,
-   "contacts": 0,
-   "ai": 0,
-   "studies": 0,
-   "errors": [
-    "AR|Temperley: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "ES|n240422994: Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "NI|n302261828: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-   ],
-   "minutes": 13.3,
-   "total": 63274
   }
  ]
 }
