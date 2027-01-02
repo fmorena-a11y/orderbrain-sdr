@@ -7765,6 +7765,19 @@
  "failed": {},
  "runs": [
   {
+   "at": "2027-01-02T06:40:53.908Z",
+   "cities": [],
+   "added": 0,
+   "enriched": 0,
+   "photos": 0,
+   "contacts": 0,
+   "ai": 0,
+   "studies": 0,
+   "errors": [],
+   "minutes": 0.5,
+   "total": 63333
+  },
+  {
    "at": "2027-01-01T23:49:31.759Z",
    "cities": [],
    "added": 0,
@@ -12203,160 +12216,6 @@
     "NI|n302261828: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
    ],
    "minutes": 13.3,
-   "total": 63274
-  },
-  {
-   "at": "2026-12-20T23:39:46.250Z",
-   "cities": [
-    {
-     "cc": "CO",
-     "city": "Quibdó",
-     "found": 0,
-     "updated": 0,
-     "osm": 80
-    },
-    {
-     "cc": "AR",
-     "city": "Santa Rosa",
-     "found": 0,
-     "updated": 0,
-     "osm": 71
-    },
-    {
-     "cc": "CO",
-     "city": "Piedecuesta",
-     "found": 0,
-     "updated": 0,
-     "osm": 78
-    },
-    {
-     "cc": "AR",
-     "city": "Río Gallegos",
-     "found": 0,
-     "updated": 0,
-     "osm": 21
-    },
-    {
-     "cc": "MX",
-     "city": "El Pueblito",
-     "found": 0,
-     "updated": 0,
-     "osm": 41
-    },
-    {
-     "cc": "VE",
-     "city": "Ejido",
-     "found": 0,
-     "updated": 0,
-     "osm": 13
-    },
-    {
-     "cc": "UY",
-     "city": "Salto",
-     "found": 0,
-     "updated": 0,
-     "osm": 53
-    },
-    {
-     "cc": "MX",
-     "city": "Ramos Arizpe",
-     "found": 0,
-     "updated": 0,
-     "osm": 0
-    },
-    {
-     "cc": "CO",
-     "city": "Lorica",
-     "found": 0,
-     "updated": 0,
-     "osm": 40
-    },
-    {
-     "cc": "MX",
-     "city": "Hidalgo del Parral",
-     "found": 0,
-     "updated": 0,
-     "osm": 13
-    },
-    {
-     "cc": "MX",
-     "city": "Comitán",
-     "found": 0,
-     "updated": 0,
-     "osm": 6
-    },
-    {
-     "cc": "CO",
-     "city": "Villa del Rosario",
-     "found": 0,
-     "updated": 0,
-     "osm": 96
-    },
-    {
-     "cc": "UY",
-     "city": "Ciudad de la Costa",
-     "found": 0,
-     "updated": 0,
-     "osm": 33
-    },
-    {
-     "cc": "HN",
-     "city": "Catacamas",
-     "found": 0,
-     "updated": 0,
-     "osm": 18
-    },
-    {
-     "cc": "NI",
-     "city": "Chinandega",
-     "found": 0,
-     "updated": 0,
-     "osm": 9
-    },
-    {
-     "cc": "CO",
-     "city": "Girardot",
-     "found": 0,
-     "updated": 0,
-     "osm": 27
-    },
-    {
-     "cc": "VE",
-     "city": "San Felipe",
-     "found": 0,
-     "updated": 0,
-     "osm": 15
-    },
-    {
-     "cc": "CL",
-     "city": "Coronel",
-     "found": 0,
-     "updated": 0,
-     "osm": 59
-    },
-    {
-     "cc": "MX",
-     "city": "Ciudad Guzmán",
-     "found": 0,
-     "updated": 0,
-     "osm": 101
-    },
-    {
-     "cc": "MX",
-     "city": "Lagos de Moreno",
-     "found": 3,
-     "updated": 5,
-     "osm": 115
-    }
-   ],
-   "added": 3,
-   "enriched": 0,
-   "photos": 8,
-   "contacts": 14,
-   "ai": 0,
-   "studies": 0,
-   "errors": [],
-   "minutes": 14.9,
    "total": 63274
   }
  ]
